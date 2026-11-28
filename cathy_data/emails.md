@@ -12459,3 +12459,17 @@ lululemon
  &#847; &#847;&#847; &#847;&#847; &#847; &#847; &#847;&#847; &#847;&#847; &#847; &#847; &#847;&#847; &#847;&#847; &#847; &#847; &#847;&#847; &#847;&#847; &#847; &#847; &#847;&#847; &#847;&#847; &#847; &#847; &#847;&#847; &#847;&#847; &#847; &#847; &#847;&#847; &#847;&#847; &#847; &#847; &#847;&#847; &#847;&#847; &#847; &#847; &#847;&#847; &#847;&#847; &#847; &#847; &#847;&#847; &#847;&#847; &#847; &#847; &#847;&#847; &#847;&#847; &#847; &#847; &#847;&#847; &#847;&#847; &#847; &#847; &
 
 ---
+
+## [其他] Black Friday : Extra 20% off 🔥 Pajar, Hunter, Sorel + more!
+
+**发件人:** Browns Shoes BLACK FRIDAY <browns@info.brownsshoes.com>
+**日期:** 2026-11-28T23:07:43.000Z
+**摘要:** 
+**待办:** 无
+**GmailID:** 1a2246a20bb1186e
+
+The best of UGG - Up to 30% off 🤎   FASTEST DELIVERY. GET IT IN
+48 HOURS. 
+( http://clicks.brownsshoes.com/ls/click?upn=u001.Mhp6JEW2xr9ulz-2FutIaHMWWnaYqMjHl-2Fa6sTRPXlW8MGCDZA3wFRKpbBSTuHk-2FtrI-2Fou-2FDcVdwzS6F1jcrNNRELWHZ4L9NtqP7ZNAd0ANhQ-3DNMl7_-2F-2FN5zRB8Vr4d3tj4Ql0btEeFKc18gmZ-2F0QE8f5ip-2F3PIc1IEHpMt6oFga0R3oV60tWECT9nDmVT9RKERP09IAEpqCuZuHIfl-2Fqh6I2-2FvLA8LF3PyauYnNP7dpT5iqn7t13f7euugeja9GJYxiIMwLUQYjTDX7F7GKjdQ4MT4htWoq1srTOp8O0KPgHiDYPG2ypRuvqj-2Fy3qF8JnAdU7d-2FLslbDAFRycftnnzw2Z
+
+---
