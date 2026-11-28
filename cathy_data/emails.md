@@ -12473,3 +12473,18 @@ The best of UGG - Up to 30% off 🤎   FASTEST DELIVERY. GET IT IN
 ( http://clicks.brownsshoes.com/ls/click?upn=u001.Mhp6JEW2xr9ulz-2FutIaHMWWnaYqMjHl-2Fa6sTRPXlW8MGCDZA3wFRKpbBSTuHk-2FtrI-2Fou-2FDcVdwzS6F1jcrNNRELWHZ4L9NtqP7ZNAd0ANhQ-3DNMl7_-2F-2FN5zRB8Vr4d3tj4Ql0btEeFKc18gmZ-2F0QE8f5ip-2F3PIc1IEHpMt6oFga0R3oV60tWECT9nDmVT9RKERP09IAEpqCuZuHIfl-2Fqh6I2-2FvLA8LF3PyauYnNP7dpT5iqn7t13f7euugeja9GJYxiIMwLUQYjTDX7F7GKjdQ4MT4htWoq1srTOp8O0KPgHiDYPG2ypRuvqj-2Fy3qF8JnAdU7d-2FLslbDAFRycftnnzw2Z
 
 ---
+
+## [其他] What do you think of your purchase from Mejuri?
+
+**发件人:** Mejuri <reviews@yotpo.com>
+**日期:** 2026-11-28T23:23:04.000Z
+**摘要:** 
+**待办:** 无
+**GmailID:** 1a224782f73d6bb0
+
+ 
+
+IF THIS EMAIL IS NOT DISPLAYING CORRECTLY, PLEASE CLICK HERE 
+<https://em.yotpo.com/ss/c/u001.7Mmo7MCvQwDvbqfmN-z0SUaI2UTDRyGEczAILcPs5bDMgYnmRFrfRBSrZxx3vI6aXeYFVTiidKTLU09rmCetn5FP-iygcCK8M6fsY4dfEYF5tgaIzBlSvQ8KD27DMlt8bJAXvgovKJqBssqHJMlhdGoLR9W-YBCr9ArjlEcfnxGX7jX2ChCihkKKPKSuGQm0kd_D78Zh7gCLXWu--GZeXXFn38WiimLtAhcK75Xhlwaa8k9KVkCCcRKPlqn8jw3HkapxUE2JXLNMa5mgBMwcmtuRsjpw16u-HjKS7LIpfsi5NRghgFSzZjWxiqXypAlt4xqhvmVGr2kXocstN9AxvqBlA42F7Vk6a75cgIkj-5omlGohlHonrzeOmhc4fmjqdRpyXfWc9LD4S_b8nFD
+
+---
