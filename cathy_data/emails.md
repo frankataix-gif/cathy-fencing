@@ -12606,3 +12606,17 @@ More sale essentials before we wrap it up.
 ͏‌  ͏‌
 
 ---
+
+## [其他] 👀 The sale’s most wanted up to 50% off
+
+**发件人:** Browns Shoes BLACK FRIDAY <browns@info.brownsshoes.com>
+**日期:** 2026-11-29T13:07:08.000Z
+**摘要:** 
+**待办:** 无
+**GmailID:** 1a2276aa12b0ecc3
+
+Take your pick from ARTICA, UGG, WISHBONE, PAJAR + more   YOUR
+TOP FOOTWEAR DESTINATION 
+( http://clicks.brownsshoes.com/ls/click?upn=u001.Mhp6JEW2xr9ulz-2FutIaHMWWnaYqMjHl-2Fa6sTRPXlW8MGCDZA3wFRKpbBSTuHk-2FtrI-2Fou-2FDcVdwzS6F1jcrNNRD-2BlHqk5hZiLrq9iNIMh7RQ-3D7I-X_-2F-2FN5zRB8Vr4d3tj4Ql0btEeFKc18gmZ-2F0QE8f5ip-2F3PIc1IEHpMt6oFga0R3oV60tWECT9nDmVT9RKERP09IAEe31uZXKTbRjJz2HY7802kF5JKKJmzmCVSG4oziiUPD-2Fv2kKYxm5mDYbAOU0OhnDs0FK-2BO7-2B1ioB8gpz5TXl-2FF-2BR9B5spP26CMkYcj-2B6O36oURbg8qYSu9zNL-2F7Cr
+
+---
