@@ -12714,3 +12714,31 @@ Manage your bill preference
 Monitor your monthly Interne
 
 ---
+
+## [其他] Summary of failures for Google Apps Script: 未命名项目
+
+**发件人:** noreply-apps-scripts-notifications@google.com
+**日期:** 2026-11-29T17:42:18.000Z
+**摘要:** 
+**待办:** 无
+**GmailID:** 1a228668c1753a2c
+
+Your script, 未命名项目, has recently failed to finish successfully. A  
+summary of the failure(s) is shown below. To configure the triggers for  
+this script, or change your setting for receiving future failure  
+notifications, click here.
+
+
+Start Function Error Message Trigger End
+
+11/29/26 7:34:18 PM CAT syncCathyEmails We're sorry, a server error  
+occurred. Please wait a bit and try again. time-based 11/29/26 7:42:18 PM  
+CAT
+
+
+Sincerely,
+Google Apps Script
+
+Need help? Visit the 
+
+---
