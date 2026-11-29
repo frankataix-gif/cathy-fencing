@@ -12655,3 +12655,20 @@ Get into the outerwear styles your wardrobe needs
 <https://click.emails.aloyoga.com/uni/ls/click?upn=u001.QV1314xvOzHBMZTXVbujrMm6kdsH41jKl0JcCKercSQfqdG3VK8nFxfkXkBt0xOdUw9S-2FlAs1blNKk9gfBMXC-2B39QTm8IBVerIUlv7R1V59SvK4NTtADZvUq0HltSdE5UOQV
 
 ---
+
+## [其他] Last chance: Save 50% on Apple TV for 6 months.
+
+**发件人:** Apple TV <appletv@insideapple.apple.com>
+**日期:** 2026-11-29T16:02:06.000Z
+**摘要:** 
+**待办:** 无
+**GmailID:** 1a2280ad366def4a
+
+Apple TV limited-time offer. Promotional banner featuring key art for the shows Ted Lasso and Widow’s Bay.
+https://link.apple/TVBlackFriday2026LTO_LtCh
+
+
+Last chance: Save 50% on Apple TV. Offer ends Nov 30. (Psst, that’s Monday.)
+Time’s running out to get 6 months of Apple TV for just $6.99/month.* Stream thousands of hours of exclusive Apple Originals with new releases every week and no ads. Plus, you don’t want to miss what’s right around the corner — like the premiere of the sci-fi epic
+
+---
