@@ -12638,3 +12638,20 @@ Hurry! This deal is almost gone.
 <https://app.sephora.com/T/v61000001a227eac09eac801f6e96c660f0/1af2c8e339a34a6c0000021ef3a0bcc2/1af2c8e3-39a3-4a6
 
 ---
+
+## [其他] The Forecast Calls For 30% Off
+
+**发件人:** ALO <notification@emails.aloyoga.com>
+**日期:** 2026-11-29T16:02:19.000Z
+**摘要:** 
+**待办:** 无
+**GmailID:** 1a2280b02003296f
+
+ ALO Yoga 
+Get into the outerwear styles your wardrobe needs
+ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ 
+
+[image: ALO] 
+<https://click.emails.aloyoga.com/uni/ls/click?upn=u001.QV1314xvOzHBMZTXVbujrMm6kdsH41jKl0JcCKercSQfqdG3VK8nFxfkXkBt0xOdUw9S-2FlAs1blNKk9gfBMXC-2B39QTm8IBVerIUlv7R1V59SvK4NTtADZvUq0HltSdE5UOQV
+
+---
