@@ -12672,3 +12672,16 @@ Last chance: Save 50% on Apple TV. Offer ends Nov 30. (Psst, that’s Monday.
 Time’s running out to get 6 months of Apple TV for just $6.99/month.* Stream thousands of hours of exclusive Apple Originals with new releases every week and no ads. Plus, you don’t want to miss what’s right around the corner — like the premiere of the sci-fi epic
 
 ---
+
+## [其他] Black Friday Sale ends tonight
+
+**发件人:** lululemon <hello@e.lululemon.com>
+**日期:** 2026-11-29T15:49:03.000Z
+**摘要:** 
+**待办:** 无
+**GmailID:** 1a22812b4440b713
+
+lululemon
+ &#847; &#847;&#847; &#847;&#847; &#847; &#847; &#847;&#847; &#847;&#847; &#847; &#847; &#847;&#847; &#847;&#847; &#847; &#847; &#847;&#847; &#847;&#847; &#847; &#847; &#847;&#847; &#847;&#847; &#847; &#847; &#847;&#847; &#847;&#847; &#847; &#847; &#847;&#847; &#847;&#847; &#847; &#847; &#847;&#847; &#847;&#847; &#847; &#847; &#847;&#847; &#847;&#847; &#847; &#847; &#847;&#847; &#847;&#847; &#847; &#847; &#847;&#847; &#847;&#847; &#847; &#847; &#847;&#847; &#847;&#847; &#847; &#847; &
+
+---
