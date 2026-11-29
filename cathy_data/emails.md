@@ -12488,3 +12488,32 @@ IF THIS EMAIL IS NOT DISPLAYING CORRECTLY, PLEASE CLICK HERE
 <https://em.yotpo.com/ss/c/u001.7Mmo7MCvQwDvbqfmN-z0SUaI2UTDRyGEczAILcPs5bDMgYnmRFrfRBSrZxx3vI6aXeYFVTiidKTLU09rmCetn5FP-iygcCK8M6fsY4dfEYF5tgaIzBlSvQ8KD27DMlt8bJAXvgovKJqBssqHJMlhdGoLR9W-YBCr9ArjlEcfnxGX7jX2ChCihkKKPKSuGQm0kd_D78Zh7gCLXWu--GZeXXFn38WiimLtAhcK75Xhlwaa8k9KVkCCcRKPlqn8jw3HkapxUE2JXLNMa5mgBMwcmtuRsjpw16u-HjKS7LIpfsi5NRghgFSzZjWxiqXypAlt4xqhvmVGr2kXocstN9AxvqBlA42F7Vk6a75cgIkj-5omlGohlHonrzeOmhc4fmjqdRpyXfWc9LD4S_b8nFD
 
 ---
+
+## [其他] Notice payment for A679YR for 4295467660
+
+**发件人:** Concord Parking Notices <do-not-reply-pvr@concordparking.com>
+**日期:** 2026-11-29T05:26:44.000Z
+**摘要:** 
+**待办:** 无
+**GmailID:** 1a225c51d9dca1ef
+
+We've received your payment.  Thank you!  The details are below.  Please save or print this page for your records.
+
+NOTICE(S) = amount
+#A679YR21581355: Plate BC A679YR : Pay Parking in Effect. Parked Without Valid Permit/Registration at Richmond Olympic Oval >  C = $50.00
+
+TOTAL: CAD $50.00
+
+Name: Natalie
+Email: Nataliewu100@gmail.com
+Phone: 7782555899
+
+CC Type: V
+CC Number: ************
+
+Status: 027
+Order Id: n20261128222609794
+Transaction Number: 954331-0_701
+Reference Number:
+
+---
