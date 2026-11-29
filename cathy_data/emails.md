@@ -12517,3 +12517,27 @@ Transaction Number: 954331-0_701
 Reference Number:
 
 ---
+
+## [其他] Ends TODAY! Get up to 60% off almost EVERYTHING before our Black Friday Sale is over ➡️
+
+**发件人:** Michaels SALE <michaels@emdeals.michaels.com>
+**日期:** 2026-11-29T08:33:03.000Z
+**摘要:** 
+**待办:** 无
+**GmailID:** 1a22670118ce11b7
+
+
+
+
+
+
+
+
+
+
+https://view.emdeals.michaels.com/?qs=ACR7ImQiOjUwNzUsInQiOjE0OTU1LCJwIjoiVlciLCJzIjoxMH0ACgAAAAAGwzgJQMKSzbxq4wccna2xwhrQL_IOQM3elOYqhtxV3MXXySYxXR45QcJaMxbpgVTdgvRr0FMGeHj8oQLWDgi1Emcu8w7TiSKTbPT5I9HHRxQMjyIZhA 
+View in Browser 
+
+https://canada.michaels.com/?cm_mmc=EMAIL-_-Other_Promo/Value-_-20261129_S4_UpdatedBFAllStatements_OtherPromo_FF_CAN-_-HEADER_LOGO&customerEmail=bmF0YWxpZXd1MTAwQGdtYWlsLmNvbQ==&emId=6f1605b8538a31c0d12bb6dccbf149601f2982644e4fad5bcc1644878f85501c
+
+---
