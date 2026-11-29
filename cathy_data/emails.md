@@ -12563,3 +12563,18 @@ https://canada.michaels.com/?cm_mmc=EMAIL-_-Other_Promo/Value-_-20261129_S4_Upda
 &#847; &zwnj;   &#8199; &#65279; &#847; &zwnj;   &#8199; &#65279; &#847; &zwnj;   &#8199; &#65279; &#847; &zwnj;   &#8199; &#65279; &#847; &zwnj;   &#8199; &#65279; &#847; &zwnj;   &#8199; &#65279; &#847; &zwnj;   &#8199; &#65279; &#847; &zwnj;   &#8199; &#65279; &#847; &zwnj;   &#8199; &#65279;&#847; &zwnj;   &#8199; &#65279;&#847; &zwnj;   &#8199; &#65279;&#847; &zwnj;   &#8199; &#65279;&#847; &zwnj;   &#8199; &#65279;&#847; &zwnj;   &#8199; &#65279;&#847; &zwnj;   &#
 
 ---
+
+## [其他] 📲 Shop iPhone, get a gift card.
+
+**发件人:** Apple <News@insideapple.apple.com>
+**日期:** 2026-11-29T12:09:32.000Z
+**摘要:** 
+**待办:** 无
+**GmailID:** 1a22735e825aa1af
+
+https://c.apple.com/r?v=2&a=1zIdgxRYc2DtYV9mVx1rKVlLY4S3XP4jfdSiAIA8JV%2BTiNWxh2qeKNkCr0ks8zPxYPS6isi4%2BP%2FKD1auHH%2FZD%2B1ihNDrOYTACOFSXoTR8EqQsqcKdNHcNsWnD1Ccxnv2XKwfDTEUZC3m9H%2B3ynGt75il6y%2B7f8jsFxPoPhsHygl1%2Bj7hRwv0k752aYFqEoHs3mohCf7f3NAriFfKZrLFQHDNj7g7bJm9N592Ize7lvhqHlp0iLoDYPeZ1gYYiwoN2h%2FpgymN8SS1i92rSV4F6M5R3Uh3gxRPwPAkRGYzmcrb5iSXsHK9uvaZzizjIMu98Gey0RiNPC69Yq6GqKRT917hrVjwhvx9RS5%2FiMLu%2FGP8g53oFTAjg3NfvHUb7UK0EPVrRZJcfxJ%2F1N8U2qI4wT8diPAIZWqd1zrT5n8S0aI%3D
+
+Shop all
+http
+
+---
