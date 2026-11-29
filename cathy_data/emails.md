@@ -12768,3 +12768,27 @@ Need help? Visit the
 [No Pressure But... Shop Sale.](
 
 ---
+
+## [其他] Black Friday Sale ends today! 📢 Get up to 60% off almost everything while you still can.
+
+**发件人:** Michaels SALE <michaels@emdeals.michaels.com>
+**日期:** 2026-11-29T18:41:51.000Z
+**摘要:** 
+**待办:** 无
+**GmailID:** 1a2289d30d5a9cc6
+
+
+
+
+
+
+
+
+
+
+https://view.emdeals.michaels.com/?qs=ACR7ImQiOjUwNzUsInQiOjE0OTU1LCJwIjoiVlciLCJzIjoxMH0ACgAAAAAGyIpBdFS3cmDRbLQEWcIeykIQTjrhf216wOPhKJbA43xCINgYOen5OggKi90J8koor2V1ykT96ofFAoKSUuvFPOKBfwP8dDii209zU80Cx8GaI6s42w 
+View in Browser 
+
+https://canada.michaels.com/?cm_mmc=EMAIL-_-Other_Promo/Value-_-20261129_S5_BFShortFormat_SecondSend_OtherPromo_FF_CAN-_-HEADER_LOGO&customerEmail=bmF0YWxpZXd1MTAwQGdtYWlsLmNvbQ==&emId=6f1605b8538a31c0d12bb6dccbf149601f2982644e4fad5bcc1644878f8550
+
+---
