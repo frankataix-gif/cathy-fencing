@@ -12742,3 +12742,29 @@ Google Apps Script
 Need help? Visit the 
 
 ---
+
+## [其他] Up to 30% Off Is Almost Over
+
+**发件人:** Mejuri <contact@mejuri.com>
+**日期:** 2026-11-29T18:03:34.000Z
+**摘要:** 
+**待办:** 无
+**GmailID:** 1a2287a11b61263b
+
+[Shop Sale Online.](https://mejuri.com/collections/shop-all)
+
+[Shop Sale Online.](https://mejuri.com/collections/shop-all)
+
+[Shop Sale In Store.](https://mejuri.com/stores/hub)
+
+[Shop Sale In Store.](https://mejuri.com/stores/hub)
+
+[Up to 30% Off Ends Soon.](https://mejuri.com/collections/black-friday-sale)
+
+[Mejuri.](https://mejuri.com/collections/black-friday-sale)
+
+[No Pressure But... Shop Sale.](https://mejuri.com/collections/black-friday-sale)
+
+[No Pressure But... Shop Sale.](
+
+---
