@@ -13005,3 +13005,23 @@ On Nov 30, 2026 at 02:46 +0000, Grade 7 Liaison <2032liaison@meadowridge.bc.ca>,
 
 
 ---
+
+## [其他] Dog Fouling - Car Park
+
+**发件人:** London Dock Estate Team <noreplies@1783507.brevosend.com>
+**日期:** 2026-11-30T07:28:03.000Z
+**摘要:** 
+**待办:** 无
+**GmailID:** 1a22b5a8a90de7fe
+
+ 
+<https://bhidfah.r.af.d.sendibt2.com/tr/cl/L5ykTuLegXtPP4AnxnxsiJ7zc9YJTVcRwaQjg4JNW3N-D-X9tCXlOQ9s5-Sv68yVI8xRxC51iaAHF28-SW48wPIwnO1NGOYLyrBkTB8vA7KcWSplbIIq-wBhSwhlAy_OdfK4IkF1hZXUK_FVns-YCUdLMGF1if_xOvyBKGCLJKb-0JTQsbq0MfwDuo47QhHXYMvRk_23jkLkqxSXNLcVmIBLiHmOqd9o1ZqHmL70SjbISqJoViTpSnxXo4jLX5OP4mdLJUbFlkGN1WMJdws7> 
+
+Dear Ms Jingqi Wu,
+
+We have received a number of reports over the past month regarding dog 
+fouling in the car park.
+
+We would like to remind all dog owners that allowing thei
+
+---
