@@ -13407,3 +13407,17 @@ This Cyber Monday deal is a steal.
 &#847; &zwnj;   &#8199; &#65279; &#847; &zwnj;   &#8199; &#65279; &#847; &zwnj;   &#8199; &#65279; &#847; &zwnj;   &#8199; &#65279; &#847; &zwnj;   &#8199; &#65279; &#847; &zwnj;   &#8199; &#65279; &#847; &zwnj;   &#8199; &#65279; &#847; &zwnj;   &#8199; &#65279; &#847; &zwnj;   &#8199; &#65279;&#847; &zwnj;   &#8199; &#65279;&#847; &zwnj;   &#8199; &#65279;&#847; &zwnj;   &#8199; &#65279;&#847; &zwnj;   &#8199; &#65279;&#847; &zwnj;   &#8199; &#65279;&#847; &zwnj;   
 
 ---
+
+## [其他] 🔥FINAL HOURS: Up to 70% off + Extra 20% off Sale
+
+**发件人:** Browns Shoes CYBER MONDAY <browns@info.brownsshoes.com>
+**日期:** 2026-11-30T23:08:08.000Z
+**摘要:** 
+**待办:** 无
+**GmailID:** 1a22eb7366e2fb09
+
+Don’t miss out: Up to 30% off rare UGG markdowns ends tonight
+FASTEST DELIVERY. GET IT IN 48 HOURS. 
+( http://clicks.brownsshoes.com/ls/click?upn=u001.Mhp6JEW2xr9ulz-2FutIaHMWWnaYqMjHl-2Fa6sTRPXlW8MGCDZA3wFRKpbBSTuHk-2FtrI-2Fou-2FDcVdwzS6F1jcrNNRDNNsRqYnIdBMzciefvJ2Ro-3DEzMM_-2F-2FN5zRB8Vr4d3tj4Ql0btEeFKc18gmZ-2F0QE8f5ip-2F3PIc1IEHpMt6oFga0R3oV60tWECT9nDmVT9RKERP09IAJbwzVVoBfG-2FsCk-2FEm04uOkUpbl1m0qs-2BZsn1HB1yOqYdyOFIknM0tTZIER4UWPKNDOiGeggETvDK6hxU5QIZCHRkuPoxSf8H6P5QuKek5HwazMGzw8AZHGKMkGE
+
+---
