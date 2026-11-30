@@ -13199,3 +13199,27 @@ lululemon
  &#847; &#847;&#847; &#847;&#847; &#847; &#847; &#847;&#847; &#847;&#847; &#847; &#847; &#847;&#847; &#847;&#847; &#847; &#847; &#847;&#847; &#847;&#847; &#847; &#847; &#847;&#847; &#847;&#847; &#847; &#847; &#847;&#847; &#847;&#847; &#847; &#847; &#847;&#847; &#847;&#847; &#847; &#847; &#847;&#847; &#847;&#847; &#847; &#847; &#847;&#847; &#847;&#847; &#847; &#847; &#847;&#847; &#847;&#847; &#847; &#847; &#847;&#847; &#847;&#847; &#847; &#847; &#847;&#847; &#847;&#847; &#847; &#847; &
 
 ---
+
+## [其他] Up to 30% Off Ends Tonight
+
+**发件人:** Mejuri <contact@mejuri.com>
+**日期:** 2026-11-30T13:55:17.000Z
+**摘要:** 
+**待办:** 无
+**GmailID:** 1a22cbd1831a0cc3
+
+[Shop Sale Online.](https://mejuri.com/collections/shop-all)
+
+[Shop Sale Online.](https://mejuri.com/collections/shop-all)
+
+[Shop Sale In Store.](https://mejuri.com/stores/hub)
+
+[Shop Sale In Store.](https://mejuri.com/stores/hub)
+
+[Final Hours For Up to 30% Off.](https://mejuri.com/collections/black-friday-sale)
+
+[Mejuri. Blink And You'll Miss It. Last Chance to Save.](https://mejuri.com/collections/black-friday-sale)
+
+[Mejuri. Blink And You'll Miss It. Last Chance to Save.](https:/
+
+---
