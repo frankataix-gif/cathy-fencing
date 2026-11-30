@@ -13258,3 +13258,27 @@ The countdown is on for Cyber Monday
 <https://click.emails.aloyoga.com/uni/ls/click?upn=u001.QV1314xvOzHBMZTXVbujrMm6kdsH41jKl0JcCKercSQTIPhvFtXGYsDeCdh9VXNCS8VSsp4-2BsFFmggBSltjQlUx8wu6Hjav89o0A-2BFWHSGa7r7beSK2TRGhWHiezOxa2IPRlOc4YC8jVMoTPu
 
 ---
+
+## [其他] Get Up to 60% off Trees plus stock up & save on frames + more. 🎅
+
+**发件人:** Michaels <michaels@emdeals.michaels.com>
+**日期:** 2026-11-30T16:31:24.000Z
+**摘要:** 
+**待办:** 无
+**GmailID:** 1a22d4c1b41051e7
+
+
+
+
+
+
+
+
+
+
+https://view.emdeals.michaels.com/?qs=ACR7ImQiOjUwNzYsInQiOjE0OTU1LCJwIjoiVlciLCJzIjoxMH0ACgAAAAAG0ggn2enkibRTZB6c_EvFpPULA5XafCDXaZDdf8jJfrbaMCukF4fVETdeDJ8U1rQ59RTKi9tfywuZ6z50t3tKLKw0nrh8FBqK7yIaluiEdHgsOwwXLQ 
+View in Browser 
+
+https://canada.michaels.com/?cm_mmc=EMAIL-_-Circular/EOW/Promo-_-20261130_S5_Circular_BigHolidaySale_WKND_FF_CAN-_-HEADER_LOGO&customerEmail=bmF0YWxpZXd1MTAwQGdtYWlsLmNvbQ==&emId=6f1605b8538a31c0d12bb6dccbf149601f2982644e4fad5bcc1644878f85501c&cm_
+
+---
