@@ -13349,3 +13349,20 @@ lululemon
  &#847; &#847;&#847; &#847;&#847; &#847; &#847; &#847;&#847; &#847;&#847; &#847; &#847; &#847;&#847; &#847;&#847; &#847; &#847; &#847;&#847; &#847;&#847; &#847; &#847; &#847;&#847; &#847;&#847; &#847; &#847; &#847;&#847; &#847;&#847; &#847; &#847; &#847;&#847; &#847;&#847; &#847; &#847; &#847;&#847; &#847;&#847; &#847; &#847; &#847;&#847; &#847;&#847; &#847; &#847; &#847;&#847; &#847;&#847; &#847; &#847; &#847;&#847; &#847;&#847; &#847; &#847; &#847;&#847; &#847;&#847; &#847; &#847; &
 
 ---
+
+## [Cathy&David] St. John's School - BC: Yunxi He - Checklist Reminders
+
+**发件人:** "St. John's School (SJS) Admission Office" <stjohnsbc@myschoolapp.com>
+**日期:** 2026-11-30T20:30:48.000Z
+**摘要:** 
+**待办:** 无
+**GmailID:** 1a22e272f12e942f
+
+Student Name: Yunxi He
+    Author Name: Dristy Rahman
+
+    Comment Date: 11/30/2026
+    Comment Type: Checklist Reminders
+    Comment: <div><img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAxkAAAQACAYAAACNnZQiAAAQAElEQVR4AeydS3LcRta2D4r0NyUt9Zz0CgQP/3B3i16B6LAc0TNRG2hRc8kqWZqT7A2Imn0RlsPUCky55fDQ0ApMzS2anH4mC/85qCqqSNYFqMIlM/FkAGRdgMyTz0EB+ebJBDpCggAEIAABCEAAAhCAAAQgUCIBREaJMMkKAuURICcIQAACEIAABCDgLwFEhr++w3IIQAACEKibAOVBAAIQgEAuAoiMXJjYCAIQgAAEIAABCEDAVQLY5R4BRIZ7PsEiCEAAAhCAAAQgAAE
+
+---
