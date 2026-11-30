@@ -13366,3 +13366,21 @@ Student Name: Yunxi He
     Comment: <div><img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAxkAAAQACAYAAACNnZQiAAAQAElEQVR4AeydS3LcRta2D4r0NyUt9Zz0CgQP/3B3i16B6LAc0TNRG2hRc8kqWZqT7A2Imn0RlsPUCky55fDQ0ApMzS2anH4mC/85qCqqSNYFqMIlM/FkAGRdgMyTz0EB+ebJBDpCggAEIAABCEAAAhCAAAQgUCIBREaJMMkKAuURICcIQAACEIAABCDgLwFEhr++w3IIQAACEKibAOVBAAIQgEAuAoiMXJjYCAIQgAAEIAABCEDAVQLY5R4BRIZ7PsEiCEAAAhCAAAQgAAE
 
 ---
+
+## [其他] LAST CHANCE: Grab 30% off ⌛
+
+**发件人:** Sephora Cyber Monday <shop@beauty.sephora.com>
+**日期:** 2026-11-30T22:31:31.000Z
+**摘要:** 
+**待办:** 无
+**GmailID:** 1a22e95b6a5fee2e
+
+ Sephora 
+
+This Cyber Monday deal is a steal. 
+‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌  ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌  ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌  ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌  ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌  ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌  ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌  ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌  ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌  ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌  
+
+[image: SEPHORA] 
+<https://app.sephora.com/T/v61000001a22e95acf9913156f4bbc782e8/7737c6255a0a46150000021ef3a0bcc2/7737c625-5a0a-4
+
+---
