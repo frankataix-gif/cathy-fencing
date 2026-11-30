@@ -12961,3 +12961,34 @@ We are planning a Special Christmas Luncheon for up to 90 attendees including th
 To make things easier for families on the last day of school, Friday, December 18th, and to keep costs fair for everyone, The Parent Guild is kindly requesting $25.00 per child to cover the cost of this Special Lunch plus accompaniments that will be purchased for the ce
 
 ---
+
+## [Cathy&David] Re: Grade 7 Christmas Luncheon
+
+**发件人:** natalie <nataliewu100@gmail.com>
+**日期:** 2026-11-30T02:47:11.000Z
+**摘要:** 
+**待办:** 无
+**方向:** 发出
+**GmailID:** 1a22a58cdddb3d46
+
+--- Option 1 — "Confirm payment sent" ---
+
+Hi Kirstin,
+
+Thank you for organizing this. I have sent the $25.00 e-transfer for Cathy's lunch.
+
+Best,
+Natalie
+
+--- Option 2 — "Confirm with volunteer lunch" ---
+
+Hi Kirstin,
+
+Thank you for organizing this. I have sent the $50.00 e-transfer for Cathy's lunch and my lunch order as a parent volunteer.
+
+Best,
+Natalie
+On Nov 30, 2026 at 02:46 +0000, Grade 7 Liaison <2032liaison@meadowridge.bc.ca>, wrote:
+> Good evening, Grade 7 Families,
+
+---
