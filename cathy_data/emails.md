@@ -13241,3 +13241,20 @@ Plus, save 25% when you pay with Klarna or Afterpay.
 <https://app.sephora.com/T/v61000001a22d01942193bc35369fb45280/521a4b76f10444e40000021ef3a0bc
 
 ---
+
+## [其他] ENDS TONIGHT: 30% off
+
+**发件人:** ALO <notification@emails.aloyoga.com>
+**日期:** 2026-11-30T16:03:16.000Z
+**摘要:** 
+**待办:** 无
+**GmailID:** 1a22d3246ba537f9
+
+ ALO Yoga 
+The countdown is on for Cyber Monday
+ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ 
+
+[image: ALO] 
+<https://click.emails.aloyoga.com/uni/ls/click?upn=u001.QV1314xvOzHBMZTXVbujrMm6kdsH41jKl0JcCKercSQTIPhvFtXGYsDeCdh9VXNCS8VSsp4-2BsFFmggBSltjQlUx8wu6Hjav89o0A-2BFWHSGa7r7beSK2TRGhWHiezOxa2IPRlOc4YC8jVMoTPu
+
+---
