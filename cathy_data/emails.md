@@ -12932,3 +12932,16 @@ Today is Day 4 in your Class Timetable.
 Students wear #2 uniform with polo shirt (and ca
 
 ---
+
+## [生活旅行] 日本酒店低至5折：行聖誕市集＋浸暖笠笠溫泉♨️
+
+**发件人:** "Trip.com" <Trip.com@newsletter.trip.com>
+**日期:** 2026-11-30T02:02:48.000Z
+**摘要:** 
+**待办:** 无
+**GmailID:** 1a22a30c2120b6fb
+
+東京酒店低至5折，日本溫泉鄉63折起，連住3晚另享95折，早book更抵👉
+<https://deeplink.trip.com/forward/middlepages/?targetUrl=https%3A%2F%2Fhk.trip.com%2Findex%3Flocale%3Dzh_hk%26allianceid%3D324048%26edm_id%3DSGP-NOR-33981-101569959-1796003177024.952%26ouid%3D565007.HK-20261130-edm-vibetravel.2026-11-30_8_0.20261130.zh_HK.%26sid%3D1520828%26trip_in_aid%3D1023%26trip_in_ouid%3D565007.HK-20261130-edm-vibetravel.2026-11-30_8_0.20261130.zh_HK.%26trip_in_sid%3D1121&bizData=eyJldmVudCI6ImNsaWNrIiwia2V5IjoiU0dQLU5PUi0zMzk4MS0xMDE
+
+---
