@@ -13088,3 +13088,17 @@ get-together, the concierge desk will be staffed by temporary cover
 tomorrow ev
 
 ---
+
+## [其他] ⏰ Final hours for a gift card for up to $420.
+
+**发件人:** Apple <News@insideapple.apple.com>
+**日期:** 2026-11-30T12:07:11.000Z
+**摘要:** 
+**待办:** 无
+**GmailID:** 1a22c5a1caa90873
+
+https://c.apple.com/r?v=2&a=1zIdgxRYc2DtYV9mVx1rKVlLY4S3XP4jfdSiAIA8JV%2BTiNWxh2qeKNkCr0ks8zPxYPS6isi4%2BP%2FKD1auHH%2FZD%2B1ihNDrOYTACOFSXoTR8EqQsqcKdNHcNsWnD1Ccxnv2XKwfDTEUZC3m9H%2B3ynGt75il6y%2B7f8jsFxPoPhsHygl1%2Bj7hRwv0k752aYFqEoHsM3jI8GOOHUaA4U8KxAic4RgVxNE%2FjQvFgNhXzQkmJEVrEZ000BWtYHeiFw627X%2B8nQdYJ4zGojKz1UqUdTBuRGmDrkUHWC4tC8jTfhkS3TVSqX1xg2TCzfnlI8JMS4ZfobdPcTm8nEpKxyQGDXfTnAyeZwF3H6f7DcssSTOImo%2FxAbJaFIuTxT%2BFpPqxB63Ep99xk4%2Bd8vV7y32sb%2Bhp%2Bs%2BYInLylyCvsT%2FWA9MZRQQ%3D
+
+Shop
+
+---
