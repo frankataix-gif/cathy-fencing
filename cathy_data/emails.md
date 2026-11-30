@@ -12909,3 +12909,26 @@ IT IN 48 HOURS.
 ( http://clicks.brownsshoes.com/ls/click?upn=u001.Mhp6JEW2xr9ulz-2FutIaHMWWnaYqMjHl-2Fa6sTRPXlW8MGCDZA3wFRKpbBSTuHk-2FtrI-2Fou-2FDcVdwzS6F1jcrNNRJbRYXJAIuWqY06joEXp7WY-3DBTmJ_-2F-2FN5zRB8Vr4d3tj4Ql0btEeFKc18gmZ-2F0QE8f5ip-2F3PIc1IEHpMt6oFga0R3oV60tWECT9nDmVT9RKERP09IAOMQX1NLHoYm9ncspnfa319-2FGRJYngGOPtxMelL5cPz1Wzxjg4oMfqsLkPLGzgIy6KH8tMtekoBQsiEPg8mAK1m1xbjw87YwXm2pfv2qzHzVVrNo-2ByUYgWkay1HGVQfdPHMrqRfLTY15xYHl-2
 
 ---
+
+## [Cathy&David] Grade 7 Weekly Reminders for Nov 30-Dec 4
+
+**发件人:** Grade 7 Liaison <2032liaison@meadowridge.bc.ca>
+**日期:** 2026-11-30T01:20:33.000Z
+**摘要:** 
+**待办:** 无
+**GmailID:** 1a22a0a27649fe48
+
+Good day, Grade 7 Families,
+It was great seeing many of you at the Winter Market!
+The Parent Guild is organizing the Grade 7 Christmas Luncheon on Friday, December 18th. Please read the "Grade 7 Christmas Luncheon" email sent today for details and instructions – thank you!
+
+Next Week for Grade 7
+Mon, 30
+
+Today is Day 3 in your Class Timetable.
+Students wear #1 uniform with tie (and blazer).
+Tue, 1
+Today is Day 4 in your Class Timetable.
+Students wear #2 uniform with polo shirt (and ca
+
+---
