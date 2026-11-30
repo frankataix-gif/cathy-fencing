@@ -12945,3 +12945,19 @@ Students wear #2 uniform with polo shirt (and ca
 <https://deeplink.trip.com/forward/middlepages/?targetUrl=https%3A%2F%2Fhk.trip.com%2Findex%3Flocale%3Dzh_hk%26allianceid%3D324048%26edm_id%3DSGP-NOR-33981-101569959-1796003177024.952%26ouid%3D565007.HK-20261130-edm-vibetravel.2026-11-30_8_0.20261130.zh_HK.%26sid%3D1520828%26trip_in_aid%3D1023%26trip_in_ouid%3D565007.HK-20261130-edm-vibetravel.2026-11-30_8_0.20261130.zh_HK.%26trip_in_sid%3D1121&bizData=eyJldmVudCI6ImNsaWNrIiwia2V5IjoiU0dQLU5PUi0zMzk4MS0xMDE
 
 ---
+
+## [Cathy&David] Grade 7 Christmas Luncheon
+
+**发件人:** Grade 7 Liaison <2032liaison@meadowridge.bc.ca>
+**日期:** 2026-11-30T02:46:27.000Z
+**摘要:** 
+**待办:** 无
+**GmailID:** 1a22a58cdddb3d46
+
+Good evening, Grade 7 Families,
+
+We are planning a Special Christmas Luncheon for up to 90 attendees including the Grade 7 students, Advisory Teachers, Middle School Principal, Vice Principal, and up to 14 Parent Volunteers.
+
+To make things easier for families on the last day of school, Friday, December 18th, and to keep costs fair for everyone, The Parent Guild is kindly requesting $25.00 per child to cover the cost of this Special Lunch plus accompaniments that will be purchased for the ce
+
+---
