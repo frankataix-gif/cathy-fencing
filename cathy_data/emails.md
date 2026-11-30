@@ -13421,3 +13421,20 @@ FASTEST DELIVERY. GET IT IN 48 HOURS.
 ( http://clicks.brownsshoes.com/ls/click?upn=u001.Mhp6JEW2xr9ulz-2FutIaHMWWnaYqMjHl-2Fa6sTRPXlW8MGCDZA3wFRKpbBSTuHk-2FtrI-2Fou-2FDcVdwzS6F1jcrNNRDNNsRqYnIdBMzciefvJ2Ro-3DEzMM_-2F-2FN5zRB8Vr4d3tj4Ql0btEeFKc18gmZ-2F0QE8f5ip-2F3PIc1IEHpMt6oFga0R3oV60tWECT9nDmVT9RKERP09IAJbwzVVoBfG-2FsCk-2FEm04uOkUpbl1m0qs-2BZsn1HB1yOqYdyOFIknM0tTZIER4UWPKNDOiGeggETvDK6hxU5QIZCHRkuPoxSf8H6P5QuKek5HwazMGzw8AZHGKMkGE
 
 ---
+
+## [其他] Final Hours for 30% Off
+
+**发件人:** ALO <notification@emails.aloyoga.com>
+**日期:** 2026-11-30T23:04:24.000Z
+**摘要:** 
+**待办:** 无
+**GmailID:** 1a22eb3d3efccf6a
+
+ ALO Yoga 
+We really mean it this time
+ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ 
+
+[image: ALO] 
+<https://click.emails.aloyoga.com/uni/ls/click?upn=u001.QV1314xvOzHBMZTXVbujrMm6kdsH41jKl0JcCKercSRpLTRosaoWLRQXosI7TM-2FyfBx5QxPiyZDV5May06MIAaM7N6MatP8ydhU1xKsjvBO8Ck0aK2av8t1dnydKG6JkePYG-2Bxn-2BKmjZnqMEWK611JoZ
+
+---
