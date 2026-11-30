@@ -13438,3 +13438,16 @@ We really mean it this time
 <https://click.emails.aloyoga.com/uni/ls/click?upn=u001.QV1314xvOzHBMZTXVbujrMm6kdsH41jKl0JcCKercSRpLTRosaoWLRQXosI7TM-2FyfBx5QxPiyZDV5May06MIAaM7N6MatP8ydhU1xKsjvBO8Ck0aK2av8t1dnydKG6JkePYG-2Bxn-2BKmjZnqMEWK611JoZ
 
 ---
+
+## [其他] Your lululemon receipt
+
+**发件人:** lululemon <receipts@e.lululemon.com>
+**日期:** 2026-11-30T23:42:21.000Z
+**摘要:** 
+**待办:** 无
+**GmailID:** 1a22ed6947c7618e
+
+lululemon
+ &#847; &#847;&#847; &#847;&#847; &#847; &#847; &#847;&#847; &#847;&#847; &#847; &#847; &#847;&#847; &#847;&#847; &#847; &#847; &#847;&#847; &#847;&#847; &#847; &#847; &#847;&#847; &#847;&#847; &#847; &#847; &#847;&#847; &#847;&#847; &#847; &#847; &#847;&#847; &#847;&#847; &#847; &#847; &#847;&#847; &#847;&#847; &#847; &#847; &#847;&#847; &#847;&#847; &#847; &#847; &#847;&#847; &#847;&#847; &#847; &#847; &#847;&#847; &#847;&#847; &#847; &#847; &#847;&#847; &#847;&#847; &#847; &#847; &
+
+---
