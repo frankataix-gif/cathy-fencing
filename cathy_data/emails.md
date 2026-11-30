@@ -13049,3 +13049,23 @@ View in Browser
 https://canada.michaels.com/?cm_mmc=EMAIL-_-Other_Promo/Value-_-20261130_S4_CyberSalePromo_OtherPromo_FF_CAN-_-HEADER_LOGO&customerEmail=bmF0YWxpZXd1MTAwQGdtYWlsLmNvbQ==&emId=6f1605b8538a31c0d12bb6dccbf149601f2982644e4fad5bcc1644878f85501c&cm_mmca
 
 ---
+
+## [其他] Emery Wharf Roof Terraces Are Now Open - 30.11.26
+
+**发件人:** London Dock Estate Team <noreplies@1783507.brevosend.com>
+**日期:** 2026-11-30T08:52:30.000Z
+**摘要:** 
+**待办:** 无
+**GmailID:** 1a22ba7df061defe
+
+ 
+<https://bhidfah.r.bh.d.sendibt3.com/tr/cl/tRyB4oCjAwPJLWUpzLNCvrpLqAwzDxbM6gaQp5pFUQtpA5j5heq0NLX8UUFSKOvTkbPD00hdxYn3ZaLNAFHUInUrWPP2KvjK8CVq6rjTZgeMVY0BNDcQmQH7g7RaO8cxfr0MtrPG45uhu837340bTobKqpiUkBUm2GarE8XvNJMABYr4NfRFgPrQzTBlRasTJW_zg8M39dW7RR5sWv0o8BogNKyKIyNmveFWP9uDD3wj3wU4X7_Cp53uc4uZSbfqc_ohq3eBDNgTiJ865VcP> 
+
+Dear Ms Jingqi Wu,
+
+We're pleased to let you know that, thanks to the warmer weather, the roof 
+terraces at Emery Wharf are now open again.
+
+We hope you enjoy the fresh air an
+
+---
