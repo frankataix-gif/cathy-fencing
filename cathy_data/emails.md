@@ -13282,3 +13282,17 @@ View in Browser
 https://canada.michaels.com/?cm_mmc=EMAIL-_-Circular/EOW/Promo-_-20261130_S5_Circular_BigHolidaySale_WKND_FF_CAN-_-HEADER_LOGO&customerEmail=bmF0YWxpZXd1MTAwQGdtYWlsLmNvbQ==&emId=6f1605b8538a31c0d12bb6dccbf149601f2982644e4fad5bcc1644878f85501c&cm_
 
 ---
+
+## [其他] ⏳It’s now or never: The UGG sale ends today
+
+**发件人:** Browns Shoes CYBER MONDAY <browns@info.brownsshoes.com>
+**日期:** 2026-11-30T17:05:54.000Z
+**摘要:** 
+**待办:** 无
+**GmailID:** 1a22d6b9a81a6e20
+
+Up to 30% off is slipping away on the Tasman II, Tazzelle, and
+Classic Mini.   YOUR FIRST STOP FOR TRENDS 
+( http://clicks.brownsshoes.com/ls/click?upn=u001.Mhp6JEW2xr9ulz-2FutIaHMWWnaYqMjHl-2Fa6sTRPXlW8MGCDZA3wFRKpbBSTuHk-2FtrI-2Fou-2FDcVdwzS6F1jcrNNRDxn6BcM3hKfT6Mklofw5kY-3Dir9x_-2F-2FN5zRB8Vr4d3tj4Ql0btEeFKc18gmZ-2F0QE8f5ip-2F3PIc1IEHpMt6oFga0R3oV60tWECT9nDmVT9RKERP09IAPI8W-2F76brVWRfng1klkH4n3zOafP4q9a1z73RSYQlJZJQYSuSYUE4chNZEPbLXeBC96LWEMH-2FpPuqi8SIvCA13OuRYPPL-2BbmvlS8B7VNDZLjQhj16TlJ-
+
+---
