@@ -13069,3 +13069,22 @@ terraces at Emery Wharf are now open again.
 We hope you enjoy the fresh air an
 
 ---
+
+## [其他] Temporary Concierge Cover - Tomorrow Evening - 01.12.26
+
+**发件人:** London Dock Estate Team <noreplies@1783507.brevosend.com>
+**日期:** 2026-11-30T10:19:53.000Z
+**摘要:** 
+**待办:** 无
+**GmailID:** 1a22bf7e06fa0330
+
+ 
+<https://bhidfah.r.af.d.sendibt2.com/tr/cl/mtXS-A7s4DceRKyjVTIBxFENXpkap7ajH6SzoPipHze72sfnwcLoJjZy_bmAUurD_Oh6FNigzMODPDUH71eeDv6CcyTof0E4QKyedP49DFTBKZAATrnp0NC6pduV2Ri59rmZijvGFfHpLVqqD0RtqOFwWYjD5kpIdxtN-hspDsP0UAp7HT_uJL5QVWk3rzGrETc8-y_c7qfMG3qs4F4ov1mdmLDeIUbzhgMGaW8T__pErrBeEKaL3T4vFRDSSPdBVcn9qc5F0tRIGNC8sqCl> 
+
+Dear Ms Jingqi Wu,
+
+Please be advised that, due to the London Dock Concierge team's Christmas 
+get-together, the concierge desk will be staffed by temporary cover 
+tomorrow ev
+
+---
