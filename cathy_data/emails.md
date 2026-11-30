@@ -13025,3 +13025,27 @@ fouling in the car park.
 We would like to remind all dog owners that allowing thei
 
 ---
+
+## [其他] 🔥 Online only: Score up to SIXTY PERCENT OFF during our Cyber Sale!
+
+**发件人:** Michaels SALE <michaels@emdeals.michaels.com>
+**日期:** 2026-11-30T08:36:01.000Z
+**摘要:** 
+**待办:** 无
+**GmailID:** 1a22b99013c393ee
+
+
+
+
+
+
+
+
+
+
+https://view.emdeals.michaels.com/?qs=ACR7ImQiOjUwNzYsInQiOjE0OTU1LCJwIjoiVlciLCJzIjoxMH0ACgAAAAAGzOHbmCrmvT5FdyNj-ez2Kq87hjO-109Wiol6NsLbxx545FyRQbFQYSZ_FLRnwhc66k4QHSNV6l8hsTPv7ZEZYq6yc-WiNunNmHb3yP4kc8i6FejTsw 
+View in Browser 
+
+https://canada.michaels.com/?cm_mmc=EMAIL-_-Other_Promo/Value-_-20261130_S4_CyberSalePromo_OtherPromo_FF_CAN-_-HEADER_LOGO&customerEmail=bmF0YWxpZXd1MTAwQGdtYWlsLmNvbQ==&emId=6f1605b8538a31c0d12bb6dccbf149601f2982644e4fad5bcc1644878f85501c&cm_mmca
+
+---
