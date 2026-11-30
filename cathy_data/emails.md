@@ -12871,3 +12871,27 @@ Cyber Monday is ending soon
 ( https://click.emails.aloyoga.com/ls/click?upn=u001.QV1314xvOzHBMZTXVbujrMm6kdsH41jKl0JcCKercSRwYwnnVDnDal12BdnC0D1VHXWqnrFRhTdnEPwOUlYfUQ-3D-3Dvjnv_-2F-2FN5zRB8Vr4d3tj4Ql0btEeFKc18gmZ-2F0QE8f5ip-2F3PIc1IEHpMt6oFga0R3oV60tWECT9nDm
 
 ---
+
+## [其他] Sapphires on Sale Sell Out Fast
+
+**发件人:** Mejuri <contact@mejuri.com>
+**日期:** 2026-11-30T00:03:38.000Z
+**摘要:** 
+**待办:** 无
+**GmailID:** 1a229c3bb4d6b640
+
+[Shop Sale Online.](https://mejuri.com/collections/shop-all)
+
+[Shop Sale Online.](https://mejuri.com/collections/shop-all)
+
+[Shop Sale In Store.](https://mejuri.com/stores/hub)
+
+[Shop Sale In Store.](https://mejuri.com/stores/hub)
+
+[Up to 30% Off Ends Soon.](https://mejuri.com/collections/shop-all)
+
+[Mejuri. Before They Sell Out. Up to 30% Off.](https://mejuri.com/collections/black-friday-sale)
+
+[Mejuri. Before They Sell Out. Up to 30% Off.](https://mejuri.com/collections/black-frida
+
+---
