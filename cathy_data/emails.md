@@ -13563,3 +13563,23 @@ During these times, contractors will be working on the exterior of the building 
 For your privacy 
 
 ---
+
+## [其他] Luxer one
+
+**发件人:** natalie <nataliewu100@gmail.com>
+**日期:** 2026-12-01T04:00:31.000Z
+**摘要:** 
+**待办:** 无
+**方向:** 发出
+**GmailID:** 1a22fc0ad8e41d2d
+
+Hi,
+I just received an email that says The package was addressed to a different
+resident so we have to reassigned the package to the correct resident. The
+access code that I received no longer worked. However, it never gave me the
+new code. Can we meet at the office tomorrow and solve this issue?
+Thank you,
+Natalie
+
+
+---
