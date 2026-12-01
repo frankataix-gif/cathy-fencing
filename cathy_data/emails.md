@@ -13706,3 +13706,28 @@ A festive evening with your neighbours
 We hope you can join us to share some Christmas cheer and celeb
 
 ---
+
+## [生活旅行] Re: Luxer one
+
+**发件人:** "Smith & Farrow Rental Resident Care" <residentcare@boffo.ca>
+**日期:** 2026-12-01T14:16:38.000Z
+**摘要:** 
+**待办:** 无
+**GmailID:** 1a22fc0ad8e41d2d
+
+Hi Natalie,
+Please come to my office after 1 pm , let’s discuss
+Thanks
+Anastasia
+
+Get Outlook for iOS<https://aka.ms/o0ukef>
+________________________________
+From: natalie <nataliewu100@gmail.com>
+Sent: Monday, 30 November 2026 21:00:31
+To: Smith & Farrow Rental Resident Care <residentcare@boffo.ca>
+Subject: Luxer one
+
+Hi,
+I just received an email that says The package was addressed to a different resident so we have to reassigned the package to the correct resident. The access code
+
+---
