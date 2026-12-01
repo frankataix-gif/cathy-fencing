@@ -13509,3 +13509,27 @@ Cyber Monday Sale. Countdown's on.
 ͏‌  ͏‌  ͏‌  ͏‌
 
 ---
+
+## [其他] Final Hours for Up to 30% Off
+
+**发件人:** Mejuri <contact@mejuri.com>
+**日期:** 2026-12-01T00:10:51.000Z
+**摘要:** 
+**待办:** 无
+**GmailID:** 1a22ef0cd5c2ce10
+
+[Shop Sale Online.](https://mejuri.com/collections/shop-all)
+
+[Shop Sale Online.](https://mejuri.com/collections/shop-all)
+
+[Shop Sale In Store.](https://mejuri.com/stores/hub)
+
+[Shop Sale In Store.](https://mejuri.com/stores/hub)
+
+[Final Hours For Up to 30% Off.](https://mejuri.com/collections/black-friday-sale)
+
+[Mejuri. Get it or regret it. Shop Now.](https://mejuri.com/collections/black-friday-sale)
+
+[Mejuri. Get it or regret it. Shop Now.](https://mejuri.com/collections/black-fr
+
+---
