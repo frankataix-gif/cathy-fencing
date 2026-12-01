@@ -13685,3 +13685,24 @@ after-dark mood
 ( https://click.emails.aloyoga.com/ls/click?upn=u001.QV1314xvOzHBMZTXVbujrMm6kdsH41jKl0JcCKercSTpfLhKnwIpqapYCc8n0fsxbo-2BX9T94V75ImRR4coAlLg-3D-3DDbbX_-2F-2FN5zRB8Vr4d3tj4Ql0btEeFKc18gmZ-2F0QE8f5ip-2F3PIc1IEHpMt6oFga0R3o
 
 ---
+
+## [其他] London Dock Residents' Christmas event - 02/12/26
+
+**发件人:** London Dock Estate Team <noreplies@1783507.brevosend.com>
+**日期:** 2026-12-01T14:06:45.000Z
+**摘要:** 
+**待办:** 无
+**GmailID:** 1a231edf05ad069c
+
+ 
+<https://bhidfah.r.af.d.sendibt2.com/tr/cl/qAx6RonEpNZnJJjCGjpJTET1la0_gusWyZfPvmnxP3vygYDyYdZlxWFaUy9wtEaSviBD7IP2q5Yy6jv1pMNMZSzG5-EqYoC2R3tnivHZv18JKsVlmYVowU2PzWRjbQ_6rKXpjbWILw3DHG4lA-UxsokHyDISEOARSvJdt-EkhqSD4vi5uQmbURDzqNoxC4I8PrNcFi1z1Wftbf6q_tXP3txRohSas2qgNFaXYl3bEKcSIqRPIC3Qfvuwrtn7ew0d3p0f1CtrnyIttq_udhEF> 
+
+Dear Ms Jingqi Wu,
+
+You’re invited to our Residents’ Christmas Event! 
+
+
+A festive evening with your neighbours
+We hope you can join us to share some Christmas cheer and celeb
+
+---
