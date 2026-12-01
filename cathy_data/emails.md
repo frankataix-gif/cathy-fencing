@@ -13865,3 +13865,21 @@ Christmas celebration taking place this evening, the concierge desk will be
 sta
 
 ---
+
+## [其他] Jingqi, add a little holiday magic with Stream+.✨
+
+**发件人:** TELUS <telus@email.telus.com>
+**日期:** 2026-12-01T17:55:28.000Z
+**摘要:** 
+**待办:** 无
+**GmailID:** 1a232bf5b8fba0b0
+
+Get ad-free Netflix, Disney+, and Amazon Prime for just $43/mo.
+
+Trouble viewing this email? View in  https://t.info.telus.com/r/?id=td015513,40ce14bd,2b1ca196&e=Y2lkPXRlbERNMjM5MDM2MSZiaWQ9MjE4MTkxMTIzJnAxPSU0MHJGaTZGNGhCMldTY2lLRGFxRmgyOCUyQlpnVHglMkJKZUZyc0NOZEJTaVFvVlBrJTNE&s=k8Z0JlTMc0_3weIhW1fd1_eFnSRC5WWyIoEgwJGq40o web browser . 	
+	
+
+ https://t.info.telus.com/r/?id=td015513,40ce14bd,2b1ca197&e=Y2lkPXRlbERNMjM5MDM2MSZiaWQ9MjE4MTkxMTIz&s=ZF4PeZhkmOJOptXI7ENlq4QQU6s9NLmZsd4s3sCkQ9U 	
+
+
+---
