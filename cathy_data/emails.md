@@ -13846,3 +13846,22 @@ https://ridgewilderness.com/?mc_cid=55d5eab3c2&mc_eid=UNIQID
 Deck the halls with triangle bandages and Benadryl — tis the season for bringing those emergency s
 
 ---
+
+## [其他] Reminder: Temporary Concierge Cover This Evening 01/12/2026
+
+**发件人:** London Dock Estate Team <noreplies@1783507.brevosend.com>
+**日期:** 2026-12-01T18:00:09.000Z
+**摘要:** 
+**待办:** 无
+**GmailID:** 1a232c3a009e803f
+
+ 
+<https://bhidfah.r.af.d.sendibt2.com/tr/cl/BQ_Gcty-jtJeo0ymJm4YSY76ukpU90QwuA0_l4xDLRJ81iUgnznr25DLYQkW0t8TQsFhWmXrys0TPt-zdhQSiGjDNQHP6VglQSRdr4ZTuUU48I7ijr-tQmuUGy_L0qar0bSGPnUMQIGfcxQPMh7Nd1BsZhR09_vr9Twl56Fi5pRyYSpra2oHkH9GHJgXTZEYtkAx92B3F-5gxHqYw3_ETcrZjBPN1SqWBs9c5w0bsQRoWXVw1im4dpPAaqQGkaEWUk7pgJCyeNbM_cE1K9VO> 
+
+Dear Ms Jingqi Wu,
+
+This is a friendly reminder that, due to the London Dock Concierge Team's 
+Christmas celebration taking place this evening, the concierge desk will be 
+sta
+
+---
