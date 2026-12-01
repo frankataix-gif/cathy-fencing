@@ -13800,3 +13800,26 @@ Natalie
 
 
 ---
+
+## [其他] Santa-approved savings — Up to 60% off trees + deals on décor. ✨
+
+**发件人:** Michaels <michaels@emdeals.michaels.com>
+**日期:** 2026-12-01T16:31:06.000Z
+**摘要:** 
+**待办:** 无
+**GmailID:** 1a232750a213f746
+
+
+
+
+
+
+
+
+
+https://view.emdeals.michaels.com/?qs=ACR7ImQiOjUwNzcsInQiOjE0OTU1LCJwIjoiVlciLCJzIjoxMH0ACgAAAAAG3cHE_VEh2Ur-fOdSIXmK5oh3GbiMYGIgIG_-0xo71C_xlVPHLcoKKCK62gHCALq2HP1ktCY0YhjpUUy6ONdhCo0gEh11evkDn2jHAQUHnUtcznzOdA 
+View in Browser 
+
+https://canada.michaels.com/?cm_mmc=EMAIL-_-DCE-_-CAN_DCE_Template2-_-HEADER_LOGO&customerEmail=bmF0YWxpZXd1MTAwQGdtYWlsLmNvbQ==&emId=6f1605b8538a31c0d12bb6dccbf149601f2982644e4fad5bcc1644878f85501c&cm_mmca2=&mi_u=6d287df482534f5b467cd7b0820e8aecbc7
+
+---
