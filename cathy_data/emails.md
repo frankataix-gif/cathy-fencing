@@ -13533,3 +13533,33 @@ Cyber Monday Sale. Countdown's on.
 [Mejuri. Get it or regret it. Shop Now.](https://mejuri.com/collections/black-fr
 
 ---
+
+## [生活旅行] Notice to All Residents - Exterior Work
+
+**发件人:** "Smith & Farrow Rental Resident Care" <residentcare@boffo.ca>
+**日期:** 2026-12-01T00:30:00.000Z
+**摘要:** 
+**待办:** 无
+**GmailID:** 1a22f0261e782845
+
+Notice to All Residents
+Exterior Work
+Dear Residents,
+Please be advised that exterior work has been scheduled for the following dates:
+
+Scheduled Day
+Date & Hours
+Day 1
+Tuesday, December 1, 2026
+Day 2
+Wednesday, December 2, 2026
+Day 3
+Thursday, December 3, 2026
+Day 4
+Friday, December 4, 2026
+Work Hours
+8:00 AM – 5:00 PM
+During these times, contractors will be working on the exterior of the building and may be accessing areas outside your windows and balconies.
+For your privacy 
+
+---
