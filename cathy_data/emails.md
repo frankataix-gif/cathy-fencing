@@ -13823,3 +13823,26 @@ View in Browser
 https://canada.michaels.com/?cm_mmc=EMAIL-_-DCE-_-CAN_DCE_Template2-_-HEADER_LOGO&customerEmail=bmF0YWxpZXd1MTAwQGdtYWlsLmNvbQ==&emId=6f1605b8538a31c0d12bb6dccbf149601f2982644e4fad5bcc1644878f85501c&cm_mmca2=&mi_u=6d287df482534f5b467cd7b0820e8aecbc7
 
 ---
+
+## [其他] December at Ridge: Mistletoe Mishaps & a Year in Review 🎄
+
+**发件人:** Ridge <adventures@exploreridge.com>
+**日期:** 2026-12-01T17:20:48.000Z
+**摘要:** 
+**待办:** 无
+**GmailID:** 1a2329fdb60373a1
+
+View this email in your browser (https://mailchi.mp/2c780033f270/december-at-ridge-mistletoe-mishaps-a-year-in-review?e=b683a9dc22)
+https://ridgewilderness.com/?mc_cid=55d5eab3c2&mc_eid=UNIQID
+
+
+** December at Ridge:
+------------------------------------------------------------
+
+
+** Mistletoe mishaps and another year behind us…
+------------------------------------------------------------
+
+Deck the halls with triangle bandages and Benadryl — tis the season for bringing those emergency s
+
+---
