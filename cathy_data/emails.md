@@ -13602,3 +13602,27 @@ engineers are working to resolve the issue; however, it may take some time
 fo
 
 ---
+
+## [其他] More holiday magic (for less!)
+
+**发件人:** Michaels <michaels@emdeals.michaels.com>
+**日期:** 2026-12-01T08:27:06.000Z
+**摘要:** 
+**待办:** 无
+**GmailID:** 1a230b7072720a48
+
+
+
+
+
+
+
+
+
+
+https://view.emdeals.michaels.com/?qs=ACR7ImQiOjUwNzcsInQiOjE0OTU1LCJwIjoiVlciLCJzIjoxMH0ACgAAAAAG2W7BnGS-Ao6HX6rBi01EcZLOx7QnFQhJs3WjC8XOur61KHAGF4kuCvdn_RK-7jg-gGUL4z0FR-5zSkA4zv7s3hLtOFZrXz8ttzRfC1_yp9iVrxMA 
+View in Browser 
+
+https://canada.michaels.com/?cm_mmc=EMAIL-_-Brand_Story-_-20261201_S4_CrossCategory_ChristmasDecorating_Story_FF_CAN-_-HEADER_LOGO&customerEmail=bmF0YWxpZXd1MTAwQGdtYWlsLmNvbQ==&emId=6f1605b8538a31c0d12bb6dccbf149601f2982644e4fad5bcc1644878f85501c&c
+
+---
