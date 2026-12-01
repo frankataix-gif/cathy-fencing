@@ -13731,3 +13731,35 @@ Hi,
 I just received an email that says The package was addressed to a different resident so we have to reassigned the package to the correct resident. The access code
 
 ---
+
+## [生活旅行] Re: Luxer one
+
+**发件人:** natalie <nataliewu100@gmail.com>
+**日期:** 2026-12-01T14:17:52.000Z
+**摘要:** 
+**待办:** 无
+**方向:** 发出
+**GmailID:** 1a22fc0ad8e41d2d
+
+Hi Anastasia,
+
+Sounds good, I'll come by the office after 1 pm today.
+
+Thanks,
+Natalie
+On Dec 1, 2026 at 14:16 +0000, Smith & Farrow Rental Resident Care <residentcare@boffo.ca>, wrote:
+> Hi Natalie,
+> Please come to my office after 1 pm , let’s discuss
+> Thanks
+> Anastasia
+>
+> Get Outlook for iOS
+> From: natalie <nataliewu100@gmail.com>
+> Sent: Monday, 30 November 2026 21:00:31
+> To: Smith & Farrow Rental Resident Care <residentcare@boffo.ca>
+> Subject: Luxer one
+>
+> Hi,
+> I 
+
+---
