@@ -13883,3 +13883,35 @@ Trouble viewing this email? View in  https://t.info.telus.com/r/?id=td015513,40c
 
 
 ---
+
+## [其他] Reminder: We’ve paused some of your account features
+
+**发件人:** "service@intl.paypal.com" <service@intl.paypal.com>
+**日期:** 2026-12-01T19:51:41.000Z
+**摘要:** 
+**待办:** 无
+**GmailID:** 1a23329b7a22fbca
+
+ Reminder: We’ve paused some of your account features xiaojun he, here’s 
+how to restore them. 
+Hello, xiaojun he 
+[image: PayPal] 
+
+Your account features are paused
+
+There's some unusual activity in your account. We wanted to make sure this 
+account is owned by you.
+
+To keep your account and money safe, the following features are temporarily 
+paused:
+
+   - Send money or pay using PayPal 
+   - Withdraw money 
+   - Receive money 
+   - And a few other features 
+
+Here’s what you need to do
+
+   1. L
+
+---
