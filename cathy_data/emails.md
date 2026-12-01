@@ -13583,3 +13583,22 @@ Natalie
 
 
 ---
+
+## [其他] Heating and Hot Water Issue
+
+**发件人:** London Dock Estate Team <noreplies@1783507.brevosend.com>
+**日期:** 2026-12-01T07:30:39.000Z
+**摘要:** 
+**待办:** 无
+**GmailID:** 1a230834df510039
+
+ 
+<https://bhidfah.r.af.d.sendibt2.com/tr/cl/J9QMZJD8R6KWN7xeK-WAjtrDwUxAwYKTuK6j1hDitt7a4mMEDtxTqvk-H5AJAaOCxhSTlr7H0QgE9SwE_-WH-2GJ-hCpY1-GzgtCTw_1C4M4dBvZeqaDy396WtXjIKnInKudkY7K5d_lYcLFXTbOqcy2Q9XYgP_DRq2yw6qMPIm2hJmxRvTHY41l6_aS8HfTFUPpa_jJkJ306eLHF7egakKqgo3GG8q3G_gsI8Ppv0FxGpbd3WDDTtlT5M0vhHIl3NmrNb64_RwBJcEKgSAg> 
+
+Dear Ms Jingqi Wu,
+
+The development is currently experiencing heating and hot water faults. Our 
+engineers are working to resolve the issue; however, it may take some time 
+fo
+
+---
