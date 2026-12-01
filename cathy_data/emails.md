@@ -13626,3 +13626,23 @@ View in Browser
 https://canada.michaels.com/?cm_mmc=EMAIL-_-Brand_Story-_-20261201_S4_CrossCategory_ChristmasDecorating_Story_FF_CAN-_-HEADER_LOGO&customerEmail=bmF0YWxpZXd1MTAwQGdtYWlsLmNvbQ==&emId=6f1605b8538a31c0d12bb6dccbf149601f2982644e4fad5bcc1644878f85501c&c
 
 ---
+
+## [其他] Hot Water Update - 01.12.26
+
+**发件人:** London Dock Estate Team <noreplies@1783507.brevosend.com>
+**日期:** 2026-12-01T11:13:28.000Z
+**摘要:** 
+**待办:** 无
+**GmailID:** 1a2314f4989325c1
+
+ 
+<https://bhidfah.r.bh.d.sendibt3.com/tr/cl/N6nK5D3tHEgE3nWWB3LRtchnx9gJT6_oZXjb3GapCb1ycNKXq0u_d9mpLNSHlb0-q2TdL1ks6rHcNhk1827xecUYXFkx0SIcoQPaZSszFt93ZsGL3kwbjpjAGdqEdTueeB1J1cuCz43f1QLUhoTZ-bUqvKL7ium1bYZiLp1ROzUxBTTLSbrICjjFsGNLKjLRbLEVO99DTRN1j9z5xBh7sm6okyW-z4vQrXaiP_Pt3OJziUgIASh4G9Y717DerGXL0cbkel2W0JDIwZBmg6Hy> 
+
+Dear Ms Jingqi Wu,
+
+We are pleased to confirm that the heating and hot water supply has now 
+been fully restored and is operating normally.
+
+Thank you for your patience, under
+
+---
