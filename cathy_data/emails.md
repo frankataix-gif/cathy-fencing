@@ -14041,3 +14041,27 @@ Something cute is waiting for you
 <https://trk.bc.aloyoga.com/uni/ss/c/u001.difxxnH3rjFaRLm-GsiSetThqzvLTLT2hrS7gqwzH2Ye2Nuv2tVuD_aifQ-6ACrl4AHEJWS85Ws0ad625RO9wa2YmHP1HKbwzLi5tPd8QYt0nubcMvyBgSlQEB3gdLtt0kARdh-DwBoBwwLXp2LxShcxc9HP
 
 ---
+
+## [其他] Up to 60% of trees at The Big Holiday Sale. 🎄
+
+**发件人:** Michaels <michaels@emdeals.michaels.com>
+**日期:** 2026-12-02T08:26:40.000Z
+**摘要:** 
+**待办:** 无
+**GmailID:** 1a235dd069a266f4
+
+
+
+
+
+
+
+
+
+
+https://view.emdeals.michaels.com/?qs=ACR7ImQiOjUwNzgsInQiOjE0OTU1LCJwIjoiVlciLCJzIjoxMH0ACgAAAAAG4yourexIZD4C1iX-YQtV4fojTRSwwnwP7P-7pYTaNg3SE3VlzWMu7yq6dKlhJWTmBiczN8Qe67CITS--LGTYmEd7N7N0K4Y_utzGK0YSy4JG7qmdDQ 
+View in Browser 
+
+https://canada.michaels.com/?cm_mmc=EMAIL-_-Circular/EOW/Promo-_-20261202_S4_EOW_BigHolidaySale_WKND_FF_CAN-_-HEADER_LOGO&customerEmail=bmF0YWxpZXd1MTAwQGdtYWlsLmNvbQ==&emId=6f1605b8538a31c0d12bb6dccbf149601f2982644e4fad5bcc1644878f85501c&cm_mmca2
+
+---
