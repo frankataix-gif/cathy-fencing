@@ -14106,3 +14106,17 @@ Here are the dates you should know.
 <https://app.sephora.com/T/v61000001a2371a8572988a43f4bbe5c898/a35490dff21c48b00000021ef3a0bcc2/a35490df-f21c-
 
 ---
+
+## [其他] Your party shoes are calling
+
+**发件人:** Browns Shoes <browns@info.brownsshoes.com>
+**日期:** 2026-12-02T14:11:05.000Z
+**摘要:** 
+**待办:** 无
+**GmailID:** 1a23718479042cda
+
+Heels, heeled boots, fancy flats + purses to bring it all
+together   FASTEST DELIVERY. GET IT IN 48 HOURS. 
+( http://clicks.brownsshoes.com/ls/click?upn=u001.Mhp6JEW2xr9ulz-2FutIaHMWWnaYqMjHl-2Fa6sTRPXlW8MGCDZA3wFRKpbBSTuHk-2FtrI-2Fou-2FDcVdwzS6F1jcrNNROcW-2FhiD6NzxtzjP6RuPa3U-3DRjXd_-2F-2FN5zRB8Vr4d3tj4Ql0btEeFKc18gmZ-2F0QE8f5ip-2F3PIc1IEHpMt6oFga0R3oV60tWECT9nDmVT9RKERP09IAH-2FCFOI2s-2B6Wc-2BMfmMaKqu5ng2R4V-2Ft6IVdR3fYAQE-2F51p1pRIFpYLdEahi5FseRiN0cmwJXQxGdEJHb5NsOPyKY2YPZGl0ZbphaWowMVU5isCc
+
+---
