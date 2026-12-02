@@ -13991,3 +13991,21 @@ Trip.com 機票搜尋器幫你搵年尾優惠機票🔍日韓台機票低至HK$1
 <https://deeplink.trip.com/forward/middlepages/?targetUrl=https%3A%2F%2Fhk.trip.com%2Findex%3Flocale%3Dzh_hk%26allianceid%3D324048%26edm_id%3DSGP-NOR-33981-1014215291-1796172514327.892%26ouid%3D566617.HK-20261202-EDM-radar.2026-12-02_8_0.20261202.zh_HK.%26sid%3D1520828%26trip_in_aid%3D1023%26trip_in_ouid%3D566617.HK-20261202-EDM-radar.2026-12-02_8_0.20261202.zh_HK.%26trip_in_sid%3D1121&bizData=eyJldmVudCI6ImNsaWNrIiwia2V5IjoiU0dQLU5PUi0zMz
 
 ---
+
+## [其他] DashPass has 6 days of gifts for you
+
+**发件人:** DoorDash <no-reply@doordash.com>
+**日期:** 2026-12-02T00:47:59.000Z
+**摘要:** 
+**待办:** 无
+**GmailID:** 1a23439011808ea2
+
+ DoorDash Don't miss daily surprises in the app 
+͏ ‌     ­ ͏ ‌     ­ ͏ ‌     ­ ͏ ‌     ­ ͏ ‌     ­ ͏ ‌     ­ ͏ ‌     ­ ͏ ‌   
+  ­ ͏ ‌     ­ ͏ ‌     ­ ͏ ‌     ­ ͏ ‌     ­ ͏ ‌     ­ ͏ ‌     ­ ͏ ‌     ­ ͏ 
+‌     ­ ͏ ‌     ­ ͏ ‌     ­ ͏ ‌     ­ ͏ ‌     ­ ͏ ‌     ­ ͏ ‌     ­ ͏ ‌     
+­ ͏ ‌     ­ ͏ ‌     ­ ͏ ‌     ­ ͏ ‌     ­ ͏ ‌     ­ ͏ ‌     ­ ͏ ‌     ­ ͏ ‌ 
+    ­ ͏ ‌     ­ ͏ ‌     ­ ͏ ‌     ­ ͏ ‌     ­ ͏ ‌     ­ ͏ ‌     ­ ͏ ‌     ­ 
+͏ ‌     ­ ͏ ‌     ­ ͏ ‌     ­ ͏ ‌     ­ ͏ ‌     ­ ͏ ‌     ­ ͏ ‌   
+
+---
