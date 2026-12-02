@@ -14166,3 +14166,27 @@ Coordinate in the season’s most covetable colours.
 ͏‌  ͏‌  ͏‌  ͏‌  ͏‌  ͏‌  ͏‌  ͏‌
 
 ---
+
+## [其他] Need balloons? Party supplies? We've got you covered 🎈
+
+**发件人:** Michaels <michaels@emdeals.michaels.com>
+**日期:** 2026-12-02T16:05:03.000Z
+**摘要:** 
+**待办:** 无
+**GmailID:** 1a23780bbbd91034
+
+
+
+
+
+
+
+
+
+
+https://view.emdeals.michaels.com/?qs=ACR7ImQiOjUwNzgsInQiOjE0OTU1LCJwIjoiVlciLCJzIjoxMH0ACgAAAAAG5gwQbTSvS9oWMNX735bAVND_FTj6LgXYi4o8B5xNIHWFFrCnXGqOz4tp189SB-IsSAkwhKE0YNC4tynxmGq_zfqYjDovN30Zb7PM_7QeRwgS27RWTw 
+View in Browser 
+
+https://canada.michaels.com/?cm_mmc=EMAIL-_-Other_Promo/Value-_-20261202_S5_PartyBalloon_OtherPromo_TARG_CAN-_-HEADER_LOGO&customerEmail=bmF0YWxpZXd1MTAwQGdtYWlsLmNvbQ==&emId=6f1605b8538a31c0d12bb6dccbf149601f2982644e4fad5bcc1644878f85501c&cm_mmca
+
+---
