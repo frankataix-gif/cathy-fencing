@@ -14009,3 +14009,18 @@ Trip.com 機票搜尋器幫你搵年尾優惠機票🔍日韓台機票低至HK$1
 ͏ ‌     ­ ͏ ‌     ­ ͏ ‌     ­ ͏ ‌     ­ ͏ ‌     ­ ͏ ‌     ­ ͏ ‌   
 
 ---
+
+## [生活旅行] Important Notice – Fire Alarm System Repairs Completed
+
+**发件人:** "Smith & Farrow Rental Resident Care" <residentcare@boffo.ca>
+**日期:** 2026-12-02T01:30:00.000Z
+**摘要:** 
+**待办:** 无
+**GmailID:** 1a2345fd2f6fd6fe
+
+Dear Residents,
+We would like to inform you that, following the damage to the property's fire sprinkler system that occurred yesterday, November 30, the necessary repairs have now been completed.
+However, residents may continue to experience intermittent fire alarm activations while the fire alarm and sprinkler systems are being tested and monitored to ensure they are functioning properly.
+We understand that repeated alarm activations are disruptive and stressful, particularly for residents w
+
+---
