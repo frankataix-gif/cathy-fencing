@@ -13956,3 +13956,25 @@ don't forget to shut the door!
 Locker Location: Enter through the door to the right
 
 ---
+
+## [其他] Your $25 Credit To Shop Sale
+
+**发件人:** Mejuri <contact@mejuri.com>
+**日期:** 2026-12-02T00:04:54.000Z
+**摘要:** 
+**待办:** 无
+**GmailID:** 1a234119a0f536a2
+
+[Mejuri.](https://mejuri.com/collections/black-friday-sale)
+
+[Mejuri.](https://mejuri.com/collections/black-friday-sale)
+
+Hi Natalie,
+
+It's been a minute, and our [Cyber Sale](https://mejuri.com/collections/cyber-sale) felt like the right excuse to say hi.​​Here’s $25 to spend on anything, and yes, it stacks with up to 20% off.
+
+Hi Natalie,
+
+It's been a minute, and our [Cyber Sale](https://mejuri.com/collections/cyber-sale) felt like the right excuse to say hi.​​Here’s $25 to spend on 
+
+---
