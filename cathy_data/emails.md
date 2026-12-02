@@ -13978,3 +13978,16 @@ Hi Natalie,
 It's been a minute, and our [Cyber Sale](https://mejuri.com/collections/cyber-sale) felt like the right excuse to say hi.​​Here’s $25 to spend on 
 
 ---
+
+## [生活旅行] 12月機票優惠合輯🎄
+
+**发件人:** "Trip.com" <Trip.com@newsletter.trip.com>
+**日期:** 2026-12-02T00:48:39.000Z
+**摘要:** 
+**待办:** 无
+**GmailID:** 1a234399d9c46c26
+
+Trip.com 機票搜尋器幫你搵年尾優惠機票🔍日韓台機票低至HK$1,6XX起，趁而家Book定出年機票👉
+<https://deeplink.trip.com/forward/middlepages/?targetUrl=https%3A%2F%2Fhk.trip.com%2Findex%3Flocale%3Dzh_hk%26allianceid%3D324048%26edm_id%3DSGP-NOR-33981-1014215291-1796172514327.892%26ouid%3D566617.HK-20261202-EDM-radar.2026-12-02_8_0.20261202.zh_HK.%26sid%3D1520828%26trip_in_aid%3D1023%26trip_in_ouid%3D566617.HK-20261202-EDM-radar.2026-12-02_8_0.20261202.zh_HK.%26trip_in_sid%3D1121&bizData=eyJldmVudCI6ImNsaWNrIiwia2V5IjoiU0dQLU5PUi0zMz
+
+---
