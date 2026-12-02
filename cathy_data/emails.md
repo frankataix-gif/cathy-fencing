@@ -14120,3 +14120,22 @@ together   FASTEST DELIVERY. GET IT IN 48 HOURS.
 ( http://clicks.brownsshoes.com/ls/click?upn=u001.Mhp6JEW2xr9ulz-2FutIaHMWWnaYqMjHl-2Fa6sTRPXlW8MGCDZA3wFRKpbBSTuHk-2FtrI-2Fou-2FDcVdwzS6F1jcrNNROcW-2FhiD6NzxtzjP6RuPa3U-3DRjXd_-2F-2FN5zRB8Vr4d3tj4Ql0btEeFKc18gmZ-2F0QE8f5ip-2F3PIc1IEHpMt6oFga0R3oV60tWECT9nDmVT9RKERP09IAH-2FCFOI2s-2B6Wc-2BMfmMaKqu5ng2R4V-2Ft6IVdR3fYAQE-2F51p1pRIFpYLdEahi5FseRiN0cmwJXQxGdEJHb5NsOPyKY2YPZGl0ZbphaWowMVU5isCc
 
 ---
+
+## [其他] Temporary Concierge Cover this evening 02/12/2026
+
+**发件人:** London Dock Estate Team <noreplies@1783507.brevosend.com>
+**日期:** 2026-12-02T14:20:18.000Z
+**摘要:** 
+**待办:** 无
+**GmailID:** 1a23720b307fd0d7
+
+ 
+<https://bhidfah.r.af.d.sendibt2.com/tr/cl/VGERBjHWyC3ze83ZkAPiTjmyYW2B6QmliBgrk6669Y2ZJ0offCyprB-xJtgIXhyEkT2LI047vUD0QDy9ae2-3J2nxS_gRTgTiEnWM2cAalRZfQDpLuomsOc7MtQZ_c_mAn4N7UuBsukyWNTWWauJo5vuyHMVXYed1ny6zgJ6BqY0X6Z2_pAOJN6SF9YNlrYU8oQHLsXfhpYRJehufzGRQ3e4jTNMIR7D_q3o2jJDvbDdQ0GT5sty5asELXf10WSzKnpZM4526ygYbJJ3wsfu> 
+
+Dear Ms Jingqi Wu,
+
+Please be advised that, due to unforeseen staffing circumstances, the 
+concierge desk will be covered by two temporary staff members this evening 
+and over
+
+---
