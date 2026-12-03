@@ -14279,3 +14279,28 @@ Everything to love in Midnight Green
 ( https://click.emails.aloyoga.com/ls/click?upn=u001.QV1314xvOzHBMZTXVbujrMm6kdsH41jKl0JcCKercSRfoPldEuxij0zV2QVdOqiuhLDSOd7Q8-2FpD27wb1V2R7A-3D-3DajnP_-2F-2FN5zRB8Vr4d3tj4Ql0btEeFKc18gmZ-2F0QE8f5ip-2F3PIc1IEHpMt6oFga0R3oV
 
 ---
+
+## [其他] How’s your new gear?
+
+**发件人:** Lululemon <noreply-lululemon@bazaarvoice-cgc.com>
+**日期:** 2026-12-03T01:41:23.000Z
+**摘要:** 
+**待办:** 无
+**GmailID:** 1a239903a3a1dede
+
+ How’s your new gear? 
+[image: lululemon logo] <https://shop.lululemon.com/> 
+Hi Natalie Wu! 
+ 
+Are you loving your new Men's Daydrift Relaxed-Fit Pleated Trouser Regular 
+*No Belt Loops? 
+ 
+We’d love to know what you think of your new gear. Reviews that include 
+photos help others pick the right size and fit. Don’t hesitate to show us 
+and our community how you wear your gear! 
+ 
+We appreciate your feedback as it helps us design and create our very best 
+gear. 
+[image: Men's Daydrift Relaxed-Fi
+
+---
