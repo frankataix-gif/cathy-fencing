@@ -14685,3 +14685,31 @@ lululemon
  &#847; &#847;&#847; &#847;&#847; &#847; &#847; &#847;&#847; &#847;&#847; &#847; &#847; &#847;&#847; &#847;&#847; &#847; &#847; &#847;&#847; &#847;&#847; &#847; &#847; &#847;&#847; &#847;&#847; &#847; &#847; &#847;&#847; &#847;&#847; &#847; &#847; &#847;&#847; &#847;&#847; &#847; &#847; &#847;&#847; &#847;&#847; &#847; &#847; &#847;&#847; &#847;&#847; &#847; &#847; &#847;&#847; &#847;&#847; &#847; &#847; &#847;&#847; &#847;&#847; &#847; &#847; &#847;&#847; &#847;&#847; &#847; &#847; &
 
 ---
+
+## [其他] The 2026 App Store Awards winners are here
+
+**发件人:** App Store <appstore@insideapple.apple.com>
+**日期:** 2026-12-03T22:17:35.000Z
+**摘要:** 
+**待办:** 无
+**GmailID:** 1a23dfc01ad50c76
+
+App Store
+Find it on App Store
+https://geni.us/pwVY
+-----------------------------
+
+Image of App Store Award trophy.
+https://apps.apple.com/story/id6819374985?itscg=10200&itsct=A26_Email_WW
+
+
+Introducing This Year’s App Store Awards Winners
+We’re honouring the global developers and storytellers whose craft, ambition, and ingenuity reshaped our digital world this year.
+
+Explore the Winners
+https://apps.apple.com/story/id6819374985?itscg=10200&itsct=A26_Email_WW
+ 
+Facebook
+https://w
+
+---
