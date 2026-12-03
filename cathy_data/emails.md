@@ -14442,3 +14442,24 @@ As a result:
    - All existi
 
 ---
+
+## [其他] London Dock Residents' Christmas event - 02/12/26
+
+**发件人:** London Dock Estate Team <noreplies@1783507.brevosend.com>
+**日期:** 2026-12-03T14:06:46.000Z
+**摘要:** 
+**待办:** 无
+**GmailID:** 1a23c3aaf43c4b6b
+
+ 
+<https://bhidfah.r.af.d.sendibt2.com/tr/cl/Q-vOTCHDRPtuh9cADjuViG0y68R5a5KErAeH7NfQYChleUQ5Ev9S2eRfYSFtNR_fl1qA7lYtcx6DIC0z9Rz6EmWM1iXw1gnfyF0eAs5NFzzSYErJL7gDTlOk6YW4YSwrzIdfmiQetDD2TUB7x1HnVfn-YNMo1cDTwvRgNYlsOLqIYAQX6hBK0W0NXTCOvenJnbyBFXgmj_ISxp8Rkmq2v3aYgs2RJDiXIVtKHRCiD2yP9olLhTWA4JsgSJRHpLAwF_-fDzBZt7jzilGeUSzW> 
+
+Dear Ms Jingqi Wu,
+
+You’re invited to our Residents’ Christmas Event! 
+
+
+A festive evening with your neighbours
+We hope you can join us to share some Christmas cheer and celeb
+
+---
