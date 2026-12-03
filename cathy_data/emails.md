@@ -14481,3 +14481,21 @@ Build your basket, Natalie.
 <https://app.sephora.com/T/v61000001a23c448f1691bd5e369ff0b33c/a4bbedb19e5046fb0000021ef3a0bcc2/a4bbedb1-9e50-46fb-967
 
 ---
+
+## [其他] Closure of the Concierge Meeting Room 03/12/26
+
+**发件人:** London Dock Estate Team <noreplies@1783507.brevosend.com>
+**日期:** 2026-12-03T14:31:34.000Z
+**摘要:** 
+**待办:** 无
+**GmailID:** 1a23c515e0384b98
+
+ 
+<https://bhidfah.r.af.d.sendibt2.com/tr/cl/OAHJRPcuTCYCqzEclTfen1ZLgpaqCk83qyCH8quulyzrJEPEKViQMh1Ik_NZ1jKGSs4abgIIEfz2Ll7NFX41H82TSMizRpyN0v7iAFyuEOGqj9XqmlCoOhYXA9rz26ZGw1WWGMKbcZIZ3PKsZ6OpAXqUoNw42rqMJ8Km292Cjo3FQUCmVIluTtWRmmaQKZzxN6sv3ICK6JvXYkxzncPcpQI3fj49H7AOILV7HODkdeeKw98IzszFgwoWlgsilwnqlgmhS5PeYMpETdSSdcV-ofPb2A> 
+
+Dear Ms Jingqi Wu,
+
+We are writing to let you know that the meeting room will be permanently 
+removed and will no longer be available for use. It will not be reinstated 
+
+---
