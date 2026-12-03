@@ -14539,3 +14539,20 @@ removed and will no longer be available for use. It will not be reinstated
 ( http://clicks.brownsshoes.com/ls/click?upn=u001.Mhp6JEW2xr9ulz-2FutIaHMWWnaYqMjHl-2Fa6sTRPXlW8MGCDZA3wFRKpbBSTuHk-2FtrI-2Fou-2FDcVdwzS6F1jcrNNRJa0oXSvHbwNJxdV0sW7KHM-3DL9db_-2F-2FN5zRB8Vr4d3tj4Ql0btEeFKc18gmZ-2F0QE8f5ip-2F3PIc1IEHpMt6oFga0R3oV60tWECT9nDmVT9RKERP09IAHBv-2BMQc37LAMyGDm-2BGl770ie7caI-2FyUMSh2lpePedNSi8z7KQgZGGeQoVoitSYBjsxV-2BtxHmFTMnx8bUnrgElr4zejXCP6hMluy0CXcNue6u1-2BndL1VOJJRFAiWfC6f7P-2FmTfx-2FIH3tyHRI2HP6n61SOH
 
 ---
+
+## [其他] New in Polar Fleece
+
+**发件人:** ALO <notification@emails.aloyoga.com>
+**日期:** 2026-12-03T17:14:54.000Z
+**摘要:** 
+**待办:** 无
+**GmailID:** 1a23ce6ed5586eb5
+
+It's winter's favorite fabric
+for a reason
+‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌
+
+ ALO 
+( https://click.emails.aloyoga.com/ls/click?upn=u001.QV1314xvOzHBMZTXVbujrMm6kdsH41jKl0JcCKercSQGT50C66uVJ2NjhQj6EjypWrIy09EHrMGg6m5iWrmcZg-3D-3DdvtU_-2F-2FN5zRB8Vr4d3tj4Ql0btEeFKc18gmZ-2F0QE8f5ip-2F3PIc1IEHpMt6oFga
+
+---
