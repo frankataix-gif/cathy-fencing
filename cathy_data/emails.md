@@ -14615,3 +14615,38 @@ Google Apps Script
 
 
 ---
+
+## [其他] Jingqi, looks like you have an unpaid TELUS Mobility bill
+
+**发件人:** TELUS Team <paymybill@telus.com>
+**日期:** 2026-12-03T19:44:01.000Z
+**摘要:** 
+**待办:** 无
+**GmailID:** 1a23d6f6cd432815
+
+ 
+[image: logo]
+
+Jingqi
+
+******091
+
+Total Balance: $168.59
+
+Overdue Balance: $168.59
+
+We know things happen
+[image: Purple flower]
+
+Hi Jingqi, 
+
+We know it can be tough to prioritize paying your TELUS Mobility bill. But 
+we are here to help you make up your outstanding payment of $168.59.
+
+Even small payments are a step in the right direction. You can make a 
+payment by logging in to your TELUS account.
+
+If you have already made a payment, please click here 
+<http://url4118.symend.net/ls/click?u
+
+---
