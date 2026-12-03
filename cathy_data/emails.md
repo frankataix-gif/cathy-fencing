@@ -14396,3 +14396,27 @@ You've stumbled on something great.
 &#847; &zwnj;   &#8199; &#65279; &#847; &zwnj;   &#8199; &#65279; &#847; &zwnj;   &#8199; &#65279; &#847; &zwnj;   &#8199; &#65279; &#847; &zwnj;   &#8199; &#65279; &#847; &zwnj;   &#8199; &#65279; &#847; &zwnj;   &#8199; &#65279; &#847; &zwnj;   &#8199; &#65279; &#847; &zwnj;   &#8199; &#65279;&#847; &zwnj;   &#8199; &#65279;&#847; &zwnj;   &#8199; &#65279;&#847; &zwnj;   &#8199; &#65279;&#847; &zwnj;   &#8199; &#65279;&#847; &zwnj;   &#8199; &#65279;&#847; &zwnj;   &#
 
 ---
+
+## [其他] Lift alarm update - KONE lifts - 03/12/26
+
+**发件人:** London Dock Estate Team <noreplies@1783507.brevosend.com>
+**日期:** 2026-12-03T11:14:26.000Z
+**摘要:** 
+**待办:** 无
+**GmailID:** 1a23b9ce4e835ba7
+
+ 
+<https://bhidfah.r.bh.d.sendibt3.com/tr/cl/KOJpIHn95daBI3ZkJrsA2a75HrH0UnZuauIfaVJY4Cb10jUxWMhjsOZqaCZ3H8pcgJlA_SsKHn0Vzxh0L_cUegyrT6ddS_rIW6NlWHXrT3yACaxQE2oWbdWjKe1MXifQDiRSwDdFk3Vm60wTSslR-ehJHT9leVePoy907zt5kCGD1QQgIVdGpArTviKM8hPRVtB1ZsnoR0HuQZ9bcYhopHHC9bV6CgRbpNVDTg-zMoWvDrPotlyvYFM0xplVwNIYVk9JZ3sT_4HwO-dO-uqSvMW27A> 
+
+Dear Ms Jingqi Wu,
+
+Please note the following change to the alarm call procedure for KONE lifts 
+in your building.
+
+ 
+
+Dear customer,
+
+At KONE, the safety and wellbeing 
+
+---
