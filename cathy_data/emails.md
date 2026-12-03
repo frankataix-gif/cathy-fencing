@@ -14588,3 +14588,30 @@ RSVP to secure your spot.
 
 
 ---
+
+## [其他] Summary of failures for Google Apps Script: 未命名项目
+
+**发件人:** noreply-apps-scripts-notifications@google.com
+**日期:** 2026-12-03T18:44:18.000Z
+**摘要:** 
+**待办:** 无
+**GmailID:** 1a23d38c0f9c58b5
+
+Your script, 未命名项目, has recently failed to finish successfully. A  
+summary of the failure(s) is shown below. To configure the triggers for  
+this script, or change your setting for receiving future failure  
+notifications, click here.
+
+
+Start Function Error Message Trigger End
+
+12/3/26 8:44:18 PM CAT syncCathyEmails We're sorry, a server error occurred  
+while reading from storage. Error code RESOURCE_EXHAUSTED. time-based  
+12/3/26 8:44:18 PM CAT
+
+
+Sincerely,
+Google Apps Script
+
+
+---
