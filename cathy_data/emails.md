@@ -14334,3 +14334,26 @@ Left something behind?
 <https://trk.bc.aloyoga.com/uni/ss/c/u001.difxxnH3rjFaRLm-GsiSetThqzvLTLT2hrS7gqwzH2Ye2Nuv2tVuD_aifQ-6ACrl4AHEJWS85Ws0ad625RO9wa2YmHP1HKbwzLi5tPd8QYto0Kr1LK4bo-3XmgTlmGE7U8rzMWwnBRbD8NR4d1gF974Ns0_QImwEOsEu_Gx
 
 ---
+
+## [其他] Make a dash for deals: up to 60% off trees + save on ornaments 🎄
+
+**发件人:** Michaels <michaels@emdeals.michaels.com>
+**日期:** 2026-12-03T08:25:37.000Z
+**摘要:** 
+**待办:** 无
+**GmailID:** 1a23b0671e5ce7af
+
+
+
+
+
+
+
+
+
+https://view.emdeals.michaels.com/?qs=ACR7ImQiOjUwNzksInQiOjE0OTU1LCJwIjoiVlciLCJzIjoxMH0ACgAAAAAG63eqLybuY0DqA_hyhTIuI8RvEXuzs3ake4GPlbUUlrZ0iHnLUXNQUE6CR7kaHDaiRpMsOWP3hvj5yACrIpL4u_rovXTfVKs57rRIi0LNezX9Iw24KQ 
+View in Browser 
+
+https://canada.michaels.com/?cm_mmc=EMAIL-_-DCE-_-CAN_DCE_Template3-_-HEADER_LOGO&customerEmail=bmF0YWxpZXd1MTAwQGdtYWlsLmNvbQ==&emId=6f1605b8538a31c0d12bb6dccbf149601f2982644e4fad5bcc1644878f85501c&cm_mmca2=&mi_u=6d287df482534f5b467cd7b0820e8aecbc7
+
+---
