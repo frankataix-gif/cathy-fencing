@@ -14420,3 +14420,25 @@ Dear customer,
 At KONE, the safety and wellbeing 
 
 ---
+
+## [其他] Temporary Suspension of Concierge Meeting Room Bookings
+
+**发件人:** London Dock Estate Team <noreplies@1783507.brevosend.com>
+**日期:** 2026-12-03T12:55:45.000Z
+**摘要:** 
+**待办:** 无
+**GmailID:** 1a23bf9a46566ed4
+
+ 
+<https://bhidfah.r.af.d.sendibt2.com/tr/cl/h0_LskEl0qUxg-2_CznDNniOSt3SFTTrN3bzUj3Bc8e7JZkUns6khtZSoju8_gIaT_z4ZUhWD4FZVeCmX2i94MqSet2Cz1ssLTPEBto9DDlaWv1fyImpahDdFc3M2HvGd5OKUexlaM-81X5QRMl-0A76UOB9mtxwypSpvGd_P1-En_8fjc4nsxTyu93OId40mIlI6icG1Ro3R_aa5n0EeI6Hq84FSV8dIfHHeFsVADPnTzloP2KrL2z788hRVY6INnMVuTNh181X1axZiE_y> 
+
+Dear Ms Jingqi Wu,
+
+Please be advised that the Concierge Meeting Room will be unavailable from *Monday, 
+7 December 2026, until further notice*.
+
+As a result:
+
+   - All existi
+
+---
