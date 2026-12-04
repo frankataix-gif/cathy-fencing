@@ -14778,3 +14778,30 @@ Your one-time verification co
 <https://deeplink.trip.com/forward/middlepages/?targetUrl=https%3A%2F%2Fhk.trip.com%2Findex%3Flocale%3Dzh_hk%26allianceid%3D324048%26edm_id%3DSGP-NOR-33981-1014211144-1796347501516.609%26ouid%3D568948.HK-20261204-edm-CNtrain.2026-12-04_8_0.20261204.zh_HK.%26sid%3D1520828%26trip_in_aid%3D1023%26trip_in_ouid%3D568948.HK-20261204-edm-CNtrain.2026-12-04_8_0.20261204.zh_HK.%26trip_in_sid%3D1121&bizData=eyJldmVudCI6ImNsaWNrIiwia2V5IjoiU0dQLU5PUi0zMzk4MS0xMDE0MjExMTQ
 
 ---
+
+## [其他] Summary of failures for Google Apps Script: 未命名项目
+
+**发件人:** noreply-apps-scripts-notifications@google.com
+**日期:** 2026-12-04T04:22:18.000Z
+**摘要:** 
+**待办:** 无
+**GmailID:** 1a23d38c0f9c58b5
+
+Your script, 未命名项目, has recently failed to finish successfully. A  
+summary of the failure(s) is shown below. To configure the triggers for  
+this script, or change your setting for receiving future failure  
+notifications, click here.
+
+
+Start Function Error Message Trigger End
+
+12/4/26 6:14:18 AM CAT syncCathyEmails We're sorry, a server error  
+occurred. Please wait a bit and try again. time-based 12/4/26 6:22:18 AM CAT
+
+
+Sincerely,
+Google Apps Script
+
+Need help? Visit the Googl
+
+---
