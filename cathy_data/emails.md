@@ -15177,3 +15177,22 @@ How would you rate your service experience with ALO?
 <https://u51988442.ct.sendgrid.net/ls/click?upn=u001.1ePy8S8VsfbHY9br7Si48baaS26zp5NThj7pz6zSsLX7ue9axUiCdbIO-2F-2B936AawGJST1Yg-2BTSligUe4FF1Y-2BoJheaW3D73zgeXLl4GoID38lIUfb-2FvzZActepLy-2B0e9yD8lXUwoRBIEmOjbsO4pTUp6wEpZ09jnZ3kyq4jzcTJ44qeF2OESV329Sng98oU8hW-2BkYmjZAPLRF-2B-2BYfTp7iU2TKyYubf9wmQ3wG94zhTLmG41uP5NHMYbZY5I-2BmtxZTJwqo3EYjhTnreqfGloe-2BwoHuB-2FTSFdsS8L-2FvbUeM7wZi
 
 ---
+
+## [其他] Vince Vaughn’s crime comedy is back on the case.
+
+**发件人:** Apple TV <appletv@insideapple.apple.com>
+**日期:** 2026-12-04T23:30:06.000Z
+**摘要:** 
+**待办:** 无
+**GmailID:** 1a24364c735345a6
+
+Promotional banner for Apple TV's 'Bad Monkey.' Vince Vaughn wears sunglasses and a floral shirt while sitting in a teal Adirondack chair partially submerged in calm ocean water against a vibrant orange sunset.
+https://geni.us/DM_BMO
+
+
+Vince Vaughn is getting into more trouble on the shady side of paradise.
+In the outrageous crime comedy’s new season, Yancy faces off with his fiercest opponent yet: crime boss Spencer Donovan (John Malkovich). The premiere is now streaming.
+
+Sign Up to Wat
+
+---
