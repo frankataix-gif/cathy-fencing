@@ -14765,3 +14765,16 @@ Hi TELUS,
 Your one-time verification co
 
 ---
+
+## [生活旅行] 高鐵快閃🚅住6折秋日賞景酒店🤩
+
+**发件人:** "Trip.com" <Trip.com@newsletter.trip.com>
+**日期:** 2026-12-04T01:32:37.000Z
+**摘要:** 
+**待办:** 无
+**GmailID:** 1a23eae948fc4f34
+
+桂林五星酒店HK$411起🏞️高鐵3個鐘內直達，買券包預訂慳更多👉
+<https://deeplink.trip.com/forward/middlepages/?targetUrl=https%3A%2F%2Fhk.trip.com%2Findex%3Flocale%3Dzh_hk%26allianceid%3D324048%26edm_id%3DSGP-NOR-33981-1014211144-1796347501516.609%26ouid%3D568948.HK-20261204-edm-CNtrain.2026-12-04_8_0.20261204.zh_HK.%26sid%3D1520828%26trip_in_aid%3D1023%26trip_in_ouid%3D568948.HK-20261204-edm-CNtrain.2026-12-04_8_0.20261204.zh_HK.%26trip_in_sid%3D1121&bizData=eyJldmVudCI6ImNsaWNrIiwia2V5IjoiU0dQLU5PUi0zMzk4MS0xMDE0MjExMTQ
+
+---
