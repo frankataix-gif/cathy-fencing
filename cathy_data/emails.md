@@ -14747,3 +14747,21 @@ Vous pouvez consulter les détails de votre facture en ouvrant une session dans 
 Mon TELUS est l’endroit le 
 
 ---
+
+## [其他] Verify your identity with My TELUS
+
+**发件人:** donotreply@external.telus.com
+**日期:** 2026-12-04T00:05:12.000Z
+**摘要:** 
+**待办:** 无
+**GmailID:** 1a23e5e881c468cc
+
+ TELUS 
+Here's your verification code to validate your identity. 
+[image: TELUS] 
+<https://u27333001.ct.sendgrid.net/ls/click?upn=u001.SCElYa292QU0eUJVHWJNp8d2rCV-2B35zzM25WPhV0c0A-3DsOP6_-2F-2FN5zRB8Vr4d3tj4Ql0btEeFKc18gmZ-2F0QE8f5ip-2F3O5-2BJrt6U1P9buMdKykOZc5JjIMWL7iFm8YDN540cNtk6YjtXLJJtHPdsKTYehPrahqh-2FmJTxAPJ-2Bw-2Fq0cU77JR5fq9OftYmsMfOiX7vaAb48dlBxo23aZdfshe11qwoXnu5Oy8FfXdys6kviRhzaE2I959aqBLL2rXVQzBwZjNRw-3D-3D> 
+Your My TELUS verification code 
+Hi TELUS, 
+Your one-time verification co
+
+---
