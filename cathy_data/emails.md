@@ -15076,3 +15076,26 @@ Physician:  Dr. Bedir
 Special Note
 
 ---
+
+## [其他] Thank you for your payment.
+
+**发件人:** TELUS Team <paymybill@telus.com>
+**日期:** 2026-12-04T19:12:01.000Z
+**摘要:** 
+**待办:** 无
+**GmailID:** 1a242787c1c6a53a
+
+ Secure your connection with Bill Payment Protection.  
+ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌
+[image: TELUS logo]
+
+Support that’s here when you need it
+
+[image: Flower]
+
+Jingqi, thank you for paying your past due bill. We know it’s not always 
+easy to get there. 
+
+The last thing you should have t
+
+---
