@@ -15020,3 +15020,19 @@ Fresh styles to put on your radar   FASTEST DELIVERY. GET IT IN
 ( http://clicks.brownsshoes.com/ls/click?upn=u001.Mhp6JEW2xr9ulz-2FutIaHMWWnaYqMjHl-2Fa6sTRPXlW8MGCDZA3wFRKpbBSTuHk-2FtrI-2Fou-2FDcVdwzS6F1jcrNNROrlj61NiLN45zgDABhnqkM-3DHMFf_-2F-2FN5zRB8Vr4d3tj4Ql0btEeFKc18gmZ-2F0QE8f5ip-2F3PIc1IEHpMt6oFga0R3oV60tWECT9nDmVT9RKERP09IAER9lPRh3uvhkTETwHmI6SDWquz7hLZW2Ajw0z7NZSD4qRnRjXl6V6fEANSoKITgVPKU4d-2FF571gMXxEDwZ2YF4J1ET9jXp4WrwSe99pRogGkomXEU9Ayps3Fbe67XZgxJNk1eAtsC1Y8kFuWjxO95GDOf
 
 ---
+
+## [其他] Their Wish List Called, It’s All ALO
+
+**发件人:** ALO <notification@emails.aloyoga.com>
+**日期:** 2026-12-04T17:08:34.000Z
+**摘要:** 
+**待办:** 无
+**GmailID:** 1a242077a50c93c2
+
+From the jetsetter to the homebody
+‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌
+
+ ALO 
+( https://click.emails.aloyoga.com/ls/click?upn=u001.QV1314xvOzHBMZTXVbujrMm6kdsH41jKl0JcCKercSRWMmP-2FCPyUuOnwShw-2Bk4FnFj5wlMVPHO-2F0qDLnnttR9g-3D-3D3249_-2F-2FN5zRB8Vr4d3tj4Ql0btEeFKc18gmZ-2F0QE8f5ip-2F3PIc1IEHpMt6oFga0R3
+
+---
