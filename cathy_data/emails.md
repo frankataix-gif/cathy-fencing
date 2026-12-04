@@ -14989,3 +14989,20 @@ Plus get FREE Same-Day Delivery through 12/24 at 12pm PT.
 <https://app.sephora.com/T/v61000001a24170da2ca1df73f4bbe5be68/0c0b4c4b7a0544010000021ef
 
 ---
+
+## [其他] Custom framed gifts on a budget? Yep! Score 50% off 🎁
+
+**发件人:** Michaels Custom Framing <customframe@em.michaelscustomframing.com>
+**日期:** 2026-12-04T14:18:24.000Z
+**摘要:** 
+**待办:** 无
+**GmailID:** 1a2416ca28315d8b
+
+
+Surprise everyone on your list for less.
+View in Browser 
+<https://click.em.michaelscustomframing.com/?qs=ABt7ImQiOjUwODAsInQiOjE0OTU1LCJzIjoxMH0ACgAAAAAG9lg2tm94K_gtM65xRotyma7J5O90_eaXSkWb7j-lLrH4vUbplDwEM51wm00CTsp12reuBbS6Epp4rDnKZ7aseNLquBx5IpaNaxy-oEc> 
+[image: aaron brothers™ CUSTOM FRAMING AT Michaels] 
+<https://click.em.michaelscustomframing.com/?qs=ABt7ImQiOjUwODAsInQiOjE0OTU1LCJzIjoxMH0ACgAAAAAG9lg2tnDeYP77h1-rRn_4jxAcW51widqOAaoMnmJINslbr28n0WTnsnrnRQxkgiI21Ra_qHU__aETWteDzEBMybjTB1
+
+---
