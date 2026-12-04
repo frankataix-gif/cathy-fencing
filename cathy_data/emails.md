@@ -15049,3 +15049,30 @@ lululemon
  &#847; &#847;&#847; &#847;&#847; &#847; &#847; &#847;&#847; &#847;&#847; &#847; &#847; &#847;&#847; &#847;&#847; &#847; &#847; &#847;&#847; &#847;&#847; &#847; &#847; &#847;&#847; &#847;&#847; &#847; &#847; &#847;&#847; &#847;&#847; &#847; &#847; &#847;&#847; &#847;&#847; &#847; &#847; &#847;&#847; &#847;&#847; &#847; &#847; &#847;&#847; &#847;&#847; &#847; &#847; &#847;&#847; &#847;&#847; &#847; &#847; &#847;&#847; &#847;&#847; &#847; &#847; &#847;&#847; &#847;&#847; &#847; &#847; &
 
 ---
+
+## [其他] Your Booking with Marine Drive Medical Clinic Is Confirmed
+
+**发件人:** Veribook Notification <noreply@veribook.com>
+**日期:** 2026-12-04T19:01:48.000Z
+**摘要:** 
+**待办:** 无
+**GmailID:** 1a2426f26bb40404
+
+Dear Jingqi Wu,
+
+Thank you for requesting a booking. It has been confirmed.
+
+To cancel or change your booking, or to send a message, please use the following link:
+https://veribook.com/main.jsp?viewAppntRequest=4736020
+
+Details of your booking are as follows:
+--------------------
+Date:       Friday, December 4, 2026
+Time:       2:50 PM - 2:55 PM (Pacific Standard Time)
+Location:   2180 Kelly Avenue, Unit 3110, Port Coquitlam
+Physician:  Dr. Bedir
+--------------------
+
+Special Note
+
+---
