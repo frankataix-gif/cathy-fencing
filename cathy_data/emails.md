@@ -14835,3 +14835,27 @@ Need help? Visit the Googl
                                                                                                                                                                                                                                                                                                                                                                                                                                                                     
 
 ---
+
+## [其他] Stock up on decorations & get up to 60% off trees.
+
+**发件人:** Michaels <michaels@emdeals.michaels.com>
+**日期:** 2026-12-04T08:24:06.000Z
+**摘要:** 
+**待办:** 无
+**GmailID:** 1a240276c44c4581
+
+
+
+
+
+
+
+
+
+
+https://view.emdeals.michaels.com/?qs=ACR7ImQiOjUwODAsInQiOjE0OTU1LCJwIjoiVlciLCJzIjoxMH0ACgAAAAAG89-E-l4aC74eQ_3lP78A8nswYRoC-SePrZJhpU17anS7Bl6XEbmfFO6jtO-sou-Zz4ns90nZPTMb-fGnEbg3I8K71_pN9mzYmyDufM5HmeMrE2YdsQ 
+View in Browser 
+
+https://canada.michaels.com/?cm_mmc=EMAIL-_-Circular/EOW/Promo-_-20261204_S5_Circular_BigHolidaySale_WKND_FF_CAN-_-HEADER_LOGO&customerEmail=bmF0YWxpZXd1MTAwQGdtYWlsLmNvbQ==&emId=6f1605b8538a31c0d12bb6dccbf149601f2982644e4fad5bcc1644878f85501c&cm_
+
+---
