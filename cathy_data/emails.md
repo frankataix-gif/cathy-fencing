@@ -14859,3 +14859,25 @@ View in Browser
 https://canada.michaels.com/?cm_mmc=EMAIL-_-Circular/EOW/Promo-_-20261204_S5_Circular_BigHolidaySale_WKND_FF_CAN-_-HEADER_LOGO&customerEmail=bmF0YWxpZXd1MTAwQGdtYWlsLmNvbQ==&emId=6f1605b8538a31c0d12bb6dccbf149601f2982644e4fad5bcc1644878f85501c&cm_
 
 ---
+
+## [其他] Resident Newsletter - LH - 04/12/26
+
+**发件人:** London Dock Estate Team <noreplies@1783507.brevosend.com>
+**日期:** 2026-12-04T09:49:02.000Z
+**摘要:** 
+**待办:** 无
+**GmailID:** 1a2407512cb9cb01
+
+ 
+<https://bhidfah.r.bh.d.sendibt3.com/tr/cl/7Kqo_TT4q41heRjRKHsUuHfQ83PQqUIP_b8UuZq_o1jAw1dr4yiQRIFrc7MN4hrbQxaR5uNe3T3MoeZXk4PhD-ANitOdwkFAhCHexS9lDKzvIZtLxFZmPAAnsFlRgr5OyqTjOXLKZQ4-K1evmhFw8PWiu-0eLG8zYqX55G0Gx6MNvCA4cfgIgeQDLnKLzo7aZpiQ1vNqcpzpURkOdMQimTV_hy_grMkYWb5ainQ_FjidiI3K-jefqyLPrcAmz4w1Fqyyf4qLSOJWRGhYOqjtEjoHVw> 
+
+Dear Ms Jingqi Wu,
+
+Please find our newsletter attached.
+
+Kind Regards,
+*London Dock Management Team*
+Powered by Locale 
+<https://bhidfah.r.bh.d.sendibt3.com/tr/cl/CqTRk
+
+---
