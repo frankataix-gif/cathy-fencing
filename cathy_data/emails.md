@@ -15155,3 +15155,25 @@ Estefania here! I am following up on our recent phone conversation regarding you
 I am so sorry again that your package was never delivered! As promised, I have successfully canceled the order and processed a full refund back to your original form of payment. Please allow 3 to 5 business days for the funds to officially reflect in your account, depending on your financial institution. You will also receive a separate automated email with your ref
 
 ---
+
+## [其他] We Would Love to Hear from You!
+
+**发件人:** Alo Yoga <no-reply@aloyoga.com>
+**日期:** 2026-12-04T20:05:31.000Z
+**摘要:** 
+**待办:** 无
+**GmailID:** 1a242a979b55f1b4
+
+ 
+  
+[image: Alo Yoga] 
+  
+  
+
+
+  
+How would you rate your service experience with ALO? 
+[image: Not at All Satisfied] 
+<https://u51988442.ct.sendgrid.net/ls/click?upn=u001.1ePy8S8VsfbHY9br7Si48baaS26zp5NThj7pz6zSsLX7ue9axUiCdbIO-2F-2B936AawGJST1Yg-2BTSligUe4FF1Y-2BoJheaW3D73zgeXLl4GoID38lIUfb-2FvzZActepLy-2B0e9yD8lXUwoRBIEmOjbsO4pTUp6wEpZ09jnZ3kyq4jzcTJ44qeF2OESV329Sng98oU8hW-2BkYmjZAPLRF-2B-2BYfTp7iU2TKyYubf9wmQ3wG94zhTLmG41uP5NHMYbZY5I-2BmtxZTJwqo3EYjhTnreqfGloe-2BwoHuB-2FTSFdsS8L-2FvbUeM7wZi
+
+---
