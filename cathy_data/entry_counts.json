@@ -1890,7 +1890,7 @@
     "total": 0
   },
   "miracle-fencing-ryc-rjcc-late--2026-09-12-virginia-beach-convention-center-virginia-beach-va": {
-    "fetched_at": "2026-12-04T09:22:26.681472Z",
+    "fetched_at": "2026-12-04T20:02:26.411138Z",
     "counts": {
       "Y12WF": 8,
       "Y14WF": 13,
@@ -2545,7 +2545,7 @@
     "total": 0
   },
   "nittany-lion-cup-ryc-rjcc-late-2026-09-12-nittany-valley-sports-centre-state-college-pa": {
-    "fetched_at": "2026-12-04T09:22:26.681606Z",
+    "fetched_at": "2026-12-04T20:02:26.411248Z",
     "counts": {
       "Y12WF": 16,
       "Y14WF": 32,
@@ -3318,7 +3318,7 @@
     "total": 0
   },
   "motor-city-syc-rcc-late-regist-2026-09-18-elite-sportsplex-waterford-mi": {
-    "fetched_at": "2026-12-04T09:22:36.987607Z",
+    "fetched_at": "2026-12-04T20:02:34.083127Z",
     "counts": {
       "Y12WF": 56,
       "Y14WF": 71,
@@ -4588,7 +4588,7 @@
     "total": 0
   },
   "bladerunner-roc-rjc-open-regis-2026-09-19-liontree-arena-(rimac)-@-uc-san-diego-la-jolla-ca": {
-    "fetched_at": "2026-12-04T09:22:39.613489Z",
+    "fetched_at": "2026-12-04T20:02:37.640026Z",
     "counts": {
       "Y12WF": 0,
       "Y14WF": 0,
@@ -4658,7 +4658,7 @@
     "total": 0
   },
   "battle-in-space-city-ryc-rjcc--2026-09-19-university-of-houston---campus-recreation-and-wellness-center-houston-tx": {
-    "fetched_at": "2026-12-04T09:22:38.746069Z",
+    "fetched_at": "2026-12-04T20:02:37.164122Z",
     "counts": {
       "Y12WF": 22,
       "Y14WF": 20,
@@ -5187,7 +5187,7 @@
     "total": 0
   },
   "lotus-cup-roc-rjcc-ryc-late-re-2026-09-19-myrtle-beach-sports-center-myrtle-beach-sc": {
-    "fetched_at": "2026-12-04T09:22:40.339903Z",
+    "fetched_at": "2026-12-04T20:02:38.453175Z",
     "counts": {
       "Y12WF": 10,
       "Y14WF": 19,
@@ -5582,7 +5582,7 @@
     "total": 53
   },
   "designated-fie-junior-world-cu-2026-09-25-samsun-": {
-    "fetched_at": "2026-12-04T09:22:48.422667Z",
+    "fetched_at": "2026-12-04T20:02:45.186912Z",
     "counts": {
       "Y12WF": 0,
       "Y14WF": 0,
@@ -5764,7 +5764,7 @@
     "total": 0
   },
   "river-city-regional-rumble-ryc-2026-09-25-richmond-convention-center-richmond-va": {
-    "fetched_at": "2026-12-04T09:22:49.097900Z",
+    "fetched_at": "2026-12-04T20:02:46.388554Z",
     "counts": {
       "Y12WF": 20,
       "Y14WF": 25,
@@ -8241,7 +8241,7 @@
     "total": 0
   },
   "remenyik-roc-and-rjcc-late-reg-2026-09-26-ryan-fieldhouse-evanston-il": {
-    "fetched_at": "2026-12-04T09:22:49.405203Z",
+    "fetched_at": "2026-12-04T20:02:51.218367Z",
     "counts": {
       "Y12WF": 0,
       "Y14WF": 0,
@@ -8536,7 +8536,7 @@
     "total": 0
   },
   "leon-auriol-open-open-registra-2026-10-03-salle-auriol-seattle-seattle-wa": {
-    "fetched_at": "2026-12-04T09:22:57.850497Z",
+    "fetched_at": "2026-12-04T20:02:58.117862Z",
     "counts": {
       "Y12WF": 0,
       "Y14WF": 0,
@@ -8550,631 +8550,13 @@
     "total": 0
   },
   "premier-challenge-roc-rjcc-ryc-2026-09-25-rockland-community-college-ny": {
-    "fetched_at": "2026-12-03T14:05:20.332421Z",
+    "fetched_at": "2026-12-04T20:02:46.304745Z",
     "counts": {
-      "CDTWF": 82,
       "Y12WF": 27,
-      "Y14WF": 55
+      "Y14WF": 55,
+      "CDTWF": 82
     },
     "names": {
-      "CDTWF": [
-        {
-          "name": "Albrecht-Smith, Anne",
-          "club": "Manchen Academy Of Fencing",
-          "division": "New Jersey",
-          "member_num": "100295488",
-          "status": ""
-        },
-        {
-          "name": "Baulin, Zoya",
-          "club": "Manhattan Fencing Center",
-          "division": "Metropolitan NYC",
-          "member_num": "100280103",
-          "status": ""
-        },
-        {
-          "name": "Bekiyants, Elizabeth",
-          "club": "Freehold Fencing Academy",
-          "division": "New Jersey",
-          "member_num": "100333055",
-          "status": ""
-        },
-        {
-          "name": "Bennett, Emi",
-          "club": "Vivo Fencing Club",
-          "division": "New England",
-          "member_num": "100290864",
-          "status": ""
-        },
-        {
-          "name": "Bing, Charlotte",
-          "club": "Star Fencing Academy",
-          "division": "New England",
-          "member_num": "100250799",
-          "status": ""
-        },
-        {
-          "name": "Bo, Iris",
-          "club": "Moe Fencing Club LLC",
-          "division": "New England",
-          "member_num": "100304605",
-          "status": ""
-        },
-        {
-          "name": "Cao, Amelie",
-          "club": "5T Fencers Club",
-          "division": "Long Island",
-          "member_num": "100337528",
-          "status": ""
-        },
-        {
-          "name": "Cavanagh, Emma",
-          "club": "Polaris Fencing Center",
-          "division": "New Jersey",
-          "member_num": "100288699",
-          "status": ""
-        },
-        {
-          "name": "Chan, Jolene",
-          "club": "East Coast Fencing Club",
-          "division": "Metropolitan NYC",
-          "member_num": "100321009",
-          "status": ""
-        },
-        {
-          "name": "Chan, Kaitlyn",
-          "club": "5T Fencers Club",
-          "division": "Long Island",
-          "member_num": "100335087",
-          "status": ""
-        },
-        {
-          "name": "Chen, Rachel Roujia",
-          "club": "Star Fencing Academy",
-          "division": "New England",
-          "member_num": "100357252",
-          "status": ""
-        },
-        {
-          "name": "Cho, Olivia",
-          "club": "OnTarget Fencing Club",
-          "division": "Maryland",
-          "member_num": "100340096",
-          "status": ""
-        },
-        {
-          "name": "Cole, Sofia",
-          "club": "Empire United Fencing",
-          "division": "Metropolitan NYC",
-          "member_num": "100345806",
-          "status": ""
-        },
-        {
-          "name": "de Castro, Kai",
-          "club": "Tim Morehouse Fencing Club (Port Chester)",
-          "division": "Connecticut",
-          "member_num": "100301208",
-          "status": ""
-        },
-        {
-          "name": "Dong, Katelyn",
-          "club": "5T Fencers Club",
-          "division": "Long Island",
-          "member_num": "100341326",
-          "status": ""
-        },
-        {
-          "name": "Enriquez, Bianca Perla",
-          "club": "Morris Fencing Club",
-          "division": "New Jersey",
-          "member_num": "100337492",
-          "status": ""
-        },
-        {
-          "name": "Epstein, Naomi",
-          "club": "Delaware Valley Fencers Club-PA",
-          "division": "Philadelphia",
-          "member_num": "100278413",
-          "status": ""
-        },
-        {
-          "name": "Eyer, Brooke",
-          "club": "Manchen Academy Of Fencing",
-          "division": "New Jersey",
-          "member_num": "100279257",
-          "status": ""
-        },
-        {
-          "name": "Fan, Melody",
-          "club": "Brooklyn Bridge Fencing Club",
-          "division": "Metropolitan NYC",
-          "member_num": "100358866",
-          "status": ""
-        },
-        {
-          "name": "Feder, Acadia",
-          "club": "Polaris Fencing Center",
-          "division": "Metropolitan NYC",
-          "member_num": "100291216",
-          "status": ""
-        },
-        {
-          "name": "Feng, Audrey",
-          "club": "Star Fencing Academy",
-          "division": "New England",
-          "member_num": "100290051",
-          "status": ""
-        },
-        {
-          "name": "Ferrari, Ande",
-          "club": "Tim Morehouse Fencing Club (Port Chester)",
-          "division": "Westchester-Rockland",
-          "member_num": "101236230",
-          "status": ""
-        },
-        {
-          "name": "Guo, Jacqueline",
-          "club": "Mid-Island Fencing Academy",
-          "division": "Long Island",
-          "member_num": "101982828",
-          "status": ""
-        },
-        {
-          "name": "Hanna, Carys",
-          "club": "Peter Westbrook Foundation",
-          "division": "Metropolitan NYC",
-          "member_num": "101266151",
-          "status": ""
-        },
-        {
-          "name": "Hazlett, Finnigan",
-          "club": "Rhode Island Fencing Academy And Club",
-          "division": "New England",
-          "member_num": "100699619",
-          "status": ""
-        },
-        {
-          "name": "Huang, Natalie",
-          "club": "Plymouth/Ann Arbor Fencing Academy",
-          "division": "Michigan",
-          "member_num": "100261686",
-          "status": ""
-        },
-        {
-          "name": "Hussian, Annabelle",
-          "club": "Brooklyn Bridge Fencing Club",
-          "division": "Metropolitan NYC",
-          "member_num": "100280821",
-          "status": ""
-        },
-        {
-          "name": "Iwersen, Marte",
-          "club": "Jovanovic Fencing",
-          "division": "US Fencing",
-          "member_num": "100358628",
-          "status": ""
-        },
-        {
-          "name": "Jin, Emily",
-          "club": "V Fencing Club",
-          "division": "New Jersey",
-          "member_num": "100345999",
-          "status": ""
-        },
-        {
-          "name": "Johnson, Elizabeth",
-          "club": "Empire United Fencing",
-          "division": "Metropolitan NYC",
-          "member_num": "100301252",
-          "status": ""
-        },
-        {
-          "name": "Joo, Natalie",
-          "club": "V Fencing Club",
-          "division": "Metropolitan NYC",
-          "member_num": "100277931",
-          "status": ""
-        },
-        {
-          "name": "Joo, Sara",
-          "club": "V Fencing Club",
-          "division": "Metropolitan NYC",
-          "member_num": "100308736",
-          "status": ""
-        },
-        {
-          "name": "Ju, Victoria",
-          "club": "V Fencing Club",
-          "division": "New Jersey",
-          "member_num": "100338219",
-          "status": ""
-        },
-        {
-          "name": "Kapran, Anastasia",
-          "club": "Brooklyn Bridge Fencing Club",
-          "division": "Metropolitan NYC",
-          "member_num": "100259889",
-          "status": ""
-        },
-        {
-          "name": "Kim, Claire",
-          "club": "Way Of The Sword.Org",
-          "division": "Connecticut",
-          "member_num": "100295751",
-          "status": ""
-        },
-        {
-          "name": "Kim, Claire",
-          "club": "V Fencing Club",
-          "division": "New Jersey",
-          "member_num": "100329424",
-          "status": ""
-        },
-        {
-          "name": "Kim, Gaon",
-          "club": "Gutkovskiy Fencing Academy",
-          "division": "New Jersey",
-          "member_num": "101521215",
-          "status": ""
-        },
-        {
-          "name": "Kim, Lael",
-          "club": "Top Fencing Club",
-          "division": "New Jersey",
-          "member_num": "100439287",
-          "status": ""
-        },
-        {
-          "name": "Kirby, Emelie",
-          "club": "Vivo Fencing Club",
-          "division": "New England",
-          "member_num": "100301863",
-          "status": ""
-        },
-        {
-          "name": "Krahe, Annika",
-          "club": "Brooklyn Bridge Fencing Club",
-          "division": "Metropolitan NYC",
-          "member_num": "100323069",
-          "status": ""
-        },
-        {
-          "name": "Kundu, Sarah",
-          "club": "Candlewood Fencing Center",
-          "division": "Connecticut",
-          "member_num": "101453105",
-          "status": ""
-        },
-        {
-          "name": "Li, Christina",
-          "club": "Moe Fencing Club LLC",
-          "division": "New England",
-          "member_num": "100330913",
-          "status": ""
-        },
-        {
-          "name": "Li, Doreen",
-          "club": "East Coast Fencing Club",
-          "division": "Long Island",
-          "member_num": "100291773",
-          "status": ""
-        },
-        {
-          "name": "Li, Joy",
-          "club": "Moe Fencing Club LLC",
-          "division": "New England",
-          "member_num": "100271893",
-          "status": ""
-        },
-        {
-          "name": "Li, Savannah",
-          "club": "Tim Morehouse Fencing Club (Port Chester)",
-          "division": "Westchester-Rockland",
-          "member_num": "100294035",
-          "status": ""
-        },
-        {
-          "name": "Lin, Zhishan",
-          "club": "Freehold Fencing Academy",
-          "division": "New Jersey",
-          "member_num": "100308846",
-          "status": ""
-        },
-        {
-          "name": "Liu, Anya",
-          "club": "Star Fencing Academy",
-          "division": "New England",
-          "member_num": "100335270",
-          "status": ""
-        },
-        {
-          "name": "Lobo, Sophie",
-          "club": "Worldwide Fencing Academy",
-          "division": "New Jersey",
-          "member_num": "101010875",
-          "status": ""
-        },
-        {
-          "name": "Lopes, Julia",
-          "club": "Rhode Island Fencing Academy And Club",
-          "division": "New England",
-          "member_num": "100440925",
-          "status": ""
-        },
-        {
-          "name": "Luo, Lucy",
-          "club": "Star Fencing Academy",
-          "division": "New England",
-          "member_num": "100321359",
-          "status": ""
-        },
-        {
-          "name": "Mackintosh, Quinn",
-          "club": "Manhattan Fencing Center",
-          "division": "US Fencing",
-          "member_num": "100313925",
-          "status": ""
-        },
-        {
-          "name": "McClellan, Florence",
-          "club": "Vivo Fencing Club",
-          "division": "New England",
-          "member_num": "100295264",
-          "status": ""
-        },
-        {
-          "name": "McFarlane, Asha",
-          "club": "American Institute Of Fencing",
-          "division": "New Jersey",
-          "member_num": "100266485",
-          "status": ""
-        },
-        {
-          "name": "Miller, Anna",
-          "club": "Star Fencing Academy",
-          "division": "New England",
-          "member_num": "100331433",
-          "status": ""
-        },
-        {
-          "name": "Murphy, Genevieve",
-          "club": "Brooklyn Bridge Fencing Club",
-          "division": "Metropolitan NYC",
-          "member_num": "100297417",
-          "status": ""
-        },
-        {
-          "name": "Nivas, Tvisha",
-          "club": "Morris Fencing Club",
-          "division": "New Jersey",
-          "member_num": "101361916",
-          "status": ""
-        },
-        {
-          "name": "Olawoye, Jadesola",
-          "club": "Manchen Academy Of Fencing",
-          "division": "New Jersey",
-          "member_num": "100305921",
-          "status": ""
-        },
-        {
-          "name": "Ontso, Eleanor",
-          "club": "Rhode Island Fencing Academy And Club",
-          "division": "New England",
-          "member_num": "100964238",
-          "status": ""
-        },
-        {
-          "name": "Orbé-Austin, Maya",
-          "club": "Empire United Fencing",
-          "division": "Metropolitan NYC",
-          "member_num": "100287856",
-          "status": ""
-        },
-        {
-          "name": "Orringer, Lottie",
-          "club": "Empire United Fencing",
-          "division": "Metropolitan NYC",
-          "member_num": "100310551",
-          "status": ""
-        },
-        {
-          "name": "Ottaviano, Maris",
-          "club": "Vivo Fencing Club",
-          "division": "New England",
-          "member_num": "100279128",
-          "status": ""
-        },
-        {
-          "name": "Park, Addison",
-          "club": "Polaris Fencing Center",
-          "division": "New Jersey",
-          "member_num": "100339605",
-          "status": ""
-        },
-        {
-          "name": "Pevzner, Nicole",
-          "club": "V Fencing Club",
-          "division": "New Jersey",
-          "member_num": "100228238",
-          "status": ""
-        },
-        {
-          "name": "Poling, Katherine",
-          "club": "Vivo Fencing Club",
-          "division": "New England",
-          "member_num": "100301870",
-          "status": ""
-        },
-        {
-          "name": "Reza, Fukaina",
-          "club": "Gutkovskiy Fencing Academy",
-          "division": "US Fencing",
-          "member_num": "100297179",
-          "status": ""
-        },
-        {
-          "name": "Roberts, Anastasia",
-          "club": "Tim Morehouse Fencing Club (Port Chester)",
-          "division": "Westchester-Rockland",
-          "member_num": "100311270",
-          "status": ""
-        },
-        {
-          "name": "Rustogi, Jyoti",
-          "club": "Tim Morehouse Fencing Club",
-          "division": "Westchester-Rockland",
-          "member_num": "101679349",
-          "status": ""
-        },
-        {
-          "name": "Sfintescu, Emma",
-          "club": "Moe Fencing Club LLC",
-          "division": "US Fencing",
-          "member_num": "100267796",
-          "status": ""
-        },
-        {
-          "name": "Shin, Elizabeth",
-          "club": "Top Fencing Club",
-          "division": "New Jersey",
-          "member_num": "100329936",
-          "status": ""
-        },
-        {
-          "name": "Sichel-Outcalt, Margaret",
-          "club": "Unattached",
-          "division": "Westchester-Rockland",
-          "member_num": "101281366",
-          "status": ""
-        },
-        {
-          "name": "Sirota, Francis",
-          "club": "Fencers Club Inc.",
-          "division": "Metropolitan NYC",
-          "member_num": "100261724",
-          "status": ""
-        },
-        {
-          "name": "Song, Sarah",
-          "club": "Metropolitan Fencing Academy",
-          "division": "Metropolitan NYC",
-          "member_num": "101097417",
-          "status": ""
-        },
-        {
-          "name": "Stewart, Isla",
-          "club": "Brooklyn Bridge Fencing Club",
-          "division": "Metropolitan NYC",
-          "member_num": "100358724",
-          "status": ""
-        },
-        {
-          "name": "Tan, Dorathy",
-          "club": "Plymouth/Ann Arbor Fencing Academy",
-          "division": "Michigan",
-          "member_num": "100230297",
-          "status": ""
-        },
-        {
-          "name": "Tsimiklis, Aphrodite",
-          "club": "5T Fencers Club",
-          "division": "Long Island",
-          "member_num": "100275894",
-          "status": ""
-        },
-        {
-          "name": "Vaccaro, Lillian",
-          "club": "Morris Fencing Club",
-          "division": "New Jersey",
-          "member_num": "100347420",
-          "status": ""
-        },
-        {
-          "name": "Wang, Amabel",
-          "club": "Tim Morehouse Fencing Club (Port Chester)",
-          "division": "Westchester-Rockland",
-          "member_num": "100285107",
-          "status": ""
-        },
-        {
-          "name": "Wang, Joann",
-          "club": "Mid-Island Fencing Academy",
-          "division": "Long Island",
-          "member_num": "100340507",
-          "status": ""
-        },
-        {
-          "name": "Wang, Joanna",
-          "club": "East Coast Fencing Club",
-          "division": "Long Island",
-          "member_num": "100312475",
-          "status": ""
-        },
-        {
-          "name": "Wolf, Fiona",
-          "club": "Fencing Academy Of Westchester",
-          "division": "Westchester-Rockland",
-          "member_num": "101377995",
-          "status": ""
-        },
-        {
-          "name": "Wu, Charlotte",
-          "club": "Fencers Club Inc.",
-          "division": "Metropolitan NYC",
-          "member_num": "100325211",
-          "status": ""
-        },
-        {
-          "name": "Xing, Melly",
-          "club": "East Coast Fencing Club",
-          "division": "Metropolitan NYC",
-          "member_num": "100342744",
-          "status": ""
-        },
-        {
-          "name": "Zeldin, Nadia",
-          "club": "Manhattan Fencing Center",
-          "division": "Metropolitan NYC",
-          "member_num": "100245885",
-          "status": ""
-        },
-        {
-          "name": "Zhang, Vivian",
-          "club": "Star Fencing Academy",
-          "division": "National",
-          "member_num": "100356821",
-          "status": ""
-        },
-        {
-          "name": "Zheng, Annalyn",
-          "club": "5T Fencers Club",
-          "division": "Long Island",
-          "member_num": "100311396",
-          "status": ""
-        },
-        {
-          "name": "Zhilkov, Anya",
-          "club": "Vivo Fencing Club",
-          "division": "New England",
-          "member_num": "100279135",
-          "status": ""
-        },
-        {
-          "name": "Zhu, Audrey",
-          "club": "Star Fencing Academy",
-          "division": "New England",
-          "member_num": "100321821",
-          "status": ""
-        },
-        {
-          "name": "Zhu, Ella",
-          "club": "Tim Morehouse Fencing Club (Port Chester)",
-          "division": "Westchester-Rockland",
-          "member_num": "100332514",
-          "status": ""
-        }
-      ],
       "Y12WF": [
         {
           "name": "Cao, Kexin",
@@ -9794,6 +9176,624 @@
           "member_num": "100329468",
           "status": ""
         }
+      ],
+      "CDTWF": [
+        {
+          "name": "Albrecht-Smith, Anne",
+          "club": "Manchen Academy Of Fencing",
+          "division": "New Jersey",
+          "member_num": "100295488",
+          "status": ""
+        },
+        {
+          "name": "Baulin, Zoya",
+          "club": "Manhattan Fencing Center",
+          "division": "Metropolitan NYC",
+          "member_num": "100280103",
+          "status": ""
+        },
+        {
+          "name": "Bekiyants, Elizabeth",
+          "club": "Freehold Fencing Academy",
+          "division": "New Jersey",
+          "member_num": "100333055",
+          "status": ""
+        },
+        {
+          "name": "Bennett, Emi",
+          "club": "Vivo Fencing Club",
+          "division": "New England",
+          "member_num": "100290864",
+          "status": ""
+        },
+        {
+          "name": "Bing, Charlotte",
+          "club": "Star Fencing Academy",
+          "division": "New England",
+          "member_num": "100250799",
+          "status": ""
+        },
+        {
+          "name": "Bo, Iris",
+          "club": "Moe Fencing Club LLC",
+          "division": "New England",
+          "member_num": "100304605",
+          "status": ""
+        },
+        {
+          "name": "Cao, Amelie",
+          "club": "5T Fencers Club",
+          "division": "Long Island",
+          "member_num": "100337528",
+          "status": ""
+        },
+        {
+          "name": "Cavanagh, Emma",
+          "club": "Polaris Fencing Center",
+          "division": "New Jersey",
+          "member_num": "100288699",
+          "status": ""
+        },
+        {
+          "name": "Chan, Jolene",
+          "club": "East Coast Fencing Club",
+          "division": "Metropolitan NYC",
+          "member_num": "100321009",
+          "status": ""
+        },
+        {
+          "name": "Chan, Kaitlyn",
+          "club": "5T Fencers Club",
+          "division": "Long Island",
+          "member_num": "100335087",
+          "status": ""
+        },
+        {
+          "name": "Chen, Rachel Roujia",
+          "club": "Star Fencing Academy",
+          "division": "New England",
+          "member_num": "100357252",
+          "status": ""
+        },
+        {
+          "name": "Cho, Olivia",
+          "club": "OnTarget Fencing Club",
+          "division": "Maryland",
+          "member_num": "100340096",
+          "status": ""
+        },
+        {
+          "name": "Cole, Sofia",
+          "club": "Empire United Fencing",
+          "division": "Metropolitan NYC",
+          "member_num": "100345806",
+          "status": ""
+        },
+        {
+          "name": "de Castro, Kai",
+          "club": "Tim Morehouse Fencing Club (Port Chester)",
+          "division": "Connecticut",
+          "member_num": "100301208",
+          "status": ""
+        },
+        {
+          "name": "Dong, Katelyn",
+          "club": "5T Fencers Club",
+          "division": "Long Island",
+          "member_num": "100341326",
+          "status": ""
+        },
+        {
+          "name": "Enriquez, Bianca Perla",
+          "club": "Morris Fencing Club",
+          "division": "New Jersey",
+          "member_num": "100337492",
+          "status": ""
+        },
+        {
+          "name": "Epstein, Naomi",
+          "club": "Delaware Valley Fencers Club-PA",
+          "division": "Philadelphia",
+          "member_num": "100278413",
+          "status": ""
+        },
+        {
+          "name": "Eyer, Brooke",
+          "club": "Manchen Academy Of Fencing",
+          "division": "New Jersey",
+          "member_num": "100279257",
+          "status": ""
+        },
+        {
+          "name": "Fan, Melody",
+          "club": "Brooklyn Bridge Fencing Club",
+          "division": "Metropolitan NYC",
+          "member_num": "100358866",
+          "status": ""
+        },
+        {
+          "name": "Feder, Acadia",
+          "club": "Polaris Fencing Center",
+          "division": "Metropolitan NYC",
+          "member_num": "100291216",
+          "status": ""
+        },
+        {
+          "name": "Feng, Audrey",
+          "club": "Star Fencing Academy",
+          "division": "New England",
+          "member_num": "100290051",
+          "status": ""
+        },
+        {
+          "name": "Ferrari, Ande",
+          "club": "Tim Morehouse Fencing Club (Port Chester)",
+          "division": "Westchester-Rockland",
+          "member_num": "101236230",
+          "status": ""
+        },
+        {
+          "name": "Guo, Jacqueline",
+          "club": "Mid-Island Fencing Academy",
+          "division": "Long Island",
+          "member_num": "101982828",
+          "status": ""
+        },
+        {
+          "name": "Hanna, Carys",
+          "club": "Peter Westbrook Foundation",
+          "division": "Metropolitan NYC",
+          "member_num": "101266151",
+          "status": ""
+        },
+        {
+          "name": "Hazlett, Finnigan",
+          "club": "Rhode Island Fencing Academy And Club",
+          "division": "New England",
+          "member_num": "100699619",
+          "status": ""
+        },
+        {
+          "name": "Huang, Natalie",
+          "club": "Plymouth/Ann Arbor Fencing Academy",
+          "division": "Michigan",
+          "member_num": "100261686",
+          "status": ""
+        },
+        {
+          "name": "Hussian, Annabelle",
+          "club": "Brooklyn Bridge Fencing Club",
+          "division": "Metropolitan NYC",
+          "member_num": "100280821",
+          "status": ""
+        },
+        {
+          "name": "Iwersen, Marte",
+          "club": "Jovanovic Fencing",
+          "division": "US Fencing",
+          "member_num": "100358628",
+          "status": ""
+        },
+        {
+          "name": "Jin, Emily",
+          "club": "V Fencing Club",
+          "division": "New Jersey",
+          "member_num": "100345999",
+          "status": ""
+        },
+        {
+          "name": "Johnson, Elizabeth",
+          "club": "Empire United Fencing",
+          "division": "Metropolitan NYC",
+          "member_num": "100301252",
+          "status": ""
+        },
+        {
+          "name": "Joo, Natalie",
+          "club": "V Fencing Club",
+          "division": "Metropolitan NYC",
+          "member_num": "100277931",
+          "status": ""
+        },
+        {
+          "name": "Joo, Sara",
+          "club": "V Fencing Club",
+          "division": "Metropolitan NYC",
+          "member_num": "100308736",
+          "status": ""
+        },
+        {
+          "name": "Ju, Victoria",
+          "club": "V Fencing Club",
+          "division": "New Jersey",
+          "member_num": "100338219",
+          "status": ""
+        },
+        {
+          "name": "Kapran, Anastasia",
+          "club": "Brooklyn Bridge Fencing Club",
+          "division": "Metropolitan NYC",
+          "member_num": "100259889",
+          "status": ""
+        },
+        {
+          "name": "Kim, Claire",
+          "club": "Way Of The Sword.Org",
+          "division": "Connecticut",
+          "member_num": "100295751",
+          "status": ""
+        },
+        {
+          "name": "Kim, Claire",
+          "club": "V Fencing Club",
+          "division": "New Jersey",
+          "member_num": "100329424",
+          "status": ""
+        },
+        {
+          "name": "Kim, Gaon",
+          "club": "Gutkovskiy Fencing Academy",
+          "division": "New Jersey",
+          "member_num": "101521215",
+          "status": ""
+        },
+        {
+          "name": "Kim, Lael",
+          "club": "Top Fencing Club",
+          "division": "New Jersey",
+          "member_num": "100439287",
+          "status": ""
+        },
+        {
+          "name": "Kirby, Emelie",
+          "club": "Vivo Fencing Club",
+          "division": "New England",
+          "member_num": "100301863",
+          "status": ""
+        },
+        {
+          "name": "Krahe, Annika",
+          "club": "Brooklyn Bridge Fencing Club",
+          "division": "Metropolitan NYC",
+          "member_num": "100323069",
+          "status": ""
+        },
+        {
+          "name": "Kundu, Sarah",
+          "club": "Candlewood Fencing Center",
+          "division": "Connecticut",
+          "member_num": "101453105",
+          "status": ""
+        },
+        {
+          "name": "Li, Christina",
+          "club": "Moe Fencing Club LLC",
+          "division": "New England",
+          "member_num": "100330913",
+          "status": ""
+        },
+        {
+          "name": "Li, Doreen",
+          "club": "East Coast Fencing Club",
+          "division": "Long Island",
+          "member_num": "100291773",
+          "status": ""
+        },
+        {
+          "name": "Li, Joy",
+          "club": "Moe Fencing Club LLC",
+          "division": "New England",
+          "member_num": "100271893",
+          "status": ""
+        },
+        {
+          "name": "Li, Savannah",
+          "club": "Tim Morehouse Fencing Club (Port Chester)",
+          "division": "Westchester-Rockland",
+          "member_num": "100294035",
+          "status": ""
+        },
+        {
+          "name": "Lin, Zhishan",
+          "club": "Freehold Fencing Academy",
+          "division": "New Jersey",
+          "member_num": "100308846",
+          "status": ""
+        },
+        {
+          "name": "Liu, Anya",
+          "club": "Star Fencing Academy",
+          "division": "New England",
+          "member_num": "100335270",
+          "status": ""
+        },
+        {
+          "name": "Lobo, Sophie",
+          "club": "Worldwide Fencing Academy",
+          "division": "New Jersey",
+          "member_num": "101010875",
+          "status": ""
+        },
+        {
+          "name": "Lopes, Julia",
+          "club": "Rhode Island Fencing Academy And Club",
+          "division": "New England",
+          "member_num": "100440925",
+          "status": ""
+        },
+        {
+          "name": "Luo, Lucy",
+          "club": "Star Fencing Academy",
+          "division": "New England",
+          "member_num": "100321359",
+          "status": ""
+        },
+        {
+          "name": "Mackintosh, Quinn",
+          "club": "Manhattan Fencing Center",
+          "division": "US Fencing",
+          "member_num": "100313925",
+          "status": ""
+        },
+        {
+          "name": "McClellan, Florence",
+          "club": "Vivo Fencing Club",
+          "division": "New England",
+          "member_num": "100295264",
+          "status": ""
+        },
+        {
+          "name": "McFarlane, Asha",
+          "club": "American Institute Of Fencing",
+          "division": "New Jersey",
+          "member_num": "100266485",
+          "status": ""
+        },
+        {
+          "name": "Miller, Anna",
+          "club": "Star Fencing Academy",
+          "division": "New England",
+          "member_num": "100331433",
+          "status": ""
+        },
+        {
+          "name": "Murphy, Genevieve",
+          "club": "Brooklyn Bridge Fencing Club",
+          "division": "Metropolitan NYC",
+          "member_num": "100297417",
+          "status": ""
+        },
+        {
+          "name": "Nivas, Tvisha",
+          "club": "Morris Fencing Club",
+          "division": "New Jersey",
+          "member_num": "101361916",
+          "status": ""
+        },
+        {
+          "name": "Olawoye, Jadesola",
+          "club": "Manchen Academy Of Fencing",
+          "division": "New Jersey",
+          "member_num": "100305921",
+          "status": ""
+        },
+        {
+          "name": "Ontso, Eleanor",
+          "club": "Rhode Island Fencing Academy And Club",
+          "division": "New England",
+          "member_num": "100964238",
+          "status": ""
+        },
+        {
+          "name": "Orbé-Austin, Maya",
+          "club": "Empire United Fencing",
+          "division": "Metropolitan NYC",
+          "member_num": "100287856",
+          "status": ""
+        },
+        {
+          "name": "Orringer, Lottie",
+          "club": "Empire United Fencing",
+          "division": "Metropolitan NYC",
+          "member_num": "100310551",
+          "status": ""
+        },
+        {
+          "name": "Ottaviano, Maris",
+          "club": "Vivo Fencing Club",
+          "division": "New England",
+          "member_num": "100279128",
+          "status": ""
+        },
+        {
+          "name": "Park, Addison",
+          "club": "Polaris Fencing Center",
+          "division": "New Jersey",
+          "member_num": "100339605",
+          "status": ""
+        },
+        {
+          "name": "Pevzner, Nicole",
+          "club": "V Fencing Club",
+          "division": "New Jersey",
+          "member_num": "100228238",
+          "status": ""
+        },
+        {
+          "name": "Poling, Katherine",
+          "club": "Vivo Fencing Club",
+          "division": "New England",
+          "member_num": "100301870",
+          "status": ""
+        },
+        {
+          "name": "Reza, Fukaina",
+          "club": "Gutkovskiy Fencing Academy",
+          "division": "US Fencing",
+          "member_num": "100297179",
+          "status": ""
+        },
+        {
+          "name": "Roberts, Anastasia",
+          "club": "Tim Morehouse Fencing Club (Port Chester)",
+          "division": "Westchester-Rockland",
+          "member_num": "100311270",
+          "status": ""
+        },
+        {
+          "name": "Rustogi, Jyoti",
+          "club": "Tim Morehouse Fencing Club",
+          "division": "Westchester-Rockland",
+          "member_num": "101679349",
+          "status": ""
+        },
+        {
+          "name": "Sfintescu, Emma",
+          "club": "Moe Fencing Club LLC",
+          "division": "US Fencing",
+          "member_num": "100267796",
+          "status": ""
+        },
+        {
+          "name": "Shin, Elizabeth",
+          "club": "Top Fencing Club",
+          "division": "New Jersey",
+          "member_num": "100329936",
+          "status": ""
+        },
+        {
+          "name": "Sichel-Outcalt, Margaret",
+          "club": "Unattached",
+          "division": "Westchester-Rockland",
+          "member_num": "101281366",
+          "status": ""
+        },
+        {
+          "name": "Sirota, Francis",
+          "club": "Fencers Club Inc.",
+          "division": "Metropolitan NYC",
+          "member_num": "100261724",
+          "status": ""
+        },
+        {
+          "name": "Song, Sarah",
+          "club": "Metropolitan Fencing Academy",
+          "division": "Metropolitan NYC",
+          "member_num": "101097417",
+          "status": ""
+        },
+        {
+          "name": "Stewart, Isla",
+          "club": "Brooklyn Bridge Fencing Club",
+          "division": "Metropolitan NYC",
+          "member_num": "100358724",
+          "status": ""
+        },
+        {
+          "name": "Tan, Dorathy",
+          "club": "Plymouth/Ann Arbor Fencing Academy",
+          "division": "Michigan",
+          "member_num": "100230297",
+          "status": ""
+        },
+        {
+          "name": "Tsimiklis, Aphrodite",
+          "club": "5T Fencers Club",
+          "division": "Long Island",
+          "member_num": "100275894",
+          "status": ""
+        },
+        {
+          "name": "Vaccaro, Lillian",
+          "club": "Morris Fencing Club",
+          "division": "New Jersey",
+          "member_num": "100347420",
+          "status": ""
+        },
+        {
+          "name": "Wang, Amabel",
+          "club": "Tim Morehouse Fencing Club (Port Chester)",
+          "division": "Westchester-Rockland",
+          "member_num": "100285107",
+          "status": ""
+        },
+        {
+          "name": "Wang, Joann",
+          "club": "Mid-Island Fencing Academy",
+          "division": "Long Island",
+          "member_num": "100340507",
+          "status": ""
+        },
+        {
+          "name": "Wang, Joanna",
+          "club": "East Coast Fencing Club",
+          "division": "Long Island",
+          "member_num": "100312475",
+          "status": ""
+        },
+        {
+          "name": "Wolf, Fiona",
+          "club": "Fencing Academy Of Westchester",
+          "division": "Westchester-Rockland",
+          "member_num": "101377995",
+          "status": ""
+        },
+        {
+          "name": "Wu, Charlotte",
+          "club": "Fencers Club Inc.",
+          "division": "Metropolitan NYC",
+          "member_num": "100325211",
+          "status": ""
+        },
+        {
+          "name": "Xing, Melly",
+          "club": "East Coast Fencing Club",
+          "division": "Metropolitan NYC",
+          "member_num": "100342744",
+          "status": ""
+        },
+        {
+          "name": "Zeldin, Nadia",
+          "club": "Manhattan Fencing Center",
+          "division": "Metropolitan NYC",
+          "member_num": "100245885",
+          "status": ""
+        },
+        {
+          "name": "Zhang, Vivian",
+          "club": "Star Fencing Academy",
+          "division": "National",
+          "member_num": "100356821",
+          "status": ""
+        },
+        {
+          "name": "Zheng, Annalyn",
+          "club": "5T Fencers Club",
+          "division": "Long Island",
+          "member_num": "100311396",
+          "status": ""
+        },
+        {
+          "name": "Zhilkov, Anya",
+          "club": "Vivo Fencing Club",
+          "division": "New England",
+          "member_num": "100279135",
+          "status": ""
+        },
+        {
+          "name": "Zhu, Audrey",
+          "club": "Star Fencing Academy",
+          "division": "New England",
+          "member_num": "100321821",
+          "status": ""
+        },
+        {
+          "name": "Zhu, Ella",
+          "club": "Tim Morehouse Fencing Club (Port Chester)",
+          "division": "Westchester-Rockland",
+          "member_num": "100332514",
+          "status": ""
+        }
       ]
     },
     "total": 164
@@ -9855,7 +9855,7 @@
     "total": 0
   },
   "austin-ryc---rjcc-open-registr-2026-10-03-round-rock-sports-center-round-rock-tx": {
-    "fetched_at": "2026-12-04T09:22:54.457228Z",
+    "fetched_at": "2026-12-04T20:02:57.168583Z",
     "counts": {
       "Y12WF": 16,
       "Y14WF": 12,
@@ -10250,7 +10250,7 @@
     "total": 0
   },
   "non-designated-fie-cadet-world-2026-10-08-hong-kong-": {
-    "fetched_at": "2026-12-04T09:23:09.813401Z",
+    "fetched_at": "2026-12-04T20:03:10.869551Z",
     "counts": {
       "Y12WF": 0,
       "Y14WF": 0,
@@ -10264,7 +10264,7 @@
     "total": 0
   },
   "ben-gutenberg-memorial-syc---r-2026-10-02-golisano-training-center-at-nazareth-university-rochester-ny": {
-    "fetched_at": "2026-12-04T09:22:52.037814Z",
+    "fetched_at": "2026-12-04T20:02:56.692960Z",
     "counts": {
       "Y12WF": 53,
       "Y14WF": 75,
@@ -11611,21 +11611,36 @@
     "total": 175
   },
   "non-designated-fie-cadet-world-2026-10-08-lima-": {
-    "fetched_at": "2026-12-04T09:23:12.140761Z",
+    "fetched_at": "2026-12-04T20:03:12.774311Z",
     "counts": {
       "Y12WF": 0,
       "Y14WF": 0,
-      "CDTWF": 0
+      "CDTWF": 31
     },
     "names": {
       "Y12WF": [],
       "Y14WF": [],
-      "CDTWF": []
+      "CDTWF": [
+        {
+          "name": "Shaoolian, Maya",
+          "club": "Masters Fencing Club",
+          "division": "Gold Coast Florida",
+          "member_num": "100286068",
+          "status": ""
+        },
+        {
+          "name": "Zeldin, Nadia",
+          "club": "Manhattan Fencing Center",
+          "division": "Metropolitan NYC",
+          "member_num": "100245885",
+          "status": ""
+        }
+      ]
     },
-    "total": 0
+    "total": 31
   },
   "non-designated-fie-cadet-world-2026-10-08-tashkent-": {
-    "fetched_at": "2026-12-04T09:23:17.134472Z",
+    "fetched_at": "2026-12-04T20:03:12.897946Z",
     "counts": {
       "Y12WF": 0,
       "Y14WF": 0,
@@ -11639,7 +11654,7 @@
     "total": 0
   },
   "peachtree-ryc-rjcc-open-regist-2026-10-03-suwanee-sports-academy-suwanee-ga": {
-    "fetched_at": "2026-12-04T09:23:01.136892Z",
+    "fetched_at": "2026-12-04T20:02:58.296504Z",
     "counts": {
       "Y12WF": 14,
       "Y14WF": 17,
@@ -12006,7 +12021,7 @@
     "total": 0
   },
   "non-designated-fie-junior-worl-2026-10-09-lima-": {
-    "fetched_at": "2026-12-04T09:23:18.167754Z",
+    "fetched_at": "2026-12-04T20:03:13.735580Z",
     "counts": {
       "Y12WF": 0,
       "Y14WF": 0,
@@ -12020,7 +12035,7 @@
     "total": 0
   },
   "non-designated-fie-junior-worl-2026-10-09-tashkent-": {
-    "fetched_at": "2026-12-04T09:23:19.099984Z",
+    "fetched_at": "2026-12-04T20:03:13.843552Z",
     "counts": {
       "Y12WF": 0,
       "Y14WF": 0,
@@ -12034,7 +12049,7 @@
     "total": 0
   },
   "non-designated-fie-junior-worl-2026-10-09-hong-kong-": {
-    "fetched_at": "2026-12-04T09:23:19.237999Z",
+    "fetched_at": "2026-12-04T20:03:14.132063Z",
     "counts": {
       "Y12WF": 0,
       "Y14WF": 0,
@@ -12062,7 +12077,7 @@
     "total": 0
   },
   "non-designated-efc-cadet-event-2026-10-10-warsaw-": {
-    "fetched_at": "2026-12-04T09:23:20.265856Z",
+    "fetched_at": "2026-12-04T20:03:14.692365Z",
     "counts": {
       "Y12WF": 0,
       "Y14WF": 0,
@@ -12076,7 +12091,7 @@
     "total": 0
   },
   "non-designated-fie-junior-worl-2026-10-10-hong-kong-": {
-    "fetched_at": "2026-12-04T09:23:20.396035Z",
+    "fetched_at": "2026-12-04T20:03:14.778068Z",
     "counts": {
       "Y12WF": 0,
       "Y14WF": 0,
@@ -12090,7 +12105,7 @@
     "total": 0
   },
   "non-designated-fie-junior-worl-2026-10-10-lima-": {
-    "fetched_at": "2026-12-04T09:23:21.440767Z",
+    "fetched_at": "2026-12-04T20:03:15.037541Z",
     "counts": {
       "Y12WF": 0,
       "Y14WF": 0,
@@ -12104,7 +12119,7 @@
     "total": 0
   },
   "non-designated-fie-junior-worl-2026-10-10-tashkent-": {
-    "fetched_at": "2026-12-04T09:23:21.486165Z",
+    "fetched_at": "2026-12-04T20:03:15.538601Z",
     "counts": {
       "Y12WF": 0,
       "Y14WF": 0,
@@ -12202,7 +12217,7 @@
     "total": 0
   },
   "designated-fie-senior-world-cu-2026-10-15-casablanca-": {
-    "fetched_at": "2026-12-04T09:23:22.792912Z",
+    "fetched_at": "2026-12-04T20:03:15.735887Z",
     "counts": {
       "Y12WF": 0,
       "Y14WF": 0,
@@ -12216,7 +12231,7 @@
     "total": 0
   },
   "designated-fie-senior-world-cu-2026-10-15-takamatsu-city-": {
-    "fetched_at": "2026-12-04T09:23:22.816896Z",
+    "fetched_at": "2026-12-04T20:03:16.017292Z",
     "counts": {
       "Y12WF": 0,
       "Y14WF": 0,
@@ -12230,7 +12245,7 @@
     "total": 0
   },
   "designated-fie-senior-world-cu-2026-10-15-oran-": {
-    "fetched_at": "2026-12-04T09:23:24.074726Z",
+    "fetched_at": "2026-12-04T20:03:16.646509Z",
     "counts": {
       "Y12WF": 0,
       "Y14WF": 0,
@@ -12244,7 +12259,7 @@
     "total": 0
   },
   "october-nac-late-registration--2026-10-09-orange-county-convention-center-orlando-fl": {
-    "fetched_at": "2026-12-04T09:23:20.047744Z",
+    "fetched_at": "2026-12-04T20:03:14.368861Z",
     "counts": {
       "Y12WF": 0,
       "Y14WF": 109,
@@ -14269,7 +14284,7 @@
     "total": 284
   },
   "non-designated-efc-cadet-event-2026-10-16-samorin-": {
-    "fetched_at": "2026-12-04T09:23:24.840442Z",
+    "fetched_at": "2026-12-04T20:03:16.850842Z",
     "counts": {
       "Y12WF": 0,
       "Y14WF": 0,
@@ -14283,7 +14298,7 @@
     "total": 0
   },
   "designated-fie-senior-world-cu-2026-10-16-casablanca-": {
-    "fetched_at": "2026-12-04T09:23:25.287577Z",
+    "fetched_at": "2026-12-04T20:03:17.382628Z",
     "counts": {
       "Y12WF": 0,
       "Y14WF": 0,
@@ -14311,7 +14326,7 @@
     "total": 0
   },
   "designated-fie-senior-world-cu-2026-10-16-takamatsu-city-": {
-    "fetched_at": "2026-12-04T09:23:25.736388Z",
+    "fetched_at": "2026-12-04T20:03:17.565632Z",
     "counts": {
       "Y12WF": 0,
       "Y14WF": 0,
@@ -14367,7 +14382,7 @@
     "total": 0
   },
   "non-designated-efc-cadet-event-2026-10-17-budapest-": {
-    "fetched_at": "2026-12-04T09:23:26.183890Z",
+    "fetched_at": "2026-12-04T20:03:18.276078Z",
     "counts": {
       "Y12WF": 0,
       "Y14WF": 0,
@@ -14451,7 +14466,7 @@
     "total": 0
   },
   "designated-efc-cadet-event---i-2026-10-17-samorin-": {
-    "fetched_at": "2026-12-04T09:23:26.717352Z",
+    "fetched_at": "2026-12-04T20:03:18.717199Z",
     "counts": {
       "Y12WF": 0,
       "Y14WF": 0,
@@ -14809,7 +14824,7 @@
     "total": 0
   },
   "battle-in-space-city-roc-rjcc--2026-10-17-university-of-houston---campus-recreation-and-wellness-center-houston-tx": {
-    "fetched_at": "2026-12-04T09:23:26.662365Z",
+    "fetched_at": "2026-12-04T20:03:18.440147Z",
     "counts": {
       "Y12WF": 0,
       "Y14WF": 16,
@@ -15133,7 +15148,7 @@
     "total": 0
   },
   "non-designated-efc-cadet-event-2026-10-18-budapest-": {
-    "fetched_at": "2026-12-04T09:23:27.968174Z",
+    "fetched_at": "2026-12-04T20:03:19.872948Z",
     "counts": {
       "Y12WF": 0,
       "Y14WF": 0,
@@ -15217,7 +15232,7 @@
     "total": 0
   },
   "nashville-challenge-ryc-rjcc-o-2026-10-17-mtsu-campus-recreation-murfreesboro-tn": {
-    "fetched_at": "2026-12-04T09:23:27.040776Z",
+    "fetched_at": "2026-12-04T20:03:18.837672Z",
     "counts": {
       "Y12WF": 14,
       "Y14WF": 14,
@@ -15514,7 +15529,7 @@
     "total": 0
   },
   "non-designated-fie-cadet-world-2026-10-22-san-jose-": {
-    "fetched_at": "2026-12-04T09:23:29.762253Z",
+    "fetched_at": "2026-12-04T20:03:20.528118Z",
     "counts": {
       "Y12WF": 0,
       "Y14WF": 0,
@@ -15528,21 +15543,21 @@
     "total": 0
   },
   "non-designated-fie-cadet-world-2026-10-22-hammamet-": {
-    "fetched_at": "2026-12-04T09:23:28.801145Z",
+    "fetched_at": "2026-12-04T20:03:21.852793Z",
     "counts": {
       "Y12WF": 0,
       "Y14WF": 0,
-      "CDTWF": 0
+      "CDTWF": 57
     },
     "names": {
       "Y12WF": [],
       "Y14WF": [],
       "CDTWF": []
     },
-    "total": 0
+    "total": 57
   },
   "non-designated-fie-cadet-world-2026-10-22-oran-": {
-    "fetched_at": "2026-12-04T09:23:30.714227Z",
+    "fetched_at": "2026-12-04T20:03:22.403801Z",
     "counts": {
       "Y12WF": 0,
       "Y14WF": 0,
@@ -15570,7 +15585,7 @@
     "total": 0
   },
   "non-designated-fie-junior-worl-2026-10-23-hammamet-": {
-    "fetched_at": "2026-12-04T09:23:30.766569Z",
+    "fetched_at": "2026-12-04T20:03:23.110717Z",
     "counts": {
       "Y12WF": 0,
       "Y14WF": 0,
@@ -15598,7 +15613,7 @@
     "total": 0
   },
   "non-designated-fie-junior-worl-2026-10-23-oran-": {
-    "fetched_at": "2026-12-04T09:23:31.651700Z",
+    "fetched_at": "2026-12-04T20:03:23.974031Z",
     "counts": {
       "Y12WF": 0,
       "Y14WF": 0,
@@ -15612,7 +15627,7 @@
     "total": 0
   },
   "designated-fie-junior-world-cu-2026-10-23-san-jose-": {
-    "fetched_at": "2026-12-04T09:23:33.736692Z",
+    "fetched_at": "2026-12-04T20:03:26.153889Z",
     "counts": {
       "Y12WF": 0,
       "Y14WF": 0,
@@ -15640,7 +15655,7 @@
     "total": 0
   },
   "non-designated-fie-junior-worl-2026-10-24-hammamet-": {
-    "fetched_at": "2026-12-04T09:23:34.418047Z",
+    "fetched_at": "2026-12-04T20:03:26.851667Z",
     "counts": {
       "Y12WF": 0,
       "Y14WF": 0,
@@ -15780,7 +15795,7 @@
     "total": 0
   },
   "non-designated-efc-cadet-event-2026-10-31-gothenbrug-": {
-    "fetched_at": "2026-12-04T09:23:37.462160Z",
+    "fetched_at": "2026-12-04T20:03:28.240974Z",
     "counts": {
       "Y12WF": 0,
       "Y14WF": 0,
@@ -15850,7 +15865,7 @@
     "total": 0
   },
   "2026-escrime-d-halloween-ryc-r-2026-10-24-the-edge-sports-and-arts-academy-twinsburg-oh": {
-    "fetched_at": "2026-12-04T09:23:34.789196Z",
+    "fetched_at": "2026-12-04T20:03:27.188811Z",
     "counts": {
       "Y12WF": 37,
       "Y14WF": 40,
@@ -16798,7 +16813,7 @@
     "total": 122
   },
   "non-designated-fie-cadet-world-2026-11-05-manama-": {
-    "fetched_at": "2026-12-04T09:23:39.214487Z",
+    "fetched_at": "2026-12-04T20:03:30.166993Z",
     "counts": {
       "Y12WF": 0,
       "Y14WF": 0,
@@ -16826,7 +16841,7 @@
     "total": 0
   },
   "designated-fie-cadet-world-cup-2026-11-06-budapest-": {
-    "fetched_at": "2026-12-04T09:23:40.078985Z",
+    "fetched_at": "2026-12-04T20:03:31.084579Z",
     "counts": {
       "Y12WF": 0,
       "Y14WF": 0,
@@ -16854,7 +16869,7 @@
     "total": 0
   },
   "non-designated-fie-cadet-world-2026-11-06-dormagen-": {
-    "fetched_at": "2026-12-04T09:23:41.107650Z",
+    "fetched_at": "2026-12-04T20:03:31.869444Z",
     "counts": {
       "Y12WF": 0,
       "Y14WF": 0,
@@ -16868,7 +16883,7 @@
     "total": 0
   },
   "non-designated-fie-cadet-world-2026-11-06-aix-en-provence-": {
-    "fetched_at": "2026-12-04T09:23:42.040768Z",
+    "fetched_at": "2026-12-04T20:03:32.835990Z",
     "counts": {
       "Y12WF": 0,
       "Y14WF": 0,
@@ -16911,7 +16926,7 @@
     "total": 91
   },
   "non-designated-fie-junior-worl-2026-11-06-manama-": {
-    "fetched_at": "2026-12-04T09:23:43.262050Z",
+    "fetched_at": "2026-12-04T20:03:35.535117Z",
     "counts": {
       "Y12WF": 0,
       "Y14WF": 0,
@@ -16925,7 +16940,7 @@
     "total": 0
   },
   "non-designated-fie-cadet-world-2026-11-06-budapest-": {
-    "fetched_at": "2026-12-04T09:23:43.214603Z",
+    "fetched_at": "2026-12-04T20:03:34.155196Z",
     "counts": {
       "Y12WF": 0,
       "Y14WF": 0,
@@ -16967,7 +16982,7 @@
     "total": 0
   },
   "morris-cup-ryc-rjcc-open-regis-2026-10-24-rockland-community-college-ny": {
-    "fetched_at": "2026-12-04T09:23:35.378924Z",
+    "fetched_at": "2026-12-04T20:03:27.210246Z",
     "counts": {
       "Y12WF": 66,
       "Y14WF": 74,
@@ -18741,7 +18756,7 @@
     "total": 0
   },
   "non-designated-fie-junior-worl-2026-11-07-manama-": {
-    "fetched_at": "2026-12-04T09:23:44.246410Z",
+    "fetched_at": "2026-12-04T20:03:37.306326Z",
     "counts": {
       "Y12WF": 0,
       "Y14WF": 0,
@@ -18769,7 +18784,7 @@
     "total": 0
   },
   "designated-fie-junior-world-cu-2026-11-07-budapest-": {
-    "fetched_at": "2026-12-04T09:23:51.431516Z",
+    "fetched_at": "2026-12-04T20:03:44.762215Z",
     "counts": {
       "Y12WF": 0,
       "Y14WF": 0,
@@ -18783,7 +18798,7 @@
     "total": 0
   },
   "designated-fie-junior-world-cu-2026-11-07-dormagen-": {
-    "fetched_at": "2026-12-04T09:23:52.450930Z",
+    "fetched_at": "2026-12-04T20:03:45.620023Z",
     "counts": {
       "Y12WF": 0,
       "Y14WF": 0,
@@ -18797,7 +18812,7 @@
     "total": 0
   },
   "designated-fie-junior-world-cu-2026-11-07-aix-en-provence-": {
-    "fetched_at": "2026-12-04T09:23:52.472380Z",
+    "fetched_at": "2026-12-04T20:03:45.640368Z",
     "counts": {
       "Y12WF": 0,
       "Y14WF": 0,
@@ -18839,7 +18854,7 @@
     "total": 0
   },
   "3rd-annual-bbfc-ryc-and-y8-ope-2026-11-07-tarkanian-basketball-center-las-vegas-nv": {
-    "fetched_at": "2026-12-04T09:23:45.079737Z",
+    "fetched_at": "2026-12-04T20:03:38.260920Z",
     "counts": {
       "Y12WF": 33,
       "Y14WF": 35,
@@ -19359,7 +19374,7 @@
     "total": 0
   },
   "afm-super-regional-ryc-rjcc-ro-2026-10-23-santa-clara-convention-center-santa-clara-ca": {
-    "fetched_at": "2026-12-04T09:23:32.577227Z",
+    "fetched_at": "2026-12-04T20:03:24.148611Z",
     "counts": {
       "Y12WF": 89,
       "Y14WF": 95,
@@ -21434,7 +21449,7 @@
     "total": 269
   },
   "emerald-city-roc-open-registra-2026-11-07-salle-auriol-seattle-seattle-wa": {
-    "fetched_at": "2026-12-04T09:23:53.427940Z",
+    "fetched_at": "2026-12-04T20:03:46.529760Z",
     "counts": {
       "Y12WF": 0,
       "Y14WF": 0,
@@ -21476,7 +21491,7 @@
     "total": 0
   },
   "fall-grafa-ryc-rjcc-roc--third-2026-11-06-msa-fieldhouse-grand-rapids-mi": {
-    "fetched_at": "2026-12-04T09:23:44.244799Z",
+    "fetched_at": "2026-12-04T20:03:36.491327Z",
     "counts": {
       "Y12WF": 43,
       "Y14WF": 49,
@@ -22578,7 +22593,7 @@
     "total": 0
   },
   "designated-fie-senior-world-cu-2026-11-12-berne-": {
-    "fetched_at": "2026-12-04T09:23:53.650141Z",
+    "fetched_at": "2026-12-04T20:03:46.846911Z",
     "counts": {
       "Y12WF": 0,
       "Y14WF": 0,
@@ -22592,7 +22607,7 @@
     "total": 0
   },
   "designated-fie-senior-world-cu-2026-11-12-palma-de-mallorca-": {
-    "fetched_at": "2026-12-04T09:23:54.577704Z",
+    "fetched_at": "2026-12-04T20:03:47.812607Z",
     "counts": {
       "Y12WF": 0,
       "Y14WF": 0,
@@ -22606,7 +22621,7 @@
     "total": 0
   },
   "designated-fie-senior-world-cu-2026-11-12-cairo-": {
-    "fetched_at": "2026-12-04T09:23:56.493601Z",
+    "fetched_at": "2026-12-04T20:03:49.648142Z",
     "counts": {
       "Y12WF": 0,
       "Y14WF": 0,
@@ -22676,7 +22691,7 @@
     "total": 0
   },
   "designated-fie-senior-world-cu-2026-11-13-wuxi-": {
-    "fetched_at": "2026-12-04T09:23:57.116789Z",
+    "fetched_at": "2026-12-04T20:03:49.739676Z",
     "counts": {
       "Y12WF": 0,
       "Y14WF": 0,
@@ -22704,7 +22719,7 @@
     "total": 0
   },
   "designated-efc-cadet-event---i-2026-11-14-dresden-": {
-    "fetched_at": "2026-12-04T09:23:58.873264Z",
+    "fetched_at": "2026-12-04T20:03:51.536893Z",
     "counts": {
       "Y12WF": 0,
       "Y14WF": 0,
@@ -22887,7 +22902,7 @@
     "total": 0
   },
   "non-designated-efc-cadet-event-2026-11-14-dresden-": {
-    "fetched_at": "2026-12-04T09:24:00.354485Z",
+    "fetched_at": "2026-12-04T20:03:53.123994Z",
     "counts": {
       "Y12WF": 0,
       "Y14WF": 0,
@@ -22901,7 +22916,7 @@
     "total": 0
   },
   "non-designated-efc-cadet-event-2026-11-14-pau-": {
-    "fetched_at": "2026-12-04T09:24:01.273006Z",
+    "fetched_at": "2026-12-04T20:03:54.166757Z",
     "counts": {
       "Y12WF": 0,
       "Y14WF": 0,
@@ -22915,7 +22930,7 @@
     "total": 0
   },
   "ryc-rjc-of-the-rockies-open-re-2026-11-13-denver-fencing-center-denver-co": {
-    "fetched_at": "2026-12-04T09:23:57.440988Z",
+    "fetched_at": "2026-12-04T20:03:50.617749Z",
     "counts": {
       "Y12WF": 6,
       "Y14WF": 15,
@@ -23295,7 +23310,7 @@
     "total": 0
   },
   "rain-city-fall-ryc-open-regist-2026-11-14-rain-city-fencing-center-bellevue-wa": {
-    "fetched_at": "2026-12-04T09:24:02.701464Z",
+    "fetched_at": "2026-12-04T20:03:55.220310Z",
     "counts": {
       "Y12WF": 20,
       "Y14WF": 32,
@@ -23710,7 +23725,7 @@
     "total": 0
   },
   "kiefer-meinhardt-cup-syc-rjcc--2026-11-14-henrico-sports-and-events-center-glen-allen-va": {
-    "fetched_at": "2026-12-04T09:23:59.538089Z",
+    "fetched_at": "2026-12-04T20:03:52.346353Z",
     "counts": {
       "Y12WF": 47,
       "Y14WF": 55,
@@ -24952,7 +24967,7 @@
     "total": 146
   },
   "november-nac-open-registration-2026-11-20-greater-columbus-convention-center-columbus-oh": {
-    "fetched_at": "2026-12-04T09:24:16.895709Z",
+    "fetched_at": "2026-12-04T20:04:11.348190Z",
     "counts": {
       "Y12WF": 0,
       "Y14WF": 0,
@@ -26332,7 +26347,7 @@
     "total": 0
   },
   "the-crescent-city-open-open-re-2026-11-14-fitness-by-hilton-/-riverside-hilton-metairie-la": {
-    "fetched_at": "2026-12-04T09:24:05.134010Z",
+    "fetched_at": "2026-12-04T20:03:56.409031Z",
     "counts": {
       "Y12WF": 0,
       "Y14WF": 0,
@@ -26431,7 +26446,7 @@
     "total": 7
   },
   "non-designated-efc-cadet-event-2026-11-21-grenoble-": {
-    "fetched_at": "2026-12-04T09:24:18.641608Z",
+    "fetched_at": "2026-12-04T20:04:11.839668Z",
     "counts": {
       "Y12WF": 0,
       "Y14WF": 0,
@@ -26445,7 +26460,7 @@
     "total": 0
   },
   "non-designated-efc-cadet-event-2026-11-21-budapest-": {
-    "fetched_at": "2026-12-04T09:24:19.496592Z",
+    "fetched_at": "2026-12-04T20:04:12.723768Z",
     "counts": {
       "Y12WF": 0,
       "Y14WF": 0,
@@ -26473,7 +26488,7 @@
     "total": 0
   },
   "pizza-ryc-rjcc-open-registrati-2026-11-14-floyd-little-athletic-center-new-haven-ct": {
-    "fetched_at": "2026-12-04T09:24:01.382928Z",
+    "fetched_at": "2026-12-04T20:03:54.454521Z",
     "counts": {
       "Y12WF": 39,
       "Y14WF": 36,
@@ -27519,7 +27534,7 @@
     "total": 0
   },
   "designated-fie-cadet-world-cup-2026-11-26-boston-": {
-    "fetched_at": "2026-12-04T09:24:20.814153Z",
+    "fetched_at": "2026-12-04T20:04:15.286723Z",
     "counts": {
       "Y12WF": 0,
       "Y14WF": 0,
@@ -27533,7 +27548,7 @@
     "total": 0
   },
   "non-designated-fie-cadet-world-2026-11-26-novi-sad-": {
-    "fetched_at": "2026-12-04T09:24:21.161402Z",
+    "fetched_at": "2026-12-04T20:04:15.798659Z",
     "counts": {
       "Y12WF": 0,
       "Y14WF": 0,
@@ -27547,7 +27562,7 @@
     "total": 0
   },
   "non-designated-fie-cadet-world-2026-11-26-samorin-": {
-    "fetched_at": "2026-12-04T09:24:21.383560Z",
+    "fetched_at": "2026-12-04T20:04:16.117880Z",
     "counts": {
       "Y12WF": 0,
       "Y14WF": 0,
@@ -27590,7 +27605,7 @@
     "total": 113
   },
   "non-designated-fie-junior-worl-2026-11-27-samorin-": {
-    "fetched_at": "2026-12-04T09:24:21.701172Z",
+    "fetched_at": "2026-12-04T20:04:16.558531Z",
     "counts": {
       "Y12WF": 0,
       "Y14WF": 0,
@@ -27604,7 +27619,7 @@
     "total": 0
   },
   "designated-fie-junior-world-cu-2026-11-27-novi-sad-": {
-    "fetched_at": "2026-12-04T09:24:22.767149Z",
+    "fetched_at": "2026-12-04T20:04:17.990632Z",
     "counts": {
       "Y12WF": 0,
       "Y14WF": 0,
@@ -27618,7 +27633,7 @@
     "total": 0
   },
   "designated-fie-junior-world-cu-2026-11-27-boston-": {
-    "fetched_at": "2026-12-04T09:24:23.047033Z",
+    "fetched_at": "2026-12-04T20:04:18.722554Z",
     "counts": {
       "Y12WF": 0,
       "Y14WF": 0,
@@ -27632,7 +27647,7 @@
     "total": 0
   },
   "designated-fie-junior-world-cu-2026-11-27-samorin-": {
-    "fetched_at": "2026-12-04T09:24:22.805279Z",
+    "fetched_at": "2026-12-04T20:04:18.090840Z",
     "counts": {
       "Y12WF": 0,
       "Y14WF": 0,
@@ -27702,7 +27717,7 @@
     "total": 0
   },
   "designated-senior-fie-grand-pr-2026-12-03-orléans-": {
-    "fetched_at": "2026-12-04T09:24:24.940010Z",
+    "fetched_at": "2026-12-04T20:04:20.488960Z",
     "counts": {
       "Y12WF": 0,
       "Y14WF": 0,
@@ -27716,7 +27731,7 @@
     "total": 0
   },
   "designated-fie-senior-world-cu-2026-12-03-vancouver-": {
-    "fetched_at": "2026-12-04T09:24:25.678810Z",
+    "fetched_at": "2026-12-04T20:04:21.012509Z",
     "counts": {
       "Y12WF": 0,
       "Y14WF": 0,
@@ -27758,7 +27773,7 @@
     "total": 0
   },
   "december-sjcc-open-registratio-2026-12-04-baird-center-milwaukee-wi": {
-    "fetched_at": "2026-12-04T09:24:26.035932Z",
+    "fetched_at": "2026-12-04T20:04:21.902428Z",
     "counts": {
       "Y12WF": 0,
       "Y14WF": 0,
@@ -28529,7 +28544,7 @@
     "total": 0
   },
   "designated-efc-cadet-event---i-2026-12-05-cabries-": {
-    "fetched_at": "2026-12-04T09:24:28.841771Z",
+    "fetched_at": "2026-12-04T20:04:24.875496Z",
     "counts": {
       "Y12WF": 0,
       "Y14WF": 0,
@@ -28768,7 +28783,7 @@
     "total": 20
   },
   "non-designated-efc-cadet-event-2026-12-05-copenhagen-": {
-    "fetched_at": "2026-12-04T09:24:29.510968Z",
+    "fetched_at": "2026-12-04T20:04:25.946262Z",
     "counts": {
       "Y12WF": 0,
       "Y14WF": 0,
@@ -28880,7 +28895,7 @@
     "total": 0
   },
   "designated-fie-senior-world-cu-2026-12-10-shanghai-": {
-    "fetched_at": "2026-12-04T09:24:30.192610Z",
+    "fetched_at": "2026-12-04T20:04:26.516474Z",
     "counts": {
       "Y12WF": 0,
       "Y14WF": 0,
@@ -28936,7 +28951,7 @@
     "total": 0
   },
   "cobra-challenge-syc-rcc-open-r-2026-11-27-meadowlands-expo-center-secaucus-nj": {
-    "fetched_at": "2026-12-04T09:24:21.963820Z",
+    "fetched_at": "2026-12-04T20:04:16.868992Z",
     "counts": {
       "Y12WF": 111,
       "Y14WF": 116,
@@ -31382,7 +31397,7 @@
     "total": 321
   },
   "non-designated-fie-cadet-world-2026-12-11-xiongan-": {
-    "fetched_at": "2026-12-04T09:24:30.494091Z",
+    "fetched_at": "2026-12-04T20:04:26.723069Z",
     "counts": {
       "Y12WF": 0,
       "Y14WF": 0,
@@ -31438,7 +31453,7 @@
     "total": 0
   },
   "non-designated-fie-junior-worl-2026-12-12-xiongan-": {
-    "fetched_at": "2026-12-04T09:24:36.255248Z",
+    "fetched_at": "2026-12-04T20:04:35.579832Z",
     "counts": {
       "Y12WF": 0,
       "Y14WF": 0,
@@ -31452,7 +31467,7 @@
     "total": 0
   },
   "designated-efc-cadet-event---i-2026-12-12-eislingen-": {
-    "fetched_at": "2026-12-04T09:24:38.475883Z",
+    "fetched_at": "2026-12-04T20:04:38.154598Z",
     "counts": {
       "Y12WF": 0,
       "Y14WF": 0,
@@ -31466,7 +31481,7 @@
     "total": 0
   },
   "non-designated-efc-cadet-event-2026-12-12-zagreb-": {
-    "fetched_at": "2026-12-04T09:24:40.355829Z",
+    "fetched_at": "2026-12-04T20:04:39.085347Z",
     "counts": {
       "Y12WF": 0,
       "Y14WF": 0,
@@ -31572,7 +31587,7 @@
     "total": 0
   },
   "designated-fie-cadet-world-cup-2026-12-17-tbilisi-": {
-    "fetched_at": "2026-12-04T09:24:50.356981Z",
+    "fetched_at": "2026-12-04T20:04:44.213884Z",
     "counts": {
       "Y12WF": 0,
       "Y14WF": 0,
@@ -31727,7 +31742,7 @@
     "total": 12
   },
   "non-designated-fie-cadet-world-2026-12-17-busan-": {
-    "fetched_at": "2026-12-04T09:24:51.712744Z",
+    "fetched_at": "2026-12-04T20:04:46.660857Z",
     "counts": {
       "Y12WF": 0,
       "Y14WF": 0,
@@ -31741,7 +31756,7 @@
     "total": 0
   },
   "non-designated-fie-cadet-world-2026-12-18-burgos-": {
-    "fetched_at": "2026-12-04T09:24:52.048787Z",
+    "fetched_at": "2026-12-04T20:04:47.501595Z",
     "counts": {
       "Y12WF": 0,
       "Y14WF": 0,
@@ -31769,7 +31784,7 @@
     "total": 0
   },
   "designated-fie-junior-world-cu-2026-12-18-tbilisi-": {
-    "fetched_at": "2026-12-04T09:24:53.032021Z",
+    "fetched_at": "2026-12-04T20:04:50.362748Z",
     "counts": {
       "Y12WF": 0,
       "Y14WF": 0,
@@ -31783,7 +31798,7 @@
     "total": 0
   },
   "z1-ryc-rjcc-open-registration--2026-12-12-nya-sports-&-fitness-newtown-ct": {
-    "fetched_at": "2026-12-04T09:24:40.523929Z",
+    "fetched_at": "2026-12-04T20:04:39.173580Z",
     "counts": {
       "Y12WF": 42,
       "Y14WF": 49,
@@ -32822,11 +32837,11 @@
     "total": 146
   },
   "nick-itkin-cup-syc---vet-roc-o-2026-12-11-palm-springs-convention-center-palm-springs-ca": {
-    "fetched_at": "2026-12-04T09:24:31.169217Z",
+    "fetched_at": "2026-12-04T20:04:26.938366Z",
     "counts": {
       "Y12WF": 103,
       "Y14WF": 119,
-      "CDTWF": 62
+      "CDTWF": 61
     },
     "names": {
       "Y12WF": [
@@ -34732,13 +34747,6 @@
           "status": ""
         },
         {
-          "name": "Sun, Milly",
-          "club": "Dynamo Fencing Club - Austin",
-          "division": "US Fencing",
-          "member_num": "100318375",
-          "status": ""
-        },
-        {
           "name": "Vorobiev, Alexandra",
           "club": "Golden State Fencing Academy",
           "division": "Northern California",
@@ -34824,10 +34832,10 @@
         }
       ]
     },
-    "total": 284
+    "total": 283
   },
   "the-southern-y8-ryc-rjcc-roc---2026-12-11-john-t.-rhodes-myrtle-beach-sports-center-myrtle-beach-sc": {
-    "fetched_at": "2026-12-04T09:24:31.219130Z",
+    "fetched_at": "2026-12-04T20:04:27.425067Z",
     "counts": {
       "Y12WF": 10,
       "Y14WF": 19,
@@ -35152,7 +35160,7 @@
     "total": 44
   },
   "designated-fie-junior-world-cu-2026-12-18-busan-": {
-    "fetched_at": "2026-12-04T09:24:55.113055Z",
+    "fetched_at": "2026-12-04T20:04:52.039514Z",
     "counts": {
       "Y12WF": 0,
       "Y14WF": 0,
@@ -35194,7 +35202,7 @@
     "total": 0
   },
   "designated-fie-junior-world-cu-2026-12-19-burgos-": {
-    "fetched_at": "2026-12-04T09:24:57.747417Z",
+    "fetched_at": "2026-12-04T20:04:56.361606Z",
     "counts": {
       "Y12WF": 0,
       "Y14WF": 0,
@@ -35222,7 +35230,7 @@
     "total": 0
   },
   "austin-challenge-syc-and-rcc-o-2026-12-18-round-rock-sports-center-round-rock-tx": {
-    "fetched_at": "2026-12-04T09:24:52.659409Z",
+    "fetched_at": "2026-12-04T20:04:48.273088Z",
     "counts": {
       "Y12WF": 75,
       "Y14WF": 90,
@@ -36863,7 +36871,7 @@
     "total": 0
   },
   "salle-auriol-seattle-rjcc-open-2026-12-19-salle-auriol-seattle-seattle-wa": {
-    "fetched_at": "2026-12-04T09:25:02.810149Z",
+    "fetched_at": "2026-12-04T20:04:57.552368Z",
     "counts": {
       "Y12WF": 0,
       "Y14WF": 0,
@@ -37088,7 +37096,7 @@
     "total": 0
   },
   "designated-efc-cadet-event---i-2026-12-31-tbd-": {
-    "fetched_at": "2026-12-04T09:25:22.342415Z",
+    "fetched_at": "2026-12-04T20:05:14.051287Z",
     "counts": {
       "Y12WF": 0,
       "Y14WF": 0,
@@ -37102,7 +37110,7 @@
     "total": 0
   },
   "boston-fencing-club-ryc-rcc-op-2026-12-19-wheaton-college-norton-ma": {
-    "fetched_at": "2026-12-04T09:24:57.101790Z",
+    "fetched_at": "2026-12-04T20:04:53.602773Z",
     "counts": {
       "Y12WF": 42,
       "Y14WF": 42,
@@ -37966,7 +37974,7 @@
     "total": 121
   },
   "midwest-roc-rjcc-open-registra-2026-12-19-canlan-sports-liberyville-libertyville-il": {
-    "fetched_at": "2026-12-04T09:24:58.968417Z",
+    "fetched_at": "2026-12-04T20:04:57.265428Z",
     "counts": {
       "Y12WF": 0,
       "Y14WF": 11,
@@ -38290,7 +38298,7 @@
     "total": 0
   },
   "fairfax-challenge-roc--rjcc--r-2026-12-18-fredericksburg-convention-center-fredericksburg-va": {
-    "fetched_at": "2026-12-04T09:24:56.072945Z",
+    "fetched_at": "2026-12-04T20:04:52.568784Z",
     "counts": {
       "Y12WF": 18,
       "Y14WF": 28,
@@ -38846,7 +38854,7 @@
     "total": 0
   },
   "international-regional-circuit-2027-01-01-jiangyin-feima-water-city-sports-and-culture-hall-:-江阴飞马水城文体馆-wuxi-": {
-    "fetched_at": "2026-12-04T09:25:23.459375Z",
+    "fetched_at": "2026-12-04T20:05:14.136292Z",
     "counts": {
       "Y12WF": 14,
       "Y14WF": 8,
@@ -39080,7 +39088,7 @@
     "total": 31
   },
   "non-designated-fie-cadet-world-2027-01-07-fujairah-": {
-    "fetched_at": "2026-12-04T09:25:26.193606Z",
+    "fetched_at": "2026-12-04T20:05:20.505450Z",
     "counts": {
       "Y12WF": 0,
       "Y14WF": 0,
@@ -39094,7 +39102,7 @@
     "total": 0
   },
   "neil-lazar-div1-div2-veteran-r-2027-01-01-university-of-bridgeport---wheeler-recreation-center-bridgeport-ct": {
-    "fetched_at": "2026-12-04T09:25:24.992287Z",
+    "fetched_at": "2026-12-04T20:05:15.363976Z",
     "counts": {
       "Y12WF": 0,
       "Y14WF": 0,
@@ -39108,7 +39116,7 @@
     "total": 0
   },
   "non-designated-fie-cadet-world-2027-01-07-new-delhi-": {
-    "fetched_at": "2026-12-04T09:25:26.503053Z",
+    "fetched_at": "2026-12-04T20:05:20.491395Z",
     "counts": {
       "Y12WF": 0,
       "Y14WF": 0,
@@ -39122,7 +39130,7 @@
     "total": 0
   },
   "non-designated-fie-cadet-world-2027-01-08-basel-": {
-    "fetched_at": "2026-12-04T09:25:26.902483Z",
+    "fetched_at": "2026-12-04T20:05:21.458317Z",
     "counts": {
       "Y12WF": 0,
       "Y14WF": 0,
@@ -39136,7 +39144,7 @@
     "total": 0
   },
   "non-designated-fie-cadet-world-2027-01-08-udine-": {
-    "fetched_at": "2026-12-04T09:25:27.223953Z",
+    "fetched_at": "2026-12-04T20:05:21.468680Z",
     "counts": {
       "Y12WF": 0,
       "Y14WF": 0,
@@ -39150,7 +39158,7 @@
     "total": 0
   },
   "non-designated-fie-junior-worl-2027-01-08-fujairah-": {
-    "fetched_at": "2026-12-04T09:25:28.358710Z",
+    "fetched_at": "2026-12-04T20:05:21.704619Z",
     "counts": {
       "Y12WF": 0,
       "Y14WF": 0,
@@ -39164,7 +39172,7 @@
     "total": 0
   },
   "non-designated-fie-junior-worl-2027-01-08-new-delhi-": {
-    "fetched_at": "2026-12-04T09:25:28.539282Z",
+    "fetched_at": "2026-12-04T20:05:22.420458Z",
     "counts": {
       "Y12WF": 0,
       "Y14WF": 0,
@@ -39178,7 +39186,7 @@
     "total": 0
   },
   "non-designated-fie-junior-worl-2027-01-09-udine-": {
-    "fetched_at": "2026-12-04T09:25:29.334220Z",
+    "fetched_at": "2026-12-04T20:05:22.551227Z",
     "counts": {
       "Y12WF": 0,
       "Y14WF": 0,
@@ -39192,7 +39200,7 @@
     "total": 0
   },
   "designated-fie-junior-world-cu-2027-01-09-basel-": {
-    "fetched_at": "2026-12-04T09:25:29.519972Z",
+    "fetched_at": "2026-12-04T20:05:22.553355Z",
     "counts": {
       "Y12WF": 0,
       "Y14WF": 0,
@@ -39206,7 +39214,7 @@
     "total": 0
   },
   "non-designated-efc-cadet-event-2027-01-09-segovia-": {
-    "fetched_at": "2026-12-04T09:25:30.399866Z",
+    "fetched_at": "2026-12-04T20:05:23.268649Z",
     "counts": {
       "Y12WF": 0,
       "Y14WF": 0,
@@ -39220,7 +39228,7 @@
     "total": 0
   },
   "designated-fie-senior-world-cu-2027-01-15-paris-": {
-    "fetched_at": "2026-12-04T09:25:30.820101Z",
+    "fetched_at": "2026-12-04T20:05:23.468057Z",
     "counts": {
       "Y12WF": 0,
       "Y14WF": 0,
@@ -39234,7 +39242,7 @@
     "total": 0
   },
   "designated-fie-senior-world-cu-2027-01-15-singapore-": {
-    "fetched_at": "2026-12-04T09:25:31.252518Z",
+    "fetched_at": "2026-12-04T20:05:23.560772Z",
     "counts": {
       "Y12WF": 0,
       "Y14WF": 0,
@@ -39248,7 +39256,7 @@
     "total": 0
   },
   "designated-senior-fie-grand-pr-2027-01-15-tunis-": {
-    "fetched_at": "2026-12-04T09:25:31.939839Z",
+    "fetched_at": "2026-12-04T20:05:24.177310Z",
     "counts": {
       "Y12WF": 0,
       "Y14WF": 0,
@@ -39290,7 +39298,7 @@
     "total": 0
   },
   "designated-efc-cadet-event---i-2027-01-16-bratislava-": {
-    "fetched_at": "2026-12-04T09:25:32.722669Z",
+    "fetched_at": "2026-12-04T20:05:24.573421Z",
     "counts": {
       "Y12WF": 0,
       "Y14WF": 0,
@@ -39304,7 +39312,7 @@
     "total": 0
   },
   "non-designated-efc-cadet-event-2027-01-16-konin-": {
-    "fetched_at": "2026-12-04T09:25:34.855626Z",
+    "fetched_at": "2026-12-04T20:05:25.532191Z",
     "counts": {
       "Y12WF": 0,
       "Y14WF": 0,
@@ -39318,7 +39326,7 @@
     "total": 0
   },
   "battle-in-seattle-open-registr-2027-01-16-rain-city-fencing-center-bellevue-wa": {
-    "fetched_at": "2026-12-04T09:25:32.686389Z",
+    "fetched_at": "2026-12-04T20:05:24.367278Z",
     "counts": {
       "Y12WF": 0,
       "Y14WF": 0,
@@ -39332,7 +39340,7 @@
     "total": 0
   },
   "non-designated-efc-cadet-event-2027-01-16-poznan-": {
-    "fetched_at": "2026-12-04T09:25:33.966107Z",
+    "fetched_at": "2026-12-04T20:05:25.446463Z",
     "counts": {
       "Y12WF": 0,
       "Y14WF": 0,
@@ -39374,7 +39382,7 @@
     "total": 0
   },
   "designated-fie-cadet-world-cup-2027-01-21-plovdiv-": {
-    "fetched_at": "2026-12-04T09:25:35.742858Z",
+    "fetched_at": "2026-12-04T20:05:26.425083Z",
     "counts": {
       "Y12WF": 0,
       "Y14WF": 0,
@@ -39388,7 +39396,7 @@
     "total": 0
   },
   "non-designated-fie-cadet-world-2027-01-21-cairo-": {
-    "fetched_at": "2026-12-04T09:25:35.929490Z",
+    "fetched_at": "2026-12-04T20:05:27.182613Z",
     "counts": {
       "Y12WF": 0,
       "Y14WF": 0,
@@ -39402,7 +39410,7 @@
     "total": 0
   },
   "non-designated-fie-cadet-world-2027-01-22-bangkok-": {
-    "fetched_at": "2026-12-04T09:25:36.742425Z",
+    "fetched_at": "2026-12-04T20:05:27.315151Z",
     "counts": {
       "Y12WF": 0,
       "Y14WF": 0,
@@ -39416,7 +39424,7 @@
     "total": 0
   },
   "non-designated-fie-cadet-world-2027-01-22-curitiba-": {
-    "fetched_at": "2026-12-04T09:25:36.818560Z",
+    "fetched_at": "2026-12-04T20:05:27.459503Z",
     "counts": {
       "Y12WF": 0,
       "Y14WF": 0,
@@ -39430,7 +39438,7 @@
     "total": 0
   },
   "designated-fie-junior-world-cu-2027-01-22-cairo-": {
-    "fetched_at": "2026-12-04T09:25:37.729178Z",
+    "fetched_at": "2026-12-04T20:05:28.406908Z",
     "counts": {
       "Y12WF": 0,
       "Y14WF": 0,
@@ -39444,7 +39452,7 @@
     "total": 0
   },
   "capitol-clash-syc-rcc---y8-ope-2027-01-16-gaylord-national-resort-and-convention-center-oxon-hill-md": {
-    "fetched_at": "2026-12-04T09:25:34.938970Z",
+    "fetched_at": "2026-12-04T20:05:26.250941Z",
     "counts": {
       "Y12WF": 119,
       "Y14WF": 134,
@@ -41904,7 +41912,7 @@
     "total": 349
   },
   "designated-fie-junior-world-cu-2027-01-22-plovdiv-": {
-    "fetched_at": "2026-12-04T09:25:38.251221Z",
+    "fetched_at": "2026-12-04T20:05:28.993185Z",
     "counts": {
       "Y12WF": 0,
       "Y14WF": 0,
@@ -41946,7 +41954,7 @@
     "total": 0
   },
   "non-designated-fie-junior-worl-2027-01-23-curitiba-": {
-    "fetched_at": "2026-12-04T09:25:38.700669Z",
+    "fetched_at": "2026-12-04T20:05:29.128220Z",
     "counts": {
       "Y12WF": 0,
       "Y14WF": 0,
@@ -41960,7 +41968,7 @@
     "total": 0
   },
   "designated-fie-junior-world-cu-2027-01-23-bangkok-": {
-    "fetched_at": "2026-12-04T09:25:38.825911Z",
+    "fetched_at": "2026-12-04T20:05:29.441202Z",
     "counts": {
       "Y12WF": 0,
       "Y14WF": 0,
@@ -41974,7 +41982,7 @@
     "total": 0
   },
   "elite-cup-ryc-rjcc-open-regist-2027-01-16-san-diego-convention-center---hall-d&e-san-diego-ca": {
-    "fetched_at": "2026-12-04T09:25:33.029371Z",
+    "fetched_at": "2026-12-04T20:05:25.155616Z",
     "counts": {
       "Y12WF": 84,
       "Y14WF": 91,
@@ -43853,7 +43861,7 @@
     "total": 266
   },
   "non-designated-efc-cadet-event-2027-01-23-krakow-": {
-    "fetched_at": "2026-12-04T09:25:39.959486Z",
+    "fetched_at": "2026-12-04T20:05:30.056423Z",
     "counts": {
       "Y12WF": 0,
       "Y14WF": 0,
@@ -43951,7 +43959,7 @@
     "total": 0
   },
   "designated-fie-senior-world-cu-2027-01-28-tbd-": {
-    "fetched_at": "2026-12-04T09:25:40.861113Z",
+    "fetched_at": "2026-12-04T20:05:31.015091Z",
     "counts": {
       "Y12WF": 0,
       "Y14WF": 0,
@@ -43993,7 +44001,7 @@
     "total": 0
   },
   "designated-senior-fie-grand-pr-2027-01-29-doha-": {
-    "fetched_at": "2026-12-04T09:25:41.867583Z",
+    "fetched_at": "2026-12-04T20:05:31.865162Z",
     "counts": {
       "Y12WF": 0,
       "Y14WF": 0,
@@ -44021,7 +44029,7 @@
     "total": 0
   },
   "non-designated-efc-cadet-event-2027-01-30-sofia-": {
-    "fetched_at": "2026-12-04T09:25:43.461966Z",
+    "fetched_at": "2026-12-04T20:05:33.568188Z",
     "counts": {
       "Y12WF": 0,
       "Y14WF": 0,
@@ -44035,7 +44043,7 @@
     "total": 0
   },
   "non-designated-efc-cadet-event-2027-01-30-prague-": {
-    "fetched_at": "2026-12-04T09:25:44.047218Z",
+    "fetched_at": "2026-12-04T20:05:33.627730Z",
     "counts": {
       "Y12WF": 0,
       "Y14WF": 0,
@@ -44133,7 +44141,7 @@
     "total": 0
   },
   "salle-auriol-seattle-ryc-open--2027-01-30-salle-auriol-seattle-seattle-wa": {
-    "fetched_at": "2026-12-04T09:25:44.681743Z",
+    "fetched_at": "2026-12-04T20:05:34.489665Z",
     "counts": {
       "Y12WF": 21,
       "Y14WF": 28,
@@ -44520,7 +44528,7 @@
     "total": 0
   },
   "designated-fie-senior-world-cu-2027-02-18-heidenheim-": {
-    "fetched_at": "2026-12-04T09:25:56.332910Z",
+    "fetched_at": "2026-12-04T20:05:43.492350Z",
     "counts": {
       "Y12WF": 0,
       "Y14WF": 0,
@@ -44548,7 +44556,7 @@
     "total": 0
   },
   "designated-fie-senior-world-cu-2027-02-19-padua-": {
-    "fetched_at": "2026-12-04T09:25:57.488335Z",
+    "fetched_at": "2026-12-04T20:05:44.428155Z",
     "counts": {
       "Y12WF": 0,
       "Y14WF": 0,
@@ -44562,7 +44570,7 @@
     "total": 0
   },
   "queen-city-cup-y8-ryc-rjcc-ope-2027-02-05-liberty-center-liberty-township-oh": {
-    "fetched_at": "2026-12-04T09:25:51.464434Z",
+    "fetched_at": "2026-12-04T20:05:39.820773Z",
     "counts": {
       "Y12WF": 8,
       "Y14WF": 11,
@@ -44740,7 +44748,7 @@
     "total": 23
   },
   "designated-fie-senior-world-cu-2027-02-19-rio-de-janeiro-": {
-    "fetched_at": "2026-12-04T09:25:58.261421Z",
+    "fetched_at": "2026-12-04T20:05:45.189654Z",
     "counts": {
       "Y12WF": 0,
       "Y14WF": 0,
@@ -44754,7 +44762,7 @@
     "total": 0
   },
   "designated-fie-senior-world-cu-2027-02-19-athènes-": {
-    "fetched_at": "2026-12-04T09:25:58.455317Z",
+    "fetched_at": "2026-12-04T20:05:45.338488Z",
     "counts": {
       "Y12WF": 0,
       "Y14WF": 0,
@@ -44810,7 +44818,7 @@
     "total": 0
   },
   "usf-green-and-gold-ryc-open-re-2027-02-06-usf-recreation-and-wellness-center---east-gym-tampa-fl": {
-    "fetched_at": "2026-12-04T09:25:55.422201Z",
+    "fetched_at": "2026-12-04T20:05:42.075853Z",
     "counts": {
       "Y12WF": 0,
       "Y14WF": 1,
@@ -44902,7 +44910,7 @@
     "total": 0
   },
   "designated-senior-fie-grand-pr-2027-02-26-turin-": {
-    "fetched_at": "2026-12-04T09:25:59.995910Z",
+    "fetched_at": "2026-12-04T20:05:46.291229Z",
     "counts": {
       "Y12WF": 0,
       "Y14WF": 0,
@@ -44986,7 +44994,7 @@
     "total": 0
   },
   "designated-fie-senior-world-cu-2027-03-11-istanbul-": {
-    "fetched_at": "2026-12-04T09:26:09.924341Z",
+    "fetched_at": "2026-12-04T20:05:53.927770Z",
     "counts": {
       "Y12WF": 0,
       "Y14WF": 0,
@@ -45014,7 +45022,7 @@
     "total": 0
   },
   "designated-senior-fie-grand-pr-2027-03-12-budapest-": {
-    "fetched_at": "2026-12-04T09:26:11.304301Z",
+    "fetched_at": "2026-12-04T20:05:55.459730Z",
     "counts": {
       "Y12WF": 0,
       "Y14WF": 0,
@@ -45028,11 +45036,11 @@
     "total": 0
   },
   "team-k-open-registration-close-2027-02-26-la-county-convention-center-(fairplex)-pomona-ca": {
-    "fetched_at": "2026-12-04T09:26:01.144912Z",
+    "fetched_at": "2026-12-04T20:05:46.959921Z",
     "counts": {
       "Y12WF": 44,
-      "Y14WF": 60,
-      "CDTWF": 55
+      "Y14WF": 61,
+      "CDTWF": 56
     },
     "names": {
       "Y12WF": [
@@ -45421,6 +45429,13 @@
           "club": "LA International Fencing",
           "division": "Southern California",
           "member_num": "101323971",
+          "status": ""
+        },
+        {
+          "name": "DeJoy, Leilah",
+          "club": "Team Touche Fencing Center",
+          "division": "San Diego",
+          "member_num": "100309766",
           "status": ""
         },
         {
@@ -45832,6 +45847,13 @@
           "status": ""
         },
         {
+          "name": "DeJoy, Leilah",
+          "club": "Team Touche Fencing Center",
+          "division": "San Diego",
+          "member_num": "100309766",
+          "status": ""
+        },
+        {
           "name": "Deng, Claire",
           "club": "Spartak",
           "division": "San Diego",
@@ -46155,7 +46177,7 @@
         }
       ]
     },
-    "total": 159
+    "total": 161
   },
   "qfc-saber-foil-epee---name-tbd-2027-03-13-forest-hills-ny": {
     "fetched_at": "2026-09-09T18:07:25.096801Z",
@@ -46200,7 +46222,7 @@
     "total": 0
   },
   "duel-of-the-east-coast-roc-rjc-2027-02-26-greater-philadelphia-expo-center---hall-b-phoenixville-pa": {
-    "fetched_at": "2026-12-04T09:26:00.443020Z",
+    "fetched_at": "2026-12-04T20:05:46.846626Z",
     "counts": {
       "Y12WF": 10,
       "Y14WF": 17,
@@ -46497,7 +46519,7 @@
     "total": 40
   },
   "designated-fie-senior-world-cu-2027-03-19-budapest-": {
-    "fetched_at": "2026-12-04T09:26:12.585698Z",
+    "fetched_at": "2026-12-04T20:05:56.206239Z",
     "counts": {
       "Y12WF": 0,
       "Y14WF": 0,
@@ -46511,7 +46533,7 @@
     "total": 0
   },
   "designated-fie-senior-world-cu-2027-03-19-sofia-": {
-    "fetched_at": "2026-12-04T09:26:13.571671Z",
+    "fetched_at": "2026-12-04T20:05:57.554498Z",
     "counts": {
       "Y12WF": 0,
       "Y14WF": 0,
@@ -46595,7 +46617,7 @@
     "total": 0
   },
   "designated-fie-senior-world-cu-2027-03-25-astana-": {
-    "fetched_at": "2026-12-04T09:26:15.470949Z",
+    "fetched_at": "2026-12-04T20:05:59.701917Z",
     "counts": {
       "Y12WF": 0,
       "Y14WF": 0,
@@ -46665,7 +46687,7 @@
     "total": 0
   },
   "designated-senior-fie-grand-pr-2027-03-26-lima-": {
-    "fetched_at": "2026-12-04T09:26:16.425601Z",
+    "fetched_at": "2026-12-04T20:06:00.606987Z",
     "counts": {
       "Y12WF": 0,
       "Y14WF": 0,
@@ -47043,7 +47065,7 @@
     "total": 0
   },
   "designated-senior-fie-grand-pr-2027-05-07-hong-kong-": {
-    "fetched_at": "2026-12-04T09:26:26.424916Z",
+    "fetched_at": "2026-12-04T20:06:13.257423Z",
     "counts": {
       "Y12WF": 0,
       "Y14WF": 0,
@@ -47127,7 +47149,7 @@
     "total": 0
   },
   "designated-senior-fie-grand-pr-2027-05-14-medellín-": {
-    "fetched_at": "2026-12-04T09:26:26.741146Z",
+    "fetched_at": "2026-12-04T20:06:13.524026Z",
     "counts": {
       "Y12WF": 0,
       "Y14WF": 0,
@@ -47505,7 +47527,7 @@
     "total": 0
   },
   "cascade-clash-syc-2026": {
-    "fetched_at": "2026-12-04T09:22:26.681142Z",
+    "fetched_at": "2026-12-04T20:02:26.410898Z",
     "counts": {
       "Y12WF": 58,
       "Y14WF": 59,
@@ -48375,7 +48397,7 @@
     "total": 117
   },
   "air-force-roc-rjcc-2026": {
-    "fetched_at": "2026-12-04T09:22:26.681302Z",
+    "fetched_at": "2026-12-04T20:02:26.411026Z",
     "counts": {
       "Y12WF": 0,
       "Y14WF": 0,
@@ -48565,7 +48587,7 @@
     "total": 18
   },
   "fortune-roc-rjcc-ryc-2026": {
-    "fetched_at": "2026-12-04T09:22:26.680953Z",
+    "fetched_at": "2026-12-04T20:02:26.410709Z",
     "counts": {
       "Y12WF": 77,
       "Y14WF": 86,
@@ -50500,7 +50522,7 @@
     "total": 0
   },
   "bladerunner-roc-rjc-late-regis-2026-09-19-liontree-arena-(rimac)-@-uc-san-diego-la-jolla-ca": {
-    "fetched_at": "2026-12-04T09:22:47.001024Z",
+    "fetched_at": "2026-12-04T20:02:43.700559Z",
     "counts": {
       "Y12WF": 0,
       "Y14WF": 0,
@@ -52421,7 +52443,7 @@
     "total": 0
   },
   "austin-ryc---rjcc-late-registr-2026-10-03-round-rock-sports-center-round-rock-tx": {
-    "fetched_at": "2026-12-04T09:23:01.944576Z",
+    "fetched_at": "2026-12-04T20:03:01.092048Z",
     "counts": {
       "Y12WF": 16,
       "Y14WF": 12,
@@ -52788,7 +52810,7 @@
     "total": 45
   },
   "leon-auriol-open-late-registra-2026-10-03-salle-auriol-seattle-seattle-wa": {
-    "fetched_at": "2026-12-04T09:23:07.082763Z",
+    "fetched_at": "2026-12-04T20:03:08.591092Z",
     "counts": {
       "Y12WF": 0,
       "Y14WF": 0,
@@ -52802,7 +52824,7 @@
     "total": 0
   },
   "battle-at-the-beach-5-open-reg-2027-01-29-duval-hall-(greater-jacksonville-agricultural-fair-and-expo-center)-jacksonville-fl": {
-    "fetched_at": "2026-12-04T09:25:41.871530Z",
+    "fetched_at": "2026-12-04T20:05:32.225002Z",
     "counts": {
       "Y12WF": 1,
       "Y14WF": 3,
@@ -52875,7 +52897,7 @@
     "total": 8
   },
   "designated-efc-cadet-event---i-2026-10-17-budapest-": {
-    "fetched_at": "2026-12-04T09:23:27.101738Z",
+    "fetched_at": "2026-12-04T20:03:19.069151Z",
     "counts": {
       "Y12WF": 0,
       "Y14WF": 0,
@@ -52889,7 +52911,7 @@
     "total": 0
   },
   "non-designated-efc-cadet-event-2026-12-19-novi-sad-": {
-    "fetched_at": "2026-12-04T09:25:10.041825Z",
+    "fetched_at": "2026-12-04T20:05:00.518378Z",
     "counts": {
       "Y12WF": 0,
       "Y14WF": 0,
@@ -52903,7 +52925,7 @@
     "total": 0
   },
   "peachtree-ryc-rjcc-late-regist-2026-10-03-suwanee-sports-academy-suwanee-ga": {
-    "fetched_at": "2026-12-04T09:23:09.176984Z",
+    "fetched_at": "2026-12-04T20:03:09.767443Z",
     "counts": {
       "Y12WF": 14,
       "Y14WF": 17,
@@ -53256,7 +53278,7 @@
     "total": 48
   },
   "november-nac-late-registration-2026-11-20-greater-columbus-convention-center-columbus-oh": {
-    "fetched_at": "2026-12-04T09:24:17.331296Z",
+    "fetched_at": "2026-12-04T20:04:11.640474Z",
     "counts": {
       "Y12WF": 0,
       "Y14WF": 0,
@@ -54622,7 +54644,7 @@
     "total": 189
   },
   "motor-city-rjcc-ryc-open-regis-2027-02-20-elite-sportsplex-waterford-mi": {
-    "fetched_at": "2026-12-04T09:25:59.326130Z",
+    "fetched_at": "2026-12-04T20:05:46.194106Z",
     "counts": {
       "Y12WF": 6,
       "Y14WF": 11,
@@ -54793,11 +54815,11 @@
     "total": 22
   },
   "mary-rafanelli-ryc-rjcc-open-r-2027-03-12-pasadena-convention-center-pasadena-ca": {
-    "fetched_at": "2026-12-04T09:26:11.728757Z",
+    "fetched_at": "2026-12-04T20:05:55.640721Z",
     "counts": {
       "Y12WF": 56,
       "Y14WF": 70,
-      "CDTWF": 61
+      "CDTWF": 62
     },
     "names": {
       "Y12WF": [
@@ -55758,6 +55780,13 @@
           "status": ""
         },
         {
+          "name": "Deng, Claire",
+          "club": "Spartak",
+          "division": "San Diego",
+          "member_num": "100301231",
+          "status": ""
+        },
+        {
           "name": "Desai, Zoya",
           "club": "Precision Athletics Fencing Club",
           "division": "Southern California",
@@ -56116,10 +56145,10 @@
         }
       ]
     },
-    "total": 187
+    "total": 188
   },
   "designated-fie-senior-world-cu-2026-11-13-palma-de-mallorca-": {
-    "fetched_at": "2026-12-04T09:23:57.817126Z",
+    "fetched_at": "2026-12-04T20:03:50.637767Z",
     "counts": {
       "Y12WF": 0,
       "Y14WF": 0,
@@ -56133,7 +56162,7 @@
     "total": 0
   },
   "designated-fie-senior-world-cu-2026-11-13-cairo-": {
-    "fetched_at": "2026-12-04T09:23:57.860263Z",
+    "fetched_at": "2026-12-04T20:03:50.648229Z",
     "counts": {
       "Y12WF": 0,
       "Y14WF": 0,
@@ -56147,7 +56176,7 @@
     "total": 0
   },
   "non-designated-efc-cadet-event-2026-11-22-budapest-": {
-    "fetched_at": "2026-12-04T09:24:20.283209Z",
+    "fetched_at": "2026-12-04T20:04:13.713489Z",
     "counts": {
       "Y12WF": 0,
       "Y14WF": 0,
@@ -56161,7 +56190,7 @@
     "total": 0
   },
   "designated-fie-junior-world-cu-2026-11-28-boston-": {
-    "fetched_at": "2026-12-04T09:24:23.938786Z",
+    "fetched_at": "2026-12-04T20:04:19.108395Z",
     "counts": {
       "Y12WF": 0,
       "Y14WF": 0,
@@ -56175,7 +56204,7 @@
     "total": 0
   },
   "designated-efc-cadet-event---i-2026-12-04-cabries-": {
-    "fetched_at": "2026-12-04T09:24:26.587343Z",
+    "fetched_at": "2026-12-04T20:04:21.975865Z",
     "counts": {
       "Y12WF": 0,
       "Y14WF": 0,
@@ -56189,7 +56218,7 @@
     "total": 0
   },
   "non-designated-fie-junior-worl-2027-01-23-tbd-": {
-    "fetched_at": "2026-12-04T09:25:40.010372Z",
+    "fetched_at": "2026-12-04T20:05:30.389684Z",
     "counts": {
       "Y12WF": 0,
       "Y14WF": 0,
@@ -56203,7 +56232,7 @@
     "total": 0
   },
   "nashville-challenge-ryc-rjcc-l-2026-10-17-mtsu-campus-recreation-murfreesboro-tn": {
-    "fetched_at": "2026-12-04T09:23:27.457240Z",
+    "fetched_at": "2026-12-04T20:03:19.450373Z",
     "counts": {
       "Y12WF": 14,
       "Y14WF": 14,
@@ -56472,11 +56501,11 @@
     "total": 36
   },
   "wildcat-syc-rcc-open-registrat-2027-01-30-canlan-sports---libertyville-libertyville-il": {
-    "fetched_at": "2026-12-04T09:25:45.158145Z",
+    "fetched_at": "2026-12-04T20:05:34.512389Z",
     "counts": {
       "Y12WF": 34,
       "Y14WF": 59,
-      "CDTWF": 37
+      "CDTWF": 38
     },
     "names": {
       "Y12WF": [
@@ -57171,6 +57200,13 @@
           "status": ""
         },
         {
+          "name": "Choi, Cara",
+          "club": "Top Fencing Club",
+          "division": "New Jersey",
+          "member_num": "100335070",
+          "status": ""
+        },
+        {
           "name": "Ellison, Ingrid",
           "club": "Fencers Club Inc.",
           "division": "Metropolitan NYC",
@@ -57396,10 +57432,10 @@
         }
       ]
     },
-    "total": 130
+    "total": 131
   },
   "designated-fie-senior-world-cu-2027-01-28-tashkent-": {
-    "fetched_at": "2026-12-04T09:25:40.983067Z",
+    "fetched_at": "2026-12-04T20:05:31.353464Z",
     "counts": {
       "Y12WF": 0,
       "Y14WF": 0,
@@ -57413,7 +57449,7 @@
     "total": 0
   },
   "designated-fie-senior-world-cu-2027-02-19-athens-": {
-    "fetched_at": "2026-12-04T09:25:59.176566Z",
+    "fetched_at": "2026-12-04T20:05:46.077284Z",
     "counts": {
       "Y12WF": 0,
       "Y14WF": 0,
@@ -57427,7 +57463,7 @@
     "total": 0
   },
   "cherry-blossom---d1a-vet-open--2027-03-13-university-of-maryland-reckord-armory-college-park-md": {
-    "fetched_at": "2026-12-04T09:26:12.102831Z",
+    "fetched_at": "2026-12-04T20:05:56.045553Z",
     "counts": {
       "Y12WF": 0,
       "Y14WF": 0,
@@ -57441,11 +57477,11 @@
     "total": 0
   },
   "american-challenge-syc-rjcc-op-2027-03-19-connecticut-convention-center-hartford-ct": {
-    "fetched_at": "2026-12-04T09:26:13.708679Z",
+    "fetched_at": "2026-12-04T20:05:57.819179Z",
     "counts": {
       "Y12WF": 34,
       "Y14WF": 22,
-      "CDTWF": 26
+      "CDTWF": 27
     },
     "names": {
       "Y12WF": [
@@ -57972,6 +58008,13 @@
           "status": ""
         },
         {
+          "name": "Shang, Arianna",
+          "club": "Moe Fencing Club LLC",
+          "division": "New England",
+          "member_num": "100287994",
+          "status": ""
+        },
+        {
           "name": "Sun, Erin",
           "club": "Star Fencing Academy",
           "division": "New England",
@@ -58029,10 +58072,10 @@
         }
       ]
     },
-    "total": 82
+    "total": 83
   },
   "morris-cup-ryc-rjcc-late-regis-2026-10-24-rockland-community-college-ny": {
-    "fetched_at": "2026-12-04T09:23:35.379306Z",
+    "fetched_at": "2026-12-04T20:03:27.734734Z",
     "counts": {
       "Y12WF": 66,
       "Y14WF": 74,
@@ -59764,7 +59807,7 @@
     "total": 232
   },
   "december-sjcc-late-registratio-2026-12-04-baird-center-milwaukee-wi": {
-    "fetched_at": "2026-12-04T09:24:26.704468Z",
+    "fetched_at": "2026-12-04T20:04:22.480666Z",
     "counts": {
       "Y12WF": 0,
       "Y14WF": 0,
@@ -60521,7 +60564,7 @@
     "total": 106
   },
   "midwest-roc-rjcc---local-y14-o-2026-12-19-canlan-sports-liberyville-libertyville-il": {
-    "fetched_at": "2026-12-04T09:25:11.214669Z",
+    "fetched_at": "2026-12-04T20:05:01.503344Z",
     "counts": {
       "Y12WF": 0,
       "Y14WF": 11,
@@ -60775,7 +60818,7 @@
     "total": 34
   },
   "designated-fie-senior-world-cu-2027-03-19-panagyurishte-": {
-    "fetched_at": "2026-12-04T09:26:14.310936Z",
+    "fetched_at": "2026-12-04T20:05:58.400878Z",
     "counts": {
       "Y12WF": 0,
       "Y14WF": 0,
@@ -60789,7 +60832,7 @@
     "total": 0
   },
   "designated-fie-senior-world-cu-2026-11-12-tbd-": {
-    "fetched_at": "2026-12-04T09:23:56.862702Z",
+    "fetched_at": "2026-12-04T20:03:49.688335Z",
     "counts": {
       "Y12WF": 0,
       "Y14WF": 0,
@@ -60803,7 +60846,7 @@
     "total": 0
   },
   "designated-fie-senior-world-cu-2026-11-13-tbd-": {
-    "fetched_at": "2026-12-04T09:23:58.046340Z",
+    "fetched_at": "2026-12-04T20:03:50.678609Z",
     "counts": {
       "Y12WF": 0,
       "Y14WF": 0,
@@ -60817,7 +60860,7 @@
     "total": 0
   },
   "junior-olympics---january-nac--2027-01-08-oklahoma-city-convention-center-oklahoma-city-ok": {
-    "fetched_at": "2026-12-04T09:25:28.953208Z",
+    "fetched_at": "2026-12-04T20:05:22.477402Z",
     "counts": {
       "Y12WF": 0,
       "Y14WF": 0,
@@ -62372,11 +62415,11 @@
     "total": 219
   },
   "fortune-rjcc-ryc-open-registra-2027-03-27-ontario-convention-center-ontario-ca": {
-    "fetched_at": "2026-12-04T09:26:16.929399Z",
+    "fetched_at": "2026-12-04T20:06:01.191204Z",
     "counts": {
       "Y12WF": 49,
       "Y14WF": 43,
-      "CDTWF": 38
+      "CDTWF": 39
     },
     "names": {
       "Y12WF": [
@@ -63225,6 +63268,13 @@
           "status": ""
         },
         {
+          "name": "Santiago, Rania",
+          "club": "Precision Athletics Fencing Club",
+          "division": "Orange Coast",
+          "member_num": "100330413",
+          "status": ""
+        },
+        {
           "name": "Shin, Ellie",
           "club": "Elite Fencing Club",
           "division": "Southern California",
@@ -63296,10 +63346,10 @@
         }
       ]
     },
-    "total": 130
+    "total": 131
   },
   "designated-fie-senior-world-cu-2026-11-12-plovdiv-": {
-    "fetched_at": "2026-12-04T09:23:57.011894Z",
+    "fetched_at": "2026-12-04T20:03:49.715434Z",
     "counts": {
       "Y12WF": 0,
       "Y14WF": 0,
@@ -63313,7 +63363,7 @@
     "total": 0
   },
   "designated-fie-senior-world-cu-2026-11-13-plovdiv-": {
-    "fetched_at": "2026-12-04T09:23:58.709703Z",
+    "fetched_at": "2026-12-04T20:03:51.489390Z",
     "counts": {
       "Y12WF": 0,
       "Y14WF": 0,
@@ -63327,7 +63377,7 @@
     "total": 0
   },
   "non-designated-efc-cadet-event-2026-12-19-zagreb-": {
-    "fetched_at": "2026-12-04T09:25:11.516990Z",
+    "fetched_at": "2026-12-04T20:05:02.107782Z",
     "counts": {
       "Y12WF": 0,
       "Y14WF": 0,
@@ -63341,7 +63391,7 @@
     "total": 0
   },
   "emerald-city-roc-late-registra-2026-11-07-salle-auriol-seattle-seattle-wa": {
-    "fetched_at": "2026-12-04T09:23:53.478109Z",
+    "fetched_at": "2026-12-04T20:03:46.540171Z",
     "counts": {
       "Y12WF": 0,
       "Y14WF": 0,
@@ -63355,7 +63405,7 @@
     "total": 0
   },
   "pizza-ryc-rjcc-late-registrati-2026-11-14-floyd-little-athletic-center-new-haven-ct": {
-    "fetched_at": "2026-12-04T09:24:07.669794Z",
+    "fetched_at": "2026-12-04T20:03:57.225072Z",
     "counts": {
       "Y12WF": 39,
       "Y14WF": 36,
@@ -64387,7 +64437,7 @@
     "total": 135
   },
   "3rd-annual-bbfc-ryc-and-y8-lat-2026-11-07-tarkanian-basketball-center-las-vegas-nv": {
-    "fetched_at": "2026-12-04T09:23:53.562139Z",
+    "fetched_at": "2026-12-04T20:03:46.590538Z",
     "counts": {
       "Y12WF": 33,
       "Y14WF": 35,
@@ -64893,7 +64943,7 @@
     "total": 68
   },
   "the-crescent-city-open-open-re-2026-11-14-fitness-by-hilton-/-riverside-hilton-new-orleans-la": {
-    "fetched_at": "2026-12-04T09:24:11.078880Z",
+    "fetched_at": "2026-12-04T20:04:01.022353Z",
     "counts": {
       "Y12WF": 0,
       "Y14WF": 0,
@@ -64992,7 +65042,7 @@
     "total": 7
   },
   "designated-fie-senior-world-cu-2026-12-04-vancouver-": {
-    "fetched_at": "2026-12-04T09:24:27.868817Z",
+    "fetched_at": "2026-12-04T20:04:23.926613Z",
     "counts": {
       "Y12WF": 0,
       "Y14WF": 0,
@@ -65006,7 +65056,7 @@
     "total": 0
   },
   "designated-fie-junior-world-cu-2026-11-28-novi-sad-": {
-    "fetched_at": "2026-12-04T09:24:24.206346Z",
+    "fetched_at": "2026-12-04T20:04:19.947207Z",
     "counts": {
       "Y12WF": 0,
       "Y14WF": 0,
@@ -65020,7 +65070,7 @@
     "total": 0
   },
   "designated-senior-fie-grand-pr-2026-12-04-orléans-": {
-    "fetched_at": "2026-12-04T09:24:27.564773Z",
+    "fetched_at": "2026-12-04T20:04:23.108309Z",
     "counts": {
       "Y12WF": 0,
       "Y14WF": 0,
@@ -65034,7 +65084,7 @@
     "total": 0
   },
   "designated-fie-junior-world-cu-2026-12-19-tbd-": {
-    "fetched_at": "2026-12-04T09:25:12.731502Z",
+    "fetched_at": "2026-12-04T20:05:03.649984Z",
     "counts": {
       "Y12WF": 0,
       "Y14WF": 0,
@@ -65048,7 +65098,7 @@
     "total": 0
   },
   "designated-fie-junior-world-cu-2026-12-19-tbilisi-": {
-    "fetched_at": "2026-12-04T09:25:13.643108Z",
+    "fetched_at": "2026-12-04T20:05:05.298265Z",
     "counts": {
       "Y12WF": 0,
       "Y14WF": 0,
@@ -65062,7 +65112,7 @@
     "total": 0
   },
   "designated-fie-senior-world-cu-2026-12-11-shanghai-": {
-    "fetched_at": "2026-12-04T09:24:31.355893Z",
+    "fetched_at": "2026-12-04T20:04:27.558588Z",
     "counts": {
       "Y12WF": 0,
       "Y14WF": 0,
@@ -65076,7 +65126,7 @@
     "total": 0
   },
   "designated-fie-junior-world-cu-2026-11-28-samorin-": {
-    "fetched_at": "2026-12-04T09:24:23.989150Z",
+    "fetched_at": "2026-12-04T20:04:19.422941Z",
     "counts": {
       "Y12WF": 0,
       "Y14WF": 0,
@@ -65090,7 +65140,7 @@
     "total": 0
   },
   "non-designated-efc-cadet-event-2026-12-20-zagreb-": {
-    "fetched_at": "2026-12-04T09:25:20.045148Z",
+    "fetched_at": "2026-12-04T20:05:12.577960Z",
     "counts": {
       "Y12WF": 0,
       "Y14WF": 0,
@@ -65112,7 +65162,7 @@
     "total": 1
   },
   "designated-fie-senior-world-cu-2027-02-26-athens-": {
-    "fetched_at": "2026-12-04T09:26:05.635368Z",
+    "fetched_at": "2026-12-04T20:05:47.190718Z",
     "counts": {
       "Y12WF": 0,
       "Y14WF": 0,
@@ -65126,7 +65176,7 @@
     "total": 0
   },
   "yefimov-memorial-open-registra-2027-01-30-music-city-mall-lewisville-tx": {
-    "fetched_at": "2026-12-04T09:25:50.760487Z",
+    "fetched_at": "2026-12-04T20:05:38.953448Z",
     "counts": {
       "Y12WF": 1,
       "Y14WF": 2,
@@ -65163,7 +65213,7 @@
     "total": 3
   },
   "fairfax-challenge-syc-rjcc-ope-2027-04-09-virginia-beach-convention-center-virginia-beach-va": {
-    "fetched_at": "2026-12-04T09:26:23.104763Z",
+    "fetched_at": "2026-12-04T20:06:09.771601Z",
     "counts": {
       "Y12WF": 2,
       "Y14WF": 3,
@@ -65222,7 +65272,7 @@
     "total": 6
   },
   "american-challenge-rjcc-ryc-op-2027-04-23-rockland-community-college-ny": {
-    "fetched_at": "2026-12-04T09:26:24.544687Z",
+    "fetched_at": "2026-12-04T20:06:12.587084Z",
     "counts": {
       "Y12WF": 9,
       "Y14WF": 10,
@@ -65456,7 +65506,7 @@
     "total": 31
   },
   "portland-winter-ryc-open-regis-2027-02-20-northwest-fencing-center-tigard-or": {
-    "fetched_at": "2026-12-04T09:25:59.624155Z",
+    "fetched_at": "2026-12-04T20:05:46.278165Z",
     "counts": {
       "Y12WF": 11,
       "Y14WF": 21,
@@ -65696,7 +65746,7 @@
     "total": 32
   },
   "portland-spring-ryc-open-regis-2027-03-27-northwest-fencing-center-tigard-or": {
-    "fetched_at": "2026-12-04T09:26:17.324311Z",
+    "fetched_at": "2026-12-04T20:06:01.702789Z",
     "counts": {
       "Y12WF": 8,
       "Y14WF": 14,
@@ -65866,7 +65916,7 @@
     "total": 22
   },
   "ryc-rjc-of-the-rockies-late-re-2026-11-13-denver-fencing-center-denver-co": {
-    "fetched_at": "2026-12-04T09:23:58.721856Z",
+    "fetched_at": "2026-12-04T20:03:51.525669Z",
     "counts": {
       "Y12WF": 6,
       "Y14WF": 15,
@@ -66563,7 +66613,7 @@
     "total": 55
   },
   "cobra-challenge-syc-rcc-late-r-2026-11-27-meadowlands-expo-center-secaucus-nj": {
-    "fetched_at": "2026-12-04T09:24:23.067862Z",
+    "fetched_at": "2026-12-04T20:04:18.988546Z",
     "counts": {
       "Y12WF": 111,
       "Y14WF": 116,
@@ -69009,7 +69059,7 @@
     "total": 321
   },
   "designated-fie-senior-world-cu-2027-02-18-padua-": {
-    "fetched_at": "2026-12-04T09:25:57.334638Z",
+    "fetched_at": "2026-12-04T20:05:44.304668Z",
     "counts": {
       "Y12WF": 0,
       "Y14WF": 0,
@@ -69023,7 +69073,7 @@
     "total": 0
   },
   "8th-annual-precision-invitatio-2027-03-19-jump-beyond-torrance-ca": {
-    "fetched_at": "2026-12-04T09:26:14.543816Z",
+    "fetched_at": "2026-12-04T20:05:58.939784Z",
     "counts": {
       "Y12WF": 28,
       "Y14WF": 33,
@@ -69712,7 +69762,7 @@
     "total": 96
   },
   "the-crescent-city-open-late-re-2026-11-14-fitness-by-hilton-/-riverside-hilton-new-orleans-la": {
-    "fetched_at": "2026-12-04T09:24:14.570806Z",
+    "fetched_at": "2026-12-04T20:04:08.442587Z",
     "counts": {
       "Y12WF": 0,
       "Y14WF": 0,
@@ -69811,7 +69861,7 @@
     "total": 7
   },
   "february-nac-open-registration-2027-02-12-greater-richmond-convention-center-richmond-va": {
-    "fetched_at": "2026-12-04T09:25:56.100250Z",
+    "fetched_at": "2026-12-04T20:05:43.392743Z",
     "counts": {
       "Y12WF": 0,
       "Y14WF": 0,
@@ -69825,7 +69875,7 @@
     "total": 0
   },
   "designated-fie-junior-world-cu-2026-12-19-budapest-": {
-    "fetched_at": "2026-12-04T09:25:14.761727Z",
+    "fetched_at": "2026-12-04T20:05:05.574759Z",
     "counts": {
       "Y12WF": 0,
       "Y14WF": 0,
@@ -69839,7 +69889,7 @@
     "total": 0
   },
   "the-fencing-center-roc-rjc-ope-2027-02-05-the-fencing-center-san-jose-ca": {
-    "fetched_at": "2026-12-04T09:25:53.860636Z",
+    "fetched_at": "2026-12-04T20:05:40.947383Z",
     "counts": {
       "Y12WF": 0,
       "Y14WF": 0,
@@ -69853,7 +69903,7 @@
     "total": 0
   },
   "designated-fie-senior-world-cu-2026-12-04-tashkent-": {
-    "fetched_at": "2026-12-04T09:24:28.397168Z",
+    "fetched_at": "2026-12-04T20:04:24.019629Z",
     "counts": {
       "Y12WF": 0,
       "Y14WF": 0,
@@ -69867,7 +69917,7 @@
     "total": 0
   },
   "designated-fie-senior-world-cu-2026-12-03-tashkent-": {
-    "fetched_at": "2026-12-04T09:24:25.861381Z",
+    "fetched_at": "2026-12-04T20:04:21.560772Z",
     "counts": {
       "Y12WF": 0,
       "Y14WF": 0,
@@ -69881,7 +69931,7 @@
     "total": 0
   },
   "non-designated-fie-cadet-world-2026-12-18-budapest-": {
-    "fetched_at": "2026-12-04T09:24:56.074275Z",
+    "fetched_at": "2026-12-04T20:04:52.832321Z",
     "counts": {
       "Y12WF": 0,
       "Y14WF": 0,
@@ -69895,7 +69945,7 @@
     "total": 0
   },
   "west-texas-duel-ryc--rjcc-open-2027-02-27-rev.-robert-t.-gibson-gymnasium-el-paso-tx": {
-    "fetched_at": "2026-12-04T09:26:06.704083Z",
+    "fetched_at": "2026-12-04T20:05:48.121828Z",
     "counts": {
       "Y12WF": 4,
       "Y14WF": 3,
@@ -69975,11 +70025,11 @@
     "total": 9
   },
   "nick-itkin-cup-syc---vet-roc-l-2026-12-11-palm-springs-convention-center-palm-springs-ca": {
-    "fetched_at": "2026-12-04T09:24:32.255035Z",
+    "fetched_at": "2026-12-04T20:04:28.358569Z",
     "counts": {
       "Y12WF": 103,
       "Y14WF": 119,
-      "CDTWF": 62
+      "CDTWF": 61
     },
     "names": {
       "Y12WF": [
@@ -71885,13 +71935,6 @@
           "status": ""
         },
         {
-          "name": "Sun, Milly",
-          "club": "Dynamo Fencing Club - Austin",
-          "division": "US Fencing",
-          "member_num": "100318375",
-          "status": ""
-        },
-        {
           "name": "Vorobiev, Alexandra",
           "club": "Golden State Fencing Academy",
           "division": "Northern California",
@@ -71977,10 +72020,10 @@
         }
       ]
     },
-    "total": 284
+    "total": 283
   },
   "z1-tournament-of-champions--op-2026-12-12-nya-sports-&-fitness-newtown-ct": {
-    "fetched_at": "2026-12-04T09:24:41.643066Z",
+    "fetched_at": "2026-12-04T20:04:40.170519Z",
     "counts": {
       "Y12WF": 42,
       "Y14WF": 49,
@@ -73019,7 +73062,7 @@
     "total": 146
   },
   "march-nac-open-registration-cl-2027-03-05-atlantic-city-convention-center-atlantic-city-nj": {
-    "fetched_at": "2026-12-04T09:26:09.670787Z",
+    "fetched_at": "2026-12-04T20:05:52.542301Z",
     "counts": {
       "Y12WF": 102,
       "Y14WF": 95,
@@ -74414,7 +74457,7 @@
     "total": 197
   },
   "rain-city-spring-rjcc-open-reg-2027-02-27-rain-city-fencing-center-bellevue-wa": {
-    "fetched_at": "2026-12-04T09:26:07.657735Z",
+    "fetched_at": "2026-12-04T20:05:51.635688Z",
     "counts": {
       "Y12WF": 0,
       "Y14WF": 0,
@@ -74520,7 +74563,7 @@
     "total": 13
   },
   "rain-city-super-youth-circuit--2027-04-23-rain-city-fencing-center-bellevue-wa": {
-    "fetched_at": "2026-12-04T09:26:25.574725Z",
+    "fetched_at": "2026-12-04T20:06:12.601859Z",
     "counts": {
       "Y12WF": 30,
       "Y14WF": 36,
@@ -74998,7 +75041,7 @@
     "total": 66
   },
   "z1-tournament-of-champions--la-2026-12-12-nya-sports-&-fitness-newtown-ct": {
-    "fetched_at": "2026-12-04T09:24:44.127132Z",
+    "fetched_at": "2026-12-04T20:04:40.359327Z",
     "counts": {
       "Y12WF": 42,
       "Y14WF": 49,
@@ -76037,7 +76080,7 @@
     "total": 146
   },
   "boston-fencing-club-ryc-rcc-la-2026-12-19-wheaton-college-norton-ma": {
-    "fetched_at": "2026-12-04T09:25:14.910789Z",
+    "fetched_at": "2026-12-04T20:05:06.468487Z",
     "counts": {
       "Y12WF": 42,
       "Y14WF": 42,
@@ -76901,7 +76944,7 @@
     "total": 121
   },
   "midwest-roc-rjcc---local-y14-l-2026-12-19-canlan-sports-liberyville-libertyville-il": {
-    "fetched_at": "2026-12-04T09:25:15.868721Z",
+    "fetched_at": "2026-12-04T20:05:06.654163Z",
     "counts": {
       "Y12WF": 0,
       "Y14WF": 11,
@@ -77155,7 +77198,7 @@
     "total": 34
   },
   "austin-challenge-syc-and-rcc-l-2026-12-18-round-rock-sports-center-round-rock-tx": {
-    "fetched_at": "2026-12-04T09:24:56.986791Z",
+    "fetched_at": "2026-12-04T20:04:53.171355Z",
     "counts": {
       "Y12WF": 75,
       "Y14WF": 90,
@@ -78768,7 +78811,7 @@
     "total": 228
   },
   "2nd-bbfc-roc-and-rjc-open-regi-2027-04-03-supreme-courts-basketball-academy-henderson-nv": {
-    "fetched_at": "2026-12-04T09:26:20.814720Z",
+    "fetched_at": "2026-12-04T20:06:09.283749Z",
     "counts": {
       "Y12WF": 0,
       "Y14WF": 0,
@@ -78782,7 +78825,7 @@
     "total": 0
   },
   "portland-spring-rjcc-open-regi-2027-04-10-northwest-fencing-center-tigard-or": {
-    "fetched_at": "2026-12-04T09:26:23.425414Z",
+    "fetched_at": "2026-12-04T20:06:09.963852Z",
     "counts": {
       "Y12WF": 0,
       "Y14WF": 0,
@@ -78839,7 +78882,21 @@
     "total": 6
   },
   "redstar-fencing-ryc-rjcc-y8-op-2027-04-03-canlan-sports---lake-barrington-lake-barrington-il": {
-    "fetched_at": "2026-12-04T09:26:22.706981Z",
+    "fetched_at": "2026-12-04T20:06:09.287400Z",
+    "counts": {
+      "Y12WF": 0,
+      "Y14WF": 0,
+      "CDTWF": 0
+    },
+    "names": {
+      "Y12WF": [],
+      "Y14WF": [],
+      "CDTWF": []
+    },
+    "total": 0
+  },
+  "2027-junior---cadet-zonal-cham-2027-02-08-lima-": {
+    "fetched_at": "2026-12-04T20:05:42.924826Z",
     "counts": {
       "Y12WF": 0,
       "Y14WF": 0,
