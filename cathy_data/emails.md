@@ -15235,3 +15235,27 @@ we have experienced a significant increase in the volume of parcels being
 deli
 
 ---
+
+## [其他] 📯 Ends soon! Up to SIXTY PERCENT OFF during our Cyber Sale — online only.
+
+**发件人:** Michaels SALE <michaels@emdeals.michaels.com>
+**日期:** 2026-12-05T08:34:20.000Z
+**摘要:** 
+**待办:** 无
+**GmailID:** 1a2455717c409523
+
+
+
+
+
+
+
+
+
+
+https://view.emdeals.michaels.com/?qs=ACR7ImQiOjUwODEsInQiOjE0OTU1LCJwIjoiVlciLCJzIjoxMH0ACgAAAAAG-zWU5L-kSdRIUep5NKy2IL1AJEy4kVvzB7XbrtCCZLM1th0H7sxcpyMiac_ToiG0Obqu8C_CbHCeed3iHc0mQ1P4EORrk270FNdsQxTYi1FsufaEpg 
+View in Browser 
+
+https://canada.michaels.com/?cm_mmc=EMAIL-_-Other_Promo/Value-_-20261205_S4_CyberSalePromo_OtherPromo_FF_CAN-_-HEADER_LOGO&customerEmail=bmF0YWxpZXd1MTAwQGdtYWlsLmNvbQ==&emId=6f1605b8538a31c0d12bb6dccbf149601f2982644e4fad5bcc1644878f85501c&cm_mmca
+
+---
