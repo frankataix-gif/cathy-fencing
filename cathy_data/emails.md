@@ -15397,3 +15397,33 @@ Consider your final 2026 looks handled.
 <https://app.sephora.com/T/v61000001a246b83308959355369ff04b84/f55e822497644b700000021ef3a0bcc2/f55e8224-9
 
 ---
+
+## [其他] A Great Gift Goes a Long Way
+
+**发件人:** Mejuri <contact@mejuri.com>
+**日期:** 2026-12-05T16:00:21.000Z
+**摘要:** 
+**待办:** 无
+**GmailID:** 1a246ef6e2c2cc10
+
+SAY LESS, GIFT MORE
+
+Use code EXTRA25 for $25 off your order.
+
+*Valid on $150+. Apply code at checkout. Expires 12/25/2026
+
+SAY LESS, GIFT MORE
+
+Use code EXTRA25 for $25 off your order.
+
+*Valid on $150+. Apply code at checkout. Expires 12/25/2026
+
+[Mejuri. Shop Gifts.](https://mejuri.com/guided-shop/holiday-gifts)
+
+YOU'RE REALLY GOOD AT THIS
+
+Call it a good eye. Call it knowing your audience. Either way, your reputation as the best gift-giver is safe with us. 
+
+But just in case
+
+---
