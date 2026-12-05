@@ -15216,3 +15216,22 @@ C.R.O
 購票 ( https://attr.spotify.com/events/v1/dice/1eMgqzbEt25b5sxXDWevfI?p=00855294ba559908fae3f90a735780129f4de359c4dfffaddc3868&f=https%3A%2F%2Fdice.fm%2Fpartner%2Fspotify%2Fevent%2Faabxbv-bardero-show-nueva-york-9th-apr-sobs-new-york-tickets&s=GfOzutWBB5WgfapaNVxOzCz9Q7oiBqNNnSb%2F8CU770I%3D&utm_source=email20261203&utm_medium=email&correlation_id=2e36bc62-f0cd-4662-9dca-d48b97599b31&concert_uri=spotify:concert:1eMgqzbEt25b5sx
 
 ---
+
+## [其他] Urgent Reminder – Please Collect Your Parcels Promptly
+
+**发件人:** London Dock Estate Team <noreplies@1783507.brevosend.com>
+**日期:** 2026-12-05T03:57:50.000Z
+**摘要:** 
+**待办:** 无
+**GmailID:** 1a24459e0514b8f2
+
+ 
+<https://bhidfah.r.bh.d.sendibt3.com/tr/cl/xvKwZnBJ8TZofmcfQ0QEwBCV1EG8AslUCyvP29LscU8FwY1jZEsHYpVizdCHJZM4aozSsPq_J-6BC-ehVZIxn6zNvMrCXcSlskeVFHsvuwj7KfF53sLTh1_EetwJEyRDilmGdhmfNoiWTHty7S8oXkzh9lQ2RRw-UXItZz30J2m8tVPzZsqdtvqUmEU-CxAndy7HYjov9X10G0BKkCZQ4aDXQAXmGLHnrF9VnhUTI9M58A-CMAv3dbZ4q9itOsJQnht-yAOSAwN91GzcEpm9> 
+
+Dear Ms Jingqi Wu,
+
+As you can appreciate, with Black Friday and the Christmas period upon us, 
+we have experienced a significant increase in the volume of parcels being 
+deli
+
+---
