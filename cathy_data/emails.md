@@ -15486,3 +15486,31 @@ lululemon
  &#847; &#847;&#847; &#847;&#847; &#847; &#847; &#847;&#847; &#847;&#847; &#847; &#847; &#847;&#847; &#847;&#847; &#847; &#847; &#847;&#847; &#847;&#847; &#847; &#847; &#847;&#847; &#847;&#847; &#847; &#847; &#847;&#847; &#847;&#847; &#847; &#847; &#847;&#847; &#847;&#847; &#847; &#847; &#847;&#847; &#847;&#847; &#847; &#847; &#847;&#847; &#847;&#847; &#847; &#847; &#847;&#847; &#847;&#847; &#847; &#847; &#847;&#847; &#847;&#847; &#847; &#847; &#847;&#847; &#847;&#847; &#847; &#847; &
 
 ---
+
+## [Cathy&David] Special Message from the Parent Guild (Week of Dec 7)
+
+**发件人:** Grade 7 Liaison <2032liaison@meadowridge.bc.ca>
+**日期:** 2026-12-05T21:07:23.000Z
+**摘要:** 
+**待办:** 无
+**GmailID:** 1a24808934f9ea78
+
+Good day, Grade 7 and 5 families,
+
+Please scroll down for a special message from The Parent Guild.
+
+Kindly,
+Kirstin Carley
+Volunteer Grade Liaison | Grade 7 & 5 Parent | Class of 2032 & 2034
+2032liaison@meadowridge.bc.ca<mailto:2032liaison@meadowridge.bc.ca>
+
+
+________________________________
+From: Guild Chair <Guild.Chair@Meadowridge.bc.ca>
+Sent: Friday, December 4, 2026 9:48 PM
+Subject: Weekly Email - Week of Dec 7
+
+Dear Meadowridge Families,
+The Elementary Grade 4 & 5 Leadersh
+
+---
