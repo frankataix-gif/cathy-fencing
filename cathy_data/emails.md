@@ -15196,3 +15196,23 @@ In the outrageous crime comedy’s new season, Yancy faces off with his fiercest
 Sign Up to Wat
 
 ---
+
+## [其他] 🎫 熱賣中：C.R.O在New York的現場演出門票 🎫
+
+**发件人:** Spotify <no-reply@spotify.com>
+**日期:** 2026-12-05T00:46:58.000Z
+**摘要:** 
+**待办:** 无
+**GmailID:** 1a243ab24497bae9
+
+標題 https://open.spotify.com/concerts
+現正熱賣
+
+
+C.R.O
+地點：New York
+
+
+購票 ( https://attr.spotify.com/events/v1/dice/1eMgqzbEt25b5sxXDWevfI?p=00855294ba559908fae3f90a735780129f4de359c4dfffaddc3868&f=https%3A%2F%2Fdice.fm%2Fpartner%2Fspotify%2Fevent%2Faabxbv-bardero-show-nueva-york-9th-apr-sobs-new-york-tickets&s=GfOzutWBB5WgfapaNVxOzCz9Q7oiBqNNnSb%2F8CU770I%3D&utm_source=email20261203&utm_medium=email&correlation_id=2e36bc62-f0cd-4662-9dca-d48b97599b31&concert_uri=spotify:concert:1eMgqzbEt25b5sx
+
+---
