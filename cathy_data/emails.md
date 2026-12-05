@@ -15514,3 +15514,19 @@ Dear Meadowridge Families,
 The Elementary Grade 4 & 5 Leadersh
 
 ---
+
+## [Cathy&David] Grade 7 Weekly Reminders for Dec 7-11
+
+**发件人:** Grade 7 Liaison <2032liaison@meadowridge.bc.ca>
+**日期:** 2026-12-05T21:34:42.000Z
+**摘要:** 
+**待办:** 无
+**GmailID:** 1a2482188f54b023
+
+Good day, Grade 7 Families,
+Hope you are enjoying the weekend!
+The Parent Guild is organizing the Grade 7 Christmas Luncheon on Friday, December 18. Please read the "Grade 7 Christmas Luncheon" email sent on Nov 29 for more details.
+We are trying something new this year, Special Christmas Lunch Boxes, hand-crafted by Vanilla Bean Bake Shop, plus accompaniments provided by The Parent Guild.
+Vanilla Bean wants to ensure everyone is accommodated while keeping the catering process efficient, org
+
+---
