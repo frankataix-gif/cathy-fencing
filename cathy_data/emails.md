@@ -15259,3 +15259,37 @@ View in Browser
 https://canada.michaels.com/?cm_mmc=EMAIL-_-Other_Promo/Value-_-20261205_S4_CyberSalePromo_OtherPromo_FF_CAN-_-HEADER_LOGO&customerEmail=bmF0YWxpZXd1MTAwQGdtYWlsLmNvbQ==&emId=6f1605b8538a31c0d12bb6dccbf149601f2982644e4fad5bcc1644878f85501c&cm_mmca
 
 ---
+
+## [其他] Google Play 购物验证即将调整
+
+**发件人:** Google Play <googleplay-noreply@google.com>
+**日期:** 2026-12-05T09:00:57.000Z
+**摘要:** 
+**待办:** 无
+**GmailID:** 1a2456f6277cf418
+
+您好！
+
+未来几周内，我们将进行一些调整，届时 Google Play 的购物验证设置将受到影响。
+
+具体有哪些变化？
+
+以后，在 Google Play 上进行购物验证时，系统将默认使用生物识别信息（人脸或指 
+纹），而不再使用 Google 账号密码。
+
+不适用情况
+
+以下情况不受此次变更影响。
+
+• 如果您已明确设置了其他验证方式
+
+• 如果您尚未在设备上设置生物识别信息，或者您的设备不支持此功能
+
+请注意
+
+• 您可以随时前往 Google Play 的“设置”，更改购物验证方式。了解详情 
+<https://c.gle/AGSJxQxPV9Wivqwy0u-7xNSYh3r26MOvJYbU6tJ-c5iV0xNkAQ-AQrbbIMkOfo3R_Izs08WcQygJN1kahkeJH4gezlEXpfk4OuSKEpYA72lqhkR2HIGevTc8HVDhtuLmga2okomSS6ZYytJDz8HStk3A_ydlzULTMnbzuQ-Us4ScuDlZ>
+
+• 您设备上存储的所有生物识别信息，均可用于验证通过此 Goo
+
+---
