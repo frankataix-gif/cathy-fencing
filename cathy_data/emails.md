@@ -15449,3 +15449,27 @@ But just in case
 &#847; &zwnj;   &#8199; &#65279; &#847; &zwnj;   &#8199; &#65279; &#847; &zwnj;   &#8199; &#65279; &#847; &zwnj;   &#8199; &#65279; &#847; &zwnj;   &#8199; &#65279; &#847; &zwnj;   &#8199; &#65279; &#847; &zwnj;   &#8199; &#65279; &#847; &zwnj;   &#8199; &#65279; &#847; &zwnj;   &#8199; &#65279;&#847; &zwnj;   &#8199; &#65279;&#847; &zwnj;   &#8199; &#65279;&#847; &zwnj;   &#8199; &#65279;&#847; &zwnj;   &#8199; &#65279;&#847; &zwnj;   &#8199; &#65279;&#847; &zwnj;   &#
 
 ---
+
+## [其他] ENDS SOON: Get up to 60% off trees during The Big Holiday Sale 🌲
+
+**发件人:** Michaels <michaels@emdeals.michaels.com>
+**日期:** 2026-12-05T16:31:23.000Z
+**摘要:** 
+**待办:** 无
+**GmailID:** 1a2470bd15052b55
+
+
+
+
+
+
+
+
+
+
+https://view.emdeals.michaels.com/?qs=ACR7ImQiOjUwODEsInQiOjE0OTU1LCJwIjoiVlciLCJzIjoxMH0ACgAAAAAG_kZkuE6Ho4llljTj_e1aavYskqUypNjxJMsUSkiPAu2Ik8WsXbw0BLK59x9Ic87oGDlOmVTBuSH9m8WBLloOMBrTS7bSBDzF5O2nsF9IOJ3NINs0Pw 
+View in Browser 
+
+https://canada.michaels.com/?cm_mmc=EMAIL-_-Circular/EOW/Promo-_-20261205_S5_Promo_BigHolidaySale_WKND_FF_CAN-_-HEADER_LOGO&customerEmail=bmF0YWxpZXd1MTAwQGdtYWlsLmNvbQ==&emId=6f1605b8538a31c0d12bb6dccbf149601f2982644e4fad5bcc1644878f85501c&cm_mmc
+
+---
