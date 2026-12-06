@@ -15530,3 +15530,19 @@ We are trying something new this year, Special Christmas Lunch Boxes, hand-craft
 Vanilla Bean wants to ensure everyone is accommodated while keeping the catering process efficient, org
 
 ---
+
+## [其他] Your Winter Warm-Up Is Here
+
+**发件人:** ALO <notification@emails.aloyoga.com>
+**日期:** 2026-12-06T00:15:28.000Z
+**摘要:** 
+**待办:** 无
+**GmailID:** 1a248b4adc7def40
+
+New Airlift Winter Warm styles just landed
+‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌
+
+ ALO 
+( https://click.emails.aloyoga.com/ls/click?upn=u001.QV1314xvOzHBMZTXVbujrMm6kdsH41jKl0JcCKercSQQoaF-2B1TgUyoDTXqv1N4KAoXrx8bNALFUOj4H7DVzeOg-3D-3DiFdZ_-2F-2FN5zRB8Vr4d3tj4Ql0btEeFKc18gmZ-2F0QE8f5ip-2F3PIc1IEHpMt6oFg
+
+---
