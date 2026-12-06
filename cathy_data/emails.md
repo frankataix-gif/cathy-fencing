@@ -15668,3 +15668,24 @@ Google Apps Script
 Need help? Visit the Googl
 
 ---
+
+## [其他] Protect your future bills with Bill Payment Protection
+
+**发件人:** TELUS Team <paymybill@telus.com>
+**日期:** 2026-12-06T19:14:01.000Z
+**摘要:** 
+**待办:** 无
+**GmailID:** 1a24cc70a8f4a8d9
+
+ Coverage for job loss, illness, disability, and more.   
+ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌
+[image: TELUS logo]
+
+Protect your future bills with Bill Payment Protection  
+
+[image: Flower]
+
+Jingqi, life can be unpredictable. That's why we're sharing information 
+about *Bill Payment Protection s
+
+---
