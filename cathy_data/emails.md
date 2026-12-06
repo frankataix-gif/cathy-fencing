@@ -15596,3 +15596,17 @@ New Airlift Winter Warm styles just landed
 &#847; &zwnj;   &#8199; &#65279; &#847; &zwnj;   &#8199; &#65279; &#847; &zwnj;   &#8199; &#65279; &#847; &zwnj;   &#8199; &#65279; &#847; &zwnj;   &#8199; &#65279; &#847; &zwnj;   &#8199; &#65279; &#847; &zwnj;   &#8199; &#65279; &#847; &zwnj;   &#8199; &#65279; &#847; &zwnj;   &#8199; &#65279;&#847; &zwnj;   &#8199; &#65279;&#847; &zwnj;   &#8199; &#65279;&#847; &zwnj;   &#8199; &#65279;&#847; &zwnj;   &#8199; &#65279;&#847; &zwnj;   &#8199; &#65279;&#847; &zwnj;   &#
 
 ---
+
+## [其他] 🔥SALE SALE SALE! Up to 50% Off
+
+**发件人:** Browns Shoes <browns@info.brownsshoes.com>
+**日期:** 2026-12-06T14:06:12.000Z
+**摘要:** 
+**待办:** 无
+**GmailID:** 1a24bad3bd76babb
+
+Save on UGG, Wishbone, Michael Kors and more!   FASTEST
+DELIVERY. GET IT IN 48 HOURS. 
+( http://clicks.brownsshoes.com/ls/click?upn=u001.Mhp6JEW2xr9ulz-2FutIaHMWWnaYqMjHl-2Fa6sTRPXlW8MGCDZA3wFRKpbBSTuHk-2FtrI-2Fou-2FDcVdwzS6F1jcrNNRBDKmr86IWtwJ1u44cGZ4j4-3DzacP_-2F-2FN5zRB8Vr4d3tj4Ql0btEeFKc18gmZ-2F0QE8f5ip-2F3PIc1IEHpMt6oFga0R3oV60tWECT9nDmVT9RKERP09IAJkN69dQp3Zc1F0wmFt3Z8fWiXUqmQDHQRMpzg2m9JYypWBxysKH-2F60bBRuL2oTs0CfU6RA1g0iAQOaCb4OzeS6Ukhqr-2BnU3kgqL8Godok4aLGTy3JgCmzjKtqjcNw8h66aApy7j2o9w
+
+---
