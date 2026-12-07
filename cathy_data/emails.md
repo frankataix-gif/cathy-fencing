@@ -15931,3 +15931,17 @@ This email and any attachments may contain confidential information intended onl
 Whilst rea
 
 ---
+
+## [其他] No snow? More time for city boots
+
+**发件人:** Browns Shoes <browns@info.brownsshoes.com>
+**日期:** 2026-12-07T14:09:31.000Z
+**摘要:** 
+**待办:** 无
+**GmailID:** 1a250d69cd17ee0f
+
+Your favourites are getting a little extra street time.
+FASTEST DELIVERY. GET IT IN 48 HOURS. 
+( http://clicks.brownsshoes.com/ls/click?upn=u001.Mhp6JEW2xr9ulz-2FutIaHMWWnaYqMjHl-2Fa6sTRPXlW8MGCDZA3wFRKpbBSTuHk-2FtrI-2Fou-2FDcVdwzS6F1jcrNNRIICwMyIi7RPj9f0ivDDaNc-3DPZ-N_-2F-2FN5zRB8Vr4d3tj4Ql0btEeFKc18gmZ-2F0QE8f5ip-2F3PIc1IEHpMt6oFga0R3oV60tWECT9nDmVT9RKERP09IAE0L7gwB-2BfH9e6EYluSY-2Fxj7ZcQu1G9Bf2rvHXHh-2Bkwvk-2BtAKV3JsnZ-2BoCHmstlzA1cO7O0-2FhPG4kmOztKmkAKVmk3kNxZOi-2BynGYDeNTCmnxf6-2BqMjEw5xE
+
+---
