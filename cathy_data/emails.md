@@ -15878,3 +15878,29 @@ your business grows.
 We're comm
 
 ---
+
+## [其他] Re: Lancer Square - Apt 1 B2 - SPA usage
+
+**发件人:** natalie <nataliewu100@gmail.com>
+**日期:** 2026-12-07T13:49:25.000Z
+**摘要:** 
+**待办:** 无
+**方向:** 发出
+**GmailID:** 1a208e5af359d607
+
+关于租客提出门禁的事情，让她直接和物业去联系，我们没有权利去禁止她使用，我们也没有什么信息可以提供！
+这个事情完全是由她自己造成了物业禁止她使用！
+
+从现在开始，你所有发她的邮件都必须cc我一份，同时发之前先发给我一下，因为这个事情非常敏感，你们没一句话都代表法律意见！
+
+如果此事你们处理不经过我审核，后续造成的损失你们自己承担！
+
+所以务必要和我商量
+On 7 Dec 2026 at 5:45 AM -0700, Glencoe Property <management@glencoe.london>, wrote:
+> Good afternoon,
+>
+> Hope this email finds you well.
+>
+> The resident of Apt 1 has contacted us again regarding fob access to the basement, including bicycle storage, refuse disposal facilities, parking-related areas and th
+
+---
