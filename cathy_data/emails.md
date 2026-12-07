@@ -15984,3 +15984,22 @@ Shop new Sephora Favorites, Haus Labs, and more.
 <https://app.sephora.com/T/v61000001a250cf53dea1df5c6e966a3578/6b0fb7f570724f1d0000021ef3a0bcc2/6
 
 ---
+
+## [其他] Introducing ALO Atelier Winter ’26
+
+**发件人:** ALO <notification@emails.aloyoga.com>
+**日期:** 2026-12-07T17:13:50.000Z
+**摘要:** 
+**待办:** 无
+**GmailID:** 1a2517f6323e8da8
+
+ ALO Yoga 
+The first men’s Atelier collection for embracing the elements
+͏ ‌     ﻿ ͏ ‌     ﻿ ͏ ‌     ﻿ ͏ ‌     ﻿ ͏ ‌     ﻿ ͏ ‌     ﻿ ͏ ‌     ﻿ ͏ ‌   
+  ﻿ ͏ ‌     ﻿ ͏ ‌     ﻿ ͏ ‌     ﻿ ͏ ‌     ﻿ ͏ ‌     ﻿ ͏ ‌     ﻿ ͏ ‌     ﻿ ͏ 
+‌     ﻿ ͏ ‌     ﻿ ͏ ‌     ﻿ ͏ ‌     ﻿ ͏ ‌     ﻿ ͏ ‌     ﻿ ͏ ‌     ﻿ ͏ ‌     
+﻿ ͏ ‌     ﻿ ͏ ‌     ﻿ ͏ ‌     ﻿ ͏ ‌     ﻿ ͏ ‌     ﻿ ͏ ‌     ﻿ ͏ ‌     ﻿ ͏ ‌ 
+    ﻿ ͏ ‌     ﻿ ͏ ‌     ﻿ ͏ ‌     ﻿ ͏ ‌     ﻿ ͏ ‌     ﻿ ͏ ‌     ﻿ ͏ ‌     ﻿ 
+͏ ‌     ﻿ ͏ ‌     ﻿ ͏ ‌     ﻿ ͏ ‌     ﻿ ͏ 
+
+---
