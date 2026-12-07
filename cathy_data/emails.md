@@ -16058,3 +16058,17 @@ Trouble viewing this email? View in  https://t.info.telus.com/r/?id=td76fc3f,40d
 
 
 ---
+
+## [Cathy&David] Tuition Announcement: 2027/2028 School Year
+
+**发件人:** Meadowridge School Board of Governors <noreply@meadowridge.myenotice.com>
+**日期:** 2026-12-07T20:00:10.000Z
+**摘要:** 
+**待办:** 无
+**GmailID:** 1a25217b596ea253
+
+<!--placeholder-->
+
+
+
+---
