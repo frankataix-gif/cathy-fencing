@@ -15841,3 +15841,19 @@ the *Variable Refrigerant Flow (VRF) System* at *Emery Wharf*.
 &#847; &zwnj;   &#8199; &#65279; &#847; &zwnj;   &#8199; &#65279; &#847; &zwnj;   &#8199; &#65279; &#847; &zwnj;   &#8199; &#65279; &#847; &zwnj;   &#8199; &#65279; &#847; &zwnj;   &#8199; &#65279; &#847; &zwnj;   &#8199; &#65279; &#847; &zwnj;   &#8199; &#65279; &#847; &zwnj;   &#8199; &#65279;&#847; &zwnj;   &#8199; &#65279;&#847; &zwnj;   &#8199; &#65279;&#847; &zwnj;   &#8199; &#65279;&#847; &zwnj;   &#8199; &#65279;&#847; &zwnj;   &#8199; &#65279;&#847; &zwnj;   &#
 
 ---
+
+## [其他] Re: Lancer Square - Apt 1 B2 - SPA usage
+
+**发件人:** Glencoe Property <management@glencoe.london>
+**日期:** 2026-12-07T12:44:55.000Z
+**摘要:** 
+**待办:** 无
+**GmailID:** 1a208e5af359d607
+
+Good afternoon,
+
+Hope this email finds you well.
+
+The resident of Apt 1 has contacted us again regarding fob access to the basement, including bicycle storage, refuse disposal facilities, parking-related areas and the spa facilities. Could you please check the current access arrangements and let us know whether there are any issues affecting access to the basement or bin store? If the bin store is currently inaccessible, please let us know what arrangement the resident can use in the meantim
+
+---
