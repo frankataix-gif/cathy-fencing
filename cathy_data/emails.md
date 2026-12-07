@@ -15806,3 +15806,16 @@ the *Variable Refrigerant Flow (VRF) System* at *Emery Wharf*.
 *Date:* 07/12/20
 
 ---
+
+## [生活旅行] 雙12狂賞攻略：免費酒店券、HK$1高鐵等💰
+
+**发件人:** "Trip.com" <Trip.com@newsletter.trip.com>
+**日期:** 2026-12-07T11:22:17.000Z
+**摘要:** 
+**待办:** 无
+**GmailID:** 1a2503d7e0489c96
+
+12月逢四至日都有優惠，提前部署4大假期👉
+<https://deeplink.trip.com/forward/middlepages/?targetUrl=https%3A%2F%2Fhk.trip.com%2Findex%3Flocale%3Dzh_hk%26allianceid%3D324048%26edm_id%3DSGP-NOR-33981-101422296-1796642408862.155%26ouid%3D572126.HK-20261207-edm-1212SuperSale.2026-12-07_8_0.20261207.zh_HK.%26sid%3D1520828%26trip_in_aid%3D1023%26trip_in_ouid%3D572126.HK-20261207-edm-1212SuperSale.2026-12-07_8_0.20261207.zh_HK.%26trip_in_sid%3D1121&bizData=eyJldmVudCI6ImNsaWNrIiwia2V5IjoiU0dQLU5PUi0zMzk4MS0xMDE0MjIyOTYtM
+
+---
