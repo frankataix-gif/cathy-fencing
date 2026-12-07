@@ -15786,3 +15786,23 @@ Google Play
 
 
 ---
+
+## [其他] Essential VRF System Works - Temporary Service Interruption - 07.12.26
+
+**发件人:** London Dock Estate Team <noreplies@1783507.brevosend.com>
+**日期:** 2026-12-07T09:47:40.000Z
+**摘要:** 
+**待办:** 无
+**GmailID:** 1a24fe6e3d360ac4
+
+ 
+<https://bhidfah.r.bh.d.sendibt3.com/tr/cl/dg9Xl-FVk39pzRVP3tDi86yKBSmAY4-xeS3KnR9n0WcHyFKE2U9YjgeWa22PCkG4GtkEDSGxICBjl4RKxt8Ldbkk6elMu3cBDPF63NIKX1fDZaV0QMCMS3zTlq-xNf8MgNgHgOub-xZ0boKHu372_mj3fiBk_hjrqLVpK9LBXbzN2i0pgco4osB1HYIaujnHCUgyKuifUuX1MQh3qnYVwmoq7FArYZzykrvxjcTdquxol7iYqCZnqUgqHyINiT1SDOhLF5T7-bAsNSBKWObn> 
+
+Dear Ms Jingqi Wu,
+
+Please be advised that essential maintenance works will be carried out on 
+the *Variable Refrigerant Flow (VRF) System* at *Emery Wharf*.
+
+*Date:* 07/12/20
+
+---
