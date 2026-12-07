@@ -16039,3 +16039,22 @@ Santa could never.
 <https://app.sephora.com/T/v61000001a251b936dd9f62f3f4bbe5be68/007084edfd3e4e4d0000021ef3a0bcc2/007084ed-fd3e-4e4d-80f4-866051d
 
 ---
+
+## [其他] Deck the halls with over $150K in prizes🎁
+
+**发件人:** TELUS Rewards <telus@email.telus.com>
+**日期:** 2026-12-07T18:34:31.000Z
+**摘要:** 
+**待办:** 无
+**GmailID:** 1a251c93f4b90ad3
+
+Check the TELUS Rewards Holiday Calendar for new daily prizes.
+
+Trouble viewing this email? View in  https://t.info.telus.com/r/?id=td76fc3f,40d1249a,2b1f5aee&e=Y2lkPXRlbERNMjM5NjQzMCZiaWQ9MjI1OTAxNjMxJnAxPSU0MEpnUTA5eGNNZVZVOGxOYWZJVjRobXpudVVrWjBkYXYlMkZOZTVnNGJtc2pCTSUzRA&s=wr05A8FNGTv-Ppdt6hsSMFuiyQvcHS_6CAe-G6m9fag web browser . 	
+ https://t.info.telus.com/r/?id=td76fc3f,40d1249a,2b1f5aef&e=Y2lkPXRlbERNMjM5NjQzMCZiaWQ9MjI1OTAxNjMx&s=NZboti2YxHVx-Xw8dlB7xpO1SikpLJ9RX8iHsIpKqRo 	
+	
+
+	
+
+
+---
