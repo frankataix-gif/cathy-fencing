@@ -15904,3 +15904,30 @@ On 7 Dec 2026 at 5:45 AM -0700, Glencoe Property <management@glencoe.london>, 
 > The resident of Apt 1 has contacted us again regarding fob access to the basement, including bicycle storage, refuse disposal facilities, parking-related areas and th
 
 ---
+
+## [其他] RE: Lancer Square - Apt 1 B2 - SPA usage
+
+**发件人:** Lancer Square General Manager <LancerSquareGM@jaresidential.com>
+**日期:** 2026-12-07T13:54:28.000Z
+**摘要:** 
+**待办:** 无
+**GmailID:** 1a208e5af359d607
+
+Good afternoon thank you for the email,
+I have asked my team to look into this asap and confirm the below.
+
+
+
+Internal
+
+LANCER SQUARE GENERAL MANAGER
+T: +44 (0) 20 7509 1970 
+LancerSquareGM@jaresidential.com
+jaresidential.com
+Out-of-hours emergency number: 020 3764 5568​
+This email and any attachments may contain confidential information intended only for the
+​named recipient. If you have received this email in error, please notify the sender and delete it
+​immediately.
+Whilst rea
+
+---
