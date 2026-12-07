@@ -15945,3 +15945,24 @@ FASTEST DELIVERY. GET IT IN 48 HOURS.
 ( http://clicks.brownsshoes.com/ls/click?upn=u001.Mhp6JEW2xr9ulz-2FutIaHMWWnaYqMjHl-2Fa6sTRPXlW8MGCDZA3wFRKpbBSTuHk-2FtrI-2Fou-2FDcVdwzS6F1jcrNNRIICwMyIi7RPj9f0ivDDaNc-3DPZ-N_-2F-2FN5zRB8Vr4d3tj4Ql0btEeFKc18gmZ-2F0QE8f5ip-2F3PIc1IEHpMt6oFga0R3oV60tWECT9nDmVT9RKERP09IAE0L7gwB-2BfH9e6EYluSY-2Fxj7ZcQu1G9Bf2rvHXHh-2Bkwvk-2BtAKV3JsnZ-2BoCHmstlzA1cO7O0-2FhPG4kmOztKmkAKVmk3kNxZOi-2BynGYDeNTCmnxf6-2BqMjEw5xE
 
 ---
+
+## [其他] RE: Lancer Square - Apt 1 B2 - SPA usage
+
+**发件人:** natalie <nataliewu100@gmail.com>
+**日期:** 2026-12-07T14:06:16.000Z
+**摘要:** 
+**待办:** 无
+**方向:** 发出
+**GmailID:** 1a208e5af359d607
+
+Dear Lancer Square Management,
+Please note that my previous email in Chinese was intended for my agent, advising them that we need to discuss this matter internally first and not to respond without my prior approval.
+
+We will review your request shortly and get back to you as soon as possible.
+
+thanks
+On 7 Dec 2026 at 6:54 AM -0700, Lancer Square General Manager <LancerSquareGM@jaresidential.com>, wrote:
+> Good afternoon thank you for the email,
+> I have asked my team to look into this a
+
+---
