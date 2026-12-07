@@ -15857,3 +15857,24 @@ Hope this email finds you well.
 The resident of Apt 1 has contacted us again regarding fob access to the basement, including bicycle storage, refuse disposal facilities, parking-related areas and the spa facilities. Could you please check the current access arrangements and let us know whether there are any issues affecting access to the basement or bin store? If the bin store is currently inaccessible, please let us know what arrangement the resident can use in the meantim
 
 ---
+
+## [其他] Reminder: How is your Payoneer experience?
+
+**发件人:** Payoneer <survey@payoneer.com>
+**日期:** 2026-12-07T13:04:33.000Z
+**摘要:** 
+**待办:** 无
+**GmailID:** 1a2509b22d06d51d
+
+Whether you have praise or complaints, we want to hear it all
+
+<https://payoneer.fra1.qualtrics.com/subscription/manage/confirmation?recipientId=CTR_d0YAlLpfZaKw0RR&distributionId=EMD_NpqRmHXLWqmakhN&BT=cGF5b25lZXI>|
+How’s your Payoneer experience?  <https://www.payoneer.com/> Hi XIAOJUN,
+Thank you for choosing Payoneer.
+Our platform would be nothing without ambitious, hardworking
+entrepreneurs like you, sending and receiving payments around the world as
+your business grows.
+
+We're comm
+
+---
