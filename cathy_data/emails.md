@@ -15966,3 +15966,21 @@ On 7 Dec 2026 at 6:54 AM -0700, Lancer Square General Manager <LancerSquareGM@
 > I have asked my team to look into this a
 
 ---
+
+## [其他] 🎟️ You’re first in line for the best beauty drops, only on the app
+
+**发件人:** Sephora VIB <shop@beauty.sephora.com>
+**日期:** 2026-12-07T14:01:34.000Z
+**摘要:** 
+**待办:** 无
+**GmailID:** 1a250cf630b2fcd3
+
+ Sephora 
+
+Shop new Sephora Favorites, Haus Labs, and more. 
+‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌  ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌  ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌  ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌  ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌  ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌  ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌  ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌  ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌  ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌  
+
+[image: SEPHORA] 
+<https://app.sephora.com/T/v61000001a250cf53dea1df5c6e966a3578/6b0fb7f570724f1d0000021ef3a0bcc2/6
+
+---
