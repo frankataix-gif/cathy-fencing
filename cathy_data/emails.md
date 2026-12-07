@@ -15705,3 +15705,27 @@ Snow day came for your closet
 ( https://click.emails.aloyoga.com/ls/click?upn=u001.QV1314xvOzHBMZTXVbujrMm6kdsH41jKl0JcCKercSQ9w346U2n7o5umsZsSqdlTdKmCu2RlysvV5rYplJ8yYg-3D-3D_GgF_-2F-2FN5zRB8Vr4d3tj4Ql0btEeFKc18gmZ-2F0QE8f5ip-2F3PIc1IEHpMt6oFga0R3oV60tWECT9n
 
 ---
+
+## [其他] 🦌 Oh deer! Holiday crunch? We got you. 🎄 ✨
+
+**发件人:** Michaels <michaels@emdeals.michaels.com>
+**日期:** 2026-12-07T08:31:58.000Z
+**摘要:** 
+**待办:** 无
+**GmailID:** 1a24fa1a219fb84e
+
+
+
+
+
+
+
+
+
+
+https://view.emdeals.michaels.com/?qs=ACR7ImQiOjUwODMsInQiOjE0OTU1LCJwIjoiVlciLCJzIjoxMH0ACgAAAAAHCH2bL-9NRmEq7ynNUBUSsTUp3u3ixJHrRENDF79hzqFdqAVC9tzPpA35I79A-FTGlz0gxNBhxQ1C5ItYTWU7ixFsyYTqRfYXpCAwgD8aYRfdkmrB0w 
+View in Browser 
+
+https://canada.michaels.com/?cm_mmc=EMAIL-_-Brand_Story-_-20261207_S4_Seasonal_HolidayDecoratingFinalTouches_Story_FF_CAN-_-HEADER_LOGO&customerEmail=bmF0YWxpZXd1MTAwQGdtYWlsLmNvbQ==&emId=6f1605b8538a31c0d12bb6dccbf149601f2982644e4fad5bcc1644878f8
+
+---
