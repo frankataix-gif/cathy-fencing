@@ -16315,3 +16315,16 @@ IF THIS EMAIL IS NOT DISPLAYING CORRECTLY, PLEASE CLICK HERE
 <https://em.yotpo.com/ss/c/u001.7Mmo7MCvQwDvbqfmN-z0SUaI2UTDRyGEczAILcPs5bDMgYnmRFrfRBSrZxx3vI6aXeYFVTiidKTLU09rmCetn5FP-iygcCK8M6fsY4dfEYF5tgaIzBlSvQ8KD27DMlt8bJAXvgovKJqBssqHJMlhdGoLR9W-YBCr9ArjlEcfnxGX7jX2ChCihkKKPKSuGQm0kd_D78Zh7gCLXWu--GZeXXFn38WiimLtAhcK75Xhlwaa8k9KVkCCcRKPlqn8jw3HkapxUE2JXLNMa5mgBMwcmtuRsjpw16u-HjKS7LIpfsi5NRghgFSzZjWxiqXypAlt4xqhvmVGr2kXocstN9AxvqBlA42F7Vk6a75cgIkj-5omlGohlHonrzeOmhc4fmjqdRpyXfWc9LD4S_b8nFD
 
 ---
+
+## [其他] What’s new: luxe Softy Suedey sets
+
+**发件人:** lululemon <hello@e.lululemon.com>
+**日期:** 2026-12-08T23:51:22.000Z
+**摘要:** 
+**待办:** 无
+**GmailID:** 1a25813ae47f122f
+
+lululemon
+ &#847; &#847;&#847; &#847;&#847; &#847; &#847; &#847;&#847; &#847;&#847; &#847; &#847; &#847;&#847; &#847;&#847; &#847; &#847; &#847;&#847; &#847;&#847; &#847; &#847; &#847;&#847; &#847;&#847; &#847; &#847; &#847;&#847; &#847;&#847; &#847; &#847; &#847;&#847; &#847;&#847; &#847; &#847; &#847;&#847; &#847;&#847; &#847; &#847; &#847;&#847; &#847;&#847; &#847; &#847; &#847;&#847; &#847;&#847; &#847; &#847; &#847;&#847; &#847;&#847; &#847; &#847; &#847;&#847; &#847;&#847; &#847; &#847; &
+
+---
