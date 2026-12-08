@@ -16254,3 +16254,28 @@ Score yours with select purchases in store this December.
 <https://app.sephora.com/T/v61000001a2569daa399a7116369fb45280/a93fc766adce4f790000021ef
 
 ---
+
+## [其他] Wore it? Now rate it
+
+**发件人:** ALO <no-reply@reviews.aloyoga.com>
+**日期:** 2026-12-08T18:02:15.000Z
+**摘要:** 
+**待办:** 无
+**GmailID:** 1a256d20cd3edb78
+
+ Wore it? Now rate it 
+[image: Alo Yoga] 
+TELL US EVERYTHING 
+How’s your latest purchase working out? Leave a quick review with your 
+rating and fit note to help other shoppers. 
+------------------------------
+[image: Faux Fur Stormy Short Jacket - Espresso] 
+<https://network.bazaarvoice.com/r/Z8sjyNEO7F5GAGCN?> 
+
+Faux Fur Stormy Short Jacket - Espresso 
+<https://network.bazaarvoice.com/r/Z8sjyNEO7F5GAGCN?> 
+
+☆☆☆☆☆ <https://network.bazaarvoice.com/r/Z8sjyNEO7F5GAGCN?>
+REVIEW THIS ITEM <https://n
+
+---
