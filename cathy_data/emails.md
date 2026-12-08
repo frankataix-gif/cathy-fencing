@@ -16176,3 +16176,27 @@ Save 30% on all Sephora Collection too.
 <https://app.sephora.com/T/v61000001a255fe642cac74806e96c660f0/c8e81aecc1b1421b0000021ef3a0bcc2/c8e81aec-c
 
 ---
+
+## [其他] 🎁 We’re your one-stop shop for DIY gifting.
+
+**发件人:** Michaels <michaels@emdeals.michaels.com>
+**日期:** 2026-12-08T16:24:45.000Z
+**摘要:** 
+**待办:** 无
+**GmailID:** 1a25678d4be97f2a
+
+
+
+
+
+
+
+
+
+
+https://view.emdeals.michaels.com/?qs=ACR7ImQiOjUwODQsInQiOjE0OTU1LCJwIjoiVlciLCJzIjoxMH0ACgAAAAAHEyLywg6wUeexAPnmqBFaSGTc8dM1kBh6j6IrG08KeYFn9BkVzJYICkEDGDh5WeEaIb7TQXjdqpGORhacei6D04AdB_w_pCBg9_XhJkdFVPvKaY28 
+View in Browser 
+
+https://canada.michaels.com/?cm_mmc=EMAIL-_-Brand_Story-_-20261208_S5_Variable_Gifting_Story_FF_CAN-_-HEADER_LOGO&customerEmail=bmF0YWxpZXd1MTAwQGdtYWlsLmNvbQ==&emId=6f1605b8538a31c0d12bb6dccbf149601f2982644e4fad5bcc1644878f85501c&cm_mmca2=23169176&
+
+---
