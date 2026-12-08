@@ -16099,3 +16099,26 @@ lululemon
  &#847; &#847;&#847; &#847;&#847; &#847; &#847; &#847;&#847; &#847;&#847; &#847; &#847; &#847;&#847; &#847;&#847; &#847; &#847; &#847;&#847; &#847;&#847; &#847; &#847; &#847;&#847; &#847;&#847; &#847; &#847; &#847;&#847; &#847;&#847; &#847; &#847; &#847;&#847; &#847;&#847; &#847; &#847; &#847;&#847; &#847;&#847; &#847; &#847; &#847;&#847; &#847;&#847; &#847; &#847; &#847;&#847; &#847;&#847; &#847; &#847; &#847;&#847; &#847;&#847; &#847; &#847; &#847;&#847; &#847;&#847; &#847; &#847; &
 
 ---
+
+## [其他] 🧶 🎄 🎁 Everything on your holiday checklist? Check!
+
+**发件人:** Michaels <michaels@emdeals.michaels.com>
+**日期:** 2026-12-08T08:27:38.000Z
+**摘要:** 
+**待办:** 无
+**GmailID:** 1a254c40be7589ea
+
+
+
+
+
+
+
+
+
+https://view.emdeals.michaels.com/?qs=ACR7ImQiOjUwODQsInQiOjE0OTU1LCJwIjoiVlciLCJzIjoxMH0ACgAAAAAHECGGBudAfDj66KHYWwUjpQ3XptwOnwkYLjxAs44LVcdf9Zllre3swmPdc0ZU8EChqu1Kd1GYcfEby1ARY9Ge26fTkeOKSkr0OVfyOXYR11acUTtDIw 
+View in Browser 
+
+https://canada.michaels.com/?cm_mmc=EMAIL-_-DCE-_-CAN_DCE_Template2-_-HEADER_LOGO&customerEmail=bmF0YWxpZXd1MTAwQGdtYWlsLmNvbQ==&emId=6f1605b8538a31c0d12bb6dccbf149601f2982644e4fad5bcc1644878f85501c&cm_mmca2=&mi_u=6d287df482534f5b467cd7b0820e8aecbc7
+
+---
