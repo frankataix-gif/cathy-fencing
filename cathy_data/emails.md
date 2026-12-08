@@ -16300,3 +16300,18 @@ Jingqi, you may be eligible to enroll in *Bill Payment Protection starting
 at $3.99/mont
 
 ---
+
+## [其他] Don't forget to review your purchase from Mejuri
+
+**发件人:** Mejuri <reviews@yotpo.com>
+**日期:** 2026-12-08T23:22:24.000Z
+**摘要:** 
+**待办:** 无
+**GmailID:** 1a257f72a798cef5
+
+ 
+
+IF THIS EMAIL IS NOT DISPLAYING CORRECTLY, PLEASE CLICK HERE 
+<https://em.yotpo.com/ss/c/u001.7Mmo7MCvQwDvbqfmN-z0SUaI2UTDRyGEczAILcPs5bDMgYnmRFrfRBSrZxx3vI6aXeYFVTiidKTLU09rmCetn5FP-iygcCK8M6fsY4dfEYF5tgaIzBlSvQ8KD27DMlt8bJAXvgovKJqBssqHJMlhdGoLR9W-YBCr9ArjlEcfnxGX7jX2ChCihkKKPKSuGQm0kd_D78Zh7gCLXWu--GZeXXFn38WiimLtAhcK75Xhlwaa8k9KVkCCcRKPlqn8jw3HkapxUE2JXLNMa5mgBMwcmtuRsjpw16u-HjKS7LIpfsi5NRghgFSzZjWxiqXypAlt4xqhvmVGr2kXocstN9AxvqBlA42F7Vk6a75cgIkj-5omlGohlHonrzeOmhc4fmjqdRpyXfWc9LD4S_b8nFD
+
+---
