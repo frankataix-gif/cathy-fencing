@@ -16816,3 +16816,27 @@ Head in the clouds, right where you belong
 ͏‌  ͏‌  ͏‌ 
 
 ---
+
+## [其他] Don’t miss out! Get up to 60% off trees during The Big Holiday Sale
+
+**发件人:** Michaels <michaels@emdeals.michaels.com>
+**日期:** 2026-12-09T08:31:59.000Z
+**摘要:** 
+**待办:** 无
+**GmailID:** 1a259ee6bffee6bf
+
+
+
+
+
+
+
+
+
+
+https://view.emdeals.michaels.com/?qs=ACR7ImQiOjUwODUsInQiOjE0OTU1LCJwIjoiVlciLCJzIjoxMH0ACgAAAAAHF66AEMZPJB63oE4CUpLXke7cF9xT1DCYkh5NV3tFwQAOtwujdjWW5IQURtKeu62dQ79LXGI8jGzINjRcTiX_1XyeruVd7CdtE2yFXIWy8jxI4Pep 
+View in Browser 
+
+https://canada.michaels.com/?cm_mmc=EMAIL-_-Circular/EOW/Promo-_-20261209_S5_EOW_BigHolidaySale_WKND_FF_CAN-_-HEADER_LOGO&customerEmail=bmF0YWxpZXd1MTAwQGdtYWlsLmNvbQ==&emId=6f1605b8538a31c0d12bb6dccbf149601f2982644e4fad5bcc1644878f85501c&cm_mmca2=2
+
+---
