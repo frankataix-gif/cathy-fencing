@@ -17020,3 +17020,27 @@ DELIVERY. GET IT IN 48 HOURS.
 &#847; &zwnj;   &#8199; &#65279; &#847; &zwnj;   &#8199; &#65279; &#847; &zwnj;   &#8199; &#65279; &#847; &zwnj;   &#8199; &#65279; &#847; &zwnj;   &#8199; &#65279; &#847; &zwnj;   &#8199; &#65279; &#847; &zwnj;   &#8199; &#65279; &#847; &zwnj;   &#8199; &#65279; &#847; &zwnj;   &#8199; &#65279;&#847; &zwnj;   &#8199; &#65279;&#847; &zwnj;   &#8199; &#65279;&#847; &zwnj;   &#8199; &#65279;&#847; &zwnj;   &#8199; &#65279;&#847; &zwnj;   &#8199; &#65279;&#847; &zwnj;   &#
 
 ---
+
+## [其他] BOGOs: Make holiday memories together for less 🎄
+
+**发件人:** Michaels <michaels@emdeals.michaels.com>
+**日期:** 2026-12-09T16:28:26.000Z
+**摘要:** 
+**待办:** 无
+**GmailID:** 1a25ba29a1e43b23
+
+
+
+
+
+
+
+
+
+
+https://view.emdeals.michaels.com/?qs=ACR7ImQiOjUwODUsInQiOjE0OTU1LCJwIjoiVlciLCJzIjoxMH0ACgAAAAAHGv_08GrI3B-0jcgjsVub73flBA5AOatlCro4S42FoR7g_aYUMlG83G8xi9j8Xro2AHROcClS1rRuEqah8KyAOAITbW7ol8D5lCDiTORlmH3enQ0g 
+View in Browser 
+
+https://canada.michaels.com/?cm_mmc=EMAIL-_-Brand_Story-_-20261209_S6_CrossCategory_Traditions_Story_FF_CAN-_-HEADER_LOGO&customerEmail=bmF0YWxpZXd1MTAwQGdtYWlsLmNvbQ==&emId=6f1605b8538a31c0d12bb6dccbf149601f2982644e4fad5bcc1644878f85501c&cm_mmca2=2
+
+---
