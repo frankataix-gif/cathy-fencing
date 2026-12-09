@@ -16707,3 +16707,38 @@ Phone 604 317 4060
 708 Farrow Street | Coquitlam BC | V3J 1P7 | rentsmithan
 
 ---
+
+## [生活旅行] Re: Request for Permission to Install a Dining Room Ceiling Light
+
+**发件人:** "Smith & Farrow Rental Resident Care" <residentcare@boffo.ca>
+**日期:** 2026-12-09T00:01:38.000Z
+**摘要:** 
+**待办:** 无
+**GmailID:** 19fb05bfe950b991
+
+Hi Natalie,
+Our records indicate that Invoice #10172 for the light installation in your dining area remains unpaid.
+Please let me know when the payment will be made.
+Please arrange payment directly to Tower Electric using the details below:
+Tower Electric
+3915 Kitchener Street
+Burnaby, BC
+Phone: 604-569-0048
+
+Thank you.
+Best regards,
+Anastasia
+
+
+
+Resident Care Team
+
+Phone 604 317 4060
+
+[cid:1169a618-0de0-4055-8661-a133f4730c2d]
+
+
+
+708 Farrow Street | Coquitlam BC | V3J 1P7
+
+---
