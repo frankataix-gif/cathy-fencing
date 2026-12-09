@@ -16328,3 +16328,22 @@ lululemon
  &#847; &#847;&#847; &#847;&#847; &#847; &#847; &#847;&#847; &#847;&#847; &#847; &#847; &#847;&#847; &#847;&#847; &#847; &#847; &#847;&#847; &#847;&#847; &#847; &#847; &#847;&#847; &#847;&#847; &#847; &#847; &#847;&#847; &#847;&#847; &#847; &#847; &#847;&#847; &#847;&#847; &#847; &#847; &#847;&#847; &#847;&#847; &#847; &#847; &#847;&#847; &#847;&#847; &#847; &#847; &#847;&#847; &#847;&#847; &#847; &#847; &#847;&#847; &#847;&#847; &#847; &#847; &#847;&#847; &#847;&#847; &#847; &#847; &
 
 ---
+
+## [其他] Request for Permission to Install a Dining Room Ceiling Light
+
+**发件人:** natalie <nataliewu100@gmail.com>
+**日期:** 2026-07-30T00:10:46.000Z
+**摘要:** 
+**待办:** 无
+**方向:** 发出
+**GmailID:** 19fb05bfe950b991
+
+Hi,
+
+I would like to request permission to install a ceiling light above the dining area in my unit. I noticed that an upstairs unit has a similar light in its dining area, and I would like to install something in a similar style.
+
+There also appears to be an existing light switch or electrical connection on the wall. I will arrange for a qualified professional to complete the installation and will cover the cost myself.
+
+I would appreciate your approval, as I would like to have the light instal
+
+---
