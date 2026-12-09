@@ -16624,3 +16624,33 @@ Thank you,
 Natalie
 
 ---
+
+## [生活旅行] Re: Request for Permission to Install a Dining Room Ceiling Light
+
+**发件人:** "Smith & Farrow Rental Resident Care" <residentcare@boffo.ca>
+**日期:** 2026-08-13T16:53:40.000Z
+**摘要:** 
+**待办:** 无
+**GmailID:** 19fb05bfe950b991
+
+Hi Natalie,
+Thank you. I’ll coordinate the installation and arrange for the electrician to attend as soon as possible.
+I’ll confirm the date and time with you once it is scheduled.
+Thank you,
+Anastasia
+
+
+
+Resident Care Team
+
+Phone 604 317 4060
+
+[cid:c456fb3a-ef19-4a57-95bd-8c7d55d41685]
+
+
+
+708 Farrow Street | Coquitlam BC | V3J 1P7 | rentsmithandfarrow.ca<https://rentsmithandfarrow.boffo.ca/>
+
+The information in the email is confidential and may be legally privileged. It is int
+
+---
