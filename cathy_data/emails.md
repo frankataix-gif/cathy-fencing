@@ -17081,3 +17081,16 @@ Save big on gifts for them (and you)!
 [image: Do
 
 ---
+
+## [生活旅行] 雙12開始：酒店100% OFF + HK$1 高鐵🎄
+
+**发件人:** "Trip.com" <Trip.com@newsletter.trip.com>
+**日期:** 2026-12-09T23:33:07.000Z
+**摘要:** 
+**待办:** 无
+**GmailID:** 1a25d275553e2a44
+
+8AM搶半價高鐵，10AM搶全新100% off酒店券，北上酒店低至4折＋環球影城買1送1👉
+<https://deeplink.trip.com/forward/middlepages/?targetUrl=https%3A%2F%2Fhk.trip.com%2Findex%3Flocale%3Dzh_hk%26allianceid%3D324048%26edm_id%3DSGP-NOR-33981-10143115177-1796859186430.576%26ouid%3D573876.HK-20261210-edm-1212SuperSale.2026-12-10_8_0.20261210.zh_HK.%26sid%3D1520828%26trip_in_aid%3D1023%26trip_in_ouid%3D573876.HK-20261210-edm-1212SuperSale.2026-12-10_8_0.20261210.zh_HK.%26trip_in_sid%3D1121&bizData=eyJldmVudCI6ImNsaWNrIiwia2V5IjoiU0dQLU
+
+---
