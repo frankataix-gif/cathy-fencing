@@ -16580,3 +16580,27 @@ Best regards,
 Natalie
 
 ---
+
+## [生活旅行] Re: Request for Permission to Install a Dining Room Ceiling Light
+
+**发件人:** "Smith & Farrow Rental Resident Care" <residentcare@boffo.ca>
+**日期:** 2026-08-13T16:20:28.000Z
+**摘要:** 
+**待办:** 无
+**GmailID:** 19fb05bfe950b991
+
+Hello,
+
+I wanted to share the pricing for the installation of your light fixture.
+
+The electrician has confirmed that there is already an electrical box in place, so the installation should be straightforward.
+
+The cost is:
+
+  *   Installation: $200.00
+  *   Truck charge: $40.00
+  *   Total: $240.00 + GST
+
+Please note that this price does not include the supply or installation of additional switching or a dimmer. However, if you already have a dimmer that you would like installed at 
+
+---
