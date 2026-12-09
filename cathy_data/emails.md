@@ -16604,3 +16604,23 @@ The cost is:
 Please note that this price does not include the supply or installation of additional switching or a dimmer. However, if you already have a dimmer that you would like installed at 
 
 ---
+
+## [其他] Re: Request for Permission to Install a Dining Room Ceiling Light
+
+**发件人:** natalie <nataliewu100@gmail.com>
+**日期:** 2026-08-13T16:26:02.000Z
+**摘要:** 
+**待办:** 无
+**方向:** 发出
+**GmailID:** 19fb05bfe950b991
+
+Hi Anastasia,
+
+The price of $240 plus GST is acceptable. Please proceed with the installation and arrange for the electrician to come as soon as possible.
+
+Please let me know the confirmed date and time.
+
+Thank you,
+Natalie
+
+---
