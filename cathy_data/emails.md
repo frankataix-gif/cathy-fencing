@@ -16938,3 +16938,29 @@ Further to our previous correspondence, we would like to provide you with an upd
 Unfortunately, we have not yet received a clear and substantive response from the building management regarding the matters raised, par
 
 ---
+
+## [其他] Re: Lancer Square - Apt 1 B2 - SPA usage
+
+**发件人:** natalie <nataliewu100@gmail.com>
+**日期:** 2026-12-09T13:30:21.000Z
+**摘要:** 
+**待办:** 无
+**方向:** 发出
+**GmailID:** 1a208e5af359d607
+
+--- Option 1 — "Approve draft response" ---
+
+Hi,
+
+This draft is fine to send. Please make sure I am CC'd on the email to the tenant.
+
+Best,
+Natalie
+
+--- Option 2 — "Request amendments" ---
+
+Hi,
+
+Please make sure the response clearly states that the restrictions were imposed directly by building management due to rule violations, and that the tenant should liaise with building management directly regarding communal access. Please send me the updated draft before sending and ensure I 
+
+---
