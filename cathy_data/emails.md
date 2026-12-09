@@ -16920,3 +16920,21 @@ your business grows.
 We're comm
 
 ---
+
+## [其他] Re: Lancer Square - Apt 1 B2 - SPA usage
+
+**发件人:** Glencoe Property <management@glencoe.london>
+**日期:** 2026-12-09T13:29:46.000Z
+**摘要:** 
+**待办:** 无
+**GmailID:** 1a208e5af359d607
+
+Dear Landlord,
+
+Please find below our proposed draft response to the tenant regarding her formal complaint. As we are required to provide the tenant with an update by today, we would appreciate it if you could kindly review it.
+
+''Dear Ms Lee,
+Further to our previous correspondence, we would like to provide you with an update on the progress of our review.
+Unfortunately, we have not yet received a clear and substantive response from the building management regarding the matters raised, par
+
+---
