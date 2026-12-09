@@ -16877,3 +16877,25 @@ At approximately 18:55, the concierge observed the resident’s daughter using t
 The resident subsequently challenged the concierge, expressing frustration that I had not communicated with her or provided prior notice of the access restrictions. She also questioned whether her landlord and managing agent were
 
 ---
+
+## [其他] RE: Lancer Square - Apt 1 B2 - SPA usage
+
+**发件人:** natalie <nataliewu100@gmail.com>
+**日期:** 2026-12-09T12:00:41.000Z
+**摘要:** 
+**待办:** 无
+**方向:** 发出
+**GmailID:** 1a208e5af359d607
+
+Hi Joshua,
+
+Thank you for bringing this to my attention. I will coordinate with Glencoe to ensure this is addressed with the tenant directly.
+
+Best,
+Natalie
+On Dec 9, 2026 at 11:58 +0000, Lancer Square General Manager <LancerSquareGM@jaresidential.com>, wrote:
+> Good morning, Natalie,
+> I wanted to make you aware of an incident reported to me by the concierge team.
+> At approximately 18:55, the concierge observed the resident’s daughter using the spa and approached her to explain that s
+
+---
