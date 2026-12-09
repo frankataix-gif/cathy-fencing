@@ -16964,3 +16964,23 @@ Hi,
 Please make sure the response clearly states that the restrictions were imposed directly by building management due to rule violations, and that the tenant should liaise with building management directly regarding communal access. Please send me the updated draft before sending and ensure I 
 
 ---
+
+## [其他] Champagne Route - Christmas opening hours
+
+**发件人:** London Dock Estate Team <noreplies@1783507.brevosend.com>
+**日期:** 2026-12-09T13:41:24.000Z
+**摘要:** 
+**待办:** 无
+**GmailID:** 1a25b09962cb65ab
+
+ 
+<https://bhidfah.r.af.d.sendibt2.com/tr/cl/N5a4X4v0VTrRwXJaNSZmrcXhceq1-C1xAmWU1eyLxE4nPjI2OYeStVbcd0gRLP920-8_NZ5xJkEBy1RQu5KXzz3QmFYeFhx-6T-ESbTtEmHJ3glcgpLMk1LFtJS4fUMqkMTS2_SODGnMx7WsdywRCIZcdFTxRXeSxNiJ7HcP2E5ZHXeO3N4AQEs6alRqx18LjAxkEEzqD64YgsTKyOVQzgYOLu6b6UL3e1MbXW_Z_svs7VbRDT5dslUGga3n7gaQnOiNCCyKa7nQh-bnqEIYCUYj2Q> 
+
+Dear Ms Jingqi Wu,
+
+Celebrate the Festive Season With Us!
+
+Make this Christmas and New Year extra special by celebrating with us. 
+We’ll be open throughout the festive s
+
+---
