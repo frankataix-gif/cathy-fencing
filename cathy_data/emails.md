@@ -17134,3 +17134,19 @@ gear.
 [image: Daydrift High-Rise Wide-Leg Trouser Regular *Twil
 
 ---
+
+## [生活旅行] RESIDENT NOTICE Parcel Delivery & Pickup Procedures
+
+**发件人:** "Smith & Farrow Rental Resident Care" <residentcare@boffo.ca>
+**日期:** 2026-12-10T01:30:00.000Z
+**摘要:** 
+**待办:** 无
+**GmailID:** 1a25d92c3fc09234
+
+RESIDENT NOTICE
+Parcel Delivery & Pickup Procedures
+Dear Residents,
+With the holiday season upon us, we are seeing an increased volume of package deliveries throughout the building. We have recently been made aware of an instance involving a missing package, and would like to take this opportunity to remind everyone of proper parcel delivery and pickup procedures.
+To help ensure packages reach the correct residents and avoid similar situations in the future, please review the following remin
+
+---
