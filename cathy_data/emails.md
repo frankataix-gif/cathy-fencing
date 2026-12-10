@@ -17269,3 +17269,28 @@ PSA: Your 20% off ends soon.
 <https://app.sephora.com/T/v61000001a26075b5c1bb9059969125cd18/4c44e40aff2740ab0000021ef3a0bcc2/4c44e40a-ff27-40ab-95
 
 ---
+
+## [其他] Join the MakeOS waitlist, plus the new Make plugin for Claude 🔌
+
+**发件人:** Make <info@make.com>
+**日期:** 2026-12-10T15:05:31.000Z
+**摘要:** 
+**待办:** 无
+**GmailID:** 1a2607e163189763
+
+Also new: locked connections, bulk scenario actions, and apps.
+
+Logo
+( https://www.make.com?utm_campaign=Product_Newsletter_101226&utm_medium=email&utm_source=customer.io )
+
+******************
+What’s new in Make
+******************
+
+Hi natalie, big things are coming. Sign up to be among the first to try MakeOS,
+explore the new releases and get ready for what's next.
+
+Hero image
+( https://www.make.com/makeos?utm_campaign=Product_Newsletter_101226&utm_medium=email&utm_source=customer.i
+
+---
