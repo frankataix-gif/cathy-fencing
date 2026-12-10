@@ -17251,3 +17251,21 @@ Shop gifts
 ( http://clicks.brownsshoes.com/ls/click?upn=u001.Mhp6JEW2xr9ulz-2FutIaHMWWnaYqMjHl-2Fa6sTRPXlW8MGCDZA3wFRKpbBSTuHk-2FtrI-2Fou-2FDcVdwzS6F1jcrNNRBs2EfXm-2F4xyTcecyfzAnqw-3DCzNH_-2F-2FN5zRB8Vr4d3tj4Ql0btEeFKc18gmZ-2F0QE8f5ip-2F3PIc1IEHpMt6oFga0R3oV60tWECT9nDmVT9RKERP09IADrSRziMFLiJe432mjJipdAZ0J-2B85-2Fh74ZgUtFpvGheVXFZLeLfYXjTi3Dq4gFufeVn2B7L8VI7uoINKPBe039ScuHeTu55WJqsWiVQ34xpVr5XwPgLz3xY3TyFRnNR-2F-2F-2BQR4NyB-2BZGNM1o
 
 ---
+
+## [其他] Gifts they’ll love, starting at $35 💝
+
+**发件人:** Sephora Sale <shop@beauty.sephora.com>
+**日期:** 2026-12-10T14:57:47.000Z
+**摘要:** 
+**待办:** 无
+**GmailID:** 1a2607600a214060
+
+ Sephora 
+
+PSA: Your 20% off ends soon. 
+‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌  ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌  ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌  ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌  ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌  ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌  ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌  ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌  ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌  ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌  
+
+[image: SEPHORA] 
+<https://app.sephora.com/T/v61000001a26075b5c1bb9059969125cd18/4c44e40aff2740ab0000021ef3a0bcc2/4c44e40a-ff27-40ab-95
+
+---
