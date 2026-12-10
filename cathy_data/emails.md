@@ -17222,3 +17222,18 @@ https://canada.michaels.com/?cm_mmc=EMAIL-_-DCE-_-CAN_DCE_Template3-_-HEADER_LOG
 &#847; &zwnj;   &#8199; &#65279; &#847; &zwnj;   &#8199; &#65279; &#847; &zwnj;   &#8199; &#65279; &#847; &zwnj;   &#8199; &#65279; &#847; &zwnj;   &#8199; &#65279; &#847; &zwnj;   &#8199; &#65279; &#847; &zwnj;   &#8199; &#65279; &#847; &zwnj;   &#8199; &#65279; &#847; &zwnj;   &#8199; &#65279;&#847; &zwnj;   &#8199; &#65279;&#847; &zwnj;   &#8199; &#65279;&#847; &zwnj;   &#8199; &#65279;&#847; &zwnj;   &#8199; &#65279;&#847; &zwnj;   &#8199; &#65279;&#847; &zwnj;   &#
 
 ---
+
+## [其他] 🎁 Shop gifts just for them.
+
+**发件人:** Apple <News@insideapple.apple.com>
+**日期:** 2026-12-10T13:07:45.000Z
+**摘要:** 
+**待办:** 无
+**GmailID:** 1a2601125384179a
+
+https://c.apple.com/r?v=2&a=1zIdgxRYc2DtYV9mVx1rKVlLY4S3XP4jfdSiAIA8JV%2BTiNWxh2qeKNkCr0ks8zPxYPS6isi4%2BP%2FKD1auHH%2FZD%2B1ihNDrOYTACOFSXoTR8EqQsqcKdNHcNsWnD1Ccxnv2XKwfDTEUZC3m9H%2B3ynGt75il6y%2B7f8jsFxPoPhsHygl1%2Bj7hRwv0k752aYFqEoHsf%2Bi4WxH9RhK5wG0lfIcTzm6ptctqK4DloLpGFtkbaq3hDJOVKufuymWXYqhumktjY26Z4AdHFETjlyYLt0ne6G9nk95qPuc9y0xwyvcBkvWAgmpRPwMtwXQAfDCVB%2FYXEILkR6QLZ78eHuoPiZdGfWTYH4QnWNxXaf0BWOBAEqI8m93B5JK58K2worJ%2BMJ2GlVF1QvQ8JVZxC7qx2nqz3%2Fd8b9%2BR1YIdE6KvwoxlNTk%3D
+
+Shop gifts
+
+
+---
