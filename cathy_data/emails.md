@@ -17307,3 +17307,27 @@ Hero image
 
 
 ---
+
+## [其他] Need balloons? Party supplies? We've got you covered 🎈
+
+**发件人:** Michaels <michaels@emdeals.michaels.com>
+**日期:** 2026-12-10T16:19:00.000Z
+**摘要:** 
+**待办:** 无
+**GmailID:** 1a260c055ab1e536
+
+
+
+
+
+
+
+
+
+
+https://view.emdeals.michaels.com/?qs=ACR7ImQiOjUwODYsInQiOjE0OTU1LCJwIjoiVlciLCJzIjoxMH0ACgAAAAAHJQGJ-I9gf_mv0P4_rLkHaNAcPMPMV2qsqLF6wWmNU4MOkFp2ao_et33RFVjgbsHL4QetiOrNweABf_KY-4EJfIDbWrLsZWigm5bE8aNpZrBgGeduRg 
+View in Browser 
+
+https://canada.michaels.com/?cm_mmc=EMAIL-_-Other_Promo/Value-_-20261210_S7_PartyBalloon_OtherPromo_TARG_CAN-_-HEADER_LOGO&customerEmail=bmF0YWxpZXd1MTAwQGdtYWlsLmNvbQ==&emId=6f1605b8538a31c0d12bb6dccbf149601f2982644e4fad5bcc1644878f85501c&cm_mmca
+
+---
