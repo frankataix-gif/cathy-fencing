@@ -17294,3 +17294,16 @@ Hero image
 ( https://www.make.com/makeos?utm_campaign=Product_Newsletter_101226&utm_medium=email&utm_source=customer.i
 
 ---
+
+## [其他] Offerte outlet dedicate ai regali: ora in corso
+
+**发件人:** Calvin Klein <news@mailing.calvinklein.com>
+**日期:** 2026-12-10T16:00:59.000Z
+**摘要:** 
+**待办:** 无
+**GmailID:** 1a260afea25897f8
+
+
+
+
+---
