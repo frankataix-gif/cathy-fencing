@@ -17110,3 +17110,27 @@ The focal point of every fit
 ( https://click.emails.aloyoga.com/ls/click?upn=u001.QV1314xvOzHBMZTXVbujrMm6kdsH41jKl0JcCKercSTJN2W-2F4CWmgWwU2E-2BgdykjL0El8xkeYlJEhx9Hq3PNpQ-3D-3DBSZY_-2F-2FN5zRB8Vr4d3tj4Ql0btEeFKc18gmZ-2F0QE8f5ip-2F3PIc1IEHpMt6oFga0R3oV60tWEC
 
 ---
+
+## [其他] Don't miss your chance to tell us about your gear!
+
+**发件人:** Lululemon <noreply-lululemon@bazaarvoice-cgc.com>
+**日期:** 2026-12-10T01:20:06.000Z
+**摘要:** 
+**待办:** 无
+**GmailID:** 1a25d8945c8aa79e
+
+ Don't miss your chance to tell us about your gear! 
+[image: lululemon logo] <https://shop.lululemon.com/> 
+Hi Natalie Wu! 
+ 
+Just a quick reminder to review your Daydrift High-Rise Wide-Leg Trouser 
+Regular *Twill. 
+ 
+Reviews that include photos help others pick the right size and fit. Don’t 
+hesitate to show us and our community how you wear your gear! 
+ 
+We appreciate your feedback as it helps us design and create our very best 
+gear. 
+[image: Daydrift High-Rise Wide-Leg Trouser Regular *Twil
+
+---
