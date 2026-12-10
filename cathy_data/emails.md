@@ -17150,3 +17150,30 @@ With the holiday season upon us, we are seeing an increased volume of package de
 To help ensure packages reach the correct residents and avoid similar situations in the future, please review the following remin
 
 ---
+
+## [其他] Your Subscription is Expiring
+
+**发件人:** Apple <no_reply@email.apple.com>
+**日期:** 2026-12-10T07:46:32.000Z
+**摘要:** 
+**待办:** 无
+**GmailID:** 1a25eeb0c541da79
+
+Subscription Expiring
+ -----------------------------------------------------------
+
+iQIYI - Dramas, Anime, Shows
+CAN Auto-renew Membership Group
+CAN Diamond VIP Monthly Plan (Monthly)
+Expires December 25, 2026
+$11.99
+Your subscription will expire on December 25, 2026.
+
+To renew or get more details, review your subscription (https://apps.apple.com/account/subscriptions?mt=8\&familyId=20526996).
+
+Get Help with Subscriptions and Purchases
+
+Manage Subscriptions
+https://apps.apple.com/
+
+---
