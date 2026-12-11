@@ -17611,3 +17611,25 @@ Gifting 101, straight from ALO HQ
 ( https://click.emails.aloyoga.com/ls/click?upn=u001.QV1314xvOzHBMZTXVbujrMm6kdsH41jKl0JcCKercSQ-2FGqZo0k-2FPNjlpJpCcgboC5teJjj2BaB6-2FZEtyziVGmA-3D-3Dqzph_-2F-2FN5zRB8Vr4d3tj4Ql0btEeFKc18gmZ-2F0QE8f5ip-2F3PIc1IEHpMt6oFga0R3o
 
 ---
+
+## [其他] You’re a Rewards rockstar. 😎 Check out your status and view all your perks ➡️
+
+**发件人:** Michaels Rewards <michaels@emdeals.michaels.com>
+**日期:** 2026-12-11T16:14:21.000Z
+**摘要:** 
+**待办:** 无
+**GmailID:** 1a265e26427ae9f4
+
+
+
+
+
+
+
+
+https://view.emdeals.michaels.com/?qs=ACR7ImQiOjUwODcsInQiOjE0OTU1LCJwIjoiVlciLCJzIjoxMH0ACgAAAAAHL38gomlHiE_2BjOjEd4ynoXRtDKcSbO7vvNfTJoZ_3YJ7ZBZGQgur-m3Gje711sV2rblq7ytbVHk-7vjmNkzthK63H57g8Y7tJL-L4Wg9idzjg56 
+View in Browser 
+
+https://canada.michaels.com/?cm_mmc=EMAIL-_-Loyalty-_-LOY_MonthlyStmt_CAN-_-HEADER_LOGO&customerEmail=bmF0YWxpZXd1MTAwQGdtYWlsLmNvbQ==&emId=6f1605b8538a31c0d12bb6dccbf149601f2982644e4fad5bcc1644878f85501c&cm_mmca2=75835812&mi_u=6d287df482534f5b467cd7b08
+
+---
