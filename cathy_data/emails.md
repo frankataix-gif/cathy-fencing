@@ -17595,3 +17595,19 @@ Powered by Locale
 <https://bhidfah.r.bh.d.sendibt3.com/tr/cl/lxLp5
 
 ---
+
+## [其他] From Our Wishlists to Yours
+
+**发件人:** ALO <notification@emails.aloyoga.com>
+**日期:** 2026-12-11T16:01:33.000Z
+**摘要:** 
+**待办:** 无
+**GmailID:** 1a265d6a1a713b53
+
+Gifting 101, straight from ALO HQ
+‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌
+
+ ALO 
+( https://click.emails.aloyoga.com/ls/click?upn=u001.QV1314xvOzHBMZTXVbujrMm6kdsH41jKl0JcCKercSQ-2FGqZo0k-2FPNjlpJpCcgboC5teJjj2BaB6-2FZEtyziVGmA-3D-3Dqzph_-2F-2FN5zRB8Vr4d3tj4Ql0btEeFKc18gmZ-2F0QE8f5ip-2F3PIc1IEHpMt6oFga0R3o
+
+---
