@@ -17481,3 +17481,27 @@ Elevated looks all winter long
                                                                                                                                                                                                                                                                                                                                                                                                                                                                             
 
 ---
+
+## [其他] The Big Gift Sale starts now! 🎁 1,000s of gifts on sale →
+
+**发件人:** Michaels <michaels@emdeals.michaels.com>
+**日期:** 2026-12-11T08:21:12.000Z
+**摘要:** 
+**待办:** 无
+**GmailID:** 1a26431500fa12a3
+
+
+
+
+
+
+
+
+
+
+https://view.emdeals.michaels.com/?qs=ACR7ImQiOjUwODcsInQiOjE0OTU1LCJwIjoiVlciLCJzIjoxMH0ACgAAAAAHK5uk_Y3L-HI0Pf0sKwZVh6nED3vrUj3_QMvT1DakvNljRBrEDSY844rUZeoMjNBFclPd08h7gY3-x5IY5VAIHvzrUyIewQEytUaSy8uHeEq8eI2ZPg 
+View in Browser 
+
+https://canada.michaels.com/?cm_mmc=EMAIL-_-Circular/EOW/Promo-_-20261211_S5_Circular_BigGiftSale_WKND_FF_CAN-_-HEADER_LOGO&customerEmail=bmF0YWxpZXd1MTAwQGdtYWlsLmNvbQ==&emId=6f1605b8538a31c0d12bb6dccbf149601f2982644e4fad5bcc1644878f85501c&cm_mmc
+
+---
