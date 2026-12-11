@@ -17555,3 +17555,21 @@ HOURS
 ( http://clicks.brownsshoes.com/ls/click?upn=u001.Mhp6JEW2xr9ulz-2FutIaHMWWnaYqMjHl-2Fa6sTRPXlW8MGCDZA3wFRKpbBSTuHk-2FtrI-2Fou-2FDcVdwzS6F1jcrNNRA4-2FQk6NLGtUlLMfyVrMzG8-3DNxh8_-2F-2FN5zRB8Vr4d3tj4Ql0btEeFKc18gmZ-2F0QE8f5ip-2F3PIc1IEHpMt6oFga0R3oV60tWECT9nDmVT9RKERP09IAM6RuOn14Me0J45dIOdIEKJ9UK1mIoVZPOh0BujbGjmVa80btQH3k6E012NXw-2F0HSVASv-2FhV7Bw2B22wCZ2FuEw9yJiE9mqk91cSvVn1s5sIrLpVlLKURb7s4bl86gf4sQ-2F0aOnU4B6cJ2eAlK01vN43g9X0
 
 ---
+
+## [其他] 🎁 55% off lifestyle custom frames: Give them a one-of-a-kind gift.
+
+**发件人:** Michaels Custom Framing <customframe@em.michaelscustomframing.com>
+**日期:** 2026-12-11T14:13:47.000Z
+**摘要:** 
+**待办:** 无
+**GmailID:** 1a26578f464b5805
+
+
+Save on custom gifts and order by 12/15 to get them before the gift-giving 
+begins.
+View in Browser 
+<https://click.em.michaelscustomframing.com/?qs=ABt7ImQiOjUwODcsInQiOjE0OTU1LCJzIjoxMH0ACgAAAAAHLlNau7y_SjjREKOkH4U8XmvUwD4QRP5i-9ePEM_N37erE9pXfRIDwRmwTlmUCsZSExrMpHDXJGsk7GwModzfbctK29eipjowdMm4BK_xZg> 
+[image: aaron brothers™ CUSTOM FRAMING AT Michaels] 
+<https://click.em.michaelscustomframing.com/?qs=ABt7ImQiOjUwODcsInQiOjE0OTU1LCJzIjoxMH0ACgAAAAAHLlNau72n97IYn88PHKaPXQifgYvqWhNk7Q4Aaw2Qyklj
+
+---
