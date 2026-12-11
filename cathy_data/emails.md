@@ -17541,3 +17541,17 @@ https://canada.michaels.com/?cm_mmc=EMAIL-_-Circular/EOW/Promo-_-20261211_S5_Cir
 &#847; &zwnj;   &#8199; &#65279; &#847; &zwnj;   &#8199; &#65279; &#847; &zwnj;   &#8199; &#65279; &#847; &zwnj;   &#8199; &#65279; &#847; &zwnj;   &#8199; &#65279; &#847; &zwnj;   &#8199; &#65279; &#847; &zwnj;   &#8199; &#65279; &#847; &zwnj;   &#8199; &#65279; &#847; &zwnj;   &#8199; &#65279;&#847; &zwnj;   &#8199; &#65279;&#847; &zwnj;   &#8199; &#65279;&#847; &zwnj;   &#8199; &#65279;&#847; &zwnj;   &#8199; &#65279;&#847; &zwnj;   &#8199; &#65279;&#847; &zwnj;   
 
 ---
+
+## [其他] EXTRA 20% OFF BOOTS: UGG, Artica, Pajar are going fast!
+
+**发件人:** Browns Shoes <browns@info.brownsshoes.com>
+**日期:** 2026-12-11T14:13:24.000Z
+**摘要:** 
+**待办:** 无
+**GmailID:** 1a265739ba481483
+
++ Hunter now on SALE! Up to 15% off   BUY NOW, PICK UP IN 2
+HOURS 
+( http://clicks.brownsshoes.com/ls/click?upn=u001.Mhp6JEW2xr9ulz-2FutIaHMWWnaYqMjHl-2Fa6sTRPXlW8MGCDZA3wFRKpbBSTuHk-2FtrI-2Fou-2FDcVdwzS6F1jcrNNRA4-2FQk6NLGtUlLMfyVrMzG8-3DNxh8_-2F-2FN5zRB8Vr4d3tj4Ql0btEeFKc18gmZ-2F0QE8f5ip-2F3PIc1IEHpMt6oFga0R3oV60tWECT9nDmVT9RKERP09IAM6RuOn14Me0J45dIOdIEKJ9UK1mIoVZPOh0BujbGjmVa80btQH3k6E012NXw-2F0HSVASv-2FhV7Bw2B22wCZ2FuEw9yJiE9mqk91cSvVn1s5sIrLpVlLKURb7s4bl86gf4sQ-2F0aOnU4B6cJ2eAlK01vN43g9X0
+
+---
