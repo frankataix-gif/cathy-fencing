@@ -17651,3 +17651,20 @@ https://canada.michaels.com/?cm_mmc=EMAIL-_-Loyalty-_-LOY_MonthlyStmt_CAN-_-HEAD
 <https://app.sephora.com/T/v61000001a2662d30cac493cc969125cd18/891fb60f71264aee0000021ef3a0bcc2/891f
 
 ---
+
+## [其他] The Sweatshirts You've Been Eyeing
+
+**发件人:** ALO <notification@bc.aloyoga.com>
+**日期:** 2026-12-11T19:21:51.000Z
+**摘要:** 
+**待办:** 无
+**GmailID:** 1a2668e0437a9f81
+
+ ALO 
+Left something behind? 
+ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌  ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌  ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌  ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌  ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌  ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌  ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌  ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌  ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌   
+
+[image: ALO] 
+<https://trk.bc.aloyoga.com/uni/ss/c/u001.difxxnH3rjFaRLm-GsiSetThqzvLTLT2hrS7gqwzH2Ye2Nuv2tVuD_aifQ-6ACrl4AHEJWS85Ws0ad625RO9wa2YmHP1HKbwzLi5tPd8QYto0Kr1LK4bo-3XmgTlmGE7kJ2iUJDkQ0VkxV9GXkH64Zx_FrvHNGIv6iJqxOX
+
+---
