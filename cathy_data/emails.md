@@ -17393,3 +17393,17 @@ Something cute is waiting for you
 
 
 ---
+
+## [其他] Meet your new favourite app ✨
+
+**发件人:** Browns Shoes <browns@info.brownsshoes.com>
+**日期:** 2026-12-11T00:06:28.000Z
+**摘要:** 
+**待办:** 无
+**GmailID:** 1a2626c38d98d080
+
+Early access, exclusive perks & more — all in one place
+FASTEST DELIVERY. GET IT IN 48 HOURS. 
+( http://clicks.brownsshoes.com/ls/click?upn=u001.Mhp6JEW2xr9ulz-2FutIaHMWWnaYqMjHl-2Fa6sTRPXlW8MGCDZA3wFRKpbBSTuHk-2FtrI-2Fou-2FDcVdwzS6F1jcrNNREoRfdtNde6Nby-2B9RAn-2FomI-3DeX_m_-2F-2FN5zRB8Vr4d3tj4Ql0btEeFKc18gmZ-2F0QE8f5ip-2F3PIc1IEHpMt6oFga0R3oV60tWECT9nDmVT9RKERP09IADfmTcviyfOz6ip3z35Lztk7ZFYy9st6OQpd9b5qiq9HDK4D5igveH4xL1g9tvmdqoBbdlyujwkMYWer1zpe8lUcwGb0-2BRAcxKdsvQ28eEbHagnf0MxRUTlGaEwPA3Qeq1
+
+---
