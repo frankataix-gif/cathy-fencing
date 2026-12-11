@@ -17682,3 +17682,29 @@ Looking ahead to 2027
 Trouble viewing this email? View in  https://t.info.telus.com/r/?id=tdf45177,40d37667,2b211e04&e=Y2lkPXRlbERNMjQwMDQ0OCZiaWQ9MjM0MTE1NDQ3JnAxPSU0MFh2eGdxelBrZ0ZHRFlHYWVUOVhLNFE4aHlPeVFMWkxWTFdZekZIamNaNTAlM0Q&s=KPMUdMMVAUvW3HxMqx0u_HLU9nBppKZo33IOT-Bte70 web browser     https://t.info.telus.com/r/?id=tdf45177,40d37667,2b211e05&e=Y2lkPXRlbERNMjQwMDQ0OCZiaWQ9MjM0MTE1NDQ3JnAxPSU0MFh2eGdxelBrZ0ZHRFlHYWVUOVhLNFE4aHlPeVFMWkxWTFdZekZIamNaNTAlM0Q&s=uM3GvWDwWODYb8pfGWzhSgWGQdx5GL
 
 ---
+
+## [其他] Jingqi, your next Avengers catch up list is ready!
+
+**发件人:** TELUS <telus@email.telus.com>
+**日期:** 2026-12-11T21:47:46.000Z
+**摘要:** 
+**待办:** 无
+**GmailID:** 1a267139c65a68c0
+
+undefined
+
+Trouble viewing this email? View in  https://t.info.telus.com/r/?id=te273737,40d3d316,2b2179c0&e=Y2lkPXRlbERNMjQwMTMwNCZiaWQ9MjM3NDUxMDYzJnAxPSU0MGdqQldFdXRwbUl3M01NUnVRNXFHaGVVcFhjTTlOa2slMkZsZVhQJTJGd241bEo4JTNE&s=t9C3mUaHee2wRNbD8FwoicV6XYvahCB_U9_9O8O6hNY web browser . 	
+
+  	
+	
+ https://t.info.telus.com/r/?id=te273737,40d3d316,2b2179c1&e=Y2lkPXRlbERNMjQwMTMwNCZiaWQ9MjM3NDUxMDYz&s=pAkA2MwRTt5abRFLJxpmITbKYmlElKjkJCZkY-Pg4AQ 	
+
+  	
+	
+	
+
+Out now on undefined TV... 	
+	
+
+
+---
