@@ -17907,3 +17907,25 @@ incoming texts are free.
 roaming package
 
 ---
+
+## [其他] Roaming Update for your account
+
+**发件人:** TELUS <telusservice@telus.com>
+**日期:** 2026-12-11T23:44:28.000Z
+**摘要:** 
+**待办:** 无
+**GmailID:** 1a267712b26cc866
+
+ TELUS 
+[image: TELUS Logo] 
+Hello,
+Looks like ***-***-0313 has connected to a roaming network in USA.
+Just so you know, if they have a roaming package that covers this 
+destination, their usage will be billed at the rates of that package. 
+Otherwise pay-per-use rates are Voice $1.60/MIN, Data $5/MB, Outgoing texts 
+$0.75/MSG (1 message = 160 characters) (max. 160 characters each). All 
+incoming texts are free.
+***-***-0313 will also receive a text message outlining their active 
+roaming package
+
+---
