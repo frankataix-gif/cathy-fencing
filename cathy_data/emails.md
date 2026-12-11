@@ -17668,3 +17668,17 @@ Left something behind?
 <https://trk.bc.aloyoga.com/uni/ss/c/u001.difxxnH3rjFaRLm-GsiSetThqzvLTLT2hrS7gqwzH2Ye2Nuv2tVuD_aifQ-6ACrl4AHEJWS85Ws0ad625RO9wa2YmHP1HKbwzLi5tPd8QYto0Kr1LK4bo-3XmgTlmGE7kJ2iUJDkQ0VkxV9GXkH64Zx_FrvHNGIv6iJqxOX
 
 ---
+
+## [其他] A message from our CEO: Thank you, and happy holidays from all of us at TELUS
+
+**发件人:** TELUS <telus@email.telus.com>
+**日期:** 2026-12-11T20:51:28.000Z
+**摘要:** 
+**待办:** 无
+**GmailID:** 1a266e0126fe329e
+
+Looking ahead to 2027
+
+Trouble viewing this email? View in  https://t.info.telus.com/r/?id=tdf45177,40d37667,2b211e04&e=Y2lkPXRlbERNMjQwMDQ0OCZiaWQ9MjM0MTE1NDQ3JnAxPSU0MFh2eGdxelBrZ0ZHRFlHYWVUOVhLNFE4aHlPeVFMWkxWTFdZekZIamNaNTAlM0Q&s=KPMUdMMVAUvW3HxMqx0u_HLU9nBppKZo33IOT-Bte70 web browser     https://t.info.telus.com/r/?id=tdf45177,40d37667,2b211e05&e=Y2lkPXRlbERNMjQwMDQ0OCZiaWQ9MjM0MTE1NDQ3JnAxPSU0MFh2eGdxelBrZ0ZHRFlHYWVUOVhLNFE4aHlPeVFMWkxWTFdZekZIamNaNTAlM0Q&s=uM3GvWDwWODYb8pfGWzhSgWGQdx5GL
+
+---
