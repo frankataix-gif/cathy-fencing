@@ -17451,3 +17451,33 @@ Elevated looks all winter long
 ( https://click.emails.aloyoga.com/ls/click?upn=u001.QV1314xvOzHBMZTXVbujrMm6kdsH41jKl0JcCKercSTbU7D6zxsBziSJogGXmHquN9vck7oBWn7jC0IObIwtVg-3D-3DkOXQ_-2F-2FN5zRB8Vr4d3tj4Ql0btEeFKc18gmZ-2F0QE8f5ip-2F3PIc1IEHpMt6oFga0R3oV60tWECT9
 
 ---
+
+## [其他] Loro Piana 手袋
+
+**发件人:** Loro Piana <loropiana@news.loropiana.com>
+**日期:** 2026-12-11T05:03:48.000Z
+**摘要:** 
+**待办:** 无
+**GmailID:** 1a2637c74f0fa3fe
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+假日臻礼
+
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                            
+
+---
