@@ -17828,3 +17828,60 @@ lululemon
         
 
 ---
+
+## [其他] You have successfully enrolled in MileagePlus
+
+**发件人:** MileagePlus Program <MileagePlus_Program@enews.united.com>
+**日期:** 2026-12-11T23:16:04.000Z
+**摘要:** 
+**待办:** 无
+**GmailID:** 1a2676471845dbc2
+
+
+
+
+
+
+
+
+
+
+
+United Airlines - United MileagePlus 
+ 
+
+
+
+ 
+ You've just unlocked a world of rewards and possibilities.
+ 
+ 
+ 
+
+
+
+ 
+
+
+
+
+https://click.enews.united.com/?qs=ABp7ImQiOjUwODcsInQiOjI3MjMsInMiOjEyfQAMAAAAAASx-JE1uBD8xO1TtVN1CLFUH3wl-PAjHcg4ahGGqZK4mATey-zrJY6f0C7nT117pBhwdfqayfp5T4CV00B-VB8z33L_w6LP_a-FdE9k-Ic-ScY 
+
+ MileagePlus # 
+ 
+ 
+ XXXXXNS8
+ 
+ 
+
+ 
+ 
+
+ 
+ 
+ 
+ 
+
+https://click.enews.united.com/?qs=ABp7ImQiOjUwODcsInQiOjI3MjMsInMiOjEyfQAMAAAAAASx
+
+---
