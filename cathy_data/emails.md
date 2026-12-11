@@ -17750,3 +17750,32 @@ lululemon
  
 
 ---
+
+## [其他] Welcome to YVR – You're Connected
+
+**发件人:** Purple <no-reply@purple.ai>
+**日期:** 2026-12-11T22:13:47.000Z
+**摘要:** 
+**待办:** 无
+**GmailID:** 1a2672a81dfc34fb
+
+
+
+  
+    
+      Discover where to eat, shop, and explore while you're here.
+    
+    
+    
+    
+    
+    
+    
+      #outlook a { padding:0; }
+      body { margin:0;padding:0;-webkit-text-size-adjust:100%;-ms-text-size-adjust:100%; }
+      table, td { border-collapse:collapse;mso-table-lspace:0pt;mso-table-rspace:0pt; }
+      img { border:0;height:auto;line-height:100%; outline:none;text-decoration:none;-ms-interpolation-mode:bicubic; }
+      p { display:block;margin:13px 0; }
+ 
+
+---
