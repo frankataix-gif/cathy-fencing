@@ -18108,3 +18108,21 @@ lululemon
 &#847; &zwnj;   &#8199; &#65279; &#847; &zwnj;   &#8199; &#65279; &#847; &zwnj;   &#8199; &#65279; &#847; &zwnj;   &#8199; &#65279; &#847; &zwnj;   &#8199; &#65279; &#847; &zwnj;   &#8199; &#65279; &#847; &zwnj;   &#8199; &#65279; &#847; &zwnj;   &#8199; &#65279; &#847; &zwnj;   &#8199; &#65279;&#847; &zwnj;   &#8199; &#65279;&#847; &zwnj;   &#8199; &#65279;&#847; &zwnj;   &#8199; &#65279;&#847; &zwnj;   &#8199; &#65279;&#847; &zwnj;   &#8199; &#65279;&#847; &zwnj;   
 
 ---
+
+## [Cathy&David] Winter Break, French Reading Book and Grade 7 – Unit 3
+
+**发件人:** Marjan Mahmoudi <marjan.mahmoudi@meadowridge.bc.ca>
+**日期:** 2026-12-12T19:34:13.000Z
+**摘要:** 
+**待办:** 无
+**GmailID:** 1a26bbfc95bb7737
+
+Dear Parents,
+
+As we approach the holidays and winter break, I would first like to take a moment to thank you for your thoughtful gifts and continuous support. Your kindness and encouragement motivate me as I guide your children through their French learning journey within the IB programme.
+
+The IB programme is not an easy journey, but I am very proud to say that our Grade 7 students are adapting extremely well to its expectations and demonstrating wonderful progress.
+
+1. French Reading Bo
+
+---
