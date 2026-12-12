@@ -18040,3 +18040,17 @@ https://canada.michaels.com/?cm_mmc=EMAIL-_-Circular/EOW/Promo-_-20261212_S3_Pro
 &#847; &zwnj;   &#8199; &#65279; &#847; &zwnj;   &#8199; &#65279; &#847; &zwnj;   &#8199; &#65279; &#847; &zwnj;   &#8199; &#65279; &#847; &zwnj;   &#8199; &#65279; &#847; &zwnj;   &#8199; &#65279; &#847; &zwnj;   &#8199; &#65279; &#847; &zwnj;   &#8199; &#65279; &#847; &zwnj;   &#8199; &#65279;&#847; &zwnj;   &#8199; &#65279;&#847; &zwnj;   &#8199; &#65279;&#847; &zwnj;   &#8199; &#65279;&#847; &zwnj;   &#8199; &#65279;&#847; &zwnj;   &#8199; &#65279;&#847; &zwnj;   &#
 
 ---
+
+## [其他] 🥶 Chilly mornings, sorted
+
+**发件人:** Browns Shoes <browns@info.brownsshoes.com>
+**日期:** 2026-12-12T14:10:28.000Z
+**摘要:** 
+**待办:** 无
+**GmailID:** 1a26a974aef01620
+
++ ENDS TOMORROW | Extra 20% off ARTICA boots   BUY NOW, PICK UP
+IN 2 HOURS 
+( http://clicks.brownsshoes.com/ls/click?upn=u001.Mhp6JEW2xr9ulz-2FutIaHMWWnaYqMjHl-2Fa6sTRPXlW8MGCDZA3wFRKpbBSTuHk-2FtrI-2Fou-2FDcVdwzS6F1jcrNNRGMmwFccyCuoJ3IJIOhVziQ-3DuXai_-2F-2FN5zRB8Vr4d3tj4Ql0btEeFKc18gmZ-2F0QE8f5ip-2F3PIc1IEHpMt6oFga0R3oV60tWECT9nDmVT9RKERP09IAOJv0SsqwZIL33hZfYbzROyNLg4n2zsrLL1xKnvCQ6fJnaMZkBKUWOEUj-2B4WIsXTBMQGf1IKMoFzzExnbThLikT6GZNYSLbeKv6Cu8v-2BiKnt4Kb1cq5p4iRHF6SwLnGet-2BpUju-2Fna6RcCYtx7-2
+
+---
