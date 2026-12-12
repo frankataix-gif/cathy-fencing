@@ -18054,3 +18054,21 @@ IN 2 HOURS
 ( http://clicks.brownsshoes.com/ls/click?upn=u001.Mhp6JEW2xr9ulz-2FutIaHMWWnaYqMjHl-2Fa6sTRPXlW8MGCDZA3wFRKpbBSTuHk-2FtrI-2Fou-2FDcVdwzS6F1jcrNNRGMmwFccyCuoJ3IJIOhVziQ-3DuXai_-2F-2FN5zRB8Vr4d3tj4Ql0btEeFKc18gmZ-2F0QE8f5ip-2F3PIc1IEHpMt6oFga0R3oV60tWECT9nDmVT9RKERP09IAOJv0SsqwZIL33hZfYbzROyNLg4n2zsrLL1xKnvCQ6fJnaMZkBKUWOEUj-2B4WIsXTBMQGf1IKMoFzzExnbThLikT6GZNYSLbeKv6Cu8v-2BiKnt4Kb1cq5p4iRHF6SwLnGet-2BpUju-2Fna6RcCYtx7-2
 
 ---
+
+## [其他] 20% off your purchase and 30% off all Sephora Collection ends soon
+
+**发件人:** Sephora Sale <shop@beauty.sephora.com>
+**日期:** 2026-12-12T14:29:05.000Z
+**摘要:** 
+**待办:** 无
+**GmailID:** 1a26aa862c977142
+
+ Sephora 
+
+Save on gifts before the biggest sale of the year is over. 
+‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌  ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌  ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌  ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌  ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌  ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌  ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌  ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌  ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌  ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌  
+
+[image: SEPHORA] 
+<https://app.sephora.com/T/v61000001a26aa84f4daef2966e96c660c0/eba2fb19822d48610000021e
+
+---
