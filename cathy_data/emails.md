@@ -17994,3 +17994,27 @@ Title
 僅適用 Individual 方案，限定 Premium 新使用者。優惠截止時間為 2026年12月31日。之後每月 CA$13.99。可隨時取消。<a href="https://www.spotify.com/ca-en/legal/paid-subscription-terms/">須遵守相關《條款及細則》。</a>按一下按鈕，即可登入 S
 
 ---
+
+## [其他] 👩‍🎨 🎁 BIG savings on gifts for the creative types on your list ->
+
+**发件人:** Michaels <michaels@emdeals.michaels.com>
+**日期:** 2026-12-12T08:22:10.000Z
+**摘要:** 
+**待办:** 无
+**GmailID:** 1a2695882e5a915f
+
+
+
+
+
+
+
+
+
+
+https://view.emdeals.michaels.com/?qs=ACR7ImQiOjUwODgsInQiOjE0OTU1LCJwIjoiVlciLCJzIjoxMH0ACgAAAAAHNIS7zTSxGtOzS2_sfMeShX_nhbMcKNtzqdwEIh5bBYxNzupK4H4ODn3y1U3oPz1hrQpuGuu2Lep1g2TsCfrMllUMC460OODWX8KFX3qlg1DQewQD 
+View in Browser 
+
+https://canada.michaels.com/?cm_mmc=EMAIL-_-Circular/EOW/Promo-_-20261212_S3_Promo_BigGiftSale_WKND_FF_CAN-_-HEADER_LOGO&customerEmail=bmF0YWxpZXd1MTAwQGdtYWlsLmNvbQ==&emId=6f1605b8538a31c0d12bb6dccbf149601f2982644e4fad5bcc1644878f85501c&cm_mmca2=56
+
+---
