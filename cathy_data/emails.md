@@ -18126,3 +18126,39 @@ The IB programme is not an easy journey, but I am very proud to say that our Gra
 1. French Reading Bo
 
 ---
+
+## [其他] 你的 2027 年最愛演出是？敬請期待。
+
+**发件人:** Spotify <no-reply@spotify.com>
+**日期:** 2026-12-12T21:47:04.000Z
+**摘要:** 
+**待办:** 无
+**GmailID:** 1a26c39507fc79df
+
+標題 https://open.spotify.com/concerts
+*你的下一位最愛藝人
+獎落誰家*
+
+
+你知道今年誰拿下你年度總回顧的榜首，但明年換誰成為矚目焦點？ 
+
+藝人影像 1 https://spotify.com/concerts
+
+有時你能從現場演出找到下一位最愛藝人
+
+
+查看即將舉辦的演出 ( https://spotify.com/concerts )
+
+
+-------------
+
+加入 Spotify：
+  * iPhone (https://itunes.apple.com/app/spotify-music/id324684580)
+  * iPad (https://itunes.apple.com/app/spotify-music/id324684580)
+  * Android (https://play.google.com/store/apps/details?id=com.spotify.music)
+  * 其他 (https://www.spotify.com/download/)
+
+
+
+
+---
