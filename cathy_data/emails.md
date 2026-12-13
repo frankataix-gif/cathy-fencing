@@ -18178,3 +18178,31 @@ Finding your chill has never looked better
 ( https://click.emails.aloyoga.com/ls/click?upn=u001.QV1314xvOzHBMZTXVbujrMm6kdsH41jKl0JcCKercSSugO1MaWypQMXDyeu8evmjljT8dm1EBwtui8dielOrKg-3D-3DgEcw_-2F-2FN5zRB8Vr4d3tj4Ql0btEeFKc18gmZ-2F0QE8f5ip-2F3PIc1IEHpMt6oFga0
 
 ---
+
+## [Cathy&David] Special Message from The Parent Guild (week of Dec 14)
+
+**发件人:** Grade 7 Liaison <2032liaison@meadowridge.bc.ca>
+**日期:** 2026-12-13T01:10:07.000Z
+**摘要:** 
+**待办:** 无
+**GmailID:** 1a26cf34d1de0834
+
+Good evening, Grade 7 and 5 families,
+
+Please scroll down for a special message from The Parent Guild.
+
+Kindly,
+Kirstin Carley
+Volunteer Grade Liaison | Grade 7 & 5 Parent | Class of 2032 & 2034
+2032liaison@meadowridge.bc.ca<mailto:2032liaison@meadowridge.bc.ca>
+
+
+________________________________
+From: Guild Chair <Guild.Chair@Meadowridge.bc.ca>
+Sent: Friday, December 11, 2026 4:42 PM
+Subject: Weekly Email - Week of Dec 14
+
+Dear Meadowridge Families,
+What a lovely week it has bee
+
+---
