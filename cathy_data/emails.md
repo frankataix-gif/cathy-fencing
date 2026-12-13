@@ -18273,3 +18273,17 @@ The Grade 7 Christmas Luncheon is on Friday, December 18, including Special Chri
 &#847; &zwnj;   &#8199; &#65279; &#847; &zwnj;   &#8199; &#65279; &#847; &zwnj;   &#8199; &#65279; &#847; &zwnj;   &#8199; &#65279; &#847; &zwnj;   &#8199; &#65279; &#847; &zwnj;   &#8199; &#65279; &#847; &zwnj;   &#8199; &#65279; &#847; &zwnj;   &#8199; &#65279; &#847; &zwnj;   &#8199; &#65279;&#847; &zwnj;   &#8199; &#65279;&#847; &zwnj;   &#8199; &#65279;&#847; &zwnj;   &#8199; &#65279;&#847; &zwnj;   &#8199; &#65279;&#847; &zwnj;   &#8199; &#65279;&#847; &zwnj;   &#
 
 ---
+
+## [其他] 🔥 LAST DAY! EXTRA 20% OFF ARTICA BOOTS
+
+**发件人:** Browns Shoes <browns@info.brownsshoes.com>
+**日期:** 2026-12-13T14:06:49.000Z
+**摘要:** 
+**待办:** 无
+**GmailID:** 1a26fba4ef838935
+
+Your favourite winter boots are on sale. Shop now!   BUY NOW,
+PICK UP IN 2 HOURS 
+( http://clicks.brownsshoes.com/ls/click?upn=u001.Mhp6JEW2xr9ulz-2FutIaHMWWnaYqMjHl-2Fa6sTRPXlW8MGCDZA3wFRKpbBSTuHk-2FtrI-2Fou-2FDcVdwzS6F1jcrNNRHvzFmH-2FyX4Ped3xVZlv3ww-3DT6vW_-2F-2FN5zRB8Vr4d3tj4Ql0btEeFKc18gmZ-2F0QE8f5ip-2F3PIc1IEHpMt6oFga0R3oV60tWECT9nDmVT9RKERP09IAATRzG2bTFEd8vzlLEBEh0tGtQ6kFABTIfwNXfDSMIU3sBtGg1ljTTpgeKcYL0nAWG0gLz91IC9UqxyweshBznra-2BKcTf6i-2BPQxbCGVHmWOQdew8lhkQBFeE-2FFG-2B-2FkLUPtIJBVx50
+
+---
