@@ -18206,3 +18206,20 @@ Dear Meadowridge Families,
 What a lovely week it has bee
 
 ---
+
+## [Cathy&David] Grade 7 Weekly Reminders for Dec 14-18
+
+**发件人:** Grade 7 Liaison <2032liaison@meadowridge.bc.ca>
+**日期:** 2026-12-13T02:04:37.000Z
+**摘要:** 
+**待办:** 无
+**GmailID:** 1a26d253345f22fe
+
+Good evening, Grade 7 Families,
+
+Welcome to the final week of school for 2026!
+Wow, to say, "time flies" is an understatement this year – it's been a whirlwind of activities.
+Thanks in advance to everyone who has contributed and volunteered to support our Grade 7 Middle School activities, athletics, and seasonal celebrations!
+The Grade 7 Christmas Luncheon is on Friday, December 18, including Special Christmas Lunch Boxes hand-crafted by Vanilla Bean Bake Shop, plus accompaniments provided 
+
+---
