@@ -18287,3 +18287,21 @@ PICK UP IN 2 HOURS
 ( http://clicks.brownsshoes.com/ls/click?upn=u001.Mhp6JEW2xr9ulz-2FutIaHMWWnaYqMjHl-2Fa6sTRPXlW8MGCDZA3wFRKpbBSTuHk-2FtrI-2Fou-2FDcVdwzS6F1jcrNNRHvzFmH-2FyX4Ped3xVZlv3ww-3DT6vW_-2F-2FN5zRB8Vr4d3tj4Ql0btEeFKc18gmZ-2F0QE8f5ip-2F3PIc1IEHpMt6oFga0R3oV60tWECT9nDmVT9RKERP09IAATRzG2bTFEd8vzlLEBEh0tGtQ6kFABTIfwNXfDSMIU3sBtGg1ljTTpgeKcYL0nAWG0gLz91IC9UqxyweshBznra-2BKcTf6i-2BPQxbCGVHmWOQdew8lhkQBFeE-2FFG-2B-2FkLUPtIJBVx50
 
 ---
+
+## [其他] Today is the LAST DAY to save 20% on your purchase!
+
+**发件人:** Sephora Sale <shop@beauty.sephora.com>
+**日期:** 2026-12-13T14:58:05.000Z
+**摘要:** 
+**待办:** 无
+**GmailID:** 1a26fe960cdb2e79
+
+ Sephora 
+
+Hurry, Natalie! 
+‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌  ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌  ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌  ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌  ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌  ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌  ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌  ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌  ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌  ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌  
+
+[image: SEPHORA] 
+<https://app.sephora.com/T/v61000001a26fe93547a7a8386e96c660f0/530ef2907b9b467f0000021ef3a0bcc2/530ef290-7b9b-467f-a4a8-b0ea8058c1
+
+---
