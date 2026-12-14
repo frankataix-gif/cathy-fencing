@@ -18495,3 +18495,27 @@ View in Browser
 https://canada.michaels.com/?cm_mmc=EMAIL-_-Brand_Story-_-20261214_S4_CrossCategory_ChristmasDecoratingTraditions_Story_FF_CAN-_-HEADER_LOGO&customerEmail=bmF0YWxpZXd1MTAwQGdtYWlsLmNvbQ==&emId=6f1605b8538a31c0d12bb6dccbf149601f2982644e4fad5bcc1644
 
 ---
+
+## [其他] Premier Estates Christmas information 2026
+
+**发件人:** London Dock Estate Team <noreplies@1783507.brevosend.com>
+**日期:** 2026-12-14T09:37:01.000Z
+**摘要:** 
+**待办:** 无
+**GmailID:** 1a273e9a8cce4c31
+
+ 
+<https://bhidfah.r.bh.d.sendibt3.com/tr/cl/VgWBDle9Ye1BKhu7riA_UFTuP1_yJb8n9e6610My65ZE1h4le7Ya-JjjlvXhosqi5Qg7wGs6BeHfgj5kD_r4C93_5pPWbvUmUxI_dHvgy0mMzWPAc8kuVrOEKzEEBVTMBvtuYmU6cyQCuVBMUfi5g4tP8w1oEFSBYrWJBbZkNzBcagwHhOVaqt3ewrzZPwzH1tEJHkrPWIt7HtghTnTjvuHw_3uYQ_cxM7fFv0DxPdMggTZj-4q1kLTMUO6LFJXKwYx17nK3FC0OOnjYcJag> 
+
+Dear Ms Jingqi Wu,
+
+Dear Residents,
+
+As we approach the festive season, please take note of the following 
+important information:
+
+   - 
+   
+   *Office Closure:* Premier Estat
+
+---
