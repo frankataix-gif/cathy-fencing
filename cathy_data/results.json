@@ -2,6 +2,220 @@
   "results": [
     {
       "tournament": "Nick Itkin Cup SYC & Vet ROC",
+      "event": "Y-12 Women's Foil",
+      "event_id": "45772",
+      "event_class": "",
+      "age_group": "Y12",
+      "date_display": "December 13, 2026",
+      "date_iso": "2026-12-13",
+      "season": "2026-2027",
+      "circuits": [
+        "SYC",
+        "ROC"
+      ],
+      "place": "1 of 93",
+      "seed": "13",
+      "ranked": "",
+      "rating": "U",
+      "total": 93,
+      "bouts": [
+        {
+          "bout": "Pool",
+          "result": "Victory",
+          "score": "5:1",
+          "opponent": "FAN Lauren",
+          "opponent_club": "Golubitsky Fencing Center",
+          "opponent_country": "USA"
+        },
+        {
+          "bout": "Pool",
+          "result": "Victory",
+          "score": "5:0",
+          "opponent": "WANG Irelia",
+          "opponent_club": "LA International Fencing",
+          "opponent_country": "USA"
+        },
+        {
+          "bout": "Pool",
+          "result": "Victory",
+          "score": "5:0",
+          "opponent": "SINGH Aditi",
+          "opponent_club": "Prime Fencing Academy",
+          "opponent_country": "USA"
+        },
+        {
+          "bout": "Pool",
+          "result": "Victory",
+          "score": "5:1",
+          "opponent": "DU Zoey",
+          "opponent_club": "Silicon Valley Fencing Center",
+          "opponent_country": "USA"
+        },
+        {
+          "bout": "Pool",
+          "result": "Victory",
+          "score": "5:1",
+          "opponent": "CHEN Celina",
+          "opponent_club": "Silicon Valley Fencing Center",
+          "opponent_country": "USA"
+        },
+        {
+          "bout": "T64",
+          "result": "Victory",
+          "score": "15:3",
+          "opponent": "GU Ava",
+          "opponent_club": "Golubitsky Fencing Center",
+          "opponent_country": "USA"
+        },
+        {
+          "bout": "T32",
+          "result": "Victory",
+          "score": "15:5",
+          "opponent": "GU Alexandra",
+          "opponent_club": "Bay Area Fencing Club / Bay Area Fencing Club Pleasanton",
+          "opponent_country": "USA"
+        },
+        {
+          "bout": "T16",
+          "result": "Victory",
+          "score": "15:4",
+          "opponent": "CHEN Summer",
+          "opponent_club": "Golubitsky Fencing Center",
+          "opponent_country": "USA"
+        },
+        {
+          "bout": "T8",
+          "result": "Victory",
+          "score": "15:8",
+          "opponent": "ZHU Claire",
+          "opponent_club": "Silicon Valley Fencing Center",
+          "opponent_country": "USA"
+        },
+        {
+          "bout": "T4",
+          "result": "Victory",
+          "score": "15:11",
+          "opponent": "CHOI Jian",
+          "opponent_club": "Golubitsky Fencing Center",
+          "opponent_country": "KOR"
+        },
+        {
+          "bout": "T2",
+          "result": "Victory",
+          "score": "15:5",
+          "opponent": "LAM Dorris Y",
+          "opponent_club": "Silicon Valley Fencing Center",
+          "opponent_country": "USA"
+        }
+      ],
+      "rounds": {
+        "Pool": [
+          {
+            "bout": "Pool",
+            "result": "Victory",
+            "score": "5:1",
+            "opponent": "FAN Lauren",
+            "opponent_club": "Golubitsky Fencing Center",
+            "opponent_country": "USA"
+          },
+          {
+            "bout": "Pool",
+            "result": "Victory",
+            "score": "5:0",
+            "opponent": "WANG Irelia",
+            "opponent_club": "LA International Fencing",
+            "opponent_country": "USA"
+          },
+          {
+            "bout": "Pool",
+            "result": "Victory",
+            "score": "5:0",
+            "opponent": "SINGH Aditi",
+            "opponent_club": "Prime Fencing Academy",
+            "opponent_country": "USA"
+          },
+          {
+            "bout": "Pool",
+            "result": "Victory",
+            "score": "5:1",
+            "opponent": "DU Zoey",
+            "opponent_club": "Silicon Valley Fencing Center",
+            "opponent_country": "USA"
+          },
+          {
+            "bout": "Pool",
+            "result": "Victory",
+            "score": "5:1",
+            "opponent": "CHEN Celina",
+            "opponent_club": "Silicon Valley Fencing Center",
+            "opponent_country": "USA"
+          }
+        ],
+        "T64": [
+          {
+            "bout": "T64",
+            "result": "Victory",
+            "score": "15:3",
+            "opponent": "GU Ava",
+            "opponent_club": "Golubitsky Fencing Center",
+            "opponent_country": "USA"
+          }
+        ],
+        "T32": [
+          {
+            "bout": "T32",
+            "result": "Victory",
+            "score": "15:5",
+            "opponent": "GU Alexandra",
+            "opponent_club": "Bay Area Fencing Club / Bay Area Fencing Club Pleasanton",
+            "opponent_country": "USA"
+          }
+        ],
+        "T16": [
+          {
+            "bout": "T16",
+            "result": "Victory",
+            "score": "15:4",
+            "opponent": "CHEN Summer",
+            "opponent_club": "Golubitsky Fencing Center",
+            "opponent_country": "USA"
+          }
+        ],
+        "T8": [
+          {
+            "bout": "T8",
+            "result": "Victory",
+            "score": "15:8",
+            "opponent": "ZHU Claire",
+            "opponent_club": "Silicon Valley Fencing Center",
+            "opponent_country": "USA"
+          }
+        ],
+        "T4": [
+          {
+            "bout": "T4",
+            "result": "Victory",
+            "score": "15:11",
+            "opponent": "CHOI Jian",
+            "opponent_club": "Golubitsky Fencing Center",
+            "opponent_country": "KOR"
+          }
+        ],
+        "T2": [
+          {
+            "bout": "T2",
+            "result": "Victory",
+            "score": "15:5",
+            "opponent": "LAM Dorris Y",
+            "opponent_club": "Silicon Valley Fencing Center",
+            "opponent_country": "USA"
+          }
+        ]
+      },
+      "source_url": "https://fencingtracker.com/event/45772/results"
+    },
+    {
+      "tournament": "Nick Itkin Cup SYC & Vet ROC",
       "event": "Y-14 Women's Foil",
       "event_id": "45654",
       "event_class": "",

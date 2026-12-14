@@ -1,15 +1,36 @@
 # 比赛成绩 / Results
 
-自动从 FencingTracker 抓取，最后更新：2026-12-14 02:51:38
+自动从 FencingTracker 抓取，最后更新：2026-12-14 23:49:23
 
 ## 概览
 
 | 日期 | 赛事 | 项目 | 名次 | 参赛人数 | 种子 | 评分 |
 |------|------|------|------|----------|------|------|
+| December 13, 2026 | Nick Itkin Cup SYC & Vet ROC | Y-12 Women's Foil | 1 of 93 | 93 | 13 | U |
 | December 12, 2026 | Nick Itkin Cup SYC & Vet ROC | Y-14 Women's Foil | 3 of 108 | 108 | 82 | U |
 | September 27, 2026 | 2nd BBFC Duel in the Desert SYC & RCC | Y-12 Women's Foil | 1 of 81 | 81 | 61 | U |
 | September 26, 2026 | 2nd BBFC Duel in the Desert SYC & RCC | Y-14 Women's Foil | 50 of 102 | 102 | 97 | U |
 | September 7, 2026 | Fortune ROC/RJCC/RYC | Y-14 Women's Foil | 21 of 86 | 86 | 50 | U |
+
+## December 13, 2026 · Nick Itkin Cup SYC & Vet ROC
+- 赛季：2026-2027
+- 赛事级别：SYC, ROC
+- 项目：Y-12 Women's Foil (, Y12)
+- 名次：1 of 93
+- 种子：13
+- 评分：U
+- 对手记录：
+  - Pool: FAN Lauren (Golubitsky Fencing Center) 5:1 Victory
+  - Pool: WANG Irelia (LA International Fencing) 5:0 Victory
+  - Pool: SINGH Aditi (Prime Fencing Academy) 5:0 Victory
+  - Pool: DU Zoey (Silicon Valley Fencing Center) 5:1 Victory
+  - Pool: CHEN Celina (Silicon Valley Fencing Center) 5:1 Victory
+  - T64: GU Ava (Golubitsky Fencing Center) 15:3 Victory
+  - T32: GU Alexandra (Bay Area Fencing Club / Bay Area Fencing Club Pleasanton) 15:5 Victory
+  - T16: CHEN Summer (Golubitsky Fencing Center) 15:4 Victory
+  - T8: ZHU Claire (Silicon Valley Fencing Center) 15:8 Victory
+  - T4: CHOI Jian (Golubitsky Fencing Center) 15:11 Victory
+  - T2: LAM Dorris Y (Silicon Valley Fencing Center) 15:5 Victory
 
 ## December 12, 2026 · Nick Itkin Cup SYC & Vet ROC
 - 赛季：2026-2027
