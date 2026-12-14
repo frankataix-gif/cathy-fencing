@@ -1,6 +1,218 @@
 {
   "results": [
     {
+      "tournament": "Nick Itkin Cup SYC & Vet ROC",
+      "event": "Y-14 Women's Foil",
+      "event_id": "45654",
+      "event_class": "",
+      "age_group": "Y14",
+      "date_display": "December 12, 2026",
+      "date_iso": "2026-12-12",
+      "season": "2026-2027",
+      "circuits": [
+        "SYC",
+        "ROC"
+      ],
+      "place": "3 of 108",
+      "seed": "82",
+      "ranked": "Not ranked",
+      "rating": "U",
+      "total": 108,
+      "bouts": [
+        {
+          "bout": "Pool",
+          "result": "Victory",
+          "score": "5:1",
+          "opponent": "QIAO Lori-Ann",
+          "opponent_club": "Team Touche Fencing Center",
+          "opponent_country": "USA"
+        },
+        {
+          "bout": "Pool",
+          "result": "Victory",
+          "score": "5:0",
+          "opponent": "LEE Madison",
+          "opponent_club": "Halberstadt Fencers' Club",
+          "opponent_country": "USA"
+        },
+        {
+          "bout": "Pool",
+          "result": "Victory",
+          "score": "5:3",
+          "opponent": "PARK Lauren",
+          "opponent_club": "Precision Athletics Fencing Club",
+          "opponent_country": "USA"
+        },
+        {
+          "bout": "Pool",
+          "result": "Victory",
+          "score": "5:1",
+          "opponent": "WANG Muse",
+          "opponent_club": "Silicon Valley Fencing Center",
+          "opponent_country": "USA"
+        },
+        {
+          "bout": "Pool",
+          "result": "Victory",
+          "score": "5:0",
+          "opponent": "LU Abigail",
+          "opponent_club": "Elite International Fencers Club",
+          "opponent_country": "USA"
+        },
+        {
+          "bout": "Pool",
+          "result": "Victory",
+          "score": "5:3",
+          "opponent": "MAHAPATRA Alisha",
+          "opponent_club": "Rain City Fencing Center",
+          "opponent_country": "USA"
+        },
+        {
+          "bout": "T64",
+          "result": "Victory",
+          "score": "15:3",
+          "opponent": "RANAT Saira",
+          "opponent_club": "Socal Fencing Center",
+          "opponent_country": "USA"
+        },
+        {
+          "bout": "T32",
+          "result": "Victory",
+          "score": "15:1",
+          "opponent": "YANG Hanli",
+          "opponent_club": "LA International Fencing",
+          "opponent_country": "USA"
+        },
+        {
+          "bout": "T16",
+          "result": "Victory",
+          "score": "15:4",
+          "opponent": "PARK Lauren",
+          "opponent_club": "Precision Athletics Fencing Club",
+          "opponent_country": "USA"
+        },
+        {
+          "bout": "T8",
+          "result": "Victory",
+          "score": "15:9",
+          "opponent": "KENSICKI Phoebe",
+          "opponent_club": "LA International Fencing",
+          "opponent_country": "USA"
+        },
+        {
+          "bout": "T4",
+          "result": "Defeat",
+          "score": "13:15",
+          "opponent": "ZHANG ZiRui",
+          "opponent_club": "Socal Fencing Center",
+          "opponent_country": "CHN"
+        }
+      ],
+      "rounds": {
+        "Pool": [
+          {
+            "bout": "Pool",
+            "result": "Victory",
+            "score": "5:1",
+            "opponent": "QIAO Lori-Ann",
+            "opponent_club": "Team Touche Fencing Center",
+            "opponent_country": "USA"
+          },
+          {
+            "bout": "Pool",
+            "result": "Victory",
+            "score": "5:0",
+            "opponent": "LEE Madison",
+            "opponent_club": "Halberstadt Fencers' Club",
+            "opponent_country": "USA"
+          },
+          {
+            "bout": "Pool",
+            "result": "Victory",
+            "score": "5:3",
+            "opponent": "PARK Lauren",
+            "opponent_club": "Precision Athletics Fencing Club",
+            "opponent_country": "USA"
+          },
+          {
+            "bout": "Pool",
+            "result": "Victory",
+            "score": "5:1",
+            "opponent": "WANG Muse",
+            "opponent_club": "Silicon Valley Fencing Center",
+            "opponent_country": "USA"
+          },
+          {
+            "bout": "Pool",
+            "result": "Victory",
+            "score": "5:0",
+            "opponent": "LU Abigail",
+            "opponent_club": "Elite International Fencers Club",
+            "opponent_country": "USA"
+          },
+          {
+            "bout": "Pool",
+            "result": "Victory",
+            "score": "5:3",
+            "opponent": "MAHAPATRA Alisha",
+            "opponent_club": "Rain City Fencing Center",
+            "opponent_country": "USA"
+          }
+        ],
+        "T64": [
+          {
+            "bout": "T64",
+            "result": "Victory",
+            "score": "15:3",
+            "opponent": "RANAT Saira",
+            "opponent_club": "Socal Fencing Center",
+            "opponent_country": "USA"
+          }
+        ],
+        "T32": [
+          {
+            "bout": "T32",
+            "result": "Victory",
+            "score": "15:1",
+            "opponent": "YANG Hanli",
+            "opponent_club": "LA International Fencing",
+            "opponent_country": "USA"
+          }
+        ],
+        "T16": [
+          {
+            "bout": "T16",
+            "result": "Victory",
+            "score": "15:4",
+            "opponent": "PARK Lauren",
+            "opponent_club": "Precision Athletics Fencing Club",
+            "opponent_country": "USA"
+          }
+        ],
+        "T8": [
+          {
+            "bout": "T8",
+            "result": "Victory",
+            "score": "15:9",
+            "opponent": "KENSICKI Phoebe",
+            "opponent_club": "LA International Fencing",
+            "opponent_country": "USA"
+          }
+        ],
+        "T4": [
+          {
+            "bout": "T4",
+            "result": "Defeat",
+            "score": "13:15",
+            "opponent": "ZHANG ZiRui",
+            "opponent_club": "Socal Fencing Center",
+            "opponent_country": "CHN"
+          }
+        ]
+      },
+      "source_url": "https://fencingtracker.com/event/45654/results"
+    },
+    {
       "tournament": "2nd BBFC Duel in the Desert SYC & RCC",
       "event": "Y-12 Women's Foil",
       "event_id": "43243",
