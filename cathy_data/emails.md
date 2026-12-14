@@ -18471,3 +18471,27 @@ Luxe essentials for your next wintry getaway.
 ͏‌ 
 
 ---
+
+## [其他] UP TO 50% OFF: 10 days left!
+
+**发件人:** Michaels <michaels@emdeals.michaels.com>
+**日期:** 2026-12-14T08:22:59.000Z
+**摘要:** 
+**待办:** 无
+**GmailID:** 1a273a603671608f
+
+
+
+
+
+
+
+
+
+
+https://view.emdeals.michaels.com/?qs=ACR7ImQiOjUwOTAsInQiOjE0OTU1LCJwIjoiVlciLCJzIjoxMH0ACgAAAAAHQd-6zM9A9y41yw-95o3JxBBDGs_xEbIB8Pc9nB0kWxDybd-oykFuG_QRgpqE5nUPaQkqnGdYUolP_fcQCyyWErLuo8JthEscF97285teSSRoDgBRmQ 
+View in Browser 
+
+https://canada.michaels.com/?cm_mmc=EMAIL-_-Brand_Story-_-20261214_S4_CrossCategory_ChristmasDecoratingTraditions_Story_FF_CAN-_-HEADER_LOGO&customerEmail=bmF0YWxpZXd1MTAwQGdtYWlsLmNvbQ==&emId=6f1605b8538a31c0d12bb6dccbf149601f2982644e4fad5bcc1644
+
+---
