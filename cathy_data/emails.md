@@ -18569,3 +18569,23 @@ Need help? Visit th
 &#847; &zwnj;   &#8199; &#65279; &#847; &zwnj;   &#8199; &#65279; &#847; &zwnj;   &#8199; &#65279; &#847; &zwnj;   &#8199; &#65279; &#847; &zwnj;   &#8199; &#65279; &#847; &zwnj;   &#8199; &#65279; &#847; &zwnj;   &#8199; &#65279; &#847; &zwnj;   &#8199; &#65279; &#847; &zwnj;   &#8199; &#65279;&#847; &zwnj;   &#8199; &#65279;&#847; &zwnj;   &#8199; &#65279;&#847; &zwnj;   &#8199; &#65279;&#847; &zwnj;   &#8199; &#65279;&#847; &zwnj;   &#8199; &#65279;&#847; &zwnj;   &#
 
 ---
+
+## [其他] Notice : New Parking Information
+
+**发件人:** London Dock Estate Team <noreplies@1783507.brevosend.com>
+**日期:** 2026-12-14T12:36:28.000Z
+**摘要:** 
+**待办:** 无
+**GmailID:** 1a2748df1fb98f60
+
+ 
+<https://bhidfah.r.bh.d.sendibt3.com/tr/cl/rtW66oBHiiCMm9OTm9reCqUtsqkOfEjZ3W1tOcBiGyojkvluVbcAjNGvtyOkhn6dWEcMujll7IjYaIi_qTDhztgWmj0jc2GJEAHmKuR9nAJzIlNa4XINZP7J_YdQs6QcywGYSIRWeBC8LAvDqB44WZ8-kfQtGEKdamILPkXCJF0CFjCGPNWeqn8d0CUCXht5rJMWPvpiETqzWroPYX309W9riv7hDyJ--j322U6xe4pUq54lKOGBrJ7zWAl5MTxaEHbJ4gS5JT8m7XoZCABD> 
+
+Dear Ms Jingqi Wu,
+
+Dear Residents,
+
+As residents will be aware, London Dock currently offers pay-and-display 
+parking facilities for those requiring short-term parking within
+
+---
