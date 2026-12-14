@@ -18414,3 +18414,16 @@ lululemon
   
 
 ---
+
+## [生活旅行] 聯合航空限時優惠✈️直飛美國 HK$4,XXX 起
+
+**发件人:** "Trip.com" <Trip.com@newsletter.trip.com>
+**日期:** 2026-12-14T00:24:02.000Z
+**摘要:** 
+**待办:** 无
+**GmailID:** 1a271ef5eb98d6d4
+
+香港飛曼谷低至 HK$1,916，紐約 HK$4,XXX 起，出年復活節出發都得👉
+<https://deeplink.trip.com/forward/middlepages/?targetUrl=https%3A%2F%2Fhk.trip.com%2Findex%3Flocale%3Dzh_hk%26allianceid%3D324048%26edm_id%3DSGP-NOR-33981-101563229-1797207841582.35%26ouid%3D575899.HK-20261214-edm-UApromo.2026-12-14_8_0.20261214.zh_HK.%26sid%3D1520828%26trip_in_aid%3D1023%26trip_in_ouid%3D575899.HK-20261214-edm-UApromo.2026-12-14_8_0.20261214.zh_HK.%26trip_in_sid%3D1121&bizData=eyJldmVudCI6ImNsaWNrIiwia2V5IjoiU0dQLU5PUi0zMzk4MS0xMDE1Nj
+
+---
