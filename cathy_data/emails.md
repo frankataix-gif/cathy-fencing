@@ -18427,3 +18427,19 @@ lululemon
 <https://deeplink.trip.com/forward/middlepages/?targetUrl=https%3A%2F%2Fhk.trip.com%2Findex%3Flocale%3Dzh_hk%26allianceid%3D324048%26edm_id%3DSGP-NOR-33981-101563229-1797207841582.35%26ouid%3D575899.HK-20261214-edm-UApromo.2026-12-14_8_0.20261214.zh_HK.%26sid%3D1520828%26trip_in_aid%3D1023%26trip_in_ouid%3D575899.HK-20261214-edm-UApromo.2026-12-14_8_0.20261214.zh_HK.%26trip_in_sid%3D1121&bizData=eyJldmVudCI6ImNsaWNrIiwia2V5IjoiU0dQLU5PUi0zMzk4MS0xMDE1Nj
 
 ---
+
+## [其他] When the Outfit IS the Jacket
+
+**发件人:** ALO <notification@emails.aloyoga.com>
+**日期:** 2026-12-14T02:17:40.000Z
+**摘要:** 
+**待办:** 无
+**GmailID:** 1a272576df398284
+
+Outwear styles we can't get enough of
+‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌
+
+ ALO 
+( https://click.emails.aloyoga.com/ls/click?upn=u001.QV1314xvOzHBMZTXVbujrMm6kdsH41jKl0JcCKercST0HwtMNj2ufHhDrBBtdKZ66s1BxuAmZVX2S9eFtlluiA-3D-3DD8Yw_-2F-2FN5zRB8Vr4d3tj4Ql0btEeFKc18gmZ-2F0QE8f5ip-2F3PIc1IEHpMt6oFga0R3oV6
+
+---
