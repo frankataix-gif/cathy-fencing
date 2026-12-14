@@ -18657,3 +18657,16 @@ DELIVERY. GET IT IN 48 HOURS.
 
 
 ---
+
+## [其他] Full Self-Driving (Supervised) Subscription Confirmation
+
+**发件人:** Tesla <noreply@tesla.com>
+**日期:** 2026-12-14T23:29:24.000Z
+**摘要:** 
+**待办:** 无
+**GmailID:** 1a276e3b8eccac5b
+
+Tesla
+[https://link.tesla.com/ls/click?upn=u001.pWUC6dM8Msun3LxPCegEXK2iwXgo4rPue6ahHxGd5kTRoFJ8uyMa7dLLIbbIdaZYXTk-2F3ghHvcmuAwlUqPpZ3bFlPOAvVQUsEmAY-2FL-2BjlgEgem-2FVGR52cNg4XwZlpYWAU2qX3j9k2fsvdXXCIQ8rPg-3D-3D9JIS_-2F-2FN5zRB8Vr4d3tj4Ql0btEeFKc18gmZ-2F0QE8f5ip-2F3PGUXohnShT9P63QE7M-2F8CvJLJ4hiB79msDl6owk2Y1yjkxNj-2Fzc4IsU8tRZeuFgRw1Wc6-2FKLDsTWysddUiODlxmbv00-2BgfcrtwKcDkPqBYF4R8csVveDkyXfahunlzEEso3nSDK4dCX0qICDnzkee8bN-2Fh5l2DYpuoYB2VC4QMV-2FeqYu2F-2BMpDuQqMI4e3xhZ5A0-2FsXwQuOEMjsg4CWHoY8s
+
+---
