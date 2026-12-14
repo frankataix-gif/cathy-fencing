@@ -18683,3 +18683,16 @@ Tesla
 [https://link.tesla.com/ls/click?upn=u001.pWUC6dM8Msun3LxPCegEXK2iwXgo4rPue6ahHxGd5kTRoFJ8uyMa7dLLIbbIdaZYXTk-2F3ghHvcmuAwlUqPpZ3bFlPOAvVQUsEmAY-2FL-2BjlgEgem-2FVGR52cNg4XwZlpYWAU2qX3j9k2fsvdXXCIQ8rPg-3D-3DJipi_-2F-2FN5zRB8Vr4d3tj4Ql0btEeFKc18gmZ-2F0QE8f5ip-2F3PGUXohnShT9P63QE7M-2F8CvJLJ4hiB79msDl6owk2Y1yjkxNj-2Fzc4IsU8tRZeuFgRwwp6CdcqjL-2BGitAgRkfMvs-2FuhSbuvQ-2F2OpmrBfdoilRaS8cDn-2BfjTDUbo6vBB-2F-2BNyEDJEwuqGxevc0gZn9QwPnR3CNUYCL4C78rcsS-2F71OCi10QfG7LRAakSX9bcKNvgNeQUIM7nkQcmSe-2BZixhD
 
 ---
+
+## [其他] Your Full Self-Driving (Supervised) Trial starts now!
+
+**发件人:** Tesla <noreply@tesla.com>
+**日期:** 2026-12-14T23:29:13.000Z
+**摘要:** 
+**待办:** 无
+**GmailID:** 1a276e38e2375305
+
+Tesla
+[https://link.tesla.com/ls/click?upn=u001.pWUC6dM8Msun3LxPCegEXFJF-2BJW-2BSZ-2BIWFRXCBaQqr7-2BmTHJrIffG556J-2BS-2FPC5UhctArpNsRVZmaTn2LIC1X8Cumu19JTGR1PcMcXqo42NzCpJeId9RWzI8y76R5UYZKgkVL3-2FHoBUgoOaAjtW-2Bjt1nVgOnVcp0GmqhpXwjKvcwfGfTjWI-2FJJnRxXYaN0-2B0raiH_-2F-2FN5zRB8Vr4d3tj4Ql0btEeFKc18gmZ-2F0QE8f5ip-2F3PGUXohnShT9P63QE7M-2F8CvJLJ4hiB79msDl6owk2Y1yjkxNj-2Fzc4IsU8tRZeuFgRwCN-2Bz5hM2E6ZpvfB1wZwBV3h6yljfdZO1jMd74p25HWviHL3Ak02TZvReGVh9bOye-2FFj8-2Fb9aKn2h8c0vw-2BOsaecfSY9TM3NeK6SEWbGFwr-
+
+---
