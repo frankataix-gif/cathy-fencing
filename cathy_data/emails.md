@@ -19082,3 +19082,29 @@ On Dec 15, 2026 at 20:17 +0000, Marjan Mahmoudi <marjan.mahmoudi@meadowridge.bc.
 > As the students are currently in Spanish Week, Cathy will need to ask her Spanish teacher, Mrs. Villadie
 
 ---
+
+## [其他] Your opinion matters to TELUS!
+
+**发件人:** TELUS Survey <telus@horizons.confirmit.ca>
+**日期:** 2026-12-15T22:06:48.000Z
+**摘要:** 
+**待办:** 无
+**GmailID:** 1a27bbe726871def
+
+
+
+[image: j9] 
+
+Trouble viewing this email? *Click here to start survey* 
+<https://horizons.confirmit.ca/wix/p183674863212.aspx?__sid__=KoAzRJiCjdph3-KBO6YK6tudttJiTTtL1Qx5iD-KMtw63V83F_-Ry5H0GH461V-Q8DWfVGDF30JFR9zF3IFAOQ2&dnc=0&l=9> 
+
+[image: j9] 
+
+Dear Jingqi,
+
+At TELUS, part of putting our customers first means listening to you! 
+Recently, you travelled outside of Canada and used your phone. To help us 
+better support you along your journey with TELUS, please complete this 
+short 5 minute su
+
+---
