@@ -18935,3 +18935,21 @@ Check them out before they’re gone!
   ­
 
 ---
+
+## [生活旅行] Important Update Regarding Recent Fire Alarm Activations
+
+**发件人:** "Smith & Farrow Rental Resident Care" <residentcare@boffo.ca>
+**日期:** 2026-12-15T18:35:41.000Z
+**摘要:** 
+**待办:** 无
+**GmailID:** 1a27afd4e5455d67
+
+Dear Residents,
+
+We recognize that the recent fire alarm activations, particularly those occurring overnight and in the early morning, have caused inconvenience and disruption to residents. We would like to provide further information regarding these incidents and the steps being taken to investigate them.
+
+Interconnected Fire Alarm Systems
+
+The North and South Towers of the Smith & Farrow development have interconnected fire alarm systems. An alarm originating in the North Tower parkade (
+
+---
