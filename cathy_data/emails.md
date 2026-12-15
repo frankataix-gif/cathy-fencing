@@ -18916,3 +18916,22 @@ Check them out before they’re gone!
 <https://app.sephora.com/T/v61000001a27aadd88993df1d369ff0b33c/3d138eb154dd45640000021ef3a0bcc2/3d138eb1-54dd-
 
 ---
+
+## [其他] Two orders, 40% easier on your wallet
+
+**发件人:** DoorDash <no-reply@doordash.com>
+**日期:** 2026-12-15T17:43:29.000Z
+**摘要:** 
+**待办:** 无
+**GmailID:** 1a27acd609b2dc4d
+
+ DoorDash Email Here’s your sign. 
+͏ ‌     ­ ͏ ‌     ­ ͏ ‌     ­ ͏ ‌     ­ ͏ ‌     ­ ͏ ‌     ­ ͏ ‌     ­ ͏ ‌   
+  ­ ͏ ‌     ­ ͏ ‌     ­ ͏ ‌     ­ ͏ ‌     ­ ͏ ‌     ­ ͏ ‌     ­ ͏ ‌     ­ ͏ 
+‌     ­ ͏ ‌     ­ ͏ ‌     ­ ͏ ‌     ­ ͏ ‌     ­ ͏ ‌     ­ ͏ ‌     ­ ͏ ‌     
+­ ͏ ‌     ­ ͏ ‌     ­ ͏ ‌     ­ ͏ ‌     ­ ͏ ‌     ­ ͏ ‌     ­ ͏ ‌     ­ ͏ ‌ 
+    ­ ͏ ‌     ­ ͏ ‌     ­ ͏ ‌     ­ ͏ ‌     ­ ͏ ‌     ­ ͏ ‌     ­ ͏ ‌     ­ 
+͏ ‌     ­ ͏ ‌     ­ ͏ ‌     ­ ͏ ‌     ­ ͏ ‌     ­ ͏ ‌     ­ ͏ ‌     ­ ͏ ‌   
+  ­
+
+---
