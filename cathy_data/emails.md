@@ -18858,3 +18858,23 @@ DELIVERY. GET IT IN 48 HOURS.
 ( http://clicks.brownsshoes.com/ls/click?upn=u001.Mhp6JEW2xr9ulz-2FutIaHMWWnaYqMjHl-2Fa6sTRPXlW8MGCDZA3wFRKpbBSTuHk-2FtrI-2Fou-2FDcVdwzS6F1jcrNNRGTYyhXT1W2pLhvRUsgJPBE-3DP6NU_-2F-2FN5zRB8Vr4d3tj4Ql0btEeFKc18gmZ-2F0QE8f5ip-2F3PIc1IEHpMt6oFga0R3oV60tWECT9nDmVT9RKERP09IAO9Y3vbefnVhUduVKGtPEaC7hq3mH2OU59UzSIGfNW8yjAIzZVpkjNQL8EmPC4BsU3AHbetJJ8NcyNkrGwxVGlSR39yHpROIO5B6oy3yo-2B8eHCcDJsrGRutw7O3LKkkj-2FjdIQM
 
 ---
+
+## [其他] Resident Update - Wetside Project - 15/12/26
+
+**发件人:** London Dock Estate Team <noreplies@1783507.brevosend.com>
+**日期:** 2026-12-15T15:01:10.000Z
+**摘要:** 
+**待办:** 无
+**GmailID:** 1a27a38c73591b46
+
+ 
+<https://bhidfah.r.bh.d.sendibt3.com/tr/cl/z12wo3glk3FU5uB95gCN55nFhinFInNVBf-ImREsWbitfkAOhgrxriXjVb5LzhKSxH-W8J12yGVi4nI3DHvL0h9vCzh4Y9F5Oq4BJjKUdKx4OOisRJsv8M7AI7st9ffCscnych5jfOoucbjvMsOCCJ919njgW9Q7tHVOpmmWqVVJ1FyGdS4kVFdBVXWl8slaY6wSDXehfzyfUZMrQNyKFTvcF1yKA-2IXP7eXJeDezTuPTW8B5jMbodNArwmY-gOLpojhZ2b2paIwV0Z2c201NXP-g> 
+
+Dear Ms Jingqi Wu,
+
+We wish to thank you for your continued patience whilst we updated you on 
+the ongoing works to the pool facilities.
+
+*Progress on the current repair
+
+---
