@@ -18778,3 +18778,24 @@ running.
 We apologise for any inconvenience caused during the disruption and 
 
 ---
+
+## [其他] FW: Lancer Square - Conduct Towards Concierge Team
+
+**发件人:** Lancer Square General Manager <LancerSquareGM@jaresidential.com>
+**日期:** 2026-12-15T10:32:23.000Z
+**摘要:** 
+**待办:** 无
+**GmailID:** 1a27942e205d09bf
+
+Good morning, Natalie,
+I am sorry to bring you such a negative report however you should be aware of the below incident reported to me...
+
+Hello Josh,
+
+I hope this email finds you well.
+
+I would like to bring to your attention a very disturbing event that happen last night ( Saturday at 21:21) during Coffi's shift with the resident from apt 01 B2, again. Coffi gave a handover in detail about everything that happened.
+
+On their return home, the residents (mother and son) couldn't open B2
+
+---
