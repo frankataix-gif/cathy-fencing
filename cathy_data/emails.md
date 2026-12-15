@@ -19058,3 +19058,27 @@ If Mrs. Villadiego agrees, I would be happy to arrange the assessments for tomor
 Please note that these arrangements will only be possib
 
 ---
+
+## [Cathy&David] Re: Cathy – Reading and Speaking Assessments
+
+**发件人:** natalie <nataliewu100@gmail.com>
+**日期:** 2026-12-15T20:18:11.000Z
+**摘要:** 
+**待办:** 无
+**方向:** 发出
+**GmailID:** 1a27b543eb79fbd8
+
+Dear Mlle. Mahmoudi,
+
+Thank you for the update. I will have Cathy speak with Mrs. Villadiego first thing to request permission for tomorrow's assessments.
+
+Thank you for arranging this.
+
+Warm regards,
+Natalie
+On Dec 15, 2026 at 20:17 +0000, Marjan Mahmoudi <marjan.mahmoudi@meadowridge.bc.ca>, wrote:
+> Dear Natalie,
+> Thank you very much for your prompt response and understanding.
+> As the students are currently in Spanish Week, Cathy will need to ask her Spanish teacher, Mrs. Villadie
+
+---
