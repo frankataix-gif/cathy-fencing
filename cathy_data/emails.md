@@ -18758,3 +18758,23 @@ View in Browser
 https://canada.michaels.com/?cm_mmc=EMAIL-_-DCE-_-CAN_DCE_Template2-_-HEADER_LOGO&customerEmail=bmF0YWxpZXd1MTAwQGdtYWlsLmNvbQ==&emId=6f1605b8538a31c0d12bb6dccbf149601f2982644e4fad5bcc1644878f85501c&cm_mmca2=&mi_u=6d287df482534f5b467cd7b0820e8aecbc75d1
 
 ---
+
+## [其他] Concierge Landline Back in Service
+
+**发件人:** London Dock Estate Team <noreplies@1783507.brevosend.com>
+**日期:** 2026-12-15T09:33:30.000Z
+**摘要:** 
+**待办:** 无
+**GmailID:** 1a2790ccc6e42021
+
+ 
+<https://bhidfah.r.af.d.sendibt2.com/tr/cl/lwmucKScFWH5nfRqMkP8C3H_391zLcuI0l64JejCOqVgLoUtXlbqFxXnzvxAje_OwdoaOZ6LxknB8xDlHDoF-_FQzqIlzGXyzivDBqjm4Nr6C7tzNuEmjZ1nsCopJgG5s39v9ifo32dpDTWmENPm5aaxDXi7zGJsgkcY011HFLMYQ8H6HJJjLOBqFvcrNZpaJilHMbcA2KJm8WsxCZlOdyBZ1pJZFja_NSDUFik5IIJ4XYYCQefF44I6E4pYXliGQFYS9jGvnjXiWcL1Jg5m> 
+
+Dear Ms Jingqi Wu,
+
+We are pleased to inform you that our Concierge landline is now back up and 
+running.
+
+We apologise for any inconvenience caused during the disruption and 
+
+---
