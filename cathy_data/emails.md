@@ -18878,3 +18878,23 @@ the ongoing works to the pool facilities.
 *Progress on the current repair
 
 ---
+
+## [其他] 10% off your coffee at Urban Baristas London Dock
+
+**发件人:** London Dock Estate Team <noreplies@1783507.brevosend.com>
+**日期:** 2026-12-15T15:49:46.000Z
+**摘要:** 
+**待办:** 无
+**GmailID:** 1a27a65483a75826
+
+ 
+<https://bhidfah.r.af.d.sendibt2.com/tr/cl/-NijDpBFqLGcXl950r0YptIJoAhwcOV9PYhS8AsZwwCcWoaAfU__xYAgnZ-8ekWTEuQKRBPD2GTcqsKaej7KbtNIiEipTxv1hy8btLKhpVP5J8q7EDvwxxAXokbCMwgFM7LajS43Rwh8WFevBrtIlLeySTu4wvqgf7UF-qxQ7Udu2-V2iN6UaXYHaBMnPhB1Vho87-D5t5l-Q5Lv0IIcZGiFyarer3hXpgJv3g5JUnu_eLHBnZhSNpABs7ALjB_6QsBMsEnlXMq1ovxtzRRTb85WrA> 
+
+Dear Ms Jingqi Wu,
+
+G'day, London Dock neighbours!
+
+A cup of truly Aussie coffee is just around the corner. Pop into Urban 
+Baristas London Dock for flatties, long black
+
+---
