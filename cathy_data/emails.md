@@ -18821,3 +18821,26 @@ On their return home, the residents (mother and son) couldn't open B2
 &#847; &zwnj;   &#8199; &#65279; &#847; &zwnj;   &#8199; &#65279; &#847; &zwnj;   &#8199; &#65279; &#847; &zwnj;   &#8199; &#65279; &#847; &zwnj;   &#8199; &#65279; &#847; &zwnj;   &#8199; &#65279; &#847; &zwnj;   &#8199; &#65279; &#847; &zwnj;   &#8199; &#65279; &#847; &zwnj;   &#8199; &#65279;&#847; &zwnj;   &#8199; &#65279;&#847; &zwnj;   &#8199; &#65279;&#847; &zwnj;   &#8199; &#65279;&#847; &zwnj;   &#8199; &#65279;&#847; &zwnj;   &#8199; &#65279;&#847; &zwnj;   &#
 
 ---
+
+## [其他] Emery Wharf - fire door inspections, make a booking- apartment entry doors only
+
+**发件人:** London Dock Estate Team <noreplies@1783507.brevosend.com>
+**日期:** 2026-12-15T11:16:26.000Z
+**摘要:** 
+**待办:** 无
+**GmailID:** 1a2796b0f4cdeaa0
+
+ 
+<https://bhidfah.r.af.d.sendibt2.com/tr/cl/3VHX163j-zAaKA7VOfFd6x7nLMK_t6QyYUgRHDxW_zA1XY28DjwLU0hdDTmAcBVjediLmJNtpDBIATMedJ8FDKj3knuGdhkuqLLANwt0I6koXjpv4zyYiEuDC7RA4IfjGWkJcOeurXy5r5YQmW1mUPjLiK68tGP8bVZXSpUckLAu1fPPfNWqym29cCRD-GAB4e2uHQGLiyWDQczPxOk0UDK2A0mkkYb18pDpQF7Tdq7tgiIYjzZbk3XbIEfa86c8LC8-LeRncjM_vnpnB6g2> 
+
+Dear Ms Jingqi Wu,
+
+*Emery Wharf Fire Door inspections - Apartment entry door*
+
+*Weds. 16/12/26 a.m.    Thurs. 17/12/26 p.m. *
+
+*Mon. 21 and Tues. 22/12/2026   and from*
+
+*Mon
+
+---
