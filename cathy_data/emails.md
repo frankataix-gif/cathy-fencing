@@ -18844,3 +18844,17 @@ Dear Ms Jingqi Wu,
 *Mon
 
 ---
+
+## [其他] 🤎 NEW UGG MARKDOWNS JUST DROPPED!
+
+**发件人:** Browns Shoes <browns@info.brownsshoes.com>
+**日期:** 2026-12-15T14:10:33.000Z
+**摘要:** 
+**待办:** 无
+**GmailID:** 1a27a0a6f67bc9dd
+
+Classic Ultra Mini, Tazzelle, Lowmel, now on SALE!    FASTEST
+DELIVERY. GET IT IN 48 HOURS. 
+( http://clicks.brownsshoes.com/ls/click?upn=u001.Mhp6JEW2xr9ulz-2FutIaHMWWnaYqMjHl-2Fa6sTRPXlW8MGCDZA3wFRKpbBSTuHk-2FtrI-2Fou-2FDcVdwzS6F1jcrNNRGTYyhXT1W2pLhvRUsgJPBE-3DP6NU_-2F-2FN5zRB8Vr4d3tj4Ql0btEeFKc18gmZ-2F0QE8f5ip-2F3PIc1IEHpMt6oFga0R3oV60tWECT9nDmVT9RKERP09IAO9Y3vbefnVhUduVKGtPEaC7hq3mH2OU59UzSIGfNW8yjAIzZVpkjNQL8EmPC4BsU3AHbetJJ8NcyNkrGwxVGlSR39yHpROIO5B6oy3yo-2B8eHCcDJsrGRutw7O3LKkkj-2FjdIQM
+
+---
