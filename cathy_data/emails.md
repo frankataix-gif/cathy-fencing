@@ -18971,3 +18971,26 @@ I am writing to let you know that Cathy was unfortunately absent for both the re
 Normally, students are encouraged to communicate with their teacher in advance to arrange an alternative time to complete any missed assessments. Unfortunately, Cathy did not have the opportunity to make these arran
 
 ---
+
+## [其他] Re: Cathy – Reading and Speaking Assessments
+
+**发件人:** natalie <nataliewu100@gmail.com>
+**日期:** 2026-12-15T20:10:48.000Z
+**摘要:** 
+**待办:** 无
+**方向:** 发出
+**GmailID:** 1a27b543eb79fbd8
+
+Dear Mlle. Mahmoudi,
+
+Thank you for letting us know. Would it be possible to arrange for Cathy to complete both the reading and speaking assessments before the end of this term?
+
+Please let us know if there is a suitable date and time for her to complete them, as well as anything she should prepare in advance.
+
+Thank you for your help.
+
+Warm regards,  
+Natalie
+
+
+---
