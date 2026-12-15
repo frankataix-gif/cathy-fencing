@@ -19035,3 +19035,26 @@ Natalie
 
 
 ---
+
+## [Cathy&David] Re: Cathy – Reading and Speaking Assessments
+
+**发件人:** Marjan Mahmoudi <marjan.mahmoudi@meadowridge.bc.ca>
+**日期:** 2026-12-15T20:17:33.000Z
+**摘要:** 
+**待办:** 无
+**GmailID:** 1a27b543eb79fbd8
+
+Dear Natalie,
+
+Thank you very much for your prompt response and understanding.
+
+As the students are currently in Spanish Week, Cathy will need to ask her Spanish teacher, Mrs. Villadiego, for permission to complete her missed French assessments.
+
+If Mrs. Villadiego agrees, I would be happy to arrange the assessments for tomorrow as follows:
+
+  *   Reading assessment: During lunch
+  *   Speaking assessment: During the last recess
+
+Please note that these arrangements will only be possib
+
+---
