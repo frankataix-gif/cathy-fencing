@@ -19016,3 +19016,22 @@ Natalie
 &#847; &zwnj;   &#8199; &#65279; &#847; &zwnj;   &#8199; &#65279; &#847; &zwnj;   &#8199; &#65279; &#847; &zwnj;   &#8199; &#65279; &#847; &zwnj;   &#8199; &#65279; &#847; &zwnj;   &#8199; &#65279; &#847; &zwnj;   &#8199; &#65279; &#847; &zwnj;   &#8199; &#65279; &#847; &zwnj;   &#8199; &#65279;&#847; &zwnj;   &#8199; &#65279;&#847; &zwnj;   &#8199; &#65279;&#847; &zwnj;   &#8199; &#65279;&#847; &zwnj;   &#8199; &#65279;&#847; &zwnj;   &#8199; &#65279;&#847; &zwnj;   &#
 
 ---
+
+## [其他] Re: Cathy – Reading and Speaking Assessments
+
+**发件人:** natalie <nataliewu100@gmail.com>
+**日期:** 2026-12-15T20:21:00.000Z
+**摘要:** 
+**待办:** 无
+**方向:** 发出
+**GmailID:** 1a27b5d943d8afa7
+
+Dear Mlle. Mahmoudi,
+
+Thank you very much for arranging the assessments. Cathy will ask Mrs. Villadiego for permission and attend both assessments tomorrow once approved.
+
+Warm regards,  
+Natalie
+
+
+---
