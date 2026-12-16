@@ -19302,3 +19302,32 @@ View in Browser
 https://canada.michaels.com/?cm_mmc=EMAIL-_-Other_Promo/Value-_-20261216_S5_PartyBalloon_OtherPromo_TARG_CAN-_-HEADER_LOGO&customerEmail=bmF0YWxpZXd1MTAwQGdtYWlsLmNvbQ==&emId=6f1605b8538a31c0d12bb6dccbf149601f2982644e4fad5bcc1644878f85501c&cm_mmca2=
 
 ---
+
+## [其他] Confirm my email
+
+**发件人:** Eddie - Assistant de recharge <support@eddie.eco>
+**日期:** 2026-12-16T18:09:33.000Z
+**摘要:** 
+**待办:** 无
+**GmailID:** 1a2800b9b444cd74
+
+Confirm your email address to complete your registration.
+
+Enter the following verification code in the Eddie - Charging Assistant app: <strong>EP8QN4</strong>
+
+It is essential to confirm your email address in order to continue creating your account.
+
+Thank you,<br/>Eddie - Charging Assistant
+
+EDDIE - CHARGING ASSISTANT
+
+
+
+500 - 2795 Boulevard Laurier
+Québec (QC) G1V 4M7
+
+ tel:+
+
+support@eddie.eco mailto:support@eddie.eco
+
+---
