@@ -19407,3 +19407,25 @@ We were finally able to complete Cathy’s speaking assessment today during the 
 At this point, I am unable to offer another opportunity to complete the reading assessment, as report cards will be released tomorrow. I have already provided Cathy with several opportunities to complete the missed assessments, but unfortunately, she was unable t
 
 ---
+
+## [其他] 入手 3 個月 Premium 只要 CA$0，之後每月 CA$13.99。可隨時取消。須遵守相關條款。
+
+**发件人:** Spotify <no-reply@spotify.com>
+**日期:** 2026-12-16T22:46:08.000Z
+**摘要:** 
+**待办:** 无
+**GmailID:** 1a28108d297712ce
+
+升級 Spotify Premium。 https://www.spotify.com/purchase/offer/id/?id=411fae73-a00f-4e09-a420-8cd83601b439
+流行、搖滾，還是爵士？入手 3 個月 Premium 只要 CA$0，之後每月 CA$13.99。可隨時取消。須遵守相關條款。
+
+
+儲存你最愛的專輯和播放清單，感覺對了隨開即聽。還能使用「智慧隨機播放」等獨家功能，想舉辦 Jam 也沒問題。
+
+
+入手 Premium ( https://www.spotify.com/purchase/offer/id/?id=411fae73-a00f-4e09-a420-8cd83601b439 )
+
+
+僅適用 Individual 方案，限定 Premium 新使用者。優惠截止時間為 2026年12月31日。之後每月 CA$13.99。可隨時取消。<a href="https://www.spotify.com/ca-en/legal/paid-subscription-terms/">須遵守相關《條款及細則》。</a>按一
+
+---
