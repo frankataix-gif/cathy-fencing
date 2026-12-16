@@ -19166,3 +19166,27 @@ Shipping.
 ͏‌  ͏‌  ͏‌  ͏‌  ͏‌  ͏‌  ͏‌ 
 
 ---
+
+## [其他] 🎨 🧶 🖼️ Explore inspiring gifts at incredible prices ➡️
+
+**发件人:** Michaels <michaels@emdeals.michaels.com>
+**日期:** 2026-12-16T08:23:06.000Z
+**摘要:** 
+**待办:** 无
+**GmailID:** 1a27df2b4858c093
+
+
+
+
+
+
+
+
+
+
+https://view.emdeals.michaels.com/?qs=ACR7ImQiOjUwOTIsInQiOjE0OTU1LCJwIjoiVlciLCJzIjoxMH0ACgAAAAAHUJ2wocMEzNrlp-POFZT8Ky9gJ85w4BAyRaoazKKKYfuLb1J4t12BDR21I4v5DFNpgtLW6QDEjbTfwjcsrit9ZWrN3O5hrY4GsOE4dn0lTxz-OHZf 
+View in Browser 
+
+https://canada.michaels.com/?cm_mmc=EMAIL-_-Circular/EOW/Promo-_-20261216_S4_EOW_BigGiftSale_WKND_FF_CAN-_-HEADER_LOGO&customerEmail=bmF0YWxpZXd1MTAwQGdtYWlsLmNvbQ==&emId=6f1605b8538a31c0d12bb6dccbf149601f2982644e4fad5bcc1644878f85501c&cm_mmca2=4441
+
+---
