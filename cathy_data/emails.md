@@ -19429,3 +19429,23 @@ At this point, I am unable to offer another opportunity to complete the reading 
 僅適用 Individual 方案，限定 Premium 新使用者。優惠截止時間為 2026年12月31日。之後每月 CA$13.99。可隨時取消。<a href="https://www.spotify.com/ca-en/legal/paid-subscription-terms/">須遵守相關《條款及細則》。</a>按一
 
 ---
+
+## [生活旅行] Important Safety Reminder – Parkade Speed Limit
+
+**发件人:** "Smith & Farrow Rental Resident Care" <residentcare@boffo.ca>
+**日期:** 2026-12-16T23:00:00.000Z
+**摘要:** 
+**待办:** 无
+**GmailID:** 1a28115a97416630
+
+Dear Residents,
+We have received reports of vehicles travelling at excessive speeds within the parkade, creating a significant safety concern for both pedestrians and other drivers.
+As outlined in the building Rules and Regulations, all residents and their guests are required to adhere to the posted speed limit at all times. The maximum speed limit of 15 km/hr is posted throughout the parkade.
+Please be reminded to:
+
+  *
+Observe the posted speed limit of 15 km/hr.
+  *
+Reduce your speed w
+
+---
