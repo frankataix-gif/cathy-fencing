@@ -19389,3 +19389,21 @@ lululemon
 [image: Do
 
 ---
+
+## [Cathy&David] Re: Cathy – Reading and Speaking Assessments
+
+**发件人:** Marjan Mahmoudi <marjan.mahmoudi@meadowridge.bc.ca>
+**日期:** 2026-12-16T22:21:59.000Z
+**摘要:** 
+**待办:** 无
+**GmailID:** 1a27b434c3fd5c7d
+
+Dear Parents,
+
+I hope you are doing well.
+
+We were finally able to complete Cathy’s speaking assessment today during the last recess. Unfortunately, she had forgotten again to attend the scheduled time for her reading assessment.
+
+At this point, I am unable to offer another opportunity to complete the reading assessment, as report cards will be released tomorrow. I have already provided Cathy with several opportunities to complete the missed assessments, but unfortunately, she was unable t
+
+---
