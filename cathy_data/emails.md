@@ -19278,3 +19278,27 @@ before you leave to check that *all windows and balcony doors are fully
 clo
 
 ---
+
+## [其他] Need balloons? Party supplies? We've got you covered 🎈
+
+**发件人:** Michaels <michaels@emdeals.michaels.com>
+**日期:** 2026-12-16T16:07:51.000Z
+**摘要:** 
+**待办:** 无
+**GmailID:** 1a27f9c5d6c2d98a
+
+
+
+
+
+
+
+
+
+
+https://view.emdeals.michaels.com/?qs=ACR7ImQiOjUwOTIsInQiOjE0OTU1LCJwIjoiVlciLCJzIjoxMH0ACgAAAAAHVF2jHKH7HZBFB3MYalWk2abQ1DYiZhxQcPi-B_5b9SalGeQCM3tQTi7fbVOMSminTSXaVyaWqIBfVDlDcNK0rfEsDEIvnCgc74H_msSnQka0xpJh 
+View in Browser 
+
+https://canada.michaels.com/?cm_mmc=EMAIL-_-Other_Promo/Value-_-20261216_S5_PartyBalloon_OtherPromo_TARG_CAN-_-HEADER_LOGO&customerEmail=bmF0YWxpZXd1MTAwQGdtYWlsLmNvbQ==&emId=6f1605b8538a31c0d12bb6dccbf149601f2982644e4fad5bcc1644878f85501c&cm_mmca2=
+
+---
