@@ -19331,3 +19331,29 @@ Québec (QC) G1V 4M7
 support@eddie.eco mailto:support@eddie.eco
 
 ---
+
+## [其他] GCKey Sign-In
+
+**发件人:** GC@auth.canada.ca
+**日期:** 2026-12-16T18:38:46.000Z
+**摘要:** 
+**待办:** 无
+**GmailID:** 1a280265ab3fa5b6
+
+ 
+[image: Canada] 
+Verify your login 
+
+Your one-time passcode to log in to your Government of Canada service is:
+
+K5LA5TQW
+
+This email was sent to nataliewu100@gmail.com.
+
+You received this email because you signed up for a Government of Canada 
+login account.
+
+Please do not reply to this email.
+
+
+---
