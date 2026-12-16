@@ -19245,3 +19245,17 @@ Don’t miss the Fragrance for All Event!
 <https://app.sephora.com/T/v61000001a27f322aab934c726e96c566a0/1b4664ed6b484f900000021ef3a0bcc2/1b4664ed-6
 
 ---
+
+## [其他] 🚨APP EARLY ACCESS TODAY ONLY| Extra 25% off sale
+
+**发件人:** Browns Shoes <browns@info.brownsshoes.com>
+**日期:** 2026-12-16T15:17:48.000Z
+**摘要:** 
+**待办:** 无
+**GmailID:** 1a27f6e62f12c1df
+
+Download the app and shop with your exclusive code    FASTEST
+DELIVERY. GET IT IN 48 HOURS. 
+( http://clicks.brownsshoes.com/ls/click?upn=u001.Mhp6JEW2xr9ulz-2FutIaHMWWnaYqMjHl-2Fa6sTRPXlW8MGCDZA3wFRKpbBSTuHk-2FtrI-2Fou-2FDcVdwzS6F1jcrNNRICY66XWOUp9bkX2JqKrybU-3DPiCC_-2F-2FN5zRB8Vr4d3tj4Ql0btEeFKc18gmZ-2F0QE8f5ip-2F3PIc1IEHpMt6oFga0R3oV60tWECT9nDmVT9RKERP09IAC-2BeYoCOMreVFh13wVg1YoisdOrO7XPfGmsbxH3nirRhcK7-2B6ls5mm6kPvBBL4LKC65Sk1EFoVub6G9FTl-2FBjiktVScSn2WAzOP4pLps9-2F0NE6yY4qdpc2iQXYJyA8pJwD
+
+---
