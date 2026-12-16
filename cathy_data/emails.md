@@ -19212,3 +19212,18 @@ https://canada.michaels.com/?cm_mmc=EMAIL-_-Circular/EOW/Promo-_-20261216_S4_EOW
 &#847; &zwnj;   &#8199; &#65279; &#847; &zwnj;   &#8199; &#65279; &#847; &zwnj;   &#8199; &#65279; &#847; &zwnj;   &#8199; &#65279; &#847; &zwnj;   &#8199; &#65279; &#847; &zwnj;   &#8199; &#65279; &#847; &zwnj;   &#8199; &#65279; &#847; &zwnj;   &#8199; &#65279; &#847; &zwnj;   &#8199; &#65279;&#847; &zwnj;   &#8199; &#65279;&#847; &zwnj;   &#8199; &#65279;&#847; &zwnj;   &#8199; &#65279;&#847; &zwnj;   &#8199; &#65279;&#847; &zwnj;   &#8199; &#65279;&#847; &zwnj;   &#
 
 ---
+
+## [其他] ⏱️ Last-minute gifts they’ll love.
+
+**发件人:** Apple <News@insideapple.apple.com>
+**日期:** 2026-12-16T13:59:43.000Z
+**摘要:** 
+**待办:** 无
+**GmailID:** 1a27f26e52e12cca
+
+https://c.apple.com/r?v=2&a=1zIdgxRYc2DtYV9mVx1rKVlLY4S3XP4jfdSiAIA8JV%2BTiNWxh2qeKNkCr0ks8zPxYPS6isi4%2BP%2FKD1auHH%2FZD%2B1ihNDrOYTACOFSXoTR8EqQsqcKdNHcNsWnD1Ccxnv2XKwfDTEUZC3m9H%2B3ynGt75il6y%2B7f8jsFxPoPhsHygl1%2Bj7hRwv0k752aYFqEoHshwaoecyB5Am%2Bn4NALh7EtyMjcucndkxkbsufznvgqiFGt4XtcEG7C%2BYGdlj2%2BBfAQoAGTNivQfCBIe9hCpw1UAePetpbwzsAYEbREJY0NiZzXYaXVAqHPr0EGox4XfT3Qkf6ErXFXiOPk7xB5Gy5jFXg1bZyMlsbx8BgSqKYTzYfggchfM41ximBXP5uF6mQPejJf1iDgXfo1CbXAmiWmwU9zmPfkOPTCyjahZhBVDA%3D
+
+Shop gifts
+http
+
+---
