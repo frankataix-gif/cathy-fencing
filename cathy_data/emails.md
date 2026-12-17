@@ -19658,3 +19658,17 @@ Save on the best fragrance gifts through 12/24
 <https://app.sephora.com/T/v61000001a284654a02945b696e96c566a0/8c5ba476aeb54f0d0000021ef3a0bcc2/8c5
 
 ---
+
+## [其他] ⚡️SALE IS ON SALE! EXTRA 25% OFF⚡️
+
+**发件人:** Browns Shoes <browns@info.brownsshoes.com>
+**日期:** 2026-12-17T14:50:42.000Z
+**摘要:** 
+**待办:** 无
+**GmailID:** 1a2847be883b02c9
+
+LAST CHANCE! Get your gifts before Christmas!    FASTEST
+DELIVERY. GET IT IN 48 HOURS. 
+( http://clicks.brownsshoes.com/ls/click?upn=u001.Mhp6JEW2xr9ulz-2FutIaHMWWnaYqMjHl-2Fa6sTRPXlW8MGCDZA3wFRKpbBSTuHk-2FtrI-2Fou-2FDcVdwzS6F1jcrNNRLnbSbERNtdS0qFir8qjqKQ-3Dqw4a_-2F-2FN5zRB8Vr4d3tj4Ql0btEeFKc18gmZ-2F0QE8f5ip-2F3PIc1IEHpMt6oFga0R3oV60tWECT9nDmVT9RKERP09IAMkXyblO3Za38gXogQb7jefMb3fm0pYv3cNGtkrw6HmRdxBTP0pWdRE1UuR9Vo1egemq-2FMVDkJtUc7rlcUOxHSeXCmHj-2FKJTJGUD-2Fh5RwOuW5PjNg0F7kXiqkotgplO-2Fch7p4z3
+
+---
