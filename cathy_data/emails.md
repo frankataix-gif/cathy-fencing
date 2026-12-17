@@ -19672,3 +19672,16 @@ DELIVERY. GET IT IN 48 HOURS.
 ( http://clicks.brownsshoes.com/ls/click?upn=u001.Mhp6JEW2xr9ulz-2FutIaHMWWnaYqMjHl-2Fa6sTRPXlW8MGCDZA3wFRKpbBSTuHk-2FtrI-2Fou-2FDcVdwzS6F1jcrNNRLnbSbERNtdS0qFir8qjqKQ-3Dqw4a_-2F-2FN5zRB8Vr4d3tj4Ql0btEeFKc18gmZ-2F0QE8f5ip-2F3PIc1IEHpMt6oFga0R3oV60tWECT9nDmVT9RKERP09IAMkXyblO3Za38gXogQb7jefMb3fm0pYv3cNGtkrw6HmRdxBTP0pWdRE1UuR9Vo1egemq-2FMVDkJtUc7rlcUOxHSeXCmHj-2FKJTJGUD-2Fh5RwOuW5PjNg0F7kXiqkotgplO-2Fch7p4z3
 
 ---
+
+## [其他] Continúan las ofertas de invierno del outlet
+
+**发件人:** Calvin Klein <news@mailing.calvinklein.com>
+**日期:** 2026-12-17T15:01:16.000Z
+**摘要:** 
+**待办:** 无
+**GmailID:** 1a284861d6b82b78
+
+
+
+
+---
