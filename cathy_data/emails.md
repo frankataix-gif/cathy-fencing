@@ -19863,3 +19863,26 @@ Trouble viewing this email? View in  https://t.info.telus.com/r/?id=tea8d55f,40d
 Get more f
 
 ---
+
+## [其他] A gold for women's wheelchair rugby, an investment in winter Para sports and more! 🥇❄️
+
+**发件人:** "Canadian Paralympic Team | Équipe paralympique canadienne" <digital@paralympic.ca>
+**日期:** 2026-12-17T21:05:38.000Z
+**摘要:** 
+**待办:** 无
+**GmailID:** 1a285d356c1f1e3b
+
+https://us.list-manage.com/_00hFbAQd6O?e=8ba4750f99&c2id=a4fd0585c47d8d125c1053e85b7177c5
+
+Issue 55 | December 2026
+Français (#French)
+
+
+** Top Stories this Month
+------------------------------------------------------------
+https://us.list-manage.com/HUx7NcE6Ivq?e=8ba4750f99&c2id=a4fd0585c47d8d125c1053e85b7177c5
+
+Multi-year commitment announced to help Canada build a world-leading winter Paralympic system
+Read the full article (https://us.list-manage.com/x4G_9hDXzgv?e=8ba4750f99&c2id=
+
+---
