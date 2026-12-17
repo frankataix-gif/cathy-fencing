@@ -19819,3 +19819,27 @@ Natalie, upgrade your routine.
 <https://app.sephora.com/T/v61000001a284ff183aa0cda0f4bbcf6cc0/62f14424a6ef4b5d0000021ef3a0bcc2/62f14424-a6ef-4b5d-
 
 ---
+
+## [其他] Today 🎄 FREE merry fun for the kiddos!
+
+**发件人:** Michaels <michaels@emdeals.michaels.com>
+**日期:** 2026-12-17T18:24:06.000Z
+**摘要:** 
+**待办:** 无
+**GmailID:** 1a2853f57f0616e8
+
+
+
+
+
+
+
+
+
+
+https://view.emdeals.michaels.com/?qs=ACR7ImQiOjUwOTMsInQiOjE0OTU1LCJwIjoiVlciLCJzIjoxMH0ACgAAAAAHXsC57r58pg2wGaFncgj_7nXWYRQV1kWxIWkcmc6jKUAznQKLMBBe53mm6H4KW4hCjc4lMziR1vEI3FnrFDMwq1uNiJ6IvFrmyeXHBZE-_34tKc4Hwg 
+View in Browser 
+
+https://canada.michaels.com/?cm_mmc=EMAIL-_-Brand_Story-_-20261217_S5_VariablePartyEventSpecialV2_Story_FF_CAN-_-HEADER_LOGO&customerEmail=bmF0YWxpZXd1MTAwQGdtYWlsLmNvbQ==&emId=6f1605b8538a31c0d12bb6dccbf149601f2982644e4fad5bcc1644878f85501c&cm_mm
+
+---
