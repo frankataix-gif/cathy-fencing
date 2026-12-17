@@ -19449,3 +19449,16 @@ Observe the posted speed limit of 15 km/hr.
 Reduce your speed w
 
 ---
+
+## [生活旅行] 雙12第2週開始：免費預訂日韓酒店🔥
+
+**发件人:** "Trip.com" <Trip.com@newsletter.trip.com>
+**日期:** 2026-12-17T00:14:38.000Z
+**摘要:** 
+**待办:** 无
+**GmailID:** 1a28159dad18952f
+
+10AM搶100%OFF酒店券，預訂酒店再賺1,500 Trip Coins🤩
+<https://deeplink.trip.com/forward/middlepages/?targetUrl=https%3A%2F%2Fhk.trip.com%2Findex%3Flocale%3Dzh_hk%26allianceid%3D324048%26edm_id%3DSGP-NOR-33981-10143111120-1797466476919.246%26ouid%3D579826.HK-20261217-edm-1212SuperSale.2026-12-17_8_0.20261217.zh_HK.%26sid%3D1520828%26trip_in_aid%3D1023%26trip_in_ouid%3D579826.HK-20261217-edm-1212SuperSale.2026-12-17_8_0.20261217.zh_HK.%26trip_in_sid%3D1121&bizData=eyJldmVudCI6ImNsaWNrIiwia2V5IjoiU0dQLU5PUi0zM
+
+---
