@@ -19502,3 +19502,37 @@ View in Browser
 https://canada.michaels.com/?cm_mmc=EMAIL-_-DCE-_-CAN_DCE_Template3-_-HEADER_LOGO&customerEmail=bmF0YWxpZXd1MTAwQGdtYWlsLmNvbQ==&emId=6f1605b8538a31c0d12bb6dccbf149601f2982644e4fad5bcc1644878f85501c&cm_mmca2=&mi_u=6d287df482534f5b467cd7b0820e8aecbc75d
 
 ---
+
+## [其他] Preview- Flat 120, 1 Emery Way - Foxtons
+
+**发件人:** Freya Wan <Freya.Wan@foxtons.co.uk>
+**日期:** 2026-12-17T10:03:41.000Z
+**摘要:** 
+**待办:** 无
+**GmailID:** 1a2837552f050bb0
+
+Good morning concierge
+
+I have arranged Canary wharf sales team to come down for preview this apartment today 13:30 to 14:30.
+
+I will be there with them as well. Please release the keys to me today.
+
+Many thanks
+Freya
+
+
+------------------------------------
+Freya Wan
+Operations Director/Associate Director
+New Homes & Investments, Foxtons
+
+T: 020 7893 6010
+M: 07875 80 2146
+E: Freya.Wan@foxtons.co.uk
+W: https://www.foxtons.co.uk
+
+[Foxtons Loves Landlords]
+
+Privacy and Confiden
+
+---
