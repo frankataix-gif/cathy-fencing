@@ -19536,3 +19536,38 @@ W: https://www.foxtons.co.uk
 Privacy and Confiden
 
 ---
+
+## [其他] RE: Preview- Flat 120, 1 Emery Way - Foxtons
+
+**发件人:** London Dock Concierge <concierge@mylondondock.net>
+**日期:** 2026-12-17T10:15:12.000Z
+**摘要:** 
+**待办:** 无
+**GmailID:** 1a2837552f050bb0
+
+Hi Freya,
+
+Thank you for your email.
+
+We will release the keys as requested.
+
+Kind regards,
+ Sean
+Concierge
+
+[cid:image002.png@01DD8E0F.A8FA6A20]
+
+12 Arrival Square | London | E1W 2AA
+T: 0207 680 9500
+M: 07516 395 751
+E: concierge@mylondondock.net<mailto:concierge@mylondondock.net>
+Web: www.premierestates.co.uk<http://www.premierestates.co.uk/>
+
+
+
+[A green and black logo      Description automatically generated]
+Registered Office
+Contact
+[A white background with black dots
+
+---
