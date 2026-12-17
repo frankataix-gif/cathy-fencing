@@ -19698,3 +19698,26 @@ lululemon
  &#847; &#847;&#847; &#847;&#847; &#847; &#847; &#847;&#847; &#847;&#847; &#847; &#847; &#847;&#847; &#847;&#847; &#847; &#847; &#847;&#847; &#847;&#847; &#847; &#847; &#847;&#847; &#847;&#847; &#847; &#847; &#847;&#847; &#847;&#847; &#847; &#847; &#847;&#847; &#847;&#847; &#847; &#847; &#847;&#847; &#847;&#847; &#847; &#847; &#847;&#847; &#847;&#847; &#847; &#847; &#847;&#847; &#847;&#847; &#847; &#847; &#847;&#847; &#847;&#847; &#847; &#847; &#847;&#847; &#847;&#847; &#847; &#847; &
 
 ---
+
+## [其他] Out of office? Your AI agents aren’t 🎄
+
+**发件人:** Make <info@make.com>
+**日期:** 2026-12-17T15:42:14.000Z
+**摘要:** 
+**待办:** 无
+**GmailID:** 1a284ac455b5ade0
+
+Make sure someone owns them, plus why one model isn’t enough and smarter Meta ad spend.
+
+Logo
+( https://www.make.com?utm_campaign=Insights_Newsletter_161226&utm_medium=email&utm_source=customer.io )
+
+******************************
+Thank you for building with us
+******************************
+
+So far this year, Make users everywhere have run nearly 11 billion scenarios,
+and more than 900,000 organizations have put AI to work through AI apps,
+agents, and MCP. That's a lot of manual work
+
+---
