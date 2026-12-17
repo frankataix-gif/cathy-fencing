@@ -19843,3 +19843,23 @@ View in Browser
 https://canada.michaels.com/?cm_mmc=EMAIL-_-Brand_Story-_-20261217_S5_VariablePartyEventSpecialV2_Story_FF_CAN-_-HEADER_LOGO&customerEmail=bmF0YWxpZXd1MTAwQGdtYWlsLmNvbQ==&emId=6f1605b8538a31c0d12bb6dccbf149601f2982644e4fad5bcc1644878f85501c&cm_mm
 
 ---
+
+## [其他] Jingqi, your endless holiday entertainment awaits. 🎬
+
+**发件人:** TELUS <telus@email.telus.com>
+**日期:** 2026-12-17T18:38:03.000Z
+**摘要:** 
+**待办:** 无
+**GmailID:** 1a2854c12bbe2543
+
+Save up to $480 on Optik TV with this exclusive offer
+
+Trouble viewing this email? View in  https://t.info.telus.com/r/?id=tea8d55f,40d738fb,2b241837&e=Y2lkPXRlbERNMjQwNzIwNiZiaWQ9MjQ1OTQ1Njk1JnAxPSU0MHNvUEk3OWE2Ynd3cndRYWd1S1plOHQxVDNzYWJoZnNMR0h4eExDRU5FZXMlM0Q&s=-D7CkVypCwR0s5EEuMaj_OGML4dQCGPz6GbdyKeF3w8 web browser . 	
+	
+
+ https://t.info.telus.com/r/?id=tea8d55f,40d738fb,2b241838&e=Y2lkPXRlbERNMjQwNzIwNiZiaWQ9MjQ1OTQ1Njk1&s=8bP3wKjM7sthNsxtLeJwYIruiVyV3Xj3MW5pgid8fLw 	
+	
+
+Get more f
+
+---
