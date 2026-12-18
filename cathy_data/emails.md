@@ -20192,3 +20192,24 @@ W: https://www.foxtons.co.uk
 Privacy and Confidentiality Notice: This is strictly confidential and intended solely for the person or organi
 
 ---
+
+## [其他] We’d love to hear from you!
+
+**发件人:** Sephora Opinions <opinions@beauty.sephora.com>
+**日期:** 2026-12-18T20:03:37.000Z
+**摘要:** 
+**待办:** 无
+**GmailID:** 1a28ac0ece4a5bb1
+
+ SEPHORA 
+Earn 100 Beauty Insider reward points for your time.  View this email in 
+your browser 
+<https://beauty.sephora.com/H/2/v61000001a28ac0bcddb686686e96c660c0/14e01b0d-2b79-4336-b7ce-a6545902f4d5/HTML> 
+[image: SEPHORA LOGO] 
+<https://beauty.sephora.com/T/v61000001a28ac0bcddb686686e96c660c0/14e01b0d2b7943360000021ef3a0bcc2/14e01b0d-2b79-4336-b7ce-a6545902f4d5?__dU__=v0G4RBKTXg2Gvf-dtDhFgyx2PTfuJRsWdK> 
+Hi Natalie,
+
+From time to time, Sephora looks for opinions from our valuable clients. 
+
+
+---
