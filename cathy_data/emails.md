@@ -20107,3 +20107,21 @@ IN 48 HOURS.
 ( http://clicks.brownsshoes.com/ls/click?upn=u001.Mhp6JEW2xr9ulz-2FutIaHMWWnaYqMjHl-2Fa6sTRPXlW8MGCDZA3wFRKpbBSTuHk-2FtrI-2Fou-2FDcVdwzS6F1jcrNNRO2ZC5GjfGeQohyh2NgtPn8-3Do6tE_-2F-2FN5zRB8Vr4d3tj4Ql0btEeFKc18gmZ-2F0QE8f5ip-2F3PIc1IEHpMt6oFga0R3oV60tWECT9nDmVT9RKERP09IAP-2F0rgBxRtS1E-2BAcQgEf0HLJlK8nBd-2FZ71ADS1GO4UtQE6eoYbK0feF-2F7XlwcdHMUebuBzIfzMWx-2FVC1doy-2BiN0uPHfl266-2Fg6UaT-2BOE7DX-2BUllADGWrw-2Frjqve3tRfxzi9w
 
 ---
+
+## [其他] Get 20% OFF all fragrance 🛍️
+
+**发件人:** Sephora VIB <shop@beauty.sephora.com>
+**日期:** 2026-12-18T17:07:35.000Z
+**摘要:** 
+**待办:** 无
+**GmailID:** 1a28a1faae5c8f92
+
+ Sephora 
+
+Natalie, save on the best scents through 12/24. 
+‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌  ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌  ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌  ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌  ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌  ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌  ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌  ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌  ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌  ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌  
+
+[image: SEPHORA] 
+<https://app.sephora.com/T/v61000001a28a1f94879cb13f369ff04b84/c7357444d52e41c00000021ef3a0bcc2/c7
+
+---
