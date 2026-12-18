@@ -20073,3 +20073,23 @@ View in Browser
 <https://click.em.michaelscustomframing.com/?qs=ABt7ImQiOjUwOTQsInQiOjE0OTU1LCJzIjoxMH0ACgAAAAAHZopRvC4DdZDREzkrNmKZ6J3owGrmcpOYAP2Zcx7JqFaF4YcAGUb7T54pANPOLUoajk5Afw-ea4_djJ76
 
 ---
+
+## [其他] Keeping our communal areas safe.
+
+**发件人:** London Dock Estate Team <noreplies@1783507.brevosend.com>
+**日期:** 2026-12-18T16:10:00.000Z
+**摘要:** 
+**待办:** 无
+**GmailID:** 1a289eae040b88d6
+
+ 
+<https://bhidfah.r.af.d.sendibt2.com/tr/cl/R9iXGnvmhqFAiZogIPFz0Puzy7GN-mjbnhuz5O3IDQ2WlgESJP2wmyFWjzOvR1RwNdoTPVOiY265l9DAHc5yOLlOPisqQGw1lcYEQOt8Sr0itgp9OnA5hgqQESphBAH0vFCXYLq_IXgtuaFia2qCTrtoeyZtHa8Kr2YIszTfDNitXp5fhsBYysI9pC3XherU-Jdw2eNhbt6kfhCJtWxWbCoxD7q9dW8qkp_nHJ22ONUod62c16o_56reynZ6QnYvyQypmAtg49vRi0Tn-CaQ1VS2Tw> 
+
+Dear Ms Jingqi Wu,
+
+Dear Residents,
+
+As the festive season gets underway, we want to say thank you for making 
+London Dock such a friendly place to live. It is lovely to
+
+---
