@@ -19927,3 +19927,25 @@ lululemon
 
 
 ---
+
+## [其他] 佇列由你做主，入手 3 個月 Premium 只要 CA$0，之後每月 CA$13.99。可隨時取消。須遵守相關條款。
+
+**发件人:** Spotify <no-reply@spotify.com>
+**日期:** 2026-12-18T02:46:14.000Z
+**摘要:** 
+**待办:** 无
+**GmailID:** 1a2870b046ac82cc
+
+升級 Spotify Premium。 https://www.spotify.com/purchase/offer/id/?id=411fae73-a00f-4e09-a420-8cd83601b439
+你的音樂，由你做主
+
+
+已經想好下一首要聽的歌？入手 3 個月 Premium 只要 CA$0，之後每月 CA$13.99。可隨時取消。須遵守相關條款。接著就能無廣告暢聽音樂，播放佇列安排更自由。
+
+
+入手 Premium ( https://www.spotify.com/purchase/offer/id/?id=411fae73-a00f-4e09-a420-8cd83601b439 )
+
+
+僅適用 Individual 方案，限定 Premium 新使用者。優惠截止時間為 2026年12月31日。之後每月 CA$13.99。可隨時取消。<a href="https://www.spotify.com/ca-en/legal/paid-subscription-terms/">須遵守相關《條款及細則》。</a>按一下按鈕，即可登入 Spotify 帳戶並選擇
+
+---
