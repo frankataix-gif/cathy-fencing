@@ -20213,3 +20213,38 @@ From time to time, Sephora looks for opinions from our valuable clients.
 
 
 ---
+
+## [其他] Re: Access For Viewing - Flat 120, 1 Emery Way, LONDON, E1W
+
+**发件人:** Freya Wan <Freya.Wan@foxtons.co.uk>
+**日期:** 2026-12-18T19:57:34.000Z
+**摘要:** 
+**待办:** 无
+**GmailID:** 1a28a79eba2251ff
+
+Hi Concierge
+
+Please release the keys to my colleague Sheldon tomorrow.
+
+Kind regards
+Freya
+
+________________________________
+From: Sheldon Boothe <Sheldon.Boothe@foxtons.co.uk>
+Sent: Friday, 18 December 2026 18:43:57
+To: nataliewu100@gmail.com <nataliewu100@gmail.com>
+Cc: Freya Wan <Freya.Wan@foxtons.co.uk>
+Subject: Access For Viewing - Flat 120, 1 Emery Way, LONDON, E1W
+
+
+Good evening,
+
+
+
+I hope you are well.
+
+
+
+Please can I arrange access for a viewing tomorrow afternoo
+
+---
