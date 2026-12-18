@@ -20158,3 +20158,37 @@ Natalie, save on the best scents through 12/24.
 
 
 ---
+
+## [其他] Access For Viewing - Flat 120, 1 Emery Way, LONDON, E1W
+
+**发件人:** Sheldon Boothe <Sheldon.Boothe@foxtons.co.uk>
+**日期:** 2026-12-18T18:43:57.000Z
+**摘要:** 
+**待办:** 无
+**GmailID:** 1a28a79eba2251ff
+
+Good evening,
+
+I hope you are well.
+
+Please can I arrange access for a viewing tomorrow afternoon at 4pm.
+
+
+Best regards,
+
+
+------------------------------------
+Sheldon Boothe
+Regional Manager of New Homes East
+New Homes & Investments, Foxtons
+
+T: 020 7354 6692
+M: 07875 80 2267
+E: Sheldon.Boothe@foxtons.co.uk
+W: https://www.foxtons.co.uk
+
+[Foxtons Loves Landlords]
+
+Privacy and Confidentiality Notice: This is strictly confidential and intended solely for the person or organi
+
+---
