@@ -20007,3 +20007,27 @@ Enjoy Free Holiday Shipping.
                                                                                                                                                                                                                                                                                                                                                                                                                                                                           
 
 ---
+
+## [其他] The Big Gift Sale continues! 🎁 Save on 1,000s of creative gifts
+
+**发件人:** Michaels <michaels@emdeals.michaels.com>
+**日期:** 2026-12-18T08:22:03.000Z
+**摘要:** 
+**待办:** 无
+**GmailID:** 1a2883e996e6ace6
+
+
+
+
+
+
+
+
+
+
+https://view.emdeals.michaels.com/?qs=ACR7ImQiOjUwOTQsInQiOjE0OTU1LCJwIjoiVlciLCJzIjoxMH0ACgAAAAAHY-9ItgtE00Ekxg7UHD--F5Y5KpgCCSLT7Zj4u8ft1vxdILBlwO_jwKI_6abhUFi69IS50HnInG4PKL7PQm8ybvNVNPe29GN1pv5oBY0l5mdKKTl_nA 
+View in Browser 
+
+https://canada.michaels.com/?cm_mmc=EMAIL-_-Circular/EOW/Promo-_-20261218_S4_Circular_BigGiftSale_WKND_FF_CAN-_-HEADER_LOGO&customerEmail=bmF0YWxpZXd1MTAwQGdtYWlsLmNvbQ==&emId=6f1605b8538a31c0d12bb6dccbf149601f2982644e4fad5bcc1644878f85501c&cm_mmc
+
+---
