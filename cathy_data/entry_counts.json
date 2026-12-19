@@ -28881,834 +28881,13 @@
     "total": 0
   },
   "cobra-challenge-syc-rcc-open-r-2026-11-27-meadowlands-expo-center-secaucus-nj": {
-    "fetched_at": "2026-12-18T17:03:17.011307Z",
+    "fetched_at": "2026-12-19T02:59:17.468184Z",
     "counts": {
-      "Y12WF": 111,
       "Y14WF": 116,
-      "CDTWF": 94
+      "CDTWF": 94,
+      "Y12WF": 111
     },
     "names": {
-      "Y12WF": [
-        {
-          "name": "Berry, Annabel",
-          "club": "Delaware Valley Fencers Club-PA",
-          "division": "Philadelphia",
-          "member_num": "102251048",
-          "status": ""
-        },
-        {
-          "name": "Byk, Karalina",
-          "club": "Star Fencing Academy",
-          "division": "New England",
-          "member_num": "100331777",
-          "status": ""
-        },
-        {
-          "name": "Cao, Kexin",
-          "club": "Tim Morehouse Fencing Club (Port Chester)",
-          "division": "US Fencing",
-          "member_num": "101239395",
-          "status": ""
-        },
-        {
-          "name": "Caze, Nora",
-          "club": "Empire United Fencing",
-          "division": "Metropolitan NYC",
-          "member_num": "100393326",
-          "status": ""
-        },
-        {
-          "name": "Chan, Hailey",
-          "club": "Unattached",
-          "division": "US Fencing",
-          "member_num": "100352449",
-          "status": ""
-        },
-        {
-          "name": "Chan, Jolene",
-          "club": "East Coast Fencing Club",
-          "division": "Metropolitan NYC",
-          "member_num": "100321009",
-          "status": ""
-        },
-        {
-          "name": "Chang, Paige Yijae",
-          "club": "Boston Fencing Club",
-          "division": "New England",
-          "member_num": "101220005",
-          "status": ""
-        },
-        {
-          "name": "Chen, Aria",
-          "club": "Manhattan Fencing Center",
-          "division": "Metropolitan NYC",
-          "member_num": "101446002",
-          "status": ""
-        },
-        {
-          "name": "Chen, Arianna",
-          "club": "Capital Fencers Club",
-          "division": "Virginia",
-          "member_num": "101016865",
-          "status": ""
-        },
-        {
-          "name": "Chen, Chloe",
-          "club": "Silicon Valley Fencing Center",
-          "division": "Central California",
-          "member_num": "100349371",
-          "status": ""
-        },
-        {
-          "name": "Chen, Hannah Rouhui",
-          "club": "Star Fencing Academy",
-          "division": "New England",
-          "member_num": "100357250",
-          "status": ""
-        },
-        {
-          "name": "Chen, Rachel Roujia",
-          "club": "Star Fencing Academy",
-          "division": "New England",
-          "member_num": "100357252",
-          "status": ""
-        },
-        {
-          "name": "Chen, Yifan",
-          "club": "Golubitsky Fencing Center",
-          "division": "Orange Coast",
-          "member_num": "100346448",
-          "status": ""
-        },
-        {
-          "name": "Cheung, Kaydence Grace",
-          "club": "Polaris Fencing Center",
-          "division": "New Jersey",
-          "member_num": "102187660",
-          "status": ""
-        },
-        {
-          "name": "Chiang, Ellie",
-          "club": "Empire United Fencing",
-          "division": "Metropolitan NYC",
-          "member_num": "101203594",
-          "status": ""
-        },
-        {
-          "name": "Cho, Yuna",
-          "club": "Youth Enrichment League Fencing Club",
-          "division": "Minnesota",
-          "member_num": "100840429",
-          "status": ""
-        },
-        {
-          "name": "Chung, Sera",
-          "club": "Fencers Club Inc.",
-          "division": "Metropolitan NYC",
-          "member_num": "100357427",
-          "status": ""
-        },
-        {
-          "name": "Chung, Yena",
-          "club": "Fencers Club Inc.",
-          "division": "Metropolitan NYC",
-          "member_num": "100897557",
-          "status": ""
-        },
-        {
-          "name": "Cloud, Cailynn",
-          "club": "PISTE Fencing Academy",
-          "division": "Metropolitan NYC",
-          "member_num": "100351736",
-          "status": ""
-        },
-        {
-          "name": "Cloud, Chrystie",
-          "club": "PISTE Fencing Academy",
-          "division": "Metropolitan NYC",
-          "member_num": "100352324",
-          "status": ""
-        },
-        {
-          "name": "Cunningham- Woo, Francesca",
-          "club": "Fencers Club Inc.",
-          "division": "Metropolitan NYC",
-          "member_num": "101750525",
-          "status": ""
-        },
-        {
-          "name": "Davidovski, Evelyn",
-          "club": "FitFence Club",
-          "division": "New England",
-          "member_num": "100353827",
-          "status": ""
-        },
-        {
-          "name": "Dominik, Eliana",
-          "club": "Top Fencing Club",
-          "division": "New Jersey",
-          "member_num": "100335321",
-          "status": ""
-        },
-        {
-          "name": "Dong, Audrey",
-          "club": "5T Fencers Club",
-          "division": "Long Island",
-          "member_num": "100341407",
-          "status": ""
-        },
-        {
-          "name": "Enriquez, Bianca Perla",
-          "club": "Morris Fencing Club",
-          "division": "New Jersey",
-          "member_num": "100337492",
-          "status": ""
-        },
-        {
-          "name": "Fang, Yining",
-          "club": "Unattached",
-          "division": "US Fencing",
-          "member_num": "101566998",
-          "status": ""
-        },
-        {
-          "name": "Farooqi, Eliora",
-          "club": "Renaissance Fencing Club",
-          "division": "Michigan",
-          "member_num": "100346302",
-          "status": ""
-        },
-        {
-          "name": "Gan, Xuan Ying",
-          "club": "Unattached",
-          "division": "US Fencing",
-          "member_num": "102417599",
-          "status": ""
-        },
-        {
-          "name": "Gao, Evelyn",
-          "club": "Brooklyn Bridge Fencing Club",
-          "division": "Metropolitan NYC",
-          "member_num": "101450177",
-          "status": ""
-        },
-        {
-          "name": "Gong, Maggie",
-          "club": "Star Fencing Academy",
-          "division": "New England",
-          "member_num": "100348683",
-          "status": ""
-        },
-        {
-          "name": "Gonzalez, Alexandra",
-          "club": "Renaissance Fencing Club",
-          "division": "Michigan",
-          "member_num": "100785960",
-          "status": ""
-        },
-        {
-          "name": "Gutkovskiy, Chloe",
-          "club": "Gutkovskiy Fencing Academy",
-          "division": "New Jersey",
-          "member_num": "100358808",
-          "status": ""
-        },
-        {
-          "name": "Hall, Olivia",
-          "club": "Star Fencing Academy",
-          "division": "New England",
-          "member_num": "101370578",
-          "status": ""
-        },
-        {
-          "name": "Holstad, Anneliese",
-          "club": "Polaris Fencing Center",
-          "division": "New Jersey",
-          "member_num": "100354666",
-          "status": ""
-        },
-        {
-          "name": "Hu, Junge",
-          "club": "Unattached",
-          "division": "US Fencing",
-          "member_num": "100956110",
-          "status": ""
-        },
-        {
-          "name": "Huang, Emma",
-          "club": "Renaissance Fencing Club",
-          "division": "Michigan",
-          "member_num": "100352678",
-          "status": ""
-        },
-        {
-          "name": "HUANG, Jiayu",
-          "club": "AIC  Fencing Club",
-          "division": "Virginia",
-          "member_num": "100358869",
-          "status": ""
-        },
-        {
-          "name": "Huang, Rosalyn",
-          "club": "Renaissance Fencing Club",
-          "division": "Michigan",
-          "member_num": "100884254",
-          "status": ""
-        },
-        {
-          "name": "Jain, Adab",
-          "club": "Zeljkovic Fencing Academy",
-          "division": "Philadelphia",
-          "member_num": "101456519",
-          "status": ""
-        },
-        {
-          "name": "Jazwinski, Ivy",
-          "club": "Gutkovskiy Fencing Academy",
-          "division": "New Jersey",
-          "member_num": "100308534",
-          "status": ""
-        },
-        {
-          "name": "Jiang, Arwen",
-          "club": "AIC  Fencing Club",
-          "division": "Virginia",
-          "member_num": "100336440",
-          "status": ""
-        },
-        {
-          "name": "Jin, Kerina",
-          "club": "East Coast Fencing Club",
-          "division": "Long Island",
-          "member_num": "100304752",
-          "status": ""
-        },
-        {
-          "name": "Johnson, Eloise",
-          "club": "Polaris Fencing Center",
-          "division": "New Jersey",
-          "member_num": "102435792",
-          "status": ""
-        },
-        {
-          "name": "Joo, Sara",
-          "club": "V Fencing Club",
-          "division": "Metropolitan NYC",
-          "member_num": "100308736",
-          "status": ""
-        },
-        {
-          "name": "Jovanovic, Una",
-          "club": "Jovanovic Fencing",
-          "division": "New England",
-          "member_num": "101340584",
-          "status": ""
-        },
-        {
-          "name": "Ju, Victoria",
-          "club": "V Fencing Club",
-          "division": "New Jersey",
-          "member_num": "100338219",
-          "status": ""
-        },
-        {
-          "name": "Kashuba, Adriana",
-          "club": "Eminence Fencing Academy",
-          "division": "Illinois",
-          "member_num": "100360127",
-          "status": ""
-        },
-        {
-          "name": "Kashuba, Mila",
-          "club": "Eminence Fencing Academy",
-          "division": "Illinois",
-          "member_num": "100346034",
-          "status": ""
-        },
-        {
-          "name": "Kerson, Emma",
-          "club": "Manhattan Fencing Center",
-          "division": "Metropolitan NYC",
-          "member_num": "100998633",
-          "status": ""
-        },
-        {
-          "name": "Khetpal, Aalia",
-          "club": "Capital Fencers Club",
-          "division": "Virginia",
-          "member_num": "100356310",
-          "status": ""
-        },
-        {
-          "name": "Kim, Lael",
-          "club": "Top Fencing Club",
-          "division": "New Jersey",
-          "member_num": "100439287",
-          "status": ""
-        },
-        {
-          "name": "Kim, Lisel",
-          "club": "Top Fencing Club",
-          "division": "New Jersey",
-          "member_num": "100792365",
-          "status": ""
-        },
-        {
-          "name": "Kim, Yuna",
-          "club": "Renaissance Fencing Club",
-          "division": "Michigan",
-          "member_num": "100348587",
-          "status": ""
-        },
-        {
-          "name": "Klingensmith, Avia",
-          "club": "Fencing Academy Of Philadelphia - North",
-          "division": "Philadelphia",
-          "member_num": "102126894",
-          "status": ""
-        },
-        {
-          "name": "Lavoie, Cecilia",
-          "club": "Jovanovic Fencing",
-          "division": "Northeast",
-          "member_num": "100351443",
-          "status": ""
-        },
-        {
-          "name": "Lee, Annabel",
-          "club": "East Coast Fencing Club",
-          "division": "Long Island",
-          "member_num": "100349421",
-          "status": ""
-        },
-        {
-          "name": "Lee, Isabella Yuen",
-          "club": "Unattached",
-          "division": "National",
-          "member_num": "101085836",
-          "status": ""
-        },
-        {
-          "name": "Li, Beatrice",
-          "club": "Tim Morehouse Fencing Club (Port Chester)",
-          "division": "Connecticut",
-          "member_num": "100474190",
-          "status": ""
-        },
-        {
-          "name": "Li, Claire",
-          "club": "Plymouth/Ann Arbor Fencing Academy",
-          "division": "Michigan",
-          "member_num": "100355783",
-          "status": ""
-        },
-        {
-          "name": "LIM, EDELINE",
-          "club": "Birmingham Fencing Club",
-          "division": "Alabama",
-          "member_num": "100354431",
-          "status": ""
-        },
-        {
-          "name": "Liu, Anya",
-          "club": "Star Fencing Academy",
-          "division": "New England",
-          "member_num": "100335270",
-          "status": ""
-        },
-        {
-          "name": "Liu, Bella",
-          "club": "OnTarget Fencing Club",
-          "division": "Virginia",
-          "member_num": "100481396",
-          "status": ""
-        },
-        {
-          "name": "Liu, Doris",
-          "club": "Eminence Fencing Academy",
-          "division": "Illinois",
-          "member_num": "101048141",
-          "status": ""
-        },
-        {
-          "name": "Liu, Doris-Zihan Zhou",
-          "club": "Dynamo Fencing Center Inc.",
-          "division": "US Fencing",
-          "member_num": "100327340",
-          "status": ""
-        },
-        {
-          "name": "Liu, Sophia",
-          "club": "RedStar Fencing Club Chicago",
-          "division": "Illinois",
-          "member_num": "100321122",
-          "status": ""
-        },
-        {
-          "name": "Luo, Lucy",
-          "club": "Star Fencing Academy",
-          "division": "New England",
-          "member_num": "100321359",
-          "status": ""
-        },
-        {
-          "name": "Luxieo, Cathy",
-          "club": "Echo Fencing",
-          "division": "New England",
-          "member_num": "101039132",
-          "status": ""
-        },
-        {
-          "name": "Lv, Chloe",
-          "club": "Fencers Club Inc.",
-          "division": "Metropolitan NYC",
-          "member_num": "100646986",
-          "status": ""
-        },
-        {
-          "name": "Ma, Sophia",
-          "club": "Unattached",
-          "division": "US Fencing",
-          "member_num": "100332011",
-          "status": ""
-        },
-        {
-          "name": "Mayes-Pournaras, Zara",
-          "club": "Royal Fencing Academy",
-          "division": "Capitol",
-          "member_num": "100891277",
-          "status": ""
-        },
-        {
-          "name": "Mcclain, Grayce",
-          "club": "Empire United Fencing",
-          "division": "Metropolitan NYC",
-          "member_num": "100346557",
-          "status": ""
-        },
-        {
-          "name": "Mcclain, Madison",
-          "club": "Empire United Fencing",
-          "division": "Metropolitan NYC",
-          "member_num": "100346556",
-          "status": ""
-        },
-        {
-          "name": "Miller, Anna",
-          "club": "Star Fencing Academy",
-          "division": "New England",
-          "member_num": "100331433",
-          "status": ""
-        },
-        {
-          "name": "Murdoch, Charlotte",
-          "club": "Star Fencing Academy",
-          "division": "New England",
-          "member_num": "100352141",
-          "status": ""
-        },
-        {
-          "name": "Nadtocheva, Vera",
-          "club": "FitFence Club",
-          "division": "New England",
-          "member_num": "100292419",
-          "status": ""
-        },
-        {
-          "name": "Nautiyal, Asha",
-          "club": "Fencing Academy Of Philadelphia - North",
-          "division": "Philadelphia",
-          "member_num": "100351987",
-          "status": ""
-        },
-        {
-          "name": "Paek, Ellie",
-          "club": "Tim Morehouse Fencing Club (Port Chester)",
-          "division": "Westchester-Rockland",
-          "member_num": "100336937",
-          "status": ""
-        },
-        {
-          "name": "Park, Harang",
-          "club": "Renaissance Fencing Club",
-          "division": "Michigan",
-          "member_num": "101003135",
-          "status": ""
-        },
-        {
-          "name": "Patel, Tiana",
-          "club": "American Institute Of Fencing",
-          "division": "New Jersey",
-          "member_num": "100546044",
-          "status": ""
-        },
-        {
-          "name": "Pih, Charlotte",
-          "club": "Polaris Fencing Center",
-          "division": "New Jersey",
-          "member_num": "102436067",
-          "status": ""
-        },
-        {
-          "name": "Qian, Lorian",
-          "club": "Ottawa Fencing",
-          "division": "US Fencing",
-          "member_num": "102413453",
-          "status": ""
-        },
-        {
-          "name": "Reza, Fuzaila",
-          "club": "Gutkovskiy Fencing Academy",
-          "division": "New Jersey",
-          "member_num": "102182810",
-          "status": ""
-        },
-        {
-          "name": "Rupareliya, Alisha",
-          "club": "Freehold Fencing Academy",
-          "division": "New Jersey",
-          "member_num": "100546074",
-          "status": ""
-        },
-        {
-          "name": "Serianni, Juliet",
-          "club": "Fencing Academy Of Philadelphia - North",
-          "division": "Philadelphia",
-          "member_num": "100472806",
-          "status": ""
-        },
-        {
-          "name": "Shen, Madelyn",
-          "club": "Star Fencing Academy",
-          "division": "New England",
-          "member_num": "101291685",
-          "status": ""
-        },
-        {
-          "name": "Shi, Cathy",
-          "club": "Bluegrass Fencers' Club",
-          "division": "Kentucky",
-          "member_num": "100504505",
-          "status": ""
-        },
-        {
-          "name": "Skelton, Sabrina",
-          "club": "Fencers Club Inc.",
-          "division": "Metropolitan NYC",
-          "member_num": "100952444",
-          "status": ""
-        },
-        {
-          "name": "Smart, Athena",
-          "club": "Toronto Fencing Club",
-          "division": "US Fencing",
-          "member_num": "100852614",
-          "status": ""
-        },
-        {
-          "name": "Squeri, Adelaide",
-          "club": "Fencers Club Inc.",
-          "division": "Metropolitan NYC",
-          "member_num": "101733415",
-          "status": ""
-        },
-        {
-          "name": "Sui, Jessie",
-          "club": "Mid-Island Fencing Academy",
-          "division": "Long Island",
-          "member_num": "100342594",
-          "status": ""
-        },
-        {
-          "name": "Tan, Noelle",
-          "club": "Metropolitan Fencing Academy",
-          "division": "Metropolitan NYC",
-          "member_num": "101031092",
-          "status": ""
-        },
-        {
-          "name": "Vokkarane, Aria",
-          "club": "Marx Fencing Academy",
-          "division": "New England",
-          "member_num": "100984304",
-          "status": ""
-        },
-        {
-          "name": "Wang, Amelia",
-          "club": "Worldwide Fencing Academy",
-          "division": "New Jersey",
-          "member_num": "101351123",
-          "status": ""
-        },
-        {
-          "name": "Wang, Joann",
-          "club": "Mid-Island Fencing Academy",
-          "division": "Long Island",
-          "member_num": "100340507",
-          "status": ""
-        },
-        {
-          "name": "Wang, Kelly",
-          "club": "Capital Fencers Club",
-          "division": "Virginia",
-          "member_num": "100326362",
-          "status": ""
-        },
-        {
-          "name": "Wang, Manny",
-          "club": "Metropolitan Fencing Academy",
-          "division": "Metropolitan NYC",
-          "member_num": "100352963",
-          "status": ""
-        },
-        {
-          "name": "Wang, Sally",
-          "club": "Capital Fencers Club",
-          "division": "Virginia",
-          "member_num": "100326361",
-          "status": ""
-        },
-        {
-          "name": "Wen, Lillian",
-          "club": "Echo Fencing",
-          "division": "New England",
-          "member_num": "100316536",
-          "status": ""
-        },
-        {
-          "name": "Wilson, Ruby",
-          "club": "PISTE Fencing Academy",
-          "division": "Metropolitan NYC",
-          "member_num": "100939295",
-          "status": ""
-        },
-        {
-          "name": "Wu, Gloria",
-          "club": "Dynamo Fencing Club - Austin",
-          "division": "US Fencing",
-          "member_num": "100333144",
-          "status": ""
-        },
-        {
-          "name": "Xiao, Lindsay",
-          "club": "Unattached",
-          "division": "US Fencing",
-          "member_num": "102389144",
-          "status": ""
-        },
-        {
-          "name": "Xing, Melly",
-          "club": "East Coast Fencing Club",
-          "division": "Metropolitan NYC",
-          "member_num": "100342744",
-          "status": ""
-        },
-        {
-          "name": "Xu, Elaina",
-          "club": "Gold Fencing Club",
-          "division": "New England",
-          "member_num": "101054537",
-          "status": ""
-        },
-        {
-          "name": "Xu, Emily",
-          "club": "Polaris Fencing Center",
-          "division": "New Jersey",
-          "member_num": "102390552",
-          "status": ""
-        },
-        {
-          "name": "Yan, Miduo Elena",
-          "club": "Star Fencing Academy",
-          "division": "New England",
-          "member_num": "100354012",
-          "status": ""
-        },
-        {
-          "name": "Yang, Skye",
-          "club": "Fencers Club Inc.",
-          "division": "Metropolitan NYC",
-          "member_num": "100842153",
-          "status": ""
-        },
-        {
-          "name": "Yang, Stella",
-          "club": "Unattached",
-          "division": "US Fencing",
-          "member_num": "100947535",
-          "status": ""
-        },
-        {
-          "name": "Yao, Emma",
-          "club": "",
-          "division": "North Carolina",
-          "member_num": "100478473",
-          "status": ""
-        },
-        {
-          "name": "Yultchieva, Julia",
-          "club": "Tiger Fencing Club",
-          "division": "Western Pennsylvania",
-          "member_num": "100352884",
-          "status": ""
-        },
-        {
-          "name": "Zhang, Amber",
-          "club": "AIC  Fencing Club",
-          "division": "Virginia",
-          "member_num": "101260448",
-          "status": ""
-        },
-        {
-          "name": "Zhao, Evelyn",
-          "club": "Star Fencing Academy",
-          "division": "New England",
-          "member_num": "100666156",
-          "status": ""
-        },
-        {
-          "name": "Zhao, Katelyn",
-          "club": "Metropolitan Fencing Academy",
-          "division": "Metropolitan NYC",
-          "member_num": "102247155",
-          "status": ""
-        },
-        {
-          "name": "Zheng, Annalyn",
-          "club": "5T Fencers Club",
-          "division": "Long Island",
-          "member_num": "100311396",
-          "status": ""
-        },
-        {
-          "name": "Zhu, Alicia",
-          "club": "V Fencing Club",
-          "division": "New Jersey",
-          "member_num": "100492582",
-          "status": ""
-        },
-        {
-          "name": "Zhu, Audrey",
-          "club": "Star Fencing Academy",
-          "division": "New England",
-          "member_num": "100321821",
-          "status": ""
-        },
-        {
-          "name": "Zhu, Chelsea",
-          "club": "5T Fencers Club",
-          "division": "Metropolitan NYC",
-          "member_num": "100950266",
-          "status": ""
-        },
-        {
-          "name": "Zhu, Joanna",
-          "club": "Gold Fencing Club",
-          "division": "New England",
-          "member_num": "100330823",
-          "status": ""
-        }
-      ],
       "Y14WF": [
         {
           "name": "Aksakal, Ela",
@@ -31320,6 +30499,827 @@
           "club": "Tim Morehouse Fencing Club (Port Chester)",
           "division": "Westchester-Rockland",
           "member_num": "100332514",
+          "status": ""
+        }
+      ],
+      "Y12WF": [
+        {
+          "name": "Berry, Annabel",
+          "club": "Delaware Valley Fencers Club-PA",
+          "division": "Philadelphia",
+          "member_num": "102251048",
+          "status": ""
+        },
+        {
+          "name": "Byk, Karalina",
+          "club": "Star Fencing Academy",
+          "division": "New England",
+          "member_num": "100331777",
+          "status": ""
+        },
+        {
+          "name": "Cao, Kexin",
+          "club": "Tim Morehouse Fencing Club (Port Chester)",
+          "division": "US Fencing",
+          "member_num": "101239395",
+          "status": ""
+        },
+        {
+          "name": "Caze, Nora",
+          "club": "Empire United Fencing",
+          "division": "Metropolitan NYC",
+          "member_num": "100393326",
+          "status": ""
+        },
+        {
+          "name": "Chan, Hailey",
+          "club": "Unattached",
+          "division": "US Fencing",
+          "member_num": "100352449",
+          "status": ""
+        },
+        {
+          "name": "Chan, Jolene",
+          "club": "East Coast Fencing Club",
+          "division": "Metropolitan NYC",
+          "member_num": "100321009",
+          "status": ""
+        },
+        {
+          "name": "Chang, Paige Yijae",
+          "club": "Boston Fencing Club",
+          "division": "New England",
+          "member_num": "101220005",
+          "status": ""
+        },
+        {
+          "name": "Chen, Aria",
+          "club": "Manhattan Fencing Center",
+          "division": "Metropolitan NYC",
+          "member_num": "101446002",
+          "status": ""
+        },
+        {
+          "name": "Chen, Arianna",
+          "club": "Capital Fencers Club",
+          "division": "Virginia",
+          "member_num": "101016865",
+          "status": ""
+        },
+        {
+          "name": "Chen, Chloe",
+          "club": "Silicon Valley Fencing Center",
+          "division": "Central California",
+          "member_num": "100349371",
+          "status": ""
+        },
+        {
+          "name": "Chen, Hannah Rouhui",
+          "club": "Star Fencing Academy",
+          "division": "New England",
+          "member_num": "100357250",
+          "status": ""
+        },
+        {
+          "name": "Chen, Rachel Roujia",
+          "club": "Star Fencing Academy",
+          "division": "New England",
+          "member_num": "100357252",
+          "status": ""
+        },
+        {
+          "name": "Chen, Yifan",
+          "club": "Golubitsky Fencing Center",
+          "division": "Orange Coast",
+          "member_num": "100346448",
+          "status": ""
+        },
+        {
+          "name": "Cheung, Kaydence Grace",
+          "club": "Polaris Fencing Center",
+          "division": "New Jersey",
+          "member_num": "102187660",
+          "status": ""
+        },
+        {
+          "name": "Chiang, Ellie",
+          "club": "Empire United Fencing",
+          "division": "Metropolitan NYC",
+          "member_num": "101203594",
+          "status": ""
+        },
+        {
+          "name": "Cho, Yuna",
+          "club": "Youth Enrichment League Fencing Club",
+          "division": "Minnesota",
+          "member_num": "100840429",
+          "status": ""
+        },
+        {
+          "name": "Chung, Sera",
+          "club": "Fencers Club Inc.",
+          "division": "Metropolitan NYC",
+          "member_num": "100357427",
+          "status": ""
+        },
+        {
+          "name": "Chung, Yena",
+          "club": "Fencers Club Inc.",
+          "division": "Metropolitan NYC",
+          "member_num": "100897557",
+          "status": ""
+        },
+        {
+          "name": "Cloud, Cailynn",
+          "club": "PISTE Fencing Academy",
+          "division": "Metropolitan NYC",
+          "member_num": "100351736",
+          "status": ""
+        },
+        {
+          "name": "Cloud, Chrystie",
+          "club": "PISTE Fencing Academy",
+          "division": "Metropolitan NYC",
+          "member_num": "100352324",
+          "status": ""
+        },
+        {
+          "name": "Cunningham- Woo, Francesca",
+          "club": "Fencers Club Inc.",
+          "division": "Metropolitan NYC",
+          "member_num": "101750525",
+          "status": ""
+        },
+        {
+          "name": "Davidovski, Evelyn",
+          "club": "FitFence Club",
+          "division": "New England",
+          "member_num": "100353827",
+          "status": ""
+        },
+        {
+          "name": "Dominik, Eliana",
+          "club": "Top Fencing Club",
+          "division": "New Jersey",
+          "member_num": "100335321",
+          "status": ""
+        },
+        {
+          "name": "Dong, Audrey",
+          "club": "5T Fencers Club",
+          "division": "Long Island",
+          "member_num": "100341407",
+          "status": ""
+        },
+        {
+          "name": "Enriquez, Bianca Perla",
+          "club": "Morris Fencing Club",
+          "division": "New Jersey",
+          "member_num": "100337492",
+          "status": ""
+        },
+        {
+          "name": "Fang, Yining",
+          "club": "Unattached",
+          "division": "US Fencing",
+          "member_num": "101566998",
+          "status": ""
+        },
+        {
+          "name": "Farooqi, Eliora",
+          "club": "Renaissance Fencing Club",
+          "division": "Michigan",
+          "member_num": "100346302",
+          "status": ""
+        },
+        {
+          "name": "Gan, Xuan Ying",
+          "club": "Unattached",
+          "division": "US Fencing",
+          "member_num": "102417599",
+          "status": ""
+        },
+        {
+          "name": "Gao, Evelyn",
+          "club": "Brooklyn Bridge Fencing Club",
+          "division": "Metropolitan NYC",
+          "member_num": "101450177",
+          "status": ""
+        },
+        {
+          "name": "Gong, Maggie",
+          "club": "Star Fencing Academy",
+          "division": "New England",
+          "member_num": "100348683",
+          "status": ""
+        },
+        {
+          "name": "Gonzalez, Alexandra",
+          "club": "Renaissance Fencing Club",
+          "division": "Michigan",
+          "member_num": "100785960",
+          "status": ""
+        },
+        {
+          "name": "Gutkovskiy, Chloe",
+          "club": "Gutkovskiy Fencing Academy",
+          "division": "New Jersey",
+          "member_num": "100358808",
+          "status": ""
+        },
+        {
+          "name": "Hall, Olivia",
+          "club": "Star Fencing Academy",
+          "division": "New England",
+          "member_num": "101370578",
+          "status": ""
+        },
+        {
+          "name": "Holstad, Anneliese",
+          "club": "Polaris Fencing Center",
+          "division": "New Jersey",
+          "member_num": "100354666",
+          "status": ""
+        },
+        {
+          "name": "Hu, Junge",
+          "club": "Unattached",
+          "division": "US Fencing",
+          "member_num": "100956110",
+          "status": ""
+        },
+        {
+          "name": "Huang, Emma",
+          "club": "Renaissance Fencing Club",
+          "division": "Michigan",
+          "member_num": "100352678",
+          "status": ""
+        },
+        {
+          "name": "HUANG, Jiayu",
+          "club": "AIC  Fencing Club",
+          "division": "Virginia",
+          "member_num": "100358869",
+          "status": ""
+        },
+        {
+          "name": "Huang, Rosalyn",
+          "club": "Renaissance Fencing Club",
+          "division": "Michigan",
+          "member_num": "100884254",
+          "status": ""
+        },
+        {
+          "name": "Jain, Adab",
+          "club": "Zeljkovic Fencing Academy",
+          "division": "Philadelphia",
+          "member_num": "101456519",
+          "status": ""
+        },
+        {
+          "name": "Jazwinski, Ivy",
+          "club": "Gutkovskiy Fencing Academy",
+          "division": "New Jersey",
+          "member_num": "100308534",
+          "status": ""
+        },
+        {
+          "name": "Jiang, Arwen",
+          "club": "AIC  Fencing Club",
+          "division": "Virginia",
+          "member_num": "100336440",
+          "status": ""
+        },
+        {
+          "name": "Jin, Kerina",
+          "club": "East Coast Fencing Club",
+          "division": "Long Island",
+          "member_num": "100304752",
+          "status": ""
+        },
+        {
+          "name": "Johnson, Eloise",
+          "club": "Polaris Fencing Center",
+          "division": "New Jersey",
+          "member_num": "102435792",
+          "status": ""
+        },
+        {
+          "name": "Joo, Sara",
+          "club": "V Fencing Club",
+          "division": "Metropolitan NYC",
+          "member_num": "100308736",
+          "status": ""
+        },
+        {
+          "name": "Jovanovic, Una",
+          "club": "Jovanovic Fencing",
+          "division": "New England",
+          "member_num": "101340584",
+          "status": ""
+        },
+        {
+          "name": "Ju, Victoria",
+          "club": "V Fencing Club",
+          "division": "New Jersey",
+          "member_num": "100338219",
+          "status": ""
+        },
+        {
+          "name": "Kashuba, Adriana",
+          "club": "Eminence Fencing Academy",
+          "division": "Illinois",
+          "member_num": "100360127",
+          "status": ""
+        },
+        {
+          "name": "Kashuba, Mila",
+          "club": "Eminence Fencing Academy",
+          "division": "Illinois",
+          "member_num": "100346034",
+          "status": ""
+        },
+        {
+          "name": "Kerson, Emma",
+          "club": "Manhattan Fencing Center",
+          "division": "Metropolitan NYC",
+          "member_num": "100998633",
+          "status": ""
+        },
+        {
+          "name": "Khetpal, Aalia",
+          "club": "Capital Fencers Club",
+          "division": "Virginia",
+          "member_num": "100356310",
+          "status": ""
+        },
+        {
+          "name": "Kim, Lael",
+          "club": "Top Fencing Club",
+          "division": "New Jersey",
+          "member_num": "100439287",
+          "status": ""
+        },
+        {
+          "name": "Kim, Lisel",
+          "club": "Top Fencing Club",
+          "division": "New Jersey",
+          "member_num": "100792365",
+          "status": ""
+        },
+        {
+          "name": "Kim, Yuna",
+          "club": "Renaissance Fencing Club",
+          "division": "Michigan",
+          "member_num": "100348587",
+          "status": ""
+        },
+        {
+          "name": "Klingensmith, Avia",
+          "club": "Fencing Academy Of Philadelphia - North",
+          "division": "Philadelphia",
+          "member_num": "102126894",
+          "status": ""
+        },
+        {
+          "name": "Lavoie, Cecilia",
+          "club": "Jovanovic Fencing",
+          "division": "Northeast",
+          "member_num": "100351443",
+          "status": ""
+        },
+        {
+          "name": "Lee, Annabel",
+          "club": "East Coast Fencing Club",
+          "division": "Long Island",
+          "member_num": "100349421",
+          "status": ""
+        },
+        {
+          "name": "Lee, Isabella Yuen",
+          "club": "Unattached",
+          "division": "National",
+          "member_num": "101085836",
+          "status": ""
+        },
+        {
+          "name": "Li, Beatrice",
+          "club": "Tim Morehouse Fencing Club (Port Chester)",
+          "division": "Connecticut",
+          "member_num": "100474190",
+          "status": ""
+        },
+        {
+          "name": "Li, Claire",
+          "club": "Plymouth/Ann Arbor Fencing Academy",
+          "division": "Michigan",
+          "member_num": "100355783",
+          "status": ""
+        },
+        {
+          "name": "LIM, EDELINE",
+          "club": "Birmingham Fencing Club",
+          "division": "Alabama",
+          "member_num": "100354431",
+          "status": ""
+        },
+        {
+          "name": "Liu, Anya",
+          "club": "Star Fencing Academy",
+          "division": "New England",
+          "member_num": "100335270",
+          "status": ""
+        },
+        {
+          "name": "Liu, Bella",
+          "club": "OnTarget Fencing Club",
+          "division": "Virginia",
+          "member_num": "100481396",
+          "status": ""
+        },
+        {
+          "name": "Liu, Doris",
+          "club": "Eminence Fencing Academy",
+          "division": "Illinois",
+          "member_num": "101048141",
+          "status": ""
+        },
+        {
+          "name": "Liu, Doris-Zihan Zhou",
+          "club": "Dynamo Fencing Center Inc.",
+          "division": "US Fencing",
+          "member_num": "100327340",
+          "status": ""
+        },
+        {
+          "name": "Liu, Sophia",
+          "club": "RedStar Fencing Club Chicago",
+          "division": "Illinois",
+          "member_num": "100321122",
+          "status": ""
+        },
+        {
+          "name": "Luo, Lucy",
+          "club": "Star Fencing Academy",
+          "division": "New England",
+          "member_num": "100321359",
+          "status": ""
+        },
+        {
+          "name": "Luxieo, Cathy",
+          "club": "Echo Fencing",
+          "division": "New England",
+          "member_num": "101039132",
+          "status": ""
+        },
+        {
+          "name": "Lv, Chloe",
+          "club": "Fencers Club Inc.",
+          "division": "Metropolitan NYC",
+          "member_num": "100646986",
+          "status": ""
+        },
+        {
+          "name": "Ma, Sophia",
+          "club": "Unattached",
+          "division": "US Fencing",
+          "member_num": "100332011",
+          "status": ""
+        },
+        {
+          "name": "Mayes-Pournaras, Zara",
+          "club": "Royal Fencing Academy",
+          "division": "Capitol",
+          "member_num": "100891277",
+          "status": ""
+        },
+        {
+          "name": "Mcclain, Grayce",
+          "club": "Empire United Fencing",
+          "division": "Metropolitan NYC",
+          "member_num": "100346557",
+          "status": ""
+        },
+        {
+          "name": "Mcclain, Madison",
+          "club": "Empire United Fencing",
+          "division": "Metropolitan NYC",
+          "member_num": "100346556",
+          "status": ""
+        },
+        {
+          "name": "Miller, Anna",
+          "club": "Star Fencing Academy",
+          "division": "New England",
+          "member_num": "100331433",
+          "status": ""
+        },
+        {
+          "name": "Murdoch, Charlotte",
+          "club": "Star Fencing Academy",
+          "division": "New England",
+          "member_num": "100352141",
+          "status": ""
+        },
+        {
+          "name": "Nadtocheva, Vera",
+          "club": "FitFence Club",
+          "division": "New England",
+          "member_num": "100292419",
+          "status": ""
+        },
+        {
+          "name": "Nautiyal, Asha",
+          "club": "Fencing Academy Of Philadelphia - North",
+          "division": "Philadelphia",
+          "member_num": "100351987",
+          "status": ""
+        },
+        {
+          "name": "Paek, Ellie",
+          "club": "Tim Morehouse Fencing Club (Port Chester)",
+          "division": "Westchester-Rockland",
+          "member_num": "100336937",
+          "status": ""
+        },
+        {
+          "name": "Park, Harang",
+          "club": "Renaissance Fencing Club",
+          "division": "Michigan",
+          "member_num": "101003135",
+          "status": ""
+        },
+        {
+          "name": "Patel, Tiana",
+          "club": "American Institute Of Fencing",
+          "division": "New Jersey",
+          "member_num": "100546044",
+          "status": ""
+        },
+        {
+          "name": "Pih, Charlotte",
+          "club": "Polaris Fencing Center",
+          "division": "New Jersey",
+          "member_num": "102436067",
+          "status": ""
+        },
+        {
+          "name": "Qian, Lorian",
+          "club": "Ottawa Fencing",
+          "division": "US Fencing",
+          "member_num": "102413453",
+          "status": ""
+        },
+        {
+          "name": "Reza, Fuzaila",
+          "club": "Gutkovskiy Fencing Academy",
+          "division": "New Jersey",
+          "member_num": "102182810",
+          "status": ""
+        },
+        {
+          "name": "Rupareliya, Alisha",
+          "club": "Freehold Fencing Academy",
+          "division": "New Jersey",
+          "member_num": "100546074",
+          "status": ""
+        },
+        {
+          "name": "Serianni, Juliet",
+          "club": "Fencing Academy Of Philadelphia - North",
+          "division": "Philadelphia",
+          "member_num": "100472806",
+          "status": ""
+        },
+        {
+          "name": "Shen, Madelyn",
+          "club": "Star Fencing Academy",
+          "division": "New England",
+          "member_num": "101291685",
+          "status": ""
+        },
+        {
+          "name": "Shi, Cathy",
+          "club": "Bluegrass Fencers' Club",
+          "division": "Kentucky",
+          "member_num": "100504505",
+          "status": ""
+        },
+        {
+          "name": "Skelton, Sabrina",
+          "club": "Fencers Club Inc.",
+          "division": "Metropolitan NYC",
+          "member_num": "100952444",
+          "status": ""
+        },
+        {
+          "name": "Smart, Athena",
+          "club": "Toronto Fencing Club",
+          "division": "US Fencing",
+          "member_num": "100852614",
+          "status": ""
+        },
+        {
+          "name": "Squeri, Adelaide",
+          "club": "Fencers Club Inc.",
+          "division": "Metropolitan NYC",
+          "member_num": "101733415",
+          "status": ""
+        },
+        {
+          "name": "Sui, Jessie",
+          "club": "Mid-Island Fencing Academy",
+          "division": "Long Island",
+          "member_num": "100342594",
+          "status": ""
+        },
+        {
+          "name": "Tan, Noelle",
+          "club": "Metropolitan Fencing Academy",
+          "division": "Metropolitan NYC",
+          "member_num": "101031092",
+          "status": ""
+        },
+        {
+          "name": "Vokkarane, Aria",
+          "club": "Marx Fencing Academy",
+          "division": "New England",
+          "member_num": "100984304",
+          "status": ""
+        },
+        {
+          "name": "Wang, Amelia",
+          "club": "Worldwide Fencing Academy",
+          "division": "New Jersey",
+          "member_num": "101351123",
+          "status": ""
+        },
+        {
+          "name": "Wang, Joann",
+          "club": "Mid-Island Fencing Academy",
+          "division": "Long Island",
+          "member_num": "100340507",
+          "status": ""
+        },
+        {
+          "name": "Wang, Kelly",
+          "club": "Capital Fencers Club",
+          "division": "Virginia",
+          "member_num": "100326362",
+          "status": ""
+        },
+        {
+          "name": "Wang, Manny",
+          "club": "Metropolitan Fencing Academy",
+          "division": "Metropolitan NYC",
+          "member_num": "100352963",
+          "status": ""
+        },
+        {
+          "name": "Wang, Sally",
+          "club": "Capital Fencers Club",
+          "division": "Virginia",
+          "member_num": "100326361",
+          "status": ""
+        },
+        {
+          "name": "Wen, Lillian",
+          "club": "Echo Fencing",
+          "division": "New England",
+          "member_num": "100316536",
+          "status": ""
+        },
+        {
+          "name": "Wilson, Ruby",
+          "club": "PISTE Fencing Academy",
+          "division": "Metropolitan NYC",
+          "member_num": "100939295",
+          "status": ""
+        },
+        {
+          "name": "Wu, Gloria",
+          "club": "Dynamo Fencing Club - Austin",
+          "division": "US Fencing",
+          "member_num": "100333144",
+          "status": ""
+        },
+        {
+          "name": "Xiao, Lindsay",
+          "club": "Unattached",
+          "division": "US Fencing",
+          "member_num": "102389144",
+          "status": ""
+        },
+        {
+          "name": "Xing, Melly",
+          "club": "East Coast Fencing Club",
+          "division": "Metropolitan NYC",
+          "member_num": "100342744",
+          "status": ""
+        },
+        {
+          "name": "Xu, Elaina",
+          "club": "Gold Fencing Club",
+          "division": "New England",
+          "member_num": "101054537",
+          "status": ""
+        },
+        {
+          "name": "Xu, Emily",
+          "club": "Polaris Fencing Center",
+          "division": "New Jersey",
+          "member_num": "102390552",
+          "status": ""
+        },
+        {
+          "name": "Yan, Miduo Elena",
+          "club": "Star Fencing Academy",
+          "division": "New England",
+          "member_num": "100354012",
+          "status": ""
+        },
+        {
+          "name": "Yang, Skye",
+          "club": "Fencers Club Inc.",
+          "division": "Metropolitan NYC",
+          "member_num": "100842153",
+          "status": ""
+        },
+        {
+          "name": "Yang, Stella",
+          "club": "Unattached",
+          "division": "US Fencing",
+          "member_num": "100947535",
+          "status": ""
+        },
+        {
+          "name": "Yao, Emma",
+          "club": "",
+          "division": "North Carolina",
+          "member_num": "100478473",
+          "status": ""
+        },
+        {
+          "name": "Yultchieva, Julia",
+          "club": "Tiger Fencing Club",
+          "division": "Western Pennsylvania",
+          "member_num": "100352884",
+          "status": ""
+        },
+        {
+          "name": "Zhang, Amber",
+          "club": "AIC  Fencing Club",
+          "division": "Virginia",
+          "member_num": "101260448",
+          "status": ""
+        },
+        {
+          "name": "Zhao, Evelyn",
+          "club": "Star Fencing Academy",
+          "division": "New England",
+          "member_num": "100666156",
+          "status": ""
+        },
+        {
+          "name": "Zhao, Katelyn",
+          "club": "Metropolitan Fencing Academy",
+          "division": "Metropolitan NYC",
+          "member_num": "102247155",
+          "status": ""
+        },
+        {
+          "name": "Zheng, Annalyn",
+          "club": "5T Fencers Club",
+          "division": "Long Island",
+          "member_num": "100311396",
+          "status": ""
+        },
+        {
+          "name": "Zhu, Alicia",
+          "club": "V Fencing Club",
+          "division": "New Jersey",
+          "member_num": "100492582",
+          "status": ""
+        },
+        {
+          "name": "Zhu, Audrey",
+          "club": "Star Fencing Academy",
+          "division": "New England",
+          "member_num": "100321821",
+          "status": ""
+        },
+        {
+          "name": "Zhu, Chelsea",
+          "club": "5T Fencers Club",
+          "division": "Metropolitan NYC",
+          "member_num": "100950266",
+          "status": ""
+        },
+        {
+          "name": "Zhu, Joanna",
+          "club": "Gold Fencing Club",
+          "division": "New England",
+          "member_num": "100330823",
           "status": ""
         }
       ]
