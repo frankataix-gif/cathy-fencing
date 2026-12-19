@@ -20529,3 +20529,19 @@ lululemon
 &#847; &zwnj;   &#8199; &#65279; &#847; &zwnj;   &#8199; &#65279; &#847; &zwnj;   &#8199; &#65279; &#847; &zwnj;   &#8199; &#65279; &#847; &zwnj;   &#8199; &#65279; &#847; &zwnj;   &#8199; &#65279; &#847; &zwnj;   &#8199; &#65279; &#847; &zwnj;   &#8199; &#65279; &#847; &zwnj;   &#8199; &#65279;&#847; &zwnj;   &#8199; &#65279;&#847; &zwnj;   &#8199; &#65279;&#847; &zwnj;   &#8199; &#65279;&#847; &zwnj;   &#8199; &#65279;&#847; &zwnj;   &#8199; &#65279;&#847; &zwnj;   &#
 
 ---
+
+## [Cathy&David] Warmest Holiday Wishes to Our Grade 7 & 5 Families
+
+**发件人:** Grade 7 Liaison <2032liaison@meadowridge.bc.ca>
+**日期:** 2026-12-19T22:19:28.000Z
+**摘要:** 
+**待办:** 无
+**GmailID:** 1a2906395a95f9f2
+
+Happy Holidays, Grade 7 & 5 Families,
+
+As we enter our Winter Break and prepare to welcome a New Year, I would like to extend my warmest wishes to all of our families. Whether you are celebrating Christmas, Hanukkah, Kwanzaa, the upcoming Chinese New Year, or simply enjoying some well-deserved time with family and friends, I hope this season brings moments of joy, connection and happiness.
+
+I would also like to take this opportunity to express my sincere appreciation to all of our wonderful 
+
+---
