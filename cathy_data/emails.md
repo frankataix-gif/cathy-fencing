@@ -20440,3 +20440,28 @@ Hurry if you want those gifts on time.
 ͏‌  ͏‌  ͏‌
 
 ---
+
+## [其他] Tell us what's up
+
+**发件人:** ALO <no-reply@reviews.aloyoga.com>
+**日期:** 2026-12-19T15:37:36.000Z
+**摘要:** 
+**待办:** 无
+**GmailID:** 1a28ef391a134a47
+
+ Tell us what's up 
+[image: Alo Yoga] 
+TELL US EVERYTHING 
+How’s your latest purchase working out? Leave a quick review with your 
+rating and fit note to help other shoppers. 
+------------------------------
+[image: Faux Fur Stormy Short Jacket - Espresso] 
+<https://network.bazaarvoice.com/r/8djI37liXFpyUZkV?> 
+
+Faux Fur Stormy Short Jacket - Espresso 
+<https://network.bazaarvoice.com/r/8djI37liXFpyUZkV?> 
+
+☆☆☆☆☆ <https://network.bazaarvoice.com/r/8djI37liXFpyUZkV?>
+REVIEW THIS ITEM <https://netw
+
+---
