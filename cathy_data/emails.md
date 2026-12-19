@@ -20374,3 +20374,27 @@ that? ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌  ‌ ‌ ‌ ‌ ‌ �
  ‌ ‌ ‌ ‌  ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌  ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌  ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌  ‌ 
 
 ---
+
+## [其他] Don’t miss the Big Gift Sale! 🎁 1,000s of creative gifts are on sale
+
+**发件人:** Michaels <michaels@emdeals.michaels.com>
+**日期:** 2026-12-19T08:26:32.000Z
+**摘要:** 
+**待办:** 无
+**GmailID:** 1a28d69433153ffe
+
+
+
+
+
+
+
+
+
+
+https://view.emdeals.michaels.com/?qs=ACR7ImQiOjUwOTUsInQiOjE0OTU1LCJwIjoiVlciLCJzIjoxMH0ACgAAAAAHbAT53oESA2VPKOq8A-Vo3jocZJxKpoGUqGtR_sNC6imgZ4VGXGaGv75k92RIlHIDzrqxhEhkDscyT_jq3X-4d9zmpzUJ7P2E8ujFFKW5SvpxSzX5 
+View in Browser 
+
+https://canada.michaels.com/?cm_mmc=EMAIL-_-Circular/EOW/Promo-_-20261219_S3_Promo_BigGiftSale_WKND_FF_CAN-_-HEADER_LOGO&customerEmail=bmF0YWxpZXd1MTAwQGdtYWlsLmNvbQ==&emId=6f1605b8538a31c0d12bb6dccbf149601f2982644e4fad5bcc1644878f85501c&cm_mmca2=25
+
+---
