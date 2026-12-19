@@ -20398,3 +20398,17 @@ View in Browser
 https://canada.michaels.com/?cm_mmc=EMAIL-_-Circular/EOW/Promo-_-20261219_S3_Promo_BigGiftSale_WKND_FF_CAN-_-HEADER_LOGO&customerEmail=bmF0YWxpZXd1MTAwQGdtYWlsLmNvbQ==&emId=6f1605b8538a31c0d12bb6dccbf149601f2982644e4fad5bcc1644878f85501c&cm_mmca2=25
 
 ---
+
+## [其他] Early Boxing Week: ARTICA, UGG, Sorel, Wishbone on SALE!
+
+**发件人:** Browns Shoes <browns@info.brownsshoes.com>
+**日期:** 2026-12-19T14:07:52.000Z
+**摘要:** 
+**待办:** 无
+**GmailID:** 1a28ea16a86d12ce
+
+Don't miss out: EXTRA 25% off select styles    FASTEST
+DELIVERY. GET IT IN 48 HOURS. 
+( http://clicks.brownsshoes.com/ls/click?upn=u001.Mhp6JEW2xr9ulz-2FutIaHMWWnaYqMjHl-2Fa6sTRPXlW8MGCDZA3wFRKpbBSTuHk-2FtrI-2Fou-2FDcVdwzS6F1jcrNNRAInm-2FueY74LUme1vE-2BxqpQ-3D0brM_-2F-2FN5zRB8Vr4d3tj4Ql0btEeFKc18gmZ-2F0QE8f5ip-2F3PIc1IEHpMt6oFga0R3oV60tWECT9nDmVT9RKERP09IAIoyeaxGxnceKCA-2ByAoVCC-2FPKm1fDtgKKK1J17ru-2BX7eVyS7sCOAj7INdABPcVa8dMPGivMnFVb0AYlM0gjozTXHGr95twQNAPOka53AJlN3NAMh1Q5pPf-2BUPJHC-2FMf12lR
+
+---
