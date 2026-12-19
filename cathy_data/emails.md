@@ -20465,3 +20465,32 @@ Faux Fur Stormy Short Jacket - Espresso
 REVIEW THIS ITEM <https://netw
 
 ---
+
+## [其他] Re: Access For Viewing - Flat 120, 1 Emery Way, LONDON, E1W
+
+**发件人:** Sheldon Boothe <Sheldon.Boothe@foxtons.co.uk>
+**日期:** 2026-12-19T16:18:37.000Z
+**摘要:** 
+**待办:** 无
+**GmailID:** 1a28a79eba2251ff
+
+Hi,
+
+I will come tomorrow morning at 11am instead.
+
+
+
+________________________________
+From: Freya Wan <Freya.Wan@foxtons.co.uk>
+Sent: Friday, 18 December 2026 19:57:34
+To: Sheldon Boothe <Sheldon.Boothe@foxtons.co.uk>; nataliewu100@gmail.com <nataliewu100@gmail.com>; concierge@mylondondock.net <concierge@mylondondock.net>
+Subject: Re: Access For Viewing - Flat 120, 1 Emery Way, LONDON, E1W
+
+Hi Concierge
+
+Please release the keys to my colleague Sheldon tomorrow.
+
+Kind regards
+Fr
+
+---
