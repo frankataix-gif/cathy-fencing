@@ -20316,3 +20316,16 @@ Recent Releases
 Promotional illustration for the TV show “Bad Monkey” featuring v
 
 ---
+
+## [生活旅行] 雙12驚喜不斷：10AM酒店100%OFF🎉
+
+**发件人:** "Trip.com" <Trip.com@newsletter.trip.com>
+**日期:** 2026-12-19T00:22:00.000Z
+**摘要:** 
+**待办:** 无
+**GmailID:** 1a28bad51489f102
+
+8AM HK$1搭高鐵、10AM酒店券、精選酒店低至4折再賺高達1,500 Trip Coins👉
+<https://deeplink.trip.com/forward/middlepages/?targetUrl=https%3A%2F%2Fhk.trip.com%2Findex%3Flocale%3Dzh_hk%26allianceid%3D324048%26edm_id%3DSGP-NOR-33981-1014311126-1797639720060.977%26ouid%3D583123.HK-20261219-edm-1212SuperSale.2026-12-19_8_0.20261219.zh_HK.%26sid%3D1520828%26trip_in_aid%3D1023%26trip_in_ouid%3D583123.HK-20261219-edm-1212SuperSale.2026-12-19_8_0.20261219.zh_HK.%26trip_in_sid%3D1121&bizData=eyJldmVudCI6ImNsaWNrIiwia2V5IjoiU0dQ
+
+---
