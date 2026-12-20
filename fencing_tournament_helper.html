@@ -100,6 +100,24 @@
     }
     .tab-content { display: none; padding: 12px; }
     .tab-content.active { display: block; }
+    /* 二级菜单吸顶：主标签栏下方常显 */
+    .sub-tabs.sticky-sub {
+      position: -webkit-sticky;
+      position: sticky;
+      z-index: 90;
+      background: #ffffff;
+      margin-left: -12px;
+      margin-right: -12px;
+      padding: 8px 12px;
+      border-bottom: 1px solid #e5e7eb;
+      box-shadow: 0 2px 4px rgba(0,0,0,0.05);
+    }
+    .card .sub-tabs.sticky-sub {
+      margin-left: -16px;
+      margin-right: -16px;
+      padding-left: 16px;
+      padding-right: 16px;
+    }
     .profile-card {
       background: white;
       margin: 0 0 12px 0;
@@ -624,17 +642,17 @@
 
   <!-- 赛事 -->
   <div id="tab-tournaments" class="tab-content active">
+    <div class="sub-tabs sticky-sub" id="usa-sub-tabs" style="display:flex; gap:8px; margin-bottom:12px; border-bottom:1px solid #e5e7eb; padding-bottom:8px;">
+      <button class="btn active" data-subtab="tournaments" style="padding:4px 12px; font-size:0.8rem;">USA Fencing</button>
+      <button class="btn secondary" data-subtab="results" style="padding:4px 12px; font-size:0.8rem;">成绩</button>
+      <button class="btn secondary" data-subtab="membership" style="padding:4px 12px; font-size:0.8rem;">会员</button>
+    </div>
+
     <div class="daily-quote" id="daily-quote">
       <span class="greeting" id="daily-greeting" style="display:none;"></span>
       <span id="daily-quote-text"></span>
       <span class="from" id="daily-quote-from"></span>
       <span class="surprise" id="daily-surprise"></span>
-    </div>
-
-    <div class="sub-tabs" style="display:flex; gap:8px; margin-bottom:12px; border-bottom:1px solid #e5e7eb; padding-bottom:8px;">
-      <button class="btn active" data-subtab="tournaments" style="padding:4px 12px; font-size:0.8rem;">USA Fencing</button>
-      <button class="btn secondary" data-subtab="results" style="padding:4px 12px; font-size:0.8rem;">成绩</button>
-      <button class="btn secondary" data-subtab="membership" style="padding:4px 12px; font-size:0.8rem;">会员</button>
     </div>
 
     <div id="sub-tab-tournaments" class="fencing-sub-content" style="display:block;">
@@ -755,13 +773,13 @@
   <div id="tab-videos" class="tab-content">
     <div class="card">
       <h2 style="margin:0 0 10px;">📹 视频 / Videos</h2>
-      <div class="sub-tabs" id="vcat-tabs" style="display:flex; gap:8px; margin-bottom:12px; border-bottom:1px solid #e5e7eb; padding-bottom:8px;">
+      <div class="sub-tabs sticky-sub" id="vcat-tabs" style="display:flex; gap:8px; margin-bottom:12px; border-bottom:1px solid #e5e7eb; padding-bottom:8px;">
         <button class="btn active" data-vcat="bout" style="padding:4px 12px; font-size:0.8rem;">🤺 比赛视频</button>
         <button class="btn secondary" data-vcat="coachvids" style="padding:4px 12px; font-size:0.8rem;">👨‍🏫 教练视频</button>
       </div>
 
       <div id="vcat-bout">
-      <div class="sub-tabs" id="video-subtabs" style="display:flex; gap:8px; margin-bottom:12px; border-bottom:1px solid #e5e7eb; padding-bottom:8px;">
+      <div class="sub-tabs sticky-sub" id="video-subtabs" style="display:flex; gap:8px; margin-bottom:12px; border-bottom:1px solid #e5e7eb; padding-bottom:8px;">
         <button class="btn active" data-vtab="private" style="padding:4px 12px; font-size:0.8rem;">🔒 私密</button>
         <button class="btn secondary" data-vtab="shared" style="padding:4px 12px; font-size:0.8rem;">🌐 共享</button>
         <button class="btn secondary" data-vtab="coaches" style="padding:4px 12px; font-size:0.8rem;">👤 教练</button>
@@ -841,7 +859,7 @@
 
   <!-- 报名（Waitlist / 已报名 / 日历 / 待办事项） -->
   <div id="tab-cathydata" class="tab-content">
-    <div id="cathydata-sub-tabs" class="sub-tabs" style="display:flex; gap:8px; margin-bottom:12px; border-bottom:1px solid #e5e7eb; padding-bottom:8px; flex-wrap:wrap;">
+    <div id="cathydata-sub-tabs" class="sub-tabs sticky-sub" style="display:flex; gap:8px; margin-bottom:12px; border-bottom:1px solid #e5e7eb; padding-bottom:8px; flex-wrap:wrap;">
       <button class="btn secondary" data-cathy-subtab="consider" style="padding:4px 12px; font-size:0.8rem;">考虑</button>
       <button class="btn active" data-cathy-subtab="waitlist" style="padding:4px 12px; font-size:0.8rem;">Waitlist</button>
       <button class="btn secondary" data-cathy-subtab="registered" style="padding:4px 12px; font-size:0.8rem;">已报名</button>
@@ -1098,6 +1116,12 @@
 
   <!-- 我的 -->
   <div id="tab-profile" class="tab-content">
+    <div class="sub-tabs sticky-sub" id="profile-sub-tabs" style="display:flex; gap:8px; margin-bottom:12px; border-bottom:1px solid #e5e7eb; padding-bottom:8px;">
+      <button class="btn active" data-ptab="main" style="padding:4px 12px; font-size:0.8rem;">资料</button>
+      <button class="btn secondary" data-ptab="journey" style="padding:4px 12px; font-size:0.8rem;">历程</button>
+      <button class="btn secondary" data-ptab="settings" style="padding:4px 12px; font-size:0.8rem;">设置</button>
+    </div>
+
     <div class="card" id="my-main-view">
       <div style="display:flex; align-items:center; justify-content:space-between; margin-bottom:12px;">
         <h2 style="margin:0;">常用资料与数据</h2>
@@ -1176,7 +1200,7 @@
 <script>
 const DATA_UPDATED = '2026-12-20T19:56:51Z';
 // 客户端版本号：与 cathy_data/version.json 对应；只有我主动推送（代码或数据）时才变化
-const APP_VERSION = '2026-12-20T19:56:51Z';
+const APP_VERSION = '2026-12-20T22:15:00Z';
 const CATHY_SYNC_WORKER_URL = 'https://cathysync.frankataix.workers.dev/';
 const CATHY_VIDEO_WORKER_URL = 'https://cathyvideos.frankataix.workers.dev';
 // 家庭钥匙：打开「设置链接」(网址 #fk=...) 时存到本机；只存本机，不同步到 GitHub
@@ -1204,6 +1228,7 @@ function showAppUpdateBanner() {
   const h = banner.offsetHeight;
   document.body.style.paddingTop = h + 'px';
   if (tabs) tabs.style.top = h + 'px';
+  if (typeof updateStickyOffsets === 'function') updateStickyOffsets();
   document.getElementById('sw-update-btn').addEventListener('click', async (ev) => {
     const btn = ev.currentTarget;
     if (typeof _upUnsafe === 'function' && _upUnsafe() && !confirm('有视频还没存到本地，现在更新会中断它的上传。确定更新？')) return;
@@ -1232,6 +1257,7 @@ function removeAppUpdateBanner() {
   const tabs = document.getElementById('tabs');
   if (header) header.style.top = '';
   if (tabs) tabs.style.top = '';
+  if (typeof updateStickyOffsets === 'function') updateStickyOffsets();
 }
 
 // 打开或回到前台时检测服务器是否有新版本，有则顶部出现横幅
@@ -4354,6 +4380,7 @@ function circuitLabel(c) {
       if (btn) { btn.classList.toggle('active', s === tab); btn.classList.toggle('secondary', s !== tab); }
     });
     _vwThumbKick();
+    if (typeof updateStickyOffsets === 'function') updateStickyOffsets();
   }
   let currentVideoCat = 'bout';
   function switchVideoCat(cat) {
@@ -4368,6 +4395,7 @@ function circuitLabel(c) {
       if (btn) { btn.classList.toggle('active', s === cat); btn.classList.toggle('secondary', s !== cat); }
     });
     _vwThumbKick();
+    if (typeof updateStickyOffsets === 'function') updateStickyOffsets();
   }
   function renderCoachVideoWall() {
     const el = document.getElementById('video-wall-coachvids');
@@ -7696,6 +7724,20 @@ ${qaRows || '（暂无）'}
   let currentCathySubTab = 'waitlist';
   let showCompletedTasks = getUIFromLocal('cathy_show_completed_tasks', 'false') === 'true';
 
+  function updateStickyOffsets() {
+    const tabs = document.getElementById('tabs');
+    if (!tabs) return;
+    const top = parseFloat(getComputedStyle(tabs).top) || 0;
+    let y = top + tabs.getBoundingClientRect().height;
+    const active = document.querySelector('.tab-content.active');
+    if (!active) return;
+    active.querySelectorAll('.sticky-sub').forEach(el => {
+      if (!el.getClientRects().length) return;
+      el.style.top = y + 'px';
+      y += el.getBoundingClientRect().height;
+    });
+  }
+
   function setFencingSubTab(tab) {
     if (!['tournaments', 'membership', 'results'].includes(tab)) tab = 'tournaments';
     currentFencingSubTab = tab;
@@ -7715,6 +7757,7 @@ ${qaRows || '（暂无）'}
       updateMapMarkers();
     }
     if (tab === 'results') loadResultsView();
+    updateStickyOffsets();
   }
 
   function setCathydataSubTab(tab) {
@@ -7735,6 +7778,7 @@ ${qaRows || '（暂无）'}
     if (tab === 'calendar') { renderSchedule(); }
     if (tab === 'waitlist' || tab === 'registered') { renderRegList(tab); }
     if (tab === 'tasks' && typeof renderTasks === 'function') renderTasks();
+    updateStickyOffsets();
   }
 
   function initCathydataSubTabs() {
@@ -7795,6 +7839,7 @@ ${qaRows || '（暂无）'}
       if (currentTab === 'videos') renderVideoPage();
       if (currentTab === 'cathydata') setCathydataSubTab(currentCathySubTab);
       if (currentTab === 'profile') loadJourneyView();
+      updateStickyOffsets();
     });
   }
 
@@ -7816,6 +7861,7 @@ ${qaRows || '（暂无）'}
     else if (currentTab === 'videos') renderVideoPage();
     else if (currentTab === 'cathydata') setCathydataSubTab(currentCathySubTab);
     else if (currentTab === 'profile') loadJourneyView();
+    updateStickyOffsets();
   }
 
   function mapViewActive() {
@@ -7990,24 +8036,44 @@ ${qaRows || '（暂无）'}
     }).catch(() => {});
   }
 
+  function setProfileSubTab(tab) {
+    if (!['main', 'journey', 'settings'].includes(tab)) tab = 'main';
+    saveUIToLocal('cathy_profile_subtab', tab);
+    const views = { main: 'my-main-view', journey: 'my-journey-view', settings: 'my-settings-view' };
+    Object.entries(views).forEach(([k, id]) => {
+      const el = document.getElementById(id);
+      if (el) el.style.display = k === tab ? 'block' : 'none';
+    });
+    ['my-task-cats-view', 'my-vault-view', 'my-videos-view'].forEach(id => {
+      const el = document.getElementById(id);
+      if (el) el.style.display = 'none';
+    });
+    ['main', 'journey', 'settings'].forEach(s => {
+      const btn = document.querySelector('#profile-sub-tabs button[data-ptab="' + s + '"]');
+      if (!btn) return;
+      if (s === tab) { btn.classList.remove('secondary'); btn.classList.add('active'); }
+      else { btn.classList.add('secondary'); btn.classList.remove('active'); }
+    });
+    if (tab === 'journey') loadJourneyView();
+    if (typeof updateStickyOffsets === 'function') updateStickyOffsets();
+  }
+
   function initProfile() {
-    // 我的：主页 ↔ 设置子页
-    const mainView = document.getElementById('my-main-view');
-    const journeyView = document.getElementById('my-journey-view');
-    const settingsView = document.getElementById('my-settings-view');
+    const bar = document.getElementById('profile-sub-tabs');
+    if (bar) bar.addEventListener('click', (e) => {
+      if (e.target.dataset && e.target.dataset.ptab) setProfileSubTab(e.target.dataset.ptab);
+    });
     document.getElementById('my-open-settings')?.addEventListener('click', () => {
-      if (mainView) mainView.style.display = 'none';
-      if (journeyView) journeyView.style.display = 'none';
-      if (settingsView) settingsView.style.display = 'block';
+      setProfileSubTab('settings');
       window.scrollTo(0, 0);
     });
     document.getElementById('my-back-settings')?.addEventListener('click', () => {
-      if (settingsView) settingsView.style.display = 'none';
-      if (mainView) mainView.style.display = 'block';
-      if (journeyView) journeyView.style.display = 'block';
+      setProfileSubTab('main');
+      window.scrollTo(0, 0);
     });
     initVault();
-    loadJourneyView();
+    const saved = getUIFromLocal('cathy_profile_subtab', 'main');
+    setProfileSubTab(['main', 'journey', 'settings'].includes(saved) ? saved : 'main');
   }
 
   function initGDrive() {
@@ -9209,6 +9275,9 @@ ${qaRows || '（暂无）'}
   initCathydataSubTabs();
   initResultsViewButtons();
   initTabs();
+  updateStickyOffsets();
+  window.addEventListener('resize', () => { updateStickyOffsets(); });
+  window.addEventListener('orientationchange', () => { setTimeout(updateStickyOffsets, 200); });
   initRulesPanel();
   initProfile();
   initGDrive();
