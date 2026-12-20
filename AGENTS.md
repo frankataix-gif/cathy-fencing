@@ -15,7 +15,7 @@ You are the dedicated fencing AI for Cathy He (何云熙), a 2014-born Y14 Foil 
 ## Rules of engagement
 - Answer in Chinese, with English fencing terms where helpful.
 - Use Vancouver / Pacific Time for all dates and greetings.
-- Never log in to USA Fencing; only use public info or data the user provides.
+- USA Fencing 账号登录仅用于 `cathy_data/fetch_my_registrations.py` 自动同步 Cathy 本人的报名/等位状态（账号密码来自用户提供、存于 `cathy_data/open_data.json`）；回答其他问题时不要登录。
 - Do not make up rules, dates, or tournament info; ground answers in the files above.
 - If a requested detail is not in the database, ask the user to update the relevant `.md` file or paste the source text.
 
@@ -32,15 +32,15 @@ You are the dedicated fencing AI for Cathy He (何云熙), a 2014-born Y14 Foil 
 | 视频 / 教练服务 | `video_worker.js` → Worker `cathyvideos.frankataix.workers.dev`，R2 桶 `cathy-videos` | 视频存取、教练页、家庭页、留言、翻译 |
 | 数据 | `cathy_data/`（**公开仓库** `frankataix-gif/cathy-fencing`） | `user_data.json`、`emails.md`、`email_rules.json`、`results.json` 等 |
 | 邮件推送 | `gmail_sync_script.gs`（Apps Script） | Gmail → cathysync `email` action |
-| 赛事数据 | `.github/workflows/update.yml` + `cathy_data/*.py` | 定时抓 USA Fencing，更新 TOURNAMENTS 数组 |
+| 赛事数据 | `.github/workflows/update.yml` + `cathy_data/*.py` | 每 2 小时（cron `0 */2 * * *`）抓 USA Fencing 赛程、报名人数、Cathy 本人报名/等位状态（`fetch_my_registrations.py` → `cathy_data/my_registrations.json`） |
 
-顶部导航：`赛事 视频 报名 我的`（邮件 Tab 已于 2026-12-20 移除；`cathy_data/emails.md` / `email_rules.json` 与 worker 邮件接口保留未删；「日程」Tab 于同日改名「报名」）；「报名」内子 Tab：`Waitlist / 已报名 / 日历 / 待办事项`（前两个由 `renderRegList` 实时列出 `reg_status` 为 `waitlist` / `registered` 的赛事，可直接改状态并同步日程与待办）；赛事内子页：`USA Fencing / 成绩 / 历程 / 会员`（历程 = AI 生成的击剑生涯档案，存 user_data.bio，随 feed 推到教练页；worker action `bio`）。
+顶部导航：`赛事 视频 报名 我的`（邮件 Tab 已于 2026-12-20 移除；`cathy_data/emails.md` / `email_rules.json` 与 worker 邮件接口保留未删；「日程」Tab 于同日改名「报名」）；「报名」内子 Tab：`Waitlist / 已报名 / 日历 / 待办事项`（前两个由 `renderRegList` 实时列出 `reg_status` 为 `waitlist` / `registered` 的赛事；**报名状态完全由 USA Fencing 账号自动同步，不允许手动选择**——数据来自 `cathy_data/my_registrations.json`，由 `cathy_data/fetch_my_registrations.py` 在 `.github/workflows/update.yml` 中每 2 小时抓取；Waitlist 显示等位排位与前面人数）；赛事内子页：`USA Fencing / 成绩 / 历程 / 会员`（历程 = AI 生成的击剑生涯档案，存 user_data.bio，随 feed 推到教练页；worker action `bio`）。
 
 ## 2. 功能总览
 
 ### 赛事
-- USA Fencing 赛事列表 + 地图（筛选：全部 / 推荐 Cathy / 未报名 / 已报名 / 等位 / 关注；第二层 Region / Circuit 颜色），报名人数、live 链接、距离与车程。
-- 报名 / 等位 / 关注状态（`registered` / `waitlist` / `watching`）；已报名与等位中赛事自动同步进日程（等位事件 `type:'waitlist'` 橙色，已报名 `type:'competition'` 红色），取消或改为关注同步移除。
+- USA Fencing 赛事列表 + 地图（筛选：全部 / 推荐 Cathy / 未报名 / 已报名 / 等位；第二层 Region / Circuit 颜色），报名人数、live 链接、距离与车程。
+- 报名 / 等位状态（`registered` / `waitlist`，自动同步自 USA Fencing 账号；卡片显示「已报名」或「等位中 #9」）；已报名与等位中赛事自动同步进日程（等位事件 `type:'waitlist'` 橙色，已报名 `type:'competition'` 红色），账号中取消报名 / 退出等位后同步移除。
 - 成绩页：每场对阵可写反思、📹 上传视频（自动带赛事 / 回合 / 对手 / 比分）。
 - **生涯档案**（成绩页「生涯」视图）：美国赛事自动收录 + 「+ 录入成绩」手动录入其他国家赛事（日期、赛事、城市/国家、项目、级别、名次/总人数、胜负、链接、备注）；按年分组时间线 + 汇总卡（场次 / 奖牌 / 国家数 / 胜率）；存 `user_data.json` 的 `career` + `careerTombstones`（updatedAt 合并、墓碑防复活）；经 `pushCoachFeed` 推入 `feed.career`，教练页 / 家庭页渲染可折叠「🏆 Career 生涯档案」区块。
 
@@ -60,16 +60,17 @@ You are the dedicated fencing AI for Cathy He (何云熙), a 2014-born Y14 Foil 
 - **教练管理**（「👤 教练」页）：新建、复制链接、改名、🔄 换新链接（留言保留，旧链接立即 404）、撤销。教练名单和 token 只存 R2 `coach/registry.json`，**不写进公开仓库**。
 
 ### 报名（原「日程」Tab）
-- 子 Tab：`Waitlist`（等位中赛事列表）/ `已报名`（已报名赛事列表）/ `日历` / `待办事项`；Waitlist、已报名列表显示倒计时、组别人数+级别、USA Fencing 页面/地图/直播链接，并可用下拉改报名状态（改动同步赛事卡片、日历事件和自动待办）；已结束赛事默认折叠。
+- 子 Tab：`Waitlist`（等位中赛事列表）/ `已报名`（已报名赛事列表）/ `日历` / `待办事项`；Waitlist、已报名列表显示倒计时、组别人数+级别、USA Fencing 页面/地图/直播链接；**不可手动改报名状态**（顶部显示自动同步时间）；Waitlist 每条赛事显示各项目等位排位，如「CDTWF 第 9 位 · 前面 8 人」；已结束赛事默认折叠。
+- 自动同步：`cathy_data/my_registrations.json`（`fetch_my_registrations.py` 登录后从 `/dashboards/fencer/registered/ajax`、通知里的 waitlist 链接及上次 tracking 列表发现候选，再逐场解析详情页的 `event_registration_entries` / `waitlisted_event_entries`，取 `status_label` / `status_id` / `waitlist` 排位）；App 在启动、回到前台、pageshow 时通过 `loadMyRegistrations()` 拉取并缓存到 `localStorage.cathy_my_regs_cache`。
 - 日历：月历（多日事件同一水平线；月初补空格；今天高亮；点哪天就预填哪天）+ 事件列表（倒计时、已结束可折叠、正在进行置顶）。
 - 类型：比赛 / 等位 / 训练营 / 俱乐部训练 / 体能 / 拉伸 / 其他；地点点开 Google 地图；多图多文件附件；编辑器内可删除。
-- 已报名 / 等位中赛事自动生成日程事件（id `t_<赛事id>`，`type` 随状态 `competition` / `waitlist`，带 `regStatus`），取消报名或改为关注时移除并写日程墓碑。
+- 已报名 / 等位中赛事自动生成日程事件（id `t_<赛事id>`，`type` 随状态 `competition` / `waitlist`，带 `regStatus`；等位事件标题带排位如「等位中 #9 · 名称」），账号中取消报名 / 退出等位后移除并写日程墓碑。
 
 ### 待办
 - 分组：⭐重要 / 已过期 / 今天 / 未来 7 天 / 更晚；已完成按完成时间倒序、可折叠。
 - 字段：标题、截止日、分类、地址（地图）、备注、多图多文件（兼容旧 `image`/`pdf`，编辑保存后迁移到 `attach`）、语音留言、重要。
 - **分类可自定义**：「我的 → 设置 → 🏷️ 待办分类」，按修改时间多设备同步。
-- **赛事自动待办**：`syncTournamentTask` 给已报名 / 等位中且未结束的赛事自动生成/更新待办（id `tourn_<赛事id>`，`sourceType:'tournament'`，`autoRegStatus` 记录同步时的状态，标题「已报名 · 名称」/「等位中 · 名称」，截止日=开赛日，分类 击剑）；状态变化时覆盖标题/备注但保留完成度；取消报名或改为关注时删除并写任务墓碑；用户手动删除后，除非报名状态时间戳 `registrationTs` 晚于墓碑，否则不再自动重建。同步入口 `syncAllRegisteredTournaments` 在每次启动、合并远端数据后、切报名状态时都会跑。
+- **赛事自动待办**：`syncTournamentTask` 给已报名 / 等位中且未结束的赛事自动生成/更新待办（id `tourn_<赛事id>`，`sourceType:'tournament'`，`autoRegStatus` 记录同步时的状态、`autoRegSig` 记录等位排位签名，标题「已报名 · 名称」/「等位中 #9 · 名称」，备注含「CDTWF 第 9 位（前面 8 人）」，截止日=开赛日，分类 击剑）；状态或排位变化时覆盖标题/备注但保留完成度；账号中取消报名 / 退出等位后删除并写任务墓碑；用户手动删除后，除非报名状态时间戳 `registrationTs` 晚于墓碑，否则不再自动重建。同步入口 `syncAllRegisteredTournaments` 在每次启动、合并远端数据后、拉取 my_registrations.json 后都会跑。
 - 旧邮件来源待办的 `sourceSubject` 只读展示（邮件跳转已移除）。
 
 ### 邮件（仅后台）
@@ -79,13 +80,14 @@ You are the dedicated fencing AI for Cathy He (何云熙), a 2014-born Y14 Foil 
 - 常用资料（公开组 + 🔒 加密组「妈妈」，AES 主密码）、比赛视频库、设置（待办分类、Cathy 数据导出）。
 
 ### 通用
-- 多设备同步：`cathy_data/user_data.json`，registrations / schedule / reflections / tasks / videos 按 id 合并 + 墓碑（防已删项复活）；tasks / videos 字段级更新按 updatedAt 谁新用谁（videos 回落 uploadedAt），改视频字段必须盖 updatedAt；registrations 用平行表 `registrationTs` 记时间戳，无戳远端值视为旧数据不能盖过有戳本地值；待办分类按时间覆盖；`career`（生涯档案）同 tasks 规则（updatedAt + 墓碑）。
+- 多设备同步：`cathy_data/user_data.json`，schedule / reflections / tasks / videos 按 id 合并 + 墓碑（防已删项复活）；tasks / videos 字段级更新按 updatedAt 谁新用谁（videos 回落 uploadedAt），改视频字段必须盖 updatedAt；报名状态不再从 user_data.registrations 合并（真源是 `my_registrations.json`，本地 `reg_` + `registrationTs` 只作为自动待办墓碑判断镜像，由 `applyAutoRegStorage` 清理陈旧键）；待办分类按时间覆盖；`career`（生涯档案）同 tasks 规则（updatedAt + 墓碑）。
 - 手机返回手势先关弹层（`overlayPush` / `overlayPop` + popstate，`_overlayIgnorePop` 防误关下一层），已接入日程 / 待办编辑器、视频全屏播放器。
 - 打开 / 回到前台检测新版本，顶部出现更新横幅。
 
 ## 3. 部署与验证
 
 - App：改 `fencing_tournament_helper.html` → commit → push（远端 GitHub Actions 提交很密，push 被拒就 `git pull --rebase` 重试）。**纯代码推送必须同时把 `cathy_data/version.json` 和 HTML 里的 `const APP_VERSION` 改成同一个新时间戳**（2026-10-02 起：版本检测比的是 APP_VERSION；workflow 数据更新时会同步写两者，故数据更新静默不出横幅，代码推送才弹横幅，刷新后即消失——只 bump version.json 不改 APP_VERSION 会导致横幅刷新后仍复发）。
+- 赛事 / 报名同步：`.github/workflows/update.yml` 自动跑（cron `0 */2 * * *`，UTC 每 2 小时 = 每天 12 次）；本地手动 `python cathy_data/fetch_my_registrations.py`（依赖 `requests`、`beautifulsoup4`、`json5`；失败只打印 WARN、保留旧 `my_registrations.json`，workflow 步骤 `continue-on-error: true`）。
 - 视频服务：`python C:\Users\25534\AppData\Local\Temp\deploy_video_worker_named.py cathyvideos`
 - 同步服务：`python C:\Users\25534\AppData\Local\Temp\deploy_cathy_worker_content.py`（只换代码、保留 GITHUB_TOKEN 等密钥；旧的 `deploy_cathy_worker.py` 会被拒）
 - 部署脚本和 Cloudflare token（`cf_token.txt`）都在 Temp 目录，被清理时需重建；token 不进仓库。

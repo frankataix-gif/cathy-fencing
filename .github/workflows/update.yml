@@ -2,7 +2,7 @@ name: Update USA Fencing Tournaments
 
 on:
   schedule:
-    - cron: '0 */6 * * *'  # UTC 每 6 小时一次 = 每天 4 次
+    - cron: '0 */2 * * *'  # UTC 每 2 小时一次 = 每天 12 次
   workflow_dispatch:       # 手动触发
 
 permissions:
@@ -40,6 +40,10 @@ jobs:
         run: python cathy_data/fetch_tournament_entries.py --workers 5 --ttl 6
         # 该脚本在抓取报名人数的同时，从同一详情页提取 FencingTimeLive 链接，
         # 避免对同一页面重复请求。
+
+      - name: Fetch Cathy registrations (waitlist / registered)
+        continue-on-error: true
+        run: python cathy_data/fetch_my_registrations.py
 
       - name: Update HTML
         run: python cathy_data/import_to_html.py
