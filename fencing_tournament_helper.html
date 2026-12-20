@@ -186,6 +186,7 @@
     .cls-chip.cls-U { background: #e2e8f0; color: #64748b; }
     .tag.reg-registered { background: #dcfce7; color: #166534; }
     .tag.reg-watching { background: #fef3c7; color: #92400e; }
+.tag.reg-waitlist { background: #ffedd5; color: #9a3412; }
     .tag.beginner { background: #dcfce7; color: var(--success); }
     .tag.important { background: #fef3c7; color: #92400e; }
     .tag.far { background: #fee2e2; color: var(--danger); }
@@ -297,12 +298,14 @@
     .schedule-list-item .title { font-weight:600; }
     .schedule-list-item .meta { font-size:0.8rem; color:var(--gray); }
     .schedule-color-competition { border-color:#ef4444; }
+.schedule-color-waitlist { border-color:#f97316; }
     .schedule-color-camp { border-color:#3b82f6; }
     .schedule-color-club { border-color:#22c55e; }
     .schedule-color-physical { border-color:#f59e0b; }
     .schedule-color-stretch { border-color:#94a3b8; }
     .schedule-color-other { border-color:#64748b; }
     .bg-competition { background:#ef4444; }
+.bg-waitlist { background:#f97316; }
     .bg-camp { background:#3b82f6; }
     .bg-club { background:#22c55e; }
     .bg-physical { background:#f59e0b; }
@@ -546,7 +549,6 @@
       <button class="tab active" data-tab="tournaments">赛事</button>
       <button class="tab" data-tab="videos">视频</button>
       <button class="tab" data-tab="cathydata">日程</button>
-      <button class="tab" data-tab="emails">邮件</button>
       <button class="tab" data-tab="profile">我的</button>
     </div>
   </div>
@@ -826,6 +828,7 @@
       <div style="min-width:0;"><label for="se-type">类型</label>
         <select id="se-type">
           <option value="competition">比赛</option>
+          <option value="waitlist">等位</option>
           <option value="camp">训练营</option>
           <option value="club">俱乐部训练</option>
           <option value="physical">体能</option>
@@ -979,25 +982,6 @@
     </div>
   </div>
 
-  <!-- 邮件 -->
-  <div id="tab-emails" class="tab-content">
-    <div class="card">
-      <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:12px; flex-wrap:wrap; gap:8px;">
-        <h2 style="margin:0;">邮件 / Emails</h2>
-        <span id="emails-count" style="font-size:0.8rem; color:var(--gray);"></span>
-      </div>
-      <div id="email-filters" style="display:flex; gap:8px; flex-wrap:wrap; margin-bottom:12px;">
-        <button class="btn active" data-filter="ai" style="padding:4px 12px; font-size:0.8rem;">AI 邮件待办</button>
-        <button class="btn secondary" data-filter="击剑" style="padding:4px 12px; font-size:0.8rem;">击剑</button>
-        <button class="btn secondary" data-filter="Cathy&David" style="padding:4px 12px; font-size:0.8rem;">Cathy&David</button>
-        <button class="btn secondary" data-filter="生活旅行" style="padding:4px 12px; font-size:0.8rem;">生活旅行</button>
-        <button class="btn secondary" data-filter="otodo" style="padding:4px 12px; font-size:0.8rem;">其他待办</button>
-        <button class="btn secondary" data-filter="all" style="padding:4px 12px; font-size:0.8rem;">全部邮件</button>
-      </div>
-      <div id="emails-list-full" style="font-size:0.9rem; line-height:1.7;">加载中…</div>
-    </div>
-  </div>
-
   <!-- 我的 -->
   <div id="tab-profile" class="tab-content">
     <div class="card" id="my-main-view">
@@ -1025,11 +1009,6 @@
       <button class="btn secondary" id="my-back-settings" style="padding:4px 12px; font-size:0.8rem; margin-bottom:12px;">‹ 返回</button>
       <h3 style="margin-bottom:12px;">设置</h3>
       <div class="my-list">
-        <div class="my-row" id="my-open-email-rules">
-          <span class="my-icon">📧</span>
-          <span class="my-text"><b>邮件分类设置</b><small>关键词/发件人规则，新邮件自动归类</small></span>
-          <span class="my-chevron">›</span>
-        </div>
         <div class="my-row" id="my-open-task-cats">
           <span class="my-icon">🏷️</span>
           <span class="my-text"><b>待办分类</b><small>增加 / 删除待办分类，所有设备同步</small></span>
@@ -1055,31 +1034,6 @@
       </div>
     </div>
 
-    <div class="card" id="my-email-rules-view" style="display:none;">
-      <button class="btn secondary" id="my-back-email-rules" style="padding:4px 12px; font-size:0.8rem; margin-bottom:12px;">‹ 返回</button>
-      <h3 style="margin-bottom:12px;">邮件分类设置</h3>
-      <p style="font-size:0.85rem; color:var(--gray); margin-bottom:12px;">设置关键词/发件人邮箱，新邮件会自动归类；保存后也可用于重新分类历史邮件。</p>
-      <div id="email-rules-list" style="margin-bottom:12px;">加载中…</div>
-      <div style="display:flex; gap:8px; flex-wrap:wrap; margin-bottom:10px;">
-        <select id="email-rule-category" style="padding:6px 8px; border:1px solid #d1d5db; border-radius:8px; font-size:0.85rem;">
-          <option value="">新建分类…</option>
-          <option value="击剑" selected>击剑</option>
-          <option value="Cathy&David">Cathy&David</option>
-          <option value="生活旅行">生活旅行</option>
-          <option value="营销">营销</option>
-          <option value="待办">待办</option>
-          <option value="其他">其他</option>
-        </select>
-        <input type="text" id="email-rule-keyword" placeholder="关键词或邮箱，如 meadowridge.bc.ca" style="flex:1; min-width:160px; padding:6px 8px; border:1px solid #d1d5db; border-radius:8px; font-size:0.85rem; box-sizing:border-box;">
-        <button class="btn" id="email-rule-add" style="padding:6px 14px; font-size:0.85rem;">添加</button>
-      </div>
-      <div style="display:flex; gap:8px; justify-content:flex-end;">
-        <button class="btn secondary" id="email-rule-reclassify" style="padding:6px 14px; font-size:0.85rem;">重新分类历史邮件</button>
-        <button class="btn cathy" id="email-rule-save" style="padding:6px 14px; font-size:0.85rem;">保存到 GitHub</button>
-      </div>
-      <div id="email-rule-status" style="font-size:0.8rem; color:var(--gray); margin-top:8px;"></div>
-    </div>
-
     <div class="card" id="my-vault-view" style="display:none;">
       <button class="btn secondary" id="my-back-vault" style="padding:4px 12px; font-size:0.8rem; margin-bottom:12px;">‹ 返回</button>
       <h3 style="margin-bottom:6px;">常用数据</h3>
@@ -1102,7 +1056,7 @@
 <script>
 const DATA_UPDATED = '2026-12-20T04:00:53Z';
 // 客户端版本号：与 cathy_data/version.json 对应；只有我主动推送（代码或数据）时才变化
-const APP_VERSION = '2026-12-20T04:38:44Z';
+const APP_VERSION = '2026-12-20T05:16:44Z';
 const CATHY_SYNC_WORKER_URL = 'https://cathysync.frankataix.workers.dev/';
 const CATHY_VIDEO_WORKER_URL = 'https://cathyvideos.frankataix.workers.dev';
 // 家庭钥匙：打开「设置链接」(网址 #fk=...) 时存到本机；只存本机，不同步到 GitHub
@@ -1200,6 +1154,7 @@ const DEFAULT_REGISTRATIONS = {};
 // 日程事件类型 / Schedule event types
 const SCHEDULE_EVENT_TYPES = {
   competition: { label: '比赛', colorClass: 'bg-competition', borderClass: 'schedule-color-competition', dot: '#ef4444' },
+  waitlist: { label: '等位中', colorClass: 'bg-waitlist', borderClass: 'schedule-color-waitlist', dot: '#f97316' },
   camp: { label: '训练营', colorClass: 'bg-camp', borderClass: 'schedule-color-camp', dot: '#3b82f6' },
   club: { label: '俱乐部训练', colorClass: 'bg-club', borderClass: 'schedule-color-club', dot: '#22c55e' },
   physical: { label: '体能', colorClass: 'bg-physical', borderClass: 'schedule-color-physical', dot: '#f59e0b' },
@@ -2761,7 +2716,7 @@ function circuitLabel(c) {
   const MAP_COLORS = {
     region: { '1':'#ef4444', '2':'#f97316', '3':'#eab308', '4':'#22c55e', '5':'#3b82f6', '6':'#a855f7' },
     circuit: { 'RYC':'#06b6d4', 'SYC':'#f59e0b', 'RJCC':'#8b5cf6', 'ROC':'#ec4899', 'NAC':'#10b981', 'Local':'#64748b' },
-    reg: { 'registered':'#16a34a', 'watching':'#f59e0b', 'recommended':'#ec4899', 'none':'#94a3b8' },
+    reg: { 'registered':'#16a34a', 'waitlist':'#f97316', 'watching':'#f59e0b', 'recommended':'#ec4899', 'none':'#94a3b8' },
     recommended: {
       '本地+重要':'#ef4444',
       '本地距离':'#22c55e',
@@ -4356,6 +4311,7 @@ function circuitLabel(c) {
       }
       _isLoadingGitHubData = false;
       _autoSyncEnabled = true;
+      if (typeof syncAllRegisteredTournaments === 'function') syncAllRegisteredTournaments();
       renderResults();
       renderSchedule();
       if (typeof renderTasks === 'function') renderTasks();
@@ -5255,12 +5211,6 @@ function circuitLabel(c) {
     } catch(e) {}
   }
 
-  // 每 30 秒检查一次新邮件（页面可见时，不限于邮件 Tab）；有新邮件会自动触发 AI 增量分析
-  setInterval(() => {
-    if (document.hidden) return;
-    loadEmails();
-  }, 30000);
-
   function requestEmailNotifications() {
     if (!('Notification' in window)) return;
     if (Notification.permission === 'default' && !localStorage.getItem('cathy_notif_requested')) {
@@ -5646,7 +5596,7 @@ function circuitLabel(c) {
   }
 
   function initFilters() {
-    const regs = ['全部','推荐Cathy','未报名','已报名','关注赛事'];
+    const regs = ['全部','推荐Cathy','未报名','已报名','等位','关注赛事'];
     const regions = ['全部','1','2','3','4','5','6'];
     const ages = ['全部','Y12','Y14','CDT','JNR'];
     const circuits = [
@@ -5701,15 +5651,16 @@ function circuitLabel(c) {
   function matchesReg(t, reg) {
     const rs = t.reg_status;
     if (reg === '推荐Cathy') return !!t.cathy_recommended;
-    if (reg === '未报名') return rs !== 'registered' && rs !== 'watching';
+    if (reg === '未报名') return rs !== 'registered' && rs !== 'watching' && rs !== 'waitlist';
     if (reg === '已报名') return rs === 'registered';
+    if (reg === '等位') return rs === 'waitlist';
     if (reg === '关注赛事') return rs === 'watching';
     return true;
   }
 
   function matches(t) {
     const today = vancouverISO().slice(0, 10);
-    const tracked = t.reg_status === 'registered' || t.reg_status === 'watching';
+    const tracked = t.reg_status === 'registered' || t.reg_status === 'watching' || t.reg_status === 'waitlist';
     const endDate = t.end || t.start || '';
     const started = (t.start || '') <= today;
     const ended = !!endDate && endDate < today;
@@ -5829,7 +5780,7 @@ function circuitLabel(c) {
   }
 
   function renderResults() {
-    const regOrder = { 'registered': 0, 'watching': 1 };
+    const regOrder = { 'registered': 0, 'waitlist': 1, 'watching': 2 };
     applyRegistrations();
     const list = TOURNAMENTS.filter(matches).sort((a,b) => {
       if (activeFilters.sort === 'level') {
@@ -5883,7 +5834,7 @@ function circuitLabel(c) {
           cathyEntriesTag = `<span class="tag cathy-entries" title="暂无 Cathy 相关女花项目报名数据">Cathy 女花 -</span>`;
         }
       }
-      const regTag = t.reg_status === 'registered' ? `<span class="tag reg-registered">已报名</span>` : t.reg_status === 'watching' ? `<span class="tag reg-watching">关注赛事</span>` : '';
+      const regTag = t.reg_status === 'registered' ? `<span class="tag reg-registered">已报名</span>` : t.reg_status === 'waitlist' ? `<span class="tag reg-waitlist">等位中</span>` : t.reg_status === 'watching' ? `<span class="tag reg-watching">关注赛事</span>` : '';
       const liveTag = t.live_url ? `<a href="${t.live_url}" target="_blank" class="tag live-results" title="打开 FencingTimeLive 直播/结果（需登录）">直播/结果</a>` : '';
       const endedTag = (t.end && t.end < vancouverISO().slice(0, 10)) ? `<span class="tag" style="background:#eef2f7;color:#64748b;">已结束</span>` : '';
       let travelText = '';
@@ -5933,6 +5884,7 @@ function circuitLabel(c) {
               <select class="reg-select" data-id="${t.id}" style="padding:4px 8px; border:1px solid #d1d5db; border-radius:6px;">
                 <option value="" ${t.reg_status===''?'selected':''}>未报名</option>
                 <option value="registered" ${t.reg_status==='registered'?'selected':''}>已报名</option>
+                <option value="waitlist" ${t.reg_status==='waitlist'?'selected':''}>等位中</option>
                 <option value="watching" ${t.reg_status==='watching'?'selected':''}>关注赛事</option>
               </select>
             </label>
@@ -5952,6 +5904,7 @@ function circuitLabel(c) {
         setReg(t.id, e.target.value);
         t.reg_status = e.target.value;
         syncTournamentToSchedule(t, e.target.value);
+        syncTournamentTask(t, e.target.value);
         renderSchedule();
         renderResults();
       });
@@ -7204,13 +7157,13 @@ ${qaRows || '（暂无）'}
       document.getElementById('tab-' + currentTab).classList.add('active');
       if (currentTab === 'tournaments') setFencingSubTab(currentFencingSubTab);
       if (currentTab === 'videos') renderVideoPage();
-      if (currentTab === 'emails') loadEmails();
       if (currentTab === 'cathydata') setCathydataSubTab(currentCathySubTab);
     });
   }
 
   function restoreLastTab() {
     currentTab = getUIFromLocal('cathy_active_tab', 'tournaments');
+    if (!document.getElementById('tab-' + currentTab)) currentTab = 'tournaments';
     currentFencingSubTab = getUIFromLocal('cathy_fencing_subtab', 'tournaments');
     currentCathySubTab = getUIFromLocal('cathy_cathydata_subtab', 'tasks');
     currentVideoTab = getUIFromLocal('cathy_video_subtab', 'private');
@@ -7224,7 +7177,6 @@ ${qaRows || '（暂无）'}
     if (currentTab === 'tournaments') setFencingSubTab(currentFencingSubTab);
     else if (currentTab === 'videos') renderVideoPage();
     else if (currentTab === 'cathydata') setCathydataSubTab(currentCathySubTab);
-    else if (currentTab === 'emails') loadEmails();
   }
 
   function mapViewActive() {
@@ -7258,6 +7210,7 @@ ${qaRows || '（暂无）'}
     if (mapColorDim === 'recommended') return t.cathy_recommended ? (p[t.recommend_reason] || p['Cathy 可报名']) : p['未推荐'];
     if (mapColorDim === 'reg') {
       if (t.reg_status === 'registered') return p.registered;
+      if (t.reg_status === 'waitlist') return p.waitlist;
       if (t.reg_status === 'watching') return p.watching;
       if (t.cathy_recommended) return p.recommended;
       return p.none;
@@ -7364,19 +7317,9 @@ ${qaRows || '（暂无）'}
   }
 
   function initProfile() {
-    const addBtn = document.getElementById('email-rule-add');
-    const saveBtn = document.getElementById('email-rule-save');
-    const reclassifyBtn = document.getElementById('email-rule-reclassify');
-    if (addBtn) addBtn.addEventListener('click', addEmailRule);
-    if (saveBtn) saveBtn.addEventListener('click', saveEmailRules);
-    if (reclassifyBtn) reclassifyBtn.addEventListener('click', () => {
-      const status = document.getElementById('email-rule-status');
-      if (status) status.innerHTML = '请在电脑端运行：<br><code>python reclassify_emails.py</code><br>即可按新规则重跑历史邮件。';
-    });
-    // 我的：主页 ↔ 设置子页 ↔ 邮件分类设置子页
+    // 我的：主页 ↔ 设置子页
     const mainView = document.getElementById('my-main-view');
     const settingsView = document.getElementById('my-settings-view');
-    const rulesView = document.getElementById('my-email-rules-view');
     document.getElementById('my-open-settings')?.addEventListener('click', () => {
       if (mainView) mainView.style.display = 'none';
       if (settingsView) settingsView.style.display = 'block';
@@ -7386,16 +7329,6 @@ ${qaRows || '（暂无）'}
       if (settingsView) settingsView.style.display = 'none';
       if (mainView) mainView.style.display = 'block';
     });
-    document.getElementById('my-open-email-rules')?.addEventListener('click', () => {
-      if (settingsView) settingsView.style.display = 'none';
-      if (rulesView) rulesView.style.display = 'block';
-      window.scrollTo(0, 0);
-    });
-    document.getElementById('my-back-email-rules')?.addEventListener('click', () => {
-      if (rulesView) rulesView.style.display = 'none';
-      if (settingsView) settingsView.style.display = 'block';
-    });
-    loadEmailRules();
     initVault();
   }
 
@@ -7994,9 +7927,11 @@ ${qaRows || '（暂无）'}
     renderScheduleList();
   }
 
+  function isTrackedRegStatus(status) { return status === 'registered' || status === 'waitlist'; }
+
   function syncTournamentToSchedule(t, status) {
     const id = 't_' + t.id;
-    if (status !== 'registered') {
+    if (!isTrackedRegStatus(status)) {
       if (scheduleEvents.some(e => e.id === id)) markScheduleDeleted(id);
       scheduleEvents = scheduleEvents.filter(e => e.id !== id);
       saveSchedule();
@@ -8009,7 +7944,8 @@ ${qaRows || '（暂无）'}
     ev.title = t.name;
     ev.date = t.start || vancouverISO().slice(0,10);
     ev.end = t.end || null;
-    ev.type = 'competition';
+    ev.type = status === 'waitlist' ? 'waitlist' : 'competition';
+    ev.regStatus = status;
     ev.url = t.url || null;
     ev.mapUrl = makeMapUrl(t);
     ev.description = [t.city, t.state].filter(Boolean).join(', ');
@@ -8018,11 +7954,71 @@ ${qaRows || '（暂无）'}
     saveSchedule();
   }
 
+  // 已报名 / 等位中的赛事 → 自动生成待办
+  function tournamentTaskId(t) { return 'tourn_' + t.id; }
+  function tournamentTaskFields(t, status) {
+    const waitlist = status === 'waitlist';
+    const dateText = t.end && t.end !== t.start ? `${t.start} ~ ${t.end}` : (t.start || '');
+    const loc = [t.city, t.state].filter(Boolean).join(', ');
+    const lines = [`状态：${waitlist ? '等位中' : '已报名'}`, `日期：${dateText}`];
+    if (loc) lines.push(`地点：${loc}`);
+    if (t.url) lines.push(`链接：${t.url}`);
+    return {
+      title: `${waitlist ? '等位中' : '已报名'} · ${t.name}`,
+      dueDate: t.start || null,
+      category: '击剑',
+      notes: lines.join('\n'),
+      address: loc || null
+    };
+  }
+
+  function syncTournamentTask(t, status) {
+    const id = tournamentTaskId(t);
+    const idx = tasks.findIndex(x => x && x.id === id);
+    const persist = () => {
+      saveToLocal('cathy_tasks', JSON.stringify(tasks));
+      if (typeof renderTasks === 'function') renderTasks();
+    };
+    if (!isTrackedRegStatus(status)) {
+      if (idx >= 0) { markTaskDeleted(id); tasks.splice(idx, 1); persist(); }
+      return;
+    }
+    if (idx >= 0) {
+      const cur = tasks[idx];
+      if (cur.autoRegStatus === status) return;   // 已同步，保留用户手动修改
+      Object.assign(cur, tournamentTaskFields(t, status), { autoRegStatus: status, sourceType: 'tournament', updatedAt: new Date().toISOString() });
+      persist();
+      return;
+    }
+    if ((t.end || t.start || '') < vancouverISO().slice(0, 10)) return;   // 已结束的赛事不自动新建
+    const tombTs = getTaskTombstones()[id] || '';
+    const regTs = getRegTsMap()[t.id] || '';
+    if (tombTs && !(regTs && regTs > tombTs)) return;   // 手动删过，除非报名状态之后又变了
+    const now = new Date().toISOString();
+    tasks.push(Object.assign({ id, completed: false, important: false, sourceType: 'tournament', autoRegStatus: status, createdAt: now, updatedAt: now }, tournamentTaskFields(t, status)));
+    persist();
+  }
+
   function syncAllRegisteredTournaments() {
     applyRegistrations();
-    TOURNAMENTS.forEach(t => {
-      if (t.reg_status === 'registered') syncTournamentToSchedule(t, t.reg_status);
+    const byId = {};
+    TOURNAMENTS.forEach(t => { byId[t.id] = t; });
+    // 取消报名 / 改成关注：移除自动生成的日程
+    scheduleEvents.filter(e => e && typeof e.id === 'string' && e.id.startsWith('t_')).forEach(e => {
+      const t = byId[e.id.slice(2)];
+      if (t && !isTrackedRegStatus(t.reg_status)) {
+        markScheduleDeleted(e.id);
+        scheduleEvents = scheduleEvents.filter(x => x !== e);
+        saveSchedule();
+      }
     });
+    TOURNAMENTS.forEach(t => {
+      if (isTrackedRegStatus(t.reg_status)) {
+        syncTournamentToSchedule(t, t.reg_status);
+        syncTournamentTask(t, t.reg_status);
+      }
+    });
+    if (typeof renderTasks === 'function') renderTasks();
   }
 
   async function loadRemoteSchedule() {
@@ -8286,7 +8282,6 @@ ${qaRows || '（暂无）'}
   loadCoachComments().then(() => renderVideoWall());
   if (videos.some(v => v.share === true)) pushCoachFeed();
   syncAllToGitHub(true).finally(() => loadUserDataFromGitHub());
-  loadEmails();
   renderResults();
   renderDailyQuote();
   restoreLastTab();
@@ -8297,12 +8292,10 @@ ${qaRows || '（暂无）'}
     loadCoachComments().then(() => renderVideoWall());
     if (_autoSyncTimer) { clearTimeout(_autoSyncTimer); _autoSyncTimer = null; await syncAllToGitHub(true); }
     await loadUserDataFromGitHub();
-    await loadEmails();
   });
   window.addEventListener('pageshow', async (e) => {
     if (_autoSyncTimer) { clearTimeout(_autoSyncTimer); _autoSyncTimer = null; await syncAllToGitHub(true); }
     await loadUserDataFromGitHub();
-    await loadEmails();
   });
 
 </script>
@@ -8365,7 +8358,6 @@ ${qaRows || '（暂无）'}
   function saveTasks() {
     saveToLocal('cathy_tasks', JSON.stringify(tasks));
     if (typeof renderTasks === 'function') renderTasks();
-    if (typeof renderEmailList === 'function') renderEmailList();
   }
 
   // newTaskId / getTaskTombstones / markTaskDeleted / emailTaskKey / taskCategoryFor
@@ -8432,7 +8424,7 @@ ${qaRows || '（暂无）'}
     const color = taskCatColor(t.category);
     const dueInfo = t.dueDate ? dueCountdownText(t.dueDate) : null;
     const due = dueInfo ? `<span style="font-size:0.75rem; color:${dueInfo.color};">${dueInfo.text}</span>` : '';
-    const source = t.sourceType === 'email' ? `<span data-task-src="${t.id}" style="font-size:0.75rem; color:#9ca3af; display:block; white-space:pre-wrap; word-break:break-word; cursor:pointer;">来自：${escapeHtml(t.sourceSubject || '')} <span style="color:var(--primary);">📧 查看邮件 ›</span></span>` : '';
+    const source = t.sourceType === 'email' ? `<span style="font-size:0.75rem; color:#9ca3af; display:block; white-space:pre-wrap; word-break:break-word;">来自：${escapeHtml(t.sourceSubject || '')}</span>` : (t.sourceType === 'tournament' ? `<span style="font-size:0.75rem; color:#9ca3af; display:block;">🏆 赛事自动生成 · ${t.autoRegStatus === 'waitlist' ? '等位中' : '已报名'}</span>` : '');
     return `<div class="schedule-list-item" style="border-left-color:${color}; padding:10px 12px;">
       <div style="display:flex; align-items:flex-start; gap:10px;">
         <input type="checkbox" data-task-id="${t.id}" ${t.completed ? 'checked' : ''} style="margin-top:4px; width:18px; height:18px; flex-shrink:0;">
@@ -8485,14 +8477,7 @@ ${qaRows || '（暂无）'}
     const notesEl = document.getElementById('te-notes');
     notesEl.value = isEdit ? (task.notes || '') : '';
     const srcEl = document.getElementById('te-source');
-    if (srcEl) {
-      if (isEdit && task.sourceType === 'email' && task.sourceSubject) {
-        srcEl.innerHTML = '📧 相关邮件：' + escapeHtml(task.sourceSubject) + ' <span style="color:var(--primary); font-weight:600;">跳转 ›</span>';
-        srcEl.style.display = 'block';
-      } else {
-        srcEl.style.display = 'none';
-      }
-    }
+    if (srcEl) srcEl.style.display = 'none';
     discardVoiceRec();
     _teAttach = _attachNormalize(isEdit ? Object.assign({}, task.attach || {}, { image: task.image, pdf: task.pdf }) : null);
     _teVoice = (isEdit && task.voice) || null;
@@ -8646,6 +8631,7 @@ ${qaRows || '（暂无）'}
         t.sourceSubject = existing.sourceSubject;
         t.sourceDate = existing.sourceDate;
         t.emailKey = existing.emailKey;
+        t.autoRegStatus = existing.autoRegStatus;
         t.createdAt = existing.createdAt;
       }
     }
@@ -8952,63 +8938,8 @@ ${qaRows || '（暂无）'}
     setTimeout(() => { if (card.isConnected) card.style.boxShadow = ''; }, 2500);
   }
 
-  function initEmailTasks() {
-    // 邮件筛选按钮
-    document.querySelectorAll('#email-filters button[data-filter]').forEach(btn => {
-      btn.addEventListener('click', () => renderEmailList(btn.dataset.filter));
-    });
-    document.getElementById('emails-list-full')?.addEventListener('click', (e) => {
-      const refreshBtn = e.target.closest('#email-ai-refresh');
-      if (refreshBtn) { updateEmailAISummary(true); return; }
-      const infoBtn = e.target.closest('.dismiss-ai-info');
-      if (infoBtn) {
-        const st = getEmailAIState();
-        const a = ((st.summary && st.summary.info) || [])[parseInt(infoBtn.dataset.aiInfoIndex || '-1')];
-        if (a) { dismissAiItem({ task: a.topic, source: 'info:' + (a.topic || '') }); renderEmailList(); }
-        return;
-      }
-      const jumpBtn = e.target.closest('.jump-ai-mail');
-      if (jumpBtn) {
-        const st = getEmailAIState();
-        const lst = jumpBtn.dataset.aiSrc === 'other' ? ((st.otherTodos && st.otherTodos.items) || []) : ((st.summary && st.summary.todos) || []);
-        const a = lst[parseInt(jumpBtn.dataset.aiTaskIndex || '-1')];
-        if (a && a.source) jumpToEmailBySource(a.source);
-        return;
-      }
-      const aiBtn = e.target.closest('.add-ai-task, .dismiss-ai-task, .restore-ai-task');
-      if (aiBtn) {
-        const idx = parseInt(aiBtn.dataset.aiTaskIndex || '-1');
-        const state = getEmailAIState();
-        const list = aiBtn.dataset.aiSrc === 'other'
-          ? (state.otherTodos && state.otherTodos.items ? state.otherTodos.items : [])
-          : (state.summary && state.summary.todos ? state.summary.todos : []);
-        const action = list[idx];
-        if (!action) return;
-        if (aiBtn.classList.contains('add-ai-task')) {
-          addAiTask(action);
-        } else if (aiBtn.classList.contains('dismiss-ai-task')) {
-          if (confirm(`不再建议「${action.task || action.title}」？同样的事之后不会再出现。`)) {
-            dismissAiItem(action);
-            renderEmailList();
-          }
-        } else {
-          restoreAiItem(action);
-          renderEmailList();
-        }
-      }
-    });
-    document.getElementById('emails-list-full')?.addEventListener('change', (e) => {
-      const sel = e.target.closest('.email-cat-select');
-      if (sel) {
-        const idx = parseInt(sel.dataset.emailIndex || '-1');
-        if (idx >= 0 && allEmails[idx]) reclassifyEmail(allEmails[idx], sel.value);
-      }
-    });
+  function initTaskEditor() {
     // 待办编辑器按钮
-    document.getElementById('te-source')?.addEventListener('click', () => {
-      const id = document.getElementById('task-edit-id').value;
-      if (id) jumpToSourceEmail(id);
-    });
     document.getElementById('task-editor-close')?.addEventListener('click', closeTaskEditor);
     document.getElementById('task-editor-cancel')?.addEventListener('click', closeTaskEditor);
     // 遮罩关闭：只有按下和松开都在遮罩上才算（拖选文字松开落在外面不会误关）
@@ -9036,10 +8967,9 @@ ${qaRows || '（暂无）'}
     // 初始化一次
     initImageLightbox();
     renderTasks();
-    if (allEmails.length) renderEmailList();
   }
 
-  initEmailTasks();
+  initTaskEditor();
 </script>
 
 </body>

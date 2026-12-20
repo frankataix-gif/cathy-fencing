@@ -34,13 +34,13 @@ You are the dedicated fencing AI for Cathy He (何云熙), a 2014-born Y14 Foil 
 | 邮件推送 | `gmail_sync_script.gs`（Apps Script） | Gmail → cathysync `email` action |
 | 赛事数据 | `.github/workflows/update.yml` + `cathy_data/*.py` | 定时抓 USA Fencing，更新 TOURNAMENTS 数组 |
 
-顶部导航：`赛事 视频 日程 邮件 我的`；赛事内子页：`USA Fencing / 成绩 / 历程 / 会员`（历程 = AI 生成的击剑生涯档案，存 user_data.bio，随 feed 推到教练页；worker action `bio`）。
+顶部导航：`赛事 视频 日程 我的`（邮件 Tab 已于 2026-12-20 移除；`cathy_data/emails.md` / `email_rules.json` 与 worker 邮件接口保留未删）；赛事内子页：`USA Fencing / 成绩 / 历程 / 会员`（历程 = AI 生成的击剑生涯档案，存 user_data.bio，随 feed 推到教练页；worker action `bio`）。
 
 ## 2. 功能总览
 
 ### 赛事
-- USA Fencing 赛事列表 + 地图（筛选：全部 / 推荐 Cathy / 未报名 / 已报名 / 关注；第二层 Region / Circuit 颜色），报名人数、live 链接、距离与车程。
-- 报名 / 关注状态；已报名赛事自动同步进日程，取消报名同步移除。
+- USA Fencing 赛事列表 + 地图（筛选：全部 / 推荐 Cathy / 未报名 / 已报名 / 等位 / 关注；第二层 Region / Circuit 颜色），报名人数、live 链接、距离与车程。
+- 报名 / 等位 / 关注状态（`registered` / `waitlist` / `watching`）；已报名与等位中赛事自动同步进日程（等位事件 `type:'waitlist'` 橙色，已报名 `type:'competition'` 红色），取消或改为关注同步移除。
 - 成绩页：每场对阵可写反思、📹 上传视频（自动带赛事 / 回合 / 对手 / 比分）。
 - **生涯档案**（成绩页「生涯」视图）：美国赛事自动收录 + 「+ 录入成绩」手动录入其他国家赛事（日期、赛事、城市/国家、项目、级别、名次/总人数、胜负、链接、备注）；按年分组时间线 + 汇总卡（场次 / 奖牌 / 国家数 / 胜率）；存 `user_data.json` 的 `career` + `careerTombstones`（updatedAt 合并、墓碑防复活）；经 `pushCoachFeed` 推入 `feed.career`，教练页 / 家庭页渲染可折叠「🏆 Career 生涯档案」区块。
 
@@ -61,22 +61,21 @@ You are the dedicated fencing AI for Cathy He (何云熙), a 2014-born Y14 Foil 
 
 ### 日程
 - 月历（多日事件同一水平线；月初补空格；今天高亮；点哪天就预填哪天）+ 事件列表（倒计时、已结束可折叠、正在进行置顶）。
-- 类型：比赛 / 训练营 / 俱乐部训练 / 体能 / 拉伸 / 其他；地点点开 Google 地图；多图多文件附件；编辑器内可删除。
-- 邮件里识别出的日程可「加入日程」（事件记 `sourceEmailKey` / `sourceSubject`）。
+- 类型：比赛 / 等位 / 训练营 / 俱乐部训练 / 体能 / 拉伸 / 其他；地点点开 Google 地图；多图多文件附件；编辑器内可删除。
+- 已报名 / 等位中赛事自动生成日程事件（id `t_<赛事id>`，`type` 随状态 `competition` / `waitlist`，带 `regStatus`），取消报名或改为关注时移除并写日程墓碑。
 
 ### 待办
 - 分组：⭐重要 / 已过期 / 今天 / 未来 7 天 / 更晚；已完成按完成时间倒序、可折叠。
 - 字段：标题、截止日、分类、地址（地图）、备注、多图多文件（兼容旧 `image`/`pdf`，编辑保存后迁移到 `attach`）、语音留言、重要。
 - **分类可自定义**：「我的 → 设置 → 🏷️ 待办分类」，按修改时间多设备同步。
-- 从邮件一键加入待办、待办可跳回原邮件。
+- **赛事自动待办**：`syncTournamentTask` 给已报名 / 等位中且未结束的赛事自动生成/更新待办（id `tourn_<赛事id>`，`sourceType:'tournament'`，`autoRegStatus` 记录同步时的状态，标题「已报名 · 名称」/「等位中 · 名称」，截止日=开赛日，分类 击剑）；状态变化时覆盖标题/备注但保留完成度；取消报名或改为关注时删除并写任务墓碑；用户手动删除后，除非报名状态时间戳 `registrationTs` 晚于墓碑，否则不再自动重建。同步入口 `syncAllRegisteredTournaments` 在每次启动、合并远端数据后、切报名状态时都会跑。
+- 旧邮件来源待办的 `sourceSubject` 只读展示（邮件跳转已移除）。
 
-### 邮件
-- 分类：击剑 / Cathy&David / 生活旅行 / 营销 / 待办 / 其他；👧👦 标注涉及哪个孩子；改分类时可记住发件人。
-- **AI 归纳最近 30 天**：需要办理（加入待办 / 取消 / 恢复 / 📧 原邮件）+ 信息通知（知道了）；「其他待办」累计不清空。
-- 列表刷新时保持「查看原文」展开和滚动位置；邮件卡片显示 AI 识别的日程「📅 … 加入日程」（只对 2026-09-30 之后新进来的邮件有）。
+### 邮件（仅后台）
+- App 界面已移除邮件 Tab / 邮件 AI 待办 / 邮件分类设置（2026-12-20）；`emails.md`、`email_rules.json`、`gmail_sync_script.gs`、cathysync worker 的 `email` action 与 AI 归纳接口保持原样，未被前端调用。
 
 ### 我的
-- 常用资料（公开组 + 🔒 加密组「妈妈」，AES 主密码）、比赛视频库、设置（邮件分类规则、待办分类、Cathy 数据导出）。
+- 常用资料（公开组 + 🔒 加密组「妈妈」，AES 主密码）、比赛视频库、设置（待办分类、Cathy 数据导出）。
 
 ### 通用
 - 多设备同步：`cathy_data/user_data.json`，registrations / schedule / reflections / tasks / videos 按 id 合并 + 墓碑（防已删项复活）；tasks / videos 字段级更新按 updatedAt 谁新用谁（videos 回落 uploadedAt），改视频字段必须盖 updatedAt；registrations 用平行表 `registrationTs` 记时间戳，无戳远端值视为旧数据不能盖过有戳本地值；待办分类按时间覆盖；`career`（生涯档案）同 tasks 规则（updatedAt + 墓碑）。
