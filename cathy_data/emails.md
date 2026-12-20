@@ -20717,3 +20717,17 @@ Questions about purchased items may be directed to the Cafeteria Manager by emai
 Fo
 
 ---
+
+## [其他] 🔥1500+ Styles, an EXTRA 25% OFF! ⚡️
+
+**发件人:** Browns Shoes <browns@info.brownsshoes.com>
+**日期:** 2026-12-20T14:05:01.000Z
+**摘要:** 
+**待办:** 无
+**GmailID:** 1a293c52d4a5daa2
+
+Don’t just scroll. Shop an extra 25% off sale styles    FASTEST
+DELIVERY. GET IT IN 48 HOURS. 
+( http://clicks.brownsshoes.com/ls/click?upn=u001.Mhp6JEW2xr9ulz-2FutIaHMWWnaYqMjHl-2Fa6sTRPXlW8MGCDZA3wFRKpbBSTuHk-2FtrI-2Fou-2FDcVdwzS6F1jcrNNRFqC48AqGDaZbU07dI1JH2g-3DefQg_-2F-2FN5zRB8Vr4d3tj4Ql0btEeFKc18gmZ-2F0QE8f5ip-2F3PIc1IEHpMt6oFga0R3oV60tWECT9nDmVT9RKERP09IADopEncD-2FXxAf4Na9vozwDppmj6i-2FOG4PV7DCucuQzt-2BLiU5seD6Vod4BXL1y5Ut5xDDzmMyCRcv7GFL-2BSEhdYR4POwqN2nShlER-2BqhxTvO7rmrEpzajzTADqbSiy-
+
+---
