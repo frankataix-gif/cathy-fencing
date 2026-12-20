@@ -6159,6 +6159,11 @@ function circuitLabel(c) {
     const regOrder = { 'registered': 0, 'waitlist': 1 };
     applyRegistrations();
     const list = TOURNAMENTS.filter(matches).sort((a,b) => {
+      // 已截止的赛事一律排到最后
+      const ca = effectiveStatus(a) === 'closed' ? 1 : 0;
+      const cb = effectiveStatus(b) === 'closed' ? 1 : 0;
+      if (ca !== cb) return ca - cb;
+      if (ca === 1) return (b.start || '').localeCompare(a.start || '');
       if (activeFilters.sort === 'level') {
         const sa = cathyEventStrength(a), sb = cathyEventStrength(b);
         if (sb.rank !== sa.rank) return sb.rank - sa.rank;
