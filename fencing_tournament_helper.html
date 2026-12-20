@@ -669,6 +669,12 @@
   <div id="tab-videos" class="tab-content">
     <div class="card">
       <h2 style="margin:0 0 10px;">📹 视频 / Videos</h2>
+      <div class="sub-tabs" id="vcat-tabs" style="display:flex; gap:8px; margin-bottom:12px; border-bottom:1px solid #e5e7eb; padding-bottom:8px;">
+        <button class="btn active" data-vcat="bout" style="padding:4px 12px; font-size:0.8rem;">🤺 比赛视频</button>
+        <button class="btn secondary" data-vcat="coachvids" style="padding:4px 12px; font-size:0.8rem;">👨‍🏫 教练视频</button>
+      </div>
+
+      <div id="vcat-bout">
       <div class="sub-tabs" id="video-subtabs" style="display:flex; gap:8px; margin-bottom:12px; border-bottom:1px solid #e5e7eb; padding-bottom:8px;">
         <button class="btn active" data-vtab="private" style="padding:4px 12px; font-size:0.8rem;">🔒 私密</button>
         <button class="btn secondary" data-vtab="shared" style="padding:4px 12px; font-size:0.8rem;">🌐 共享</button>
@@ -693,6 +699,11 @@
         <p style="font-size:0.78rem; color:var(--gray); margin:0 0 10px;">每位教练一条专属链接，把链接发给谁，谁就能看「共享」区的视频并留言。教练之间互不可见，留言自动互译。</p>
         <div id="coach-links-bar" style="margin-bottom:12px;"></div>
         <button class="btn" id="videos-new-coach" style="font-size:0.85rem; padding:6px 14px;">+ 新建教练</button>
+      </div>
+      </div>
+      <div id="vcat-coachvids" style="display:none;">
+        <p style="font-size:0.78rem; color:var(--gray); margin:0 0 10px;">教练课 / 训练录像，按教练分组存放——只有家庭内部能看，不会共享给教练页面。</p>
+        <div id="video-wall-coachvids"></div>
       </div>
     </div>
   </div>
@@ -1067,7 +1078,7 @@
 <script>
 const DATA_UPDATED = '2026-12-20T02:47:55Z';
 // 客户端版本号：与 cathy_data/version.json 对应；只有我主动推送（代码或数据）时才变化
-const APP_VERSION = '2026-12-20T02:47:55Z';
+const APP_VERSION = '2026-12-20T02:55:05Z';
 const CATHY_SYNC_WORKER_URL = 'https://cathysync.frankataix.workers.dev/';
 const CATHY_VIDEO_WORKER_URL = 'https://cathyvideos.frankataix.workers.dev';
 // 家庭钥匙：打开「设置链接」(网址 #fk=...) 时存到本机；只存本机，不同步到 GitHub
@@ -3381,7 +3392,7 @@ function circuitLabel(c) {
             const mx = ents.reduce((m, [, e]) => (e.updatedAt || '') > m ? (e.updatedAt || '') : m, '');
             return { text: '训练理念 · 家长视角\n\n' + ents.map(([, e]) => 'Q：' + (e.q || '') + '\nA：' + e.a.trim()).join('\n\n'), updatedAt: mx };
           })(),
-          videos: videos.filter(v => v.url && v.share === true).map(v => {
+          videos: videos.filter(v => v.url && v.share === true && v.cat !== 'coach').map(v => {
           const t = TOURNAMENTS.find(x => x.id === v.tournamentId) || TOURNAMENTS.find(x => v.tournamentName && x.name === v.tournamentName);
           return {
             id: v.id, name: v.name, url: v.url,
@@ -3939,6 +3950,7 @@ function circuitLabel(c) {
       stat.textContent = videos.length ? `${videos.length} 个视频 · R2 ${fmtBytes(total)}` : '';
     }
     renderVideoWall();
+    switchVideoCat(currentVideoCat);
     switchVideoTab(currentVideoTab);
   }
   // 视频缩略图格子（与教练页同款）：首帧 + ▶ + 时长 + 文件名；下方 💬 数 / 大小 + ⋯ 管理菜单
@@ -4006,7 +4018,7 @@ function circuitLabel(c) {
     m.id = 'vw-menu';
     m.dataset.vid = v.id;
     m.className = 'vw-menu';
-    m.innerHTML = `<button data-a="share">${v.share ? '🔒 收回为私密' : '🌐 共享给教练'}</button>
+    m.innerHTML = `${v.cat === 'coach' ? '' : `<button data-a="share">${v.share ? '🔒 收回为私密' : '🌐 共享给教练'}</button>`}
       <button data-a="copy">📋 复制链接</button>
       ${v.type === 'r2' ? '<button data-a="yt">📦 归档到 YouTube</button>' : ''}
       <button data-a="del" class="vw-del">🗑 删除</button>`;
@@ -4141,7 +4153,7 @@ function circuitLabel(c) {
       <div class="vw-pvid"><video id="fp-video" controls playsinline autoplay preload="auto" src="${escapeHtml(v.url)}"></video></div>
       <div class="vw-pbody">
         <div class="vw-pmeta">${escapeHtml([videoTKey(v) === '_other' ? '' : videoTKey(v), v.eventName, v.boutLabel || v.bout, v.opponent ? 'vs ' + v.opponent : '', v.boutScore || v.score].filter(Boolean).join(' · '))}</div>
-        ${v.share ? '' : '<div style="font-size:0.8rem; color:#94a3b8;">🔒 私密视频，教练看不到。点列表里的 ⋯ 可共享。</div>'}
+        ${v.share ? '' : (v.cat === 'coach' ? '<div style="font-size:0.8rem; color:#94a3b8;">👨‍🏫 教练视频，仅家庭内部可见。点 ⋯ 可删除或复制链接。</div>' : '<div style="font-size:0.8rem; color:#94a3b8;">🔒 私密视频，教练看不到。点列表里的 ⋯ 可共享。</div>')}
       </div>`;
     m.style.display = 'flex';
     document.body.style.overflow = 'hidden';
@@ -4170,10 +4182,75 @@ function circuitLabel(c) {
     });
     _vwThumbKick();
   }
+  let currentVideoCat = 'bout';
+  function switchVideoCat(cat) {
+    currentVideoCat = cat;
+    saveUIToLocal('cathy_video_cat', cat);
+    const bout = document.getElementById('vcat-bout');
+    const cv = document.getElementById('vcat-coachvids');
+    if (bout) bout.style.display = (cat === 'bout') ? 'block' : 'none';
+    if (cv) cv.style.display = (cat === 'coachvids') ? 'block' : 'none';
+    ['bout', 'coachvids'].forEach(s => {
+      const btn = document.querySelector('#vcat-tabs button[data-vcat="' + s + '"]');
+      if (btn) { btn.classList.toggle('active', s === cat); btn.classList.toggle('secondary', s !== cat); }
+    });
+    _vwThumbKick();
+  }
+  function renderCoachVideoWall() {
+    const el = document.getElementById('video-wall-coachvids');
+    if (!el) return;
+    const cvs = videos.filter(v => v.cat === 'coach');
+    const byCoach = {};
+    cvs.forEach(v => { const k = v.coachId || '_none'; (byCoach[k] = byCoach[k] || []).push(v); });
+    const ids = coaches.map(x => x.id);
+    Object.keys(byCoach).forEach(k => { if (ids.indexOf(k) < 0) ids.push(k); });
+    if (!ids.length) {
+      if (el.dataset.sig !== 'empty') { el.dataset.sig = 'empty'; el.innerHTML = '<div class="vw-empty">还没有教练。先到「👤 教练」标签新建教练，再上传教练视频。</div>'; }
+      return;
+    }
+    const sig = JSON.stringify([ids, cvs.map(v => v.id + '|' + v.url + '|' + (v.coachId || '')).sort()]);
+    if (el.dataset.sig !== sig) {
+      el.dataset.sig = sig;
+      el.innerHTML = ids.map(cid => {
+        const c = coaches.find(x => x.id === cid);
+        const name = c ? c.name : '未指定教练';
+        const list = byCoach[cid] || [];
+        return `<div class="vw-tgroup">
+          <div class="vw-thead">
+            <div style="flex:1; min-width:0;">
+              <div class="vw-tname">👨‍🏫 ${escapeHtml(name)}</div>
+              <div class="vw-tmeta">${list.length} 个视频</div>
+            </div>
+            <button class="btn secondary" style="font-size:0.72rem; padding:3px 10px; white-space:nowrap;" onclick="pickCoachVideo('${escapeHtml(cid)}')">📤 上传</button>
+          </div>
+          ${list.length ? `<div class="vw-grid">${list.map(v => _videoCardHtml(v, false, 0)).join('')}</div>` : '<div class="vw-empty" style="padding:8px 0;">还没有视频</div>'}
+        </div>`;
+      }).join('');
+    }
+    _vwThumbKick();
+  }
+  function pickCoachVideo(coachId) {
+    let cid = coachId || '';
+    if (!cid) {
+      if (!coaches.length) { showToast('请先在「👤 教练」标签新建教练'); return; }
+      if (coaches.length === 1) cid = coaches[0].id;
+      else {
+        const pick = prompt('上传给哪位教练？（输入序号）\n' + coaches.map((x, i) => (i + 1) + '. ' + x.name).join('\n'), '1');
+        if (pick === null) return;
+        const i = parseInt(pick, 10) - 1;
+        cid = (coaches[i] && coaches[i].id) || coaches[0].id;
+      }
+    }
+    const c = coaches.find(x => x.id === cid);
+    const meta = { cat: 'coach', coachId: cid, tournamentName: '教练视频' };
+    if (c) meta.coachName = c.name;
+    pickAndUploadVideo(null, null, meta);
+  }
   function renderVideoWall() {
-    renderWallInto('video-wall-private', videos.filter(v => !v.share), false);
-    renderWallInto('video-wall-shared', videos.filter(v => v.share === true), true);
+    renderWallInto('video-wall-private', videos.filter(v => !v.share && v.cat !== 'coach'), false);
+    renderWallInto('video-wall-shared', videos.filter(v => v.share === true && v.cat !== 'coach'), true);
     updateVideoBadge();
+    renderCoachVideoWall();
     const oldGen = document.getElementById('video-wall-general');
     if (oldGen) oldGen.remove();
   }
@@ -7315,6 +7392,10 @@ ${qaRows || '（暂无）'}
     if (vst) vst.addEventListener('click', (e) => {
       if (e.target.dataset && e.target.dataset.vtab) switchVideoTab(e.target.dataset.vtab);
     });
+    const vct = document.getElementById('vcat-tabs');
+    if (vct) vct.addEventListener('click', (e) => {
+      if (e.target.dataset && e.target.dataset.vcat) switchVideoCat(e.target.dataset.vcat);
+    });
   }
 
   function initTabs() {
@@ -7338,6 +7419,7 @@ ${qaRows || '（暂无）'}
     currentFencingSubTab = getUIFromLocal('cathy_fencing_subtab', 'tournaments');
     currentCathySubTab = getUIFromLocal('cathy_cathydata_subtab', 'tasks');
     currentVideoTab = getUIFromLocal('cathy_video_subtab', 'private');
+    currentVideoCat = getUIFromLocal('cathy_video_cat', 'bout');
     document.querySelectorAll('.tab').forEach(t => t.classList.remove('active'));
     document.querySelectorAll('.tab-content').forEach(c => c.classList.remove('active'));
     const activeTabBtn = document.querySelector('.tab[data-tab="' + currentTab + '"]');
