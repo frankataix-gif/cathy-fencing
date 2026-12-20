@@ -890,7 +890,7 @@
       <div class="card">
         <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:12px; flex-wrap:wrap; gap:8px;">
           <h3 style="margin:0;">事件列表</h3>
-          <span style="font-size:0.75rem; color:#9ca3af;">已报名 / 等位赛事自动收录</span>
+          <span style="font-size:0.75rem; color:#9ca3af;">已报名/等位赛事自动收录 · 有日期的待办也会显示</span>
         </div>
         <div id="schedule-list"></div>
       </div>
@@ -900,12 +900,9 @@
       <div class="card">
         <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:6px; flex-wrap:wrap; gap:8px;">
           <h3 style="margin:0;">待办清单</h3>
-          <div style="display:flex; gap:6px;">
-            <button class="btn secondary" id="schedule-add-tasks" onclick="openScheduleEditor()" title="有日期/时间/地点，显示在「日历」里">+ 日历事件</button>
-            <button class="btn" id="task-add-btn" onclick="openTaskEditor(null)" title="可勾选的清单项，有截止日期、重要星标、分类">+ 待办</button>
-          </div>
+          <button class="btn" id="task-add-btn" onclick="openTaskEditor(null)">+ 添加</button>
         </div>
-        <div style="font-size:0.75rem; color:#9ca3af; margin-bottom:10px;">日历事件 → 显示在「日历」页（比赛/训练/上课等）；待办 → 可勾选完成的清单项</div>
+        <div style="font-size:0.75rem; color:#9ca3af; margin-bottom:10px;">填了日期的都会显示在「日历」页</div>
         <div id="task-list"></div>
       </div>
     </div>
@@ -967,7 +964,7 @@
       </div>
       <div class="form-row" style="display:grid; grid-template-columns:minmax(0, 1fr) minmax(0, 1fr); gap:16px; margin-bottom:16px;">
         <div style="min-width:0;">
-          <label for="te-due" style="display:block; font-size:0.85rem; color:#374151; margin-bottom:6px; font-weight:600;">截止日期</label>
+          <label for="te-due" style="display:block; font-size:0.85rem; color:#374151; margin-bottom:6px; font-weight:600;">日期（会显示在日历）</label>
           <input id="te-due" type="date" style="width:100%; max-width:170px; height:40px; padding:0 10px; border:1px solid #d1d5db; border-radius:10px; font-size:16px; box-sizing:border-box; min-width:0;">
         </div>
         <div style="min-width:0;">
@@ -1159,7 +1156,7 @@
 <script>
 const DATA_UPDATED = '2026-12-20T14:22:34Z';
 // 客户端版本号：与 cathy_data/version.json 对应；只有我主动推送（代码或数据）时才变化
-const APP_VERSION = '2026-12-20T17:30:05Z';
+const APP_VERSION = '2026-12-20T18:05:00Z';
 const CATHY_SYNC_WORKER_URL = 'https://cathysync.frankataix.workers.dev/';
 const CATHY_VIDEO_WORKER_URL = 'https://cathyvideos.frankataix.workers.dev';
 // 家庭钥匙：打开「设置链接」(网址 #fk=...) 时存到本机；只存本机，不同步到 GitHub
@@ -1263,7 +1260,8 @@ const SCHEDULE_EVENT_TYPES = {
   club: { label: '俱乐部训练', colorClass: 'bg-club', borderClass: 'schedule-color-club', dot: '#22c55e' },
   physical: { label: '体能', colorClass: 'bg-physical', borderClass: 'schedule-color-physical', dot: '#f59e0b' },
   stretch: { label: '拉伸', colorClass: 'bg-stretch', borderClass: 'schedule-color-stretch', dot: '#94a3b8' },
-  other: { label: '其他', colorClass: 'bg-other', borderClass: 'schedule-color-other', dot: '#64748b' }
+  other: { label: '其他', colorClass: 'bg-other', borderClass: 'schedule-color-other', dot: '#64748b' },
+  task: { label: '待办', colorClass: 'bg-other', borderClass: 'schedule-color-other', dot: '#64748b' }
 };
 
 // 旧击剑数据保留，但不再展示
@@ -8257,6 +8255,18 @@ ${qaRows || '（暂无）'}
   function daysInMonth(y, m) { return new Date(y, m + 1, 0).getDate(); }
   function firstWeekday(y, m) { return new Date(y, m, 1).getDay(); }
 
+  // 待办有日期就也会出现在日历里（合并成一个入口）
+  function taskAsCalendarEvent(t) {
+    return {
+      id: 'task_' + t.id, _taskId: t.id, title: t.title, date: t.dueDate, end: null, time: null, endTime: null,
+      type: 'task', location: t.address || null, description: t.notes || null
+    };
+  }
+  function calendarEventsAll() {
+    const taskEvents = (tasks || []).filter(t => t && t.dueDate && !t.completed).map(taskAsCalendarEvent);
+    return scheduleEvents.concat(taskEvents);
+  }
+
   function renderScheduleCalendar() {
     const y = scheduleCurrentMonth.getFullYear();
     const m = scheduleCurrentMonth.getMonth();
@@ -8271,7 +8281,7 @@ ${qaRows || '（暂无）'}
 
     const monthStart = new Date(y, m, 1);
     const monthEnd = new Date(y, m, days);
-    let monthEvents = scheduleEvents.map(e => {
+    let monthEvents = calendarEventsAll().map(e => {
       let evEnd = e.end || e.date;
       if (e.type === 'competition' && e.id && e.id.startsWith('t_')) {
         const tid = e.id.slice(2);
@@ -8396,7 +8406,7 @@ ${qaRows || '（暂无）'}
     const pinnedDiv = document.getElementById('schedule-pinned');
     const now = new Date();
     const today = vancouverISO();
-    const pinned = pinnedDiv ? scheduleEvents.filter(e => {
+    const pinned = pinnedDiv ? calendarEventsAll().filter(e => {
       const start = new Date(e.date + 'T' + (e.time ? e.time + ':00' : '00:00:00'));
       const end = new Date((e.end || e.date) + 'T' + (e.endTime ? e.endTime + ':00' : '23:59:59'));
       return now >= start && now <= end;
@@ -8421,7 +8431,7 @@ ${qaRows || '（暂无）'}
     };
     const startTs = e => new Date(e.date + 'T' + (e.time || '00:00:00')).getTime();
     const endTs = e => new Date((e.end || e.date) + 'T' + (e.endTime ? e.endTime + ':00' : '23:59:59')).getTime();
-    const monthEvents = scheduleEvents.filter(e => (e.date || '') <= monthEnd && (e.end || e.date || '') >= monthStart);
+    const monthEvents = calendarEventsAll().filter(e => (e.date || '') <= monthEnd && (e.end || e.date || '') >= monthStart);
     if (!monthEvents.length) { list.innerHTML = `<div class="empty-state">${y}年 ${m + 1}月 暂无事件</div>`; return; }
     // 未结束的按时间由近到远排前面，已结束的放最后
     const upcoming = monthEvents.filter(e => !isPast(e)).sort((a, b) => startTs(a) - startTs(b) || endTs(a) - endTs(b));
@@ -8436,7 +8446,15 @@ ${qaRows || '（暂无）'}
     const tab = document.getElementById('tab-cathydata');
     if (!tab) return;
     tab.querySelectorAll('button[data-edit]').forEach(btn => {
-      btn.addEventListener('click', () => openScheduleEditor(scheduleEvents.find(e => e.id === btn.dataset.edit)));
+      btn.addEventListener('click', () => {
+        const id = btn.dataset.edit;
+        const ev = scheduleEvents.find(e => e.id === id);
+        if (ev) { openScheduleEditor(ev); return; }
+        if (id.startsWith('task_')) {
+          const t = tasks.find(x => 'task_' + x.id === id);
+          if (t) openTaskEditor(t);
+        }
+      });
     });
     tab.querySelectorAll('button[data-delete]').forEach(btn => {
       btn.addEventListener('click', () => deleteSchedule(btn.dataset.delete));
@@ -9079,6 +9097,9 @@ ${qaRows || '（暂无）'}
   function saveTasks() {
     saveToLocal('cathy_tasks', JSON.stringify(tasks));
     if (typeof renderTasks === 'function') renderTasks();
+    if (typeof renderSchedule === 'function' && document.getElementById('schedule-calendar')) {
+      try { renderSchedule(); } catch(e) {}
+    }
   }
 
   // newTaskId / getTaskTombstones / markTaskDeleted / emailTaskKey / taskCategoryFor
