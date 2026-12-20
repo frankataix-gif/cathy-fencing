@@ -301,6 +301,7 @@
     .schedule-cal-day .num { font-weight:600; }
     .schedule-cal-day.today .num { background:var(--primary); color:#fff !important; border-radius:10px; }
     .schedule-cal-day.today { background:#eff6ff; }
+    .schedule-cal-day.sel { box-shadow: inset 0 0 0 2px var(--primary); }
     .schedule-dot { width:6px; height:6px; border-radius:50%; display:inline-block; }
     .schedule-list-item { border-left:4px solid var(--border); padding:8px 12px; margin-bottom:8px; border-radius:6px; background:#f8fafc; }
     .schedule-list-item .title { font-weight:600; }
@@ -321,6 +322,15 @@
     .bg-other { background:#64748b; }
     .schedule-countdown { display:inline-block; font-size:0.75rem; padding:2px 8px; border-radius:4px; white-space:nowrap; }
     .badge-past { background:#f3f4f6; color:#6b7280; }
+    .schedule-list-item.is-ended { background:#f9fafb; border-left-color:#d1d5db; opacity:0.72; }
+    .schedule-list-item.is-ended .title { font-weight:500; color:#6b7280; }
+    .schedule-list-item.is-ended .meta { color:#9ca3af; }
+    .ended-stamp { display:inline-block; font-size:0.68rem; font-weight:700; color:#6b7280; border:1.5px solid #9ca3af; border-radius:4px; padding:1px 5px; letter-spacing:1px; background:#fff; transform:rotate(-4deg); white-space:nowrap; }
+    .schedule-group-head { display:flex; align-items:center; gap:8px; margin:16px 0 8px; font-size:0.8rem; font-weight:700; color:#374151; }
+    .schedule-group-head:first-child { margin-top:0; }
+    .schedule-group-head::after { content:''; flex:1; height:1px; background:#e5e7eb; }
+    .schedule-group-head .cnt { font-weight:500; color:#9ca3af; font-size:0.75rem; }
+    .schedule-group-head.ended { color:#9ca3af; }
     .badge-ongoing { background:#dcfce7; color:#166534; }
     .badge-soon { background:#fef3c7; color:#92400e; }
     .badge-future { background:#eff6ff; color:#1d4ed8; }
@@ -861,7 +871,6 @@
       <div id="schedule-pinned-card" class="card" style="display:none;">
         <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:12px;">
           <h2>今日 / 正在进行</h2>
-          <button class="btn cathy" id="schedule-add">+ 添加事件</button>
         </div>
         <div id="schedule-pinned"></div>
       </div>
@@ -881,7 +890,7 @@
       <div class="card">
         <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:12px; flex-wrap:wrap; gap:8px;">
           <h3 style="margin:0;">事件列表</h3>
-          <button class="btn" id="schedule-add-btn" onclick="openScheduleEditor()">+ 事件</button>
+          <span style="font-size:0.75rem; color:#9ca3af;">已报名 / 等位赛事自动收录</span>
         </div>
         <div id="schedule-list"></div>
       </div>
@@ -891,7 +900,10 @@
       <div class="card">
         <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:12px; flex-wrap:wrap; gap:8px;">
           <h3 style="margin:0;">待办清单</h3>
-          <button class="btn" id="task-add-btn" onclick="openTaskEditor(null)">+ 待办</button>
+          <div style="display:flex; gap:6px;">
+            <button class="btn secondary" id="schedule-add-tasks" onclick="openScheduleEditor()">+ 事件</button>
+            <button class="btn" id="task-add-btn" onclick="openTaskEditor(null)">+ 待办</button>
+          </div>
         </div>
         <div id="task-list"></div>
       </div>
@@ -1146,7 +1158,7 @@
 <script>
 const DATA_UPDATED = '2026-12-20T14:22:34Z';
 // 客户端版本号：与 cathy_data/version.json 对应；只有我主动推送（代码或数据）时才变化
-const APP_VERSION = '2026-12-20T14:22:34Z';
+const APP_VERSION = '2026-12-20T17:11:30Z';
 const CATHY_SYNC_WORKER_URL = 'https://cathysync.frankataix.workers.dev/';
 const CATHY_VIDEO_WORKER_URL = 'https://cathyvideos.frankataix.workers.dev';
 // 家庭钥匙：打开「设置链接」(网址 #fk=...) 时存到本机；只存本机，不同步到 GitHub
@@ -8324,7 +8336,8 @@ ${qaRows || '（暂无）'}
     calendar.querySelectorAll('.schedule-cal-day[data-date]').forEach(day => {
       day.addEventListener('click', () => {
         scheduleSelectedDate = day.dataset.date;
-        openScheduleEditor(null, { date: day.dataset.date });
+        calendar.querySelectorAll('.schedule-cal-day.sel').forEach(x => x.classList.remove('sel'));
+        day.classList.add('sel');
       });
     });
   }
@@ -8355,9 +8368,10 @@ ${qaRows || '（暂无）'}
   function renderScheduleEventItem(e) {
     const tc = (SCHEDULE_EVENT_TYPES[e.type] || SCHEDULE_EVENT_TYPES.other).borderClass;
     const cd = scheduleCountdown(e);
+    const ended = cd.class === 'badge-past';
     const dot = scheduleTypeDot(e.type);
-    let html = `<div class="schedule-list-item ${tc}">`;
-    html += `<div class="title" style="display:flex; align-items:center; justify-content:space-between; gap:8px; flex-wrap:nowrap;"><span style="display:flex; align-items:center; gap:6px; flex:1; min-width:0; word-break:break-word;">${dot} ${escapeHtml(e.title)}</span><span style="display:flex; align-items:center; gap:6px; flex-shrink:0;"><span class="schedule-countdown ${cd.class}">${cd.text}</span><button class="btn secondary" style="padding:4px 10px; font-size:0.8rem;" data-edit="${e.id}">编辑</button></span></div>`;
+    let html = `<div class="schedule-list-item ${tc}${ended ? ' is-ended' : ''}">`;
+    html += `<div class="title" style="display:flex; align-items:center; justify-content:space-between; gap:8px; flex-wrap:nowrap;"><span style="display:flex; align-items:center; gap:6px; flex:1; min-width:0; word-break:break-word;">${dot} ${escapeHtml(e.title)}</span><span style="display:flex; align-items:center; gap:6px; flex-shrink:0;">${ended ? '<span class="ended-stamp">已结束</span>' : ''}<span class="schedule-countdown ${cd.class}">${cd.text}</span><button class="btn secondary" style="padding:4px 10px; font-size:0.8rem;" data-edit="${e.id}">编辑</button></span></div>`;
     const tLabel = (SCHEDULE_EVENT_TYPES[e.type] || SCHEDULE_EVENT_TYPES.other).label;
     html += `<div class="meta">${escapeHtml(tLabel)} · ${e.date}${e.end && e.end !== e.date ? ' ~ ' + e.end : ''}${e.time ? ' · ' + e.time : ''}${e.endTime ? ' - ' + e.endTime : ''}</div>`;
     if (e.location) html += `<div class="meta">地点：<a href="${escapeHtml(e.mapUrl || mapsSearchUrl(e.location))}" target="_blank" rel="noopener" style="color:var(--primary); text-decoration:none;">${escapeHtml(e.location)} 📍</a></div>`;
@@ -8411,11 +8425,11 @@ ${qaRows || '（暂无）'}
     const upcoming = monthEvents.filter(e => !isPast(e)).sort((a, b) => startTs(a) - startTs(b) || endTs(a) - endTs(b));
     const ended = monthEvents.filter(isPast).sort((a, b) => endTs(b) - endTs(a));
 
-    let html = upcoming.map(renderScheduleEventItem).join('');
+    let html = `<div class="schedule-group-head">进行中 / 即将开始 <span class="cnt">${upcoming.length} 场</span></div>`;
+    html += upcoming.length ? upcoming.map(renderScheduleEventItem).join('') : '<div class="empty-state" style="padding:12px 0;">本月没有进行中或即将开始的赛事</div>';
     if (ended.length) {
-      html += `<div style="margin-top:12px;"><div style="font-size:0.75rem; color:#6b7280; margin-bottom:6px; font-weight:600;">已结束</div>` + ended.map(renderScheduleEventItem).join('') + '</div>';
+      html += `<div class="schedule-group-head ended">已结束 <span class="cnt">${ended.length} 场</span></div>` + ended.map(renderScheduleEventItem).join('');
     }
-    if (!html) html = '<div class="empty-state">暂无事件</div>';
     list.innerHTML = html;
     const tab = document.getElementById('tab-cathydata');
     if (!tab) return;
@@ -8604,11 +8618,6 @@ ${qaRows || '（暂无）'}
       scheduleCurrentMonth.setDate(1);
       scheduleCurrentMonth.setMonth(scheduleCurrentMonth.getMonth() + 1);
       renderSchedule();
-    });
-    const addBtns = ['schedule-add', 'schedule-add-btn'];
-    addBtns.forEach(id => {
-      const b = document.getElementById(id);
-      if (b) b.addEventListener('click', () => openScheduleEditor(null));
     });
     document.getElementById('schedule-editor-close').addEventListener('click', closeScheduleEditor);
     document.getElementById('schedule-editor-save').addEventListener('click', saveScheduleEvent);
