@@ -1,4 +1,4 @@
-<!DOCTYPE html>
+﻿<!DOCTYPE html>
 <html lang="zh-CN">
 <head>
   <meta charset="UTF-8">
@@ -1079,7 +1079,7 @@
 <script>
 const DATA_UPDATED = '2026-12-20T04:00:53Z';
 // 客户端版本号：与 cathy_data/version.json 对应；只有我主动推送（代码或数据）时才变化
-const APP_VERSION = '2026-12-20T05:55:00Z';
+const APP_VERSION = '2026-12-20T06:10:00Z';
 const CATHY_SYNC_WORKER_URL = 'https://cathysync.frankataix.workers.dev/';
 const CATHY_VIDEO_WORKER_URL = 'https://cathyvideos.frankataix.workers.dev';
 // 家庭钥匙：打开「设置链接」(网址 #fk=...) 时存到本机；只存本机，不同步到 GitHub
@@ -5762,13 +5762,10 @@ function circuitLabel(c) {
     return myRegEventsOf(t, 'waitlist').filter(e => e.position !== null && e.position !== undefined);
   }
   function myRegStatusSummary(t) {
-    const evs = myRegWaitlistPositions(t);
-    if (!evs.length) return '等位中';
-    const uniq = Array.from(new Set(evs.map(e => e.position))).sort((a, b) => a - b);
-    return '等位中 #' + uniq.join('/#');
+    return '等位中';
   }
   function myRegWaitlistDetail(t) {
-    return myRegWaitlistPositions(t).map(e => `${e.code || '项目'} 第 ${e.position} 位（前面 ${e.position - 1} 人）`).join('；');
+    return myRegWaitlistPositions(t).map(e => `${e.code || '项目'} 前面 ${e.position - 1} 人`).join('；');
   }
   function applyAutoRegStorage() {
     if (!MY_REGS) return false;
@@ -7096,7 +7093,6 @@ ${qaRows || '（暂无）'}
   let currentFencingSubTab = 'tournaments';
   let currentCathySubTab = 'waitlist';
   let showCompletedTasks = getUIFromLocal('cathy_show_completed_tasks', 'false') === 'true';
-  let showPastSchedule = getUIFromLocal('cathy_show_past_schedule', 'false') === 'true';
 
   function setFencingSubTab(tab) {
     currentFencingSubTab = tab;
@@ -7921,26 +7917,27 @@ ${qaRows || '（暂无）'}
       if (pinnedDiv) pinnedDiv.innerHTML = '';
     }
 
-    if (!scheduleEvents.length) { list.innerHTML = '<div class="empty-state">暂无事件</div>'; return; }
-    const sorted = scheduleEvents.slice().sort((a, b) => {
-      const ad = a.date + 'T' + (a.time || '00:00:00');
-      const bd = b.date + 'T' + (b.time || '00:00:00');
-      return new Date(ad) - new Date(bd);
-    });
-
+    // 事件列表只显示日历当前月份的事件
+    const y = scheduleCurrentMonth.getFullYear();
+    const m = scheduleCurrentMonth.getMonth();
+    const ym = `${y}-${String(m + 1).padStart(2, '0')}`;
+    const monthStart = ym + '-01';
+    const monthEnd = ym + '-' + String(daysInMonth(y, m)).padStart(2, '0');
     const isPast = e => {
       const end = new Date((e.end || e.date) + 'T' + (e.endTime ? e.endTime + ':00' : '23:59:59'));
       return end < now;
     };
-    const pastList = sorted.filter(isPast);
-    const activeList = sorted.filter(e => !isPast(e));
+    const startTs = e => new Date(e.date + 'T' + (e.time || '00:00:00')).getTime();
+    const endTs = e => new Date((e.end || e.date) + 'T' + (e.endTime ? e.endTime + ':00' : '23:59:59')).getTime();
+    const monthEvents = scheduleEvents.filter(e => (e.date || '') <= monthEnd && (e.end || e.date || '') >= monthStart);
+    if (!monthEvents.length) { list.innerHTML = `<div class="empty-state">${y}年 ${m + 1}月 暂无事件</div>`; return; }
+    // 未结束的按时间由近到远排前面，已结束的放最后
+    const upcoming = monthEvents.filter(e => !isPast(e)).sort((a, b) => startTs(a) - startTs(b) || endTs(a) - endTs(b));
+    const ended = monthEvents.filter(isPast).sort((a, b) => endTs(b) - endTs(a));
 
-    let html = activeList.map(renderScheduleEventItem).join('');
-    if (pastList.length) {
-      html += `<div style="margin-top:12px; margin-bottom:12px;"><button class="btn secondary" id="schedule-toggle-past" style="padding:4px 12px; font-size:0.8rem;">${showPastSchedule ? '隐藏' : '显示'}已结束 (${pastList.length})</button></div>`;
-      if (showPastSchedule) {
-        html += `<div style="margin-top:12px;"><div style="font-size:0.75rem; color:#6b7280; margin-bottom:6px; font-weight:600;">已结束</div>` + pastList.map(renderScheduleEventItem).join('') + '</div>';
-      }
+    let html = upcoming.map(renderScheduleEventItem).join('');
+    if (ended.length) {
+      html += `<div style="margin-top:12px;"><div style="font-size:0.75rem; color:#6b7280; margin-bottom:6px; font-weight:600;">已结束</div>` + ended.map(renderScheduleEventItem).join('') + '</div>';
     }
     if (!html) html = '<div class="empty-state">暂无事件</div>';
     list.innerHTML = html;
@@ -7951,12 +7948,6 @@ ${qaRows || '（暂无）'}
     });
     tab.querySelectorAll('button[data-delete]').forEach(btn => {
       btn.addEventListener('click', () => deleteSchedule(btn.dataset.delete));
-    });
-    const toggleBtn = document.getElementById('schedule-toggle-past');
-    if (toggleBtn) toggleBtn.addEventListener('click', () => {
-      showPastSchedule = !showPastSchedule;
-      saveUIToLocal('cathy_show_past_schedule', showPastSchedule);
-      renderScheduleList();
     });
   }
 
@@ -7985,7 +7976,7 @@ ${qaRows || '（暂无）'}
     html += `<div class="title" style="display:flex; align-items:center; justify-content:space-between; gap:8px; flex-wrap:wrap;"><span style="display:flex; align-items:center; gap:6px;">${scheduleTypeDot(isWait ? 'waitlist' : 'competition')} ${escapeHtml(t.name)}</span><span class="schedule-countdown ${cd.class}">${cd.text}</span></div>`;
     html += `<div class="meta">${isWait ? '等位中' : '已报名'} · ${dateText}${circuits ? ' · ' + escapeHtml(circuits) : ''}${loc ? ' · ' + escapeHtml(loc) : ''}</div>`;
     if (isWait) {
-      const posHtml = myRegWaitlistPositions(t).map(e => `<span class="tag reg-waitlist" title="等位排位自动同步自 USA Fencing 账号">${escapeHtml((e.code || '等位') + ' 第 ' + e.position + ' 位 · 前面 ' + (e.position - 1) + ' 人')}</span>`).join('');
+      const posHtml = myRegWaitlistPositions(t).map(e => `<span class="tag reg-waitlist" title="等位排位自动同步自 USA Fencing 账号">${escapeHtml((e.code ? e.code + ' ' : '') + '前面 ' + (e.position - 1) + ' 人')}</span>`).join('');
       if (posHtml) html += `<div style="margin-top:6px; display:flex; gap:6px; flex-wrap:wrap;">${posHtml}</div>`;
     }
     if (entriesHtml) html += `<div style="margin-top:6px; display:flex; gap:6px; flex-wrap:wrap;">${entriesHtml}</div>`;
@@ -8064,61 +8055,20 @@ ${qaRows || '（暂无）'}
     saveSchedule();
   }
 
-  // 已报名 / 等位中的赛事 → 自动生成待办
-  function tournamentTaskId(t) { return 'tourn_' + t.id; }
-  function tournamentTaskFields(t, status) {
-    const waitlist = status === 'waitlist';
-    const dateText = t.end && t.end !== t.start ? `${t.start} ~ ${t.end}` : (t.start || '');
-    const loc = [t.city, t.state].filter(Boolean).join(', ');
-    const statusText = waitlist ? myRegStatusSummary(t) : '已报名';
-    const posDetail = waitlist ? myRegWaitlistDetail(t) : '';
-    const lines = [`状态：${statusText}${posDetail ? '（' + posDetail + '）' : ''}`, `日期：${dateText}`];
-    if (loc) lines.push(`地点：${loc}`);
-    if (t.url) lines.push(`链接：${t.url}`);
-    return {
-      title: `${statusText} · ${t.name}`,
-      dueDate: t.start || null,
-      category: '击剑',
-      notes: lines.join('\n'),
-      address: loc || null
-    };
-  }
-
-  function tournamentAutoRegSig(t, status) {
-    return status + '|' + myRegWaitlistPositions(t).map(e => (e.code || '') + '#' + e.position).sort().join(',');
-  }
-
-  function syncTournamentTask(t, status) {
-    const id = tournamentTaskId(t);
-    const idx = tasks.findIndex(x => x && x.id === id);
-    const persist = () => {
-      saveToLocal('cathy_tasks', JSON.stringify(tasks));
-      if (typeof renderTasks === 'function') renderTasks();
-    };
-    if (!isTrackedRegStatus(status)) {
-      if (idx >= 0) { markTaskDeleted(id); tasks.splice(idx, 1); persist(); }
-      return;
-    }
-    const sig = tournamentAutoRegSig(t, status);
-    if (idx >= 0) {
-      const cur = tasks[idx];
-      if (cur.autoRegStatus === status && cur.autoRegSig === sig) return;   // 已同步，保留用户手动修改
-      Object.assign(cur, tournamentTaskFields(t, status), { autoRegStatus: status, autoRegSig: sig, sourceType: 'tournament', updatedAt: new Date().toISOString() });
-      persist();
-      return;
-    }
-    if ((t.end || t.start || '') < vancouverISO().slice(0, 10)) return;   // 已结束的赛事不自动新建
-    const tombTs = getTaskTombstones()[id] || '';
-    const regTs = getRegTsMap()[t.id] || '';
-    if (tombTs && !(regTs && regTs > tombTs)) return;   // 手动删过，除非报名状态之后又变了
-    const now = new Date().toISOString();
-    tasks.push(Object.assign({ id, completed: false, important: false, sourceType: 'tournament', autoRegStatus: status, autoRegSig: sig, createdAt: now, updatedAt: now }, tournamentTaskFields(t, status)));
-    persist();
+  // 待办清单只保留手动输入：清除早期自动生成的赛事待办
+  function purgeTournamentTasks() {
+    const auto = tasks.filter(t => t && (t.sourceType === 'tournament' || (typeof t.id === 'string' && t.id.startsWith('tourn_'))));
+    if (!auto.length) return;
+    auto.forEach(t => markTaskDeleted(t.id));
+    tasks = tasks.filter(t => !auto.includes(t));
+    saveToLocal('cathy_tasks', JSON.stringify(tasks));
+    if (typeof renderTasks === 'function') renderTasks();
   }
 
   function syncAllRegisteredTournaments() {
     applyRegistrations();
     applyAutoRegStorage();
+    purgeTournamentTasks();
     const byId = {};
     TOURNAMENTS.forEach(t => { byId[t.id] = t; });
     // 不再已报名 / 不再等位：移除自动生成的日程
@@ -8133,7 +8083,6 @@ ${qaRows || '（暂无）'}
     TOURNAMENTS.forEach(t => {
       if (isTrackedRegStatus(t.reg_status)) {
         syncTournamentToSchedule(t, t.reg_status);
-        syncTournamentTask(t, t.reg_status);
       }
     });
     if (typeof renderTasks === 'function') renderTasks();
@@ -8164,12 +8113,14 @@ ${qaRows || '（暂无）'}
   function initSchedule() {
     loadSchedule();
     document.getElementById('schedule-prev').addEventListener('click', () => {
+      scheduleCurrentMonth.setDate(1);
       scheduleCurrentMonth.setMonth(scheduleCurrentMonth.getMonth() - 1);
-      renderScheduleCalendar();
+      renderSchedule();
     });
     document.getElementById('schedule-next-month').addEventListener('click', () => {
+      scheduleCurrentMonth.setDate(1);
       scheduleCurrentMonth.setMonth(scheduleCurrentMonth.getMonth() + 1);
-      renderScheduleCalendar();
+      renderSchedule();
     });
     const addBtns = ['schedule-add', 'schedule-add-btn'];
     addBtns.forEach(id => {

@@ -60,18 +60,18 @@ You are the dedicated fencing AI for Cathy He (何云熙), a 2014-born Y14 Foil 
 - **教练管理**（「👤 教练」页）：新建、复制链接、改名、🔄 换新链接（留言保留，旧链接立即 404）、撤销。教练名单和 token 只存 R2 `coach/registry.json`，**不写进公开仓库**。
 
 ### 报名（原「日程」Tab）
-- 子 Tab：`Waitlist`（等位中赛事列表）/ `已报名`（已报名赛事列表）/ `日历` / `待办事项`；Waitlist、已报名列表显示倒计时、组别人数+级别、USA Fencing 页面/地图/直播链接；**不可手动改报名状态**（顶部显示自动同步时间）；Waitlist 每条赛事显示各项目等位排位，如「CDTWF 第 9 位 · 前面 8 人」；已结束赛事默认折叠。
+- 子 Tab：`Waitlist`（等位中赛事列表）/ `已报名`（已报名赛事列表）/ `日历` / `待办事项`；Waitlist、已报名列表显示倒计时、组别人数+级别、USA Fencing 页面/地图/直播链接；**不可手动改报名状态**（顶部显示自动同步时间）；Waitlist 每条赛事显示各项目等位前面人数，如「CDTWF 前面 8 人」（不显示第几位）；已结束赛事默认折叠。
 - 自动同步：`cathy_data/my_registrations.json`（`fetch_my_registrations.py` 登录后从 `/dashboards/fencer/registered/ajax`、通知里的 waitlist 链接及上次 tracking 列表发现候选，再逐场解析详情页的 `event_registration_entries` / `waitlisted_event_entries`，取 `status_label` / `status_id` / `waitlist` 排位）；App 在启动、回到前台、pageshow 时通过 `loadMyRegistrations()` 拉取并缓存到 `localStorage.cathy_my_regs_cache`。
-- 日历：月历（多日事件同一水平线；月初补空格；今天高亮；点哪天就预填哪天）+ 事件列表（倒计时、已结束可折叠、正在进行置顶）。
+- 日历：月历（多日事件同一水平线；月初补空格；今天高亮；点哪天就预填哪天）+ 事件列表（只显示日历当前月份的事件；未结束的按时间由近到远排前面，已结束的放最后；正在进行置顶）。
 - 类型：比赛 / 等位 / 训练营 / 俱乐部训练 / 体能 / 拉伸 / 其他；地点点开 Google 地图；多图多文件附件；编辑器内可删除。
-- 已报名 / 等位中赛事自动生成日程事件（id `t_<赛事id>`，`type` 随状态 `competition` / `waitlist`，带 `regStatus`；等位事件标题带排位如「等位中 #9 · 名称」），账号中取消报名 / 退出等位后移除并写日程墓碑。
+- 已报名 / 等位中赛事自动生成日程事件（id `t_<赛事id>`，`type` 随状态 `competition` / `waitlist`，带 `regStatus`；等位事件标题「等位中 · 名称」），账号中取消报名 / 退出等位后移除并写日程墓碑。
 
 ### 待办
+- **全部手动输入**，不再自动生成赛事待办（旧的 `tourn_*` / `sourceType === 'tournament'` 待办会由 `purgeTournamentTasks()` 清除并写墓碑同步全部设备）。
 - 分组：⭐重要 / 已过期 / 今天 / 未来 7 天 / 更晚；已完成按完成时间倒序、可折叠。
 - 字段：标题、截止日、分类、地址（地图）、备注、多图多文件（兼容旧 `image`/`pdf`，编辑保存后迁移到 `attach`）、语音留言、重要。
 - **分类可自定义**：「我的 → 设置 → 🏷️ 待办分类」，按修改时间多设备同步。
-- **赛事自动待办**：`syncTournamentTask` 给已报名 / 等位中且未结束的赛事自动生成/更新待办（id `tourn_<赛事id>`，`sourceType:'tournament'`，`autoRegStatus` 记录同步时的状态、`autoRegSig` 记录等位排位签名，标题「已报名 · 名称」/「等位中 #9 · 名称」，备注含「CDTWF 第 9 位（前面 8 人）」，截止日=开赛日，分类 击剑）；状态或排位变化时覆盖标题/备注但保留完成度；账号中取消报名 / 退出等位后删除并写任务墓碑；用户手动删除后，除非报名状态时间戳 `registrationTs` 晚于墓碑，否则不再自动重建。同步入口 `syncAllRegisteredTournaments` 在每次启动、合并远端数据后、拉取 my_registrations.json 后都会跑。
-- 旧邮件来源待办的 `sourceSubject` 只读展示（邮件跳转已移除）。
+- **赛事自动待办已移除（2026-12-20）**：`syncTournamentTask` 已删除；`syncAllRegisteredTournaments` 现在只同步日程事件，并调用 `purgeTournamentTasks()` 清理旧的 `tourn_*` 待办。旧邮件来源待办的 `sourceSubject` 只读展示（邮件跳转已移除）。
 
 ### 邮件（仅后台）
 - App 界面已移除邮件 Tab / 邮件 AI 待办 / 邮件分类设置（2026-12-20）；`emails.md`、`email_rules.json`、`gmail_sync_script.gs`、cathysync worker 的 `email` action 与 AI 归纳接口保持原样，未被前端调用。
