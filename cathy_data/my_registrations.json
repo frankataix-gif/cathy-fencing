@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-20T21:11:06Z",
+  "updated_at": "2026-12-20T23:21:41Z",
   "source": "member.usfencing.org",
   "tournaments": {
     "12218": {
@@ -43,7 +43,7 @@
           ]
         }
       ],
-      "fetched_at": "2026-12-20T21:10:31Z"
+      "fetched_at": "2026-12-20T23:21:09Z"
     },
     "12232": {
       "name": "Elite Cup RYC/RJCC",
@@ -69,7 +69,7 @@
           ]
         }
       ],
-      "fetched_at": "2026-12-20T21:10:44Z"
+      "fetched_at": "2026-12-20T23:21:19Z"
     },
     "12234": {
       "name": "Capitol Clash SYC/RCC & Y8",
@@ -95,7 +95,7 @@
           ]
         }
       ],
-      "fetched_at": "2026-12-20T21:10:56Z"
+      "fetched_at": "2026-12-20T23:21:32Z"
     },
     "12238": {
       "name": "Wildcat SYC/RCC",
@@ -138,7 +138,7 @@
           ]
         }
       ],
-      "fetched_at": "2026-12-20T21:11:04Z"
+      "fetched_at": "2026-12-20T23:21:39Z"
     },
     "13009": {
       "name": "March NAC",
@@ -161,7 +161,7 @@
           "label": "Approved"
         }
       ],
-      "fetched_at": "2026-12-20T21:11:06Z"
+      "fetched_at": "2026-12-20T23:21:41Z"
     }
   },
   "tracking": [
