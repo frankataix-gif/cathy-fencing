@@ -37523,18 +37523,40 @@
     "total": 27
   },
   "2026-home-for-the-holidays-ope-2026-12-27-bellevue-wa": {
-    "fetched_at": "2026-09-09T18:06:51.044310Z",
+    "fetched_at": "2026-12-20T19:55:29.807477Z",
+    "url": "https://member.usfencing.org/details/tournaments/13023",
+    "name": "2026 Home for the Holidays Open",
     "counts": {
-      "Y14WF": 0,
       "CDTWF": 0,
-      "Y12WF": 0
+      "Y12WF": 0,
+      "Y14WF": 0
+    },
+    "classes": {
+      "CDTWF": "",
+      "Y12WF": "",
+      "Y14WF": ""
     },
     "names": {
-      "Y14WF": [],
       "CDTWF": [],
-      "Y12WF": []
+      "Y12WF": [],
+      "Y14WF": []
     },
-    "total": 0
+    "spots": {
+      "CDTWF": {
+        "cap": false,
+        "open": null
+      },
+      "Y12WF": {
+        "cap": false,
+        "open": null
+      },
+      "Y14WF": {
+        "cap": false,
+        "open": null
+      }
+    },
+    "total": 0,
+    "deadlines": {}
   },
   "designated-efc-cadet-event---i-2026-12-31-tbd-": {
     "fetched_at": "2026-12-20T14:19:50.639885Z",
@@ -45849,7 +45871,7 @@
   },
   "designated-fie-senior-world-cu-2027-01-28-tbd-": {
     "fetched_at": "2026-12-20T14:20:03.412979Z",
-    "url": "https://member.usfencing.org/details/tournaments/12715",
+    "url": "https://member.usfencing.org/details/tournaments/12719",
     "name": "Designated FIE Senior World Cup - Indiv & Team, Men’s Saber",
     "counts": {
       "Y14WF": 0,
@@ -45916,7 +45938,7 @@
   },
   "designated-senior-fie-grand-pr-2027-01-29-doha-": {
     "fetched_at": "2026-12-20T14:20:04.453356Z",
-    "url": "https://member.usfencing.org/details/tournaments/12730",
+    "url": "https://member.usfencing.org/details/tournaments/12736",
     "name": "Designated Senior FIE Grand Prix - Indiv, Men’s Epee",
     "counts": {
       "Y14WF": 0,
@@ -93170,5 +93192,77 @@
       "entry_deadline": "2027-02-26",
       "late_entry_deadline": "2027-03-25"
     }
+  },
+  "atlantic-fencing-academy-epee--2026-12-27-tinton-falls-nj": {
+    "fetched_at": "2026-12-20T19:55:29.807713Z",
+    "url": "https://member.usfencing.org/details/tournaments/13753",
+    "name": "Atlantic Fencing Academy Epee/Saber Unrated",
+    "counts": {
+      "CDTWF": 0,
+      "Y12WF": 0,
+      "Y14WF": 0
+    },
+    "classes": {
+      "CDTWF": "",
+      "Y12WF": "",
+      "Y14WF": ""
+    },
+    "names": {
+      "CDTWF": [],
+      "Y12WF": [],
+      "Y14WF": []
+    },
+    "spots": {
+      "CDTWF": {
+        "cap": false,
+        "open": null
+      },
+      "Y12WF": {
+        "cap": false,
+        "open": null
+      },
+      "Y14WF": {
+        "cap": false,
+        "open": null
+      }
+    },
+    "total": 0,
+    "deadlines": {}
+  },
+  "junior-and-cadet-epee-registra-2026-12-27-new-york-ny": {
+    "fetched_at": "2026-12-20T19:55:29.807663Z",
+    "url": "https://member.usfencing.org/details/tournaments/12617",
+    "name": "Junior and Cadet Epee",
+    "counts": {
+      "CDTWF": 0,
+      "Y12WF": 0,
+      "Y14WF": 0
+    },
+    "classes": {
+      "CDTWF": "",
+      "Y12WF": "",
+      "Y14WF": ""
+    },
+    "names": {
+      "CDTWF": [],
+      "Y12WF": [],
+      "Y14WF": []
+    },
+    "spots": {
+      "CDTWF": {
+        "cap": false,
+        "open": null
+      },
+      "Y12WF": {
+        "cap": false,
+        "open": null
+      },
+      "Y14WF": {
+        "cap": false,
+        "open": null
+      }
+    },
+    "total": 0,
+    "deadlines": {}
   }
 }
