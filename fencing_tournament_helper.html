@@ -1112,7 +1112,7 @@
 <script>
 const DATA_UPDATED = '2026-12-20T07:32:30Z';
 // 客户端版本号：与 cathy_data/version.json 对应；只有我主动推送（代码或数据）时才变化
-const APP_VERSION = '2026-12-20T07:43:39Z';
+const APP_VERSION = '2026-12-20T07:52:28Z';
 const CATHY_SYNC_WORKER_URL = 'https://cathysync.frankataix.workers.dev/';
 const CATHY_VIDEO_WORKER_URL = 'https://cathyvideos.frankataix.workers.dev';
 // 家庭钥匙：打开「设置链接」(网址 #fk=...) 时存到本机；只存本机，不同步到 GitHub
@@ -2831,10 +2831,17 @@ function circuitLabel(c) {
     return t.status || 'not_yet_open';
   }
 
+  const INTL_EVENT_RE = /(\bFIE\b|\bEFC\b|World Cup|Grand Prix|International|Satellite|Zonal|Pan[- ]?Am|World Champ|Coupe du Monde|European)/i;
+
+  function isInternationalEvent(t) {
+    return INTL_EVENT_RE.test(t.name || '');
+  }
+
   function isCathyRecommended(t) {
     if (!t.weapons.includes(CATHY.weapon)) return false;
     if (!t.age_groups.some(g => cathyAgeGroupsAt(t.start).includes(g))) return false;
     if (t.size === 'small') return false;
+    if (isInternationalEvent(t)) return false;
     if (effectiveStatus(t) !== 'open') return false;
     return true;
   }
