@@ -1168,7 +1168,7 @@
 <script>
 const DATA_UPDATED = '2026-12-20T14:22:34Z';
 // 客户端版本号：与 cathy_data/version.json 对应；只有我主动推送（代码或数据）时才变化
-const APP_VERSION = '2026-12-20T18:45:00Z';
+const APP_VERSION = '2026-12-20T19:05:00Z';
 const CATHY_SYNC_WORKER_URL = 'https://cathysync.frankataix.workers.dev/';
 const CATHY_VIDEO_WORKER_URL = 'https://cathyvideos.frankataix.workers.dev';
 // 家庭钥匙：打开「设置链接」(网址 #fk=...) 时存到本机；只存本机，不同步到 GitHub
@@ -6043,7 +6043,7 @@ function circuitLabel(c) {
   }
 
   function initFilters() {
-    const regs = ['全部','推荐Cathy','未报名','已报名','等位'];
+    const regs = ['全部','推荐Cathy','未报名','已报名','等位','考虑','未决定'];
     const regions = ['全部','1','2','3','4','5','6'];
     const ages = ['全部','Y12','Y14','CDT','JNR'];
     const circuits = [
@@ -6097,10 +6097,14 @@ function circuitLabel(c) {
 
   function matchesReg(t, reg) {
     const rs = t.reg_status;
+    const tracked = rs === 'registered' || rs === 'waitlist';
     if (reg === '推荐Cathy') return !!t.cathy_recommended;
-    if (reg === '未报名') return rs !== 'registered' && rs !== 'waitlist';
+    if (reg === '未报名') return !tracked;
     if (reg === '已报名') return rs === 'registered';
     if (reg === '等位') return rs === 'waitlist';
+    if (reg === '考虑') return isConsidered(t.id) && !tracked;
+    if (reg === '已决') return tracked || isConsidered(t.id);
+    if (reg === '未决定') return !tracked && !isConsidered(t.id);
     return true;
   }
 
@@ -6386,7 +6390,8 @@ function circuitLabel(c) {
     if (currentPage < 1) currentPage = 1;
     const start = (currentPage - 1) * PAGE_SIZE;
     const pageList = list.slice(start, start + PAGE_SIZE);
-    document.getElementById('result-count').textContent = `找到 ${list.length} 场 · 更新：${timeAgo(DATA_UPDATED)}`;
+    const remainingCount = list.filter(t => !(t.reg_status === 'registered' || t.reg_status === 'waitlist') && !isConsidered(t.id)).length;
+    document.getElementById('result-count').textContent = `找到 ${list.length} 场 · 还没决定 ${remainingCount} 场 · 更新：${timeAgo(DATA_UPDATED)}`;
     const c = document.getElementById('results');
     c.innerHTML = '';
     if (!list.length) { c.innerHTML = '<div class="empty-state">没有符合条件的赛事<br>No matches</div>'; renderPagination(0, 1); return; }
@@ -6430,7 +6435,7 @@ function circuitLabel(c) {
           cathyEntriesTag = `<span class="tag cathy-entries" title="暂无 Cathy 相关女花项目报名数据">Cathy 女花 -</span>`;
         }
       }
-      const regTag = t.reg_status === 'registered' ? `<span class="tag reg-registered" title="自动同步自 USA Fencing 账号">已报名</span>` : t.reg_status === 'waitlist' ? `<span class="tag reg-waitlist" title="${escapeHtml(myRegWaitlistDetail(t) || '自动同步自 USA Fencing 账号')}">${escapeHtml(myRegStatusSummary(t))}</span>` : '';
+      const regTag = t.reg_status === 'registered' ? `<span class="tag reg-registered" style="font-weight:700;" title="自动同步自 USA Fencing 账号">✅ 已报名</span>` : t.reg_status === 'waitlist' ? `<span class="tag reg-waitlist" style="font-weight:700;" title="${escapeHtml(myRegWaitlistDetail(t) || '自动同步自 USA Fencing 账号')}">${escapeHtml(myRegStatusSummary(t))}</span>` : '';
       const liveTag = t.live_url ? `<a href="${t.live_url}" target="_blank" class="tag live-results" title="打开 FencingTimeLive 直播/结果（需登录）">直播/结果</a>` : '';
       const endedTag = (t.end && t.end < vancouverISO().slice(0, 10)) ? `<span class="tag" style="background:#eef2f7;color:#64748b;">已结束</span>` : '';
       let travelText = '';
@@ -6476,7 +6481,7 @@ function circuitLabel(c) {
         ${metaLine}
         <div class="tags" style="margin-top:10px;">
           ${regTag}
-          ${considered ? '<span class="tag" style="background:#fef3c7;color:#92400e;" title="已归类到「报名 → 考虑」清单">🤔 考虑中</span>' : ''}
+          ${considered ? '<span class="tag" style="background:#fef3c7;color:#92400e;font-weight:700;" title="已归类到「报名 → 考虑」清单">🤔 考虑中</span>' : ''}
           ${waitPosTag}
           ${promotedTag}
           ${endedTag}
