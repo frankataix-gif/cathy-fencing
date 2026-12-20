@@ -25,6 +25,7 @@ CSV = BASE / "cathy_data" / "usa_fencing_all_tournaments.csv"
 CACHE = BASE / "cathy_data" / "city_coords.json"
 ENTRY_COUNTS = BASE / "cathy_data" / "entry_counts.json"
 LIVE_LINKS = BASE / "cathy_data" / "live_links.json"
+FENCINGTIME = BASE / "cathy_data" / "fencingtime.json"
 TRACKER_LINKS = BASE / "cathy_data" / "tracker_links.json"
 VERSION = BASE / "cathy_data" / "version.json"
 
@@ -91,6 +92,15 @@ def load_entry_counts():
     if ENTRY_COUNTS.exists():
         try:
             return json.loads(ENTRY_COUNTS.read_text(encoding="utf-8"))
+        except Exception:
+            pass
+    return {}
+
+
+def load_fencingtime():
+    if FENCINGTIME.exists():
+        try:
+            return json.loads(FENCINGTIME.read_text(encoding="utf-8")).get("tournaments") or {}
         except Exception:
             pass
     return {}
@@ -219,6 +229,28 @@ def attach_live_url(merged):
         url = links.get(t["id"])
         if url:
             t["live_url"] = url
+
+
+def attach_fencingtime(merged):
+    """FencingTimeLive 匹配结果：live_url 指向真正的赛事页，附上女花赛程。"""
+    ft = load_fencingtime()
+    for t in merged:
+        rec = ft.get(t.get("id"))
+        if not rec or not rec.get("ftl_url"):
+            continue
+        t["live_url"] = rec["ftl_url"]
+        ev = rec.get("events") or {}
+        if ev:
+            t["ftl_events"] = {
+                code: {
+                    "d": e.get("date", ""),
+                    "t": e.get("time", ""),
+                    "s": e.get("status", ""),
+                    "n": e.get("count"),
+                    "u": e.get("url", ""),
+                }
+                for code, e in ev.items()
+            }
 
 
 def attach_deadlines(merged):
@@ -478,7 +510,7 @@ def quote(val):
 
 def obj_to_str(obj):
     fields = ["id", "name", "start", "end", "city", "state", "region", "lat", "lng",
-              "circuits", "age_groups", "weapons", "size", "difficulty", "recommended", "status", "notes", "url", "live_url", "cathy_entries"]
+              "circuits", "age_groups", "weapons", "size", "difficulty", "recommended", "status", "notes", "url", "live_url", "cathy_entries", "ftl_events"]
     extra = ["reg_open", "entry_deadline", "late_entry_deadline"]
     parts = [f"{k}:{quote(obj[k])}" for k in fields if k in obj]
     parts += [f"{k}:{quote(obj[k])}" for k in extra if obj.get(k)]
@@ -612,6 +644,7 @@ def main():
     attach_cathy_entries(imported)
     merged = merge(existing, imported)
     attach_live_url(merged)
+    attach_fencingtime(merged)
     attach_deadlines(merged)
     today = datetime.now(ZoneInfo("America/Vancouver")).strftime("%Y-%m-%d")
     for t in merged:

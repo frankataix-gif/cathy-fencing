@@ -1,0 +1,355 @@
+{
+ "updated_at": "2026-12-20T21:04:18Z",
+ "tournaments": {
+  "friday-night-fencing-tournamen-2026-12-11-noblesville-in": {
+   "ftl_id": "5A310998CA474D5ABD5C26D31FE55BF6",
+   "ftl_url": "https://www.fencingtimelive.com/tournaments/eventSchedule/5A310998CA474D5ABD5C26D31FE55BF6",
+   "name": "December Friday Night Fencing",
+   "score": 0.9,
+   "events": {},
+   "fetched_at": "2026-12-20T21:03:21Z"
+  },
+  "winter-friendlies-2026-with-ho-2026-12-12-houston-tx": {
+   "ftl_id": "EBC4C37A0E7B4D0E9E6E50C0F30ADE4F",
+   "ftl_url": "https://www.fencingtimelive.com/tournaments/eventSchedule/EBC4C37A0E7B4D0E9E6E50C0F30ADE4F",
+   "name": "Winter Friendlies 2026 with Houston Sword Sports",
+   "score": 1.0,
+   "events": {},
+   "fetched_at": "2026-12-20T21:03:27Z"
+  },
+  "salisbury-fencing-mixed-open-e-2026-12-12-snow-hill-md": {
+   "ftl_id": "1C6CD5CE4A534295A8CA4CD7B6AA6D60",
+   "ftl_url": "https://www.fencingtimelive.com/tournaments/eventSchedule/1C6CD5CE4A534295A8CA4CD7B6AA6D60",
+   "name": "Salisbury Fencing Mixed Open Epee",
+   "score": 1.0,
+   "events": {},
+   "fetched_at": "2026-12-20T21:03:28Z"
+  },
+  "rcfc-veteran-epee--2-tournamen-2026-12-12-bellevue-wa": {
+   "ftl_id": "F1139F179277425D9CC37D9CFE2D2189",
+   "ftl_url": "https://www.fencingtimelive.com/tournaments/eventSchedule/F1139F179277425D9CC37D9CFE2D2189",
+   "name": "RCFC Veteran Epee #2",
+   "score": 1.0,
+   "events": {},
+   "fetched_at": "2026-12-20T21:03:29Z"
+  },
+  "sas-saber--2-tournament-begins-2026-12-12-seattle-wa": {
+   "ftl_id": "775C8189011D4580995E98879EC4D49C",
+   "ftl_url": "https://www.fencingtimelive.com/tournaments/eventSchedule/775C8189011D4580995E98879EC4D49C",
+   "name": "SAS Saber #2 (Y10, Y12, Y14, Junior, Senior)",
+   "score": 0.9,
+   "events": {},
+   "fetched_at": "2026-12-20T21:03:30Z"
+  },
+  "z1-tournament-of-champions--ha-2026-12-12-nya-sports-&-fitness-newtown-ct": {
+   "ftl_id": "DBBEE58B709A4CDA827F05B623C0EE35",
+   "ftl_url": "https://www.fencingtimelive.com/tournaments/eventSchedule/DBBEE58B709A4CDA827F05B623C0EE35",
+   "name": "Z1 Tournament of Champions.",
+   "score": 1.0,
+   "events": {
+    "Y8WF": {
+     "name": "Y-8    Women's Foil",
+     "date": "2026-12-12",
+     "time": "8:00 AM",
+     "status": "Finished at 11:28 AM",
+     "count": 19,
+     "event_id": "4E1B1E14DD8046F38333C10C61458D0E",
+     "url": "https://www.fencingtimelive.com/events/view/4E1B1E14DD8046F38333C10C61458D0E"
+    },
+    "Y12WF": {
+     "name": "Y-12    Women's Foil",
+     "date": "2026-12-12",
+     "time": "8:00 AM",
+     "status": "Finished at 12:43 PM",
+     "count": 37,
+     "event_id": "0BBA8F10D0854E00B062C248DA2E9CAE",
+     "url": "https://www.fencingtimelive.com/events/view/0BBA8F10D0854E00B062C248DA2E9CAE"
+    },
+    "CDTWF": {
+     "name": "Cadet    Women's Foil",
+     "date": "2026-12-12",
+     "time": "1:00 PM",
+     "status": "Finished at 6:24 PM",
+     "count": 53,
+     "event_id": "68435D39A6804F6CA1C5833943C888A6",
+     "url": "https://www.fencingtimelive.com/events/view/68435D39A6804F6CA1C5833943C888A6"
+    },
+    "Y14WF": {
+     "name": "Y-14    Women's Foil",
+     "date": "2026-12-13",
+     "time": "8:00 AM",
+     "status": "Finished at 1:42 PM",
+     "count": 46,
+     "event_id": "A17D722E73E542739D9C27854B059804",
+     "url": "https://www.fencingtimelive.com/events/view/A17D722E73E542739D9C27854B059804"
+    },
+    "Y10WF": {
+     "name": "Y-10    Women's Foil",
+     "date": "2026-12-13",
+     "time": "11:00 AM",
+     "status": "Finished at 3:19 PM",
+     "count": 34,
+     "event_id": "10DD4A89BE8649EB9E8E8C0D65503BA9",
+     "url": "https://www.fencingtimelive.com/events/view/10DD4A89BE8649EB9E8E8C0D65503BA9"
+    },
+    "JNRWF": {
+     "name": "Junior    Women's Foil",
+     "date": "2026-12-13",
+     "time": "3:00 PM",
+     "status": "Finished at 7:55 PM",
+     "count": 34,
+     "event_id": "4BD01BF7809348A48C2A613B8B5A40A7",
+     "url": "https://www.fencingtimelive.com/events/view/4BD01BF7809348A48C2A613B8B5A40A7"
+    }
+   },
+   "fetched_at": "2026-12-20T21:03:31Z"
+  },
+  "texas-fencing-academy-cup-3-to-2026-12-12-austin-tx": {
+   "ftl_id": "553D6C64B89F47F8B9AED519CF6A79F9",
+   "ftl_url": "https://www.fencingtimelive.com/tournaments/eventSchedule/553D6C64B89F47F8B9AED519CF6A79F9",
+   "name": "Texas Fencing Academy Cup 3",
+   "score": 1.0,
+   "events": {},
+   "fetched_at": "2026-12-20T21:03:33Z"
+  },
+  "nyfa-youth-cup--2-tournament-b-2026-12-13-brooklyn-ny": {
+   "ftl_id": "63B3B01D1D554CC7A6A97810628D39E9",
+   "ftl_url": "https://www.fencingtimelive.com/tournaments/eventSchedule/63B3B01D1D554CC7A6A97810628D39E9",
+   "name": "NYFA Youth Cup #2",
+   "score": 1.0,
+   "events": {},
+   "fetched_at": "2026-12-20T21:03:34Z"
+  },
+  "nwfc-one-touch-tournament-tour-2026-12-13-tigard-or": {
+   "ftl_id": "497C04270BBC4D86AD612D66C506FF8B",
+   "ftl_url": "https://www.fencingtimelive.com/tournaments/eventSchedule/497C04270BBC4D86AD612D66C506FF8B",
+   "name": "NWFC One Touch Tournament (Open Epee - Round Robin)",
+   "score": 0.9,
+   "events": {},
+   "fetched_at": "2026-12-20T21:03:38Z"
+  },
+  "y12-mixed-epee--senior-mixed-e-2026-12-13-moorestown-nj": {
+   "ftl_id": "D91C85BA17544DF1BAFBBB446F9D0506",
+   "ftl_url": "https://www.fencingtimelive.com/tournaments/eventSchedule/D91C85BA17544DF1BAFBBB446F9D0506",
+   "name": "Y12 Mixed Epee, Senior Mixed Epee",
+   "score": 1.0,
+   "events": {},
+   "fetched_at": "2026-12-20T21:03:39Z"
+  },
+  "austin-challenge-syc-and-rcc-l-2026-12-18-round-rock-sports-center-round-rock-tx": {
+   "ftl_id": "6F426A586C4C402494B30C6831C4DE92",
+   "ftl_url": "https://www.fencingtimelive.com/tournaments/eventSchedule/6F426A586C4C402494B30C6831C4DE92",
+   "name": "Austin Challenge SYC and RCC",
+   "score": 1.0,
+   "events": {
+    "Y12WF": {
+     "name": "Y-12    Women's Foil",
+     "date": "2026-12-18",
+     "time": "12:00 PM",
+     "status": "Finished at 5:47 PM",
+     "count": 69,
+     "event_id": "8E59248CBF064F0888611596C8F5C198",
+     "url": "https://www.fencingtimelive.com/events/view/8E59248CBF064F0888611596C8F5C198"
+    },
+    "CDTWF": {
+     "name": "Cadet    Women's Foil",
+     "date": "2026-12-19",
+     "time": "12:00 PM",
+     "status": "Finished at 5:50 PM",
+     "count": 57,
+     "event_id": "131B98D1587B495FBFDCBC94B7DD2013",
+     "url": "https://www.fencingtimelive.com/events/view/131B98D1587B495FBFDCBC94B7DD2013"
+    },
+    "Y10WF": {
+     "name": "Y-10    Women's Foil",
+     "date": "2026-12-19",
+     "time": "3:00 PM",
+     "status": "Finished at 6:55 PM",
+     "count": 38,
+     "event_id": "3561DB432FD84D4CA67E676AA7C16EC6",
+     "url": "https://www.fencingtimelive.com/events/view/3561DB432FD84D4CA67E676AA7C16EC6"
+    },
+    "Y14WF": {
+     "name": "Y-14    Women's Foil",
+     "date": "2026-12-20",
+     "time": "2:00 PM",
+     "status": "Fencing pools, 0 of 11 complete",
+     "count": null,
+     "event_id": "0E32CABF4B5041DCACFEB8B823812606",
+     "url": "https://www.fencingtimelive.com/events/view/0E32CABF4B5041DCACFEB8B823812606"
+    }
+   },
+   "fetched_at": "2026-12-20T21:03:44Z"
+  },
+  "fairfax-challenge-roc--rjcc--r-2026-12-18-fredericksburg-convention-center-fredericksburg-va": {
+   "ftl_id": "6D95BE53B9714C539551F0570830A573",
+   "ftl_url": "https://www.fencingtimelive.com/tournaments/eventSchedule/6D95BE53B9714C539551F0570830A573",
+   "name": "Fairfax Challenge ROC, RJCC, RYC",
+   "score": 1.0,
+   "events": {
+    "Y12WF": {
+     "name": "Y-12    Women's Foil",
+     "date": "2026-12-18",
+     "time": "9:00 AM",
+     "status": "Finished at 12:17 PM",
+     "count": 17,
+     "event_id": "D3C38EBE81A54014B2EB7A27FC0A5CE2",
+     "url": "https://www.fencingtimelive.com/events/view/D3C38EBE81A54014B2EB7A27FC0A5CE2"
+    },
+    "CDTWF": {
+     "name": "Cadet    Women's Foil",
+     "date": "2026-12-18",
+     "time": "1:30 PM",
+     "status": "Finished at 5:36 PM",
+     "count": 25,
+     "event_id": "32DAE7A9EF0949EFBF116F781707671D",
+     "url": "https://www.fencingtimelive.com/events/view/32DAE7A9EF0949EFBF116F781707671D"
+    },
+    "Y14WF": {
+     "name": "Y-14    Women's Foil",
+     "date": "2026-12-19",
+     "time": "12:30 PM",
+     "status": "Finished at 5:17 PM",
+     "count": 34,
+     "event_id": "F65575A55A0642CA86E5FD6B5D096763",
+     "url": "https://www.fencingtimelive.com/events/view/F65575A55A0642CA86E5FD6B5D096763"
+    },
+    "Y10WF": {
+     "name": "Y-10    Women's Foil",
+     "date": "2026-12-19",
+     "time": "3:00 PM",
+     "status": "Finished at 5:42 PM",
+     "count": 13,
+     "event_id": "8B10D7076EEC4D0D96F06538B80AC99C",
+     "url": "https://www.fencingtimelive.com/events/view/8B10D7076EEC4D0D96F06538B80AC99C"
+    },
+    "JNRWF": {
+     "name": "Junior    Women's Foil",
+     "date": "2026-12-20",
+     "time": "8:00 AM",
+     "status": "Finished at 12:53 PM",
+     "count": 37,
+     "event_id": "0BF88EB55CE440F1BCF52DDF9777F9F7",
+     "url": "https://www.fencingtimelive.com/events/view/0BF88EB55CE440F1BCF52DDF9777F9F7"
+    },
+    "Y8WF": {
+     "name": "Y-8    Women's Foil",
+     "date": "2026-12-20",
+     "time": "12:00 PM",
+     "status": "Finished at 1:06 PM",
+     "count": 3,
+     "event_id": "278866DCBBD641A79D155B04D6F15F69",
+     "url": "https://www.fencingtimelive.com/events/view/278866DCBBD641A79D155B04D6F15F69"
+    }
+   },
+   "fetched_at": "2026-12-20T21:03:46Z"
+  },
+  "gfa---friday-night-fights--epe-2026-12-18-greensboro-nc": {
+   "ftl_id": "7DF142503E444755892A71FA8AA3BDEF",
+   "ftl_url": "https://www.fencingtimelive.com/tournaments/eventSchedule/7DF142503E444755892A71FA8AA3BDEF",
+   "name": "GFA - Friday Night Fights (Epee)",
+   "score": 1.0,
+   "events": {},
+   "fetched_at": "2026-12-20T21:03:46Z"
+  },
+  "salle-auriol-rjcc-2026": {
+   "ftl_id": "6C686FAA48BB4DD9B05BD66C470F801E",
+   "ftl_url": "https://www.fencingtimelive.com/tournaments/eventSchedule/6C686FAA48BB4DD9B05BD66C470F801E",
+   "name": "Salle Auriol Seattle RJCC",
+   "score": 1.0,
+   "events": {
+    "CDTWF": {
+     "name": "Cadet    Women's Foil",
+     "date": "2026-12-19",
+     "time": "10:00 AM",
+     "status": "Finished at 2:14 PM",
+     "count": 25,
+     "event_id": "9F39B9D6FEFD42419E2800BDC7043F36",
+     "url": "https://www.fencingtimelive.com/events/view/9F39B9D6FEFD42419E2800BDC7043F36"
+    },
+    "JNRWF": {
+     "name": "Junior    Women's Foil",
+     "date": "2026-12-20",
+     "time": "10:00 AM",
+     "status": "Fencing elimination round",
+     "count": null,
+     "event_id": "E450324885C049CC9D11D93512A4973A",
+     "url": "https://www.fencingtimelive.com/events/view/E450324885C049CC9D11D93512A4973A"
+    }
+   },
+   "fetched_at": "2026-12-20T21:03:47Z"
+  },
+  "3rd-annual-gfa-win-a-blade-tou-2026-12-19-tucson-az": {
+   "ftl_id": "FE83A47338304E55853D23839BFAB726",
+   "ftl_url": "https://www.fencingtimelive.com/tournaments/eventSchedule/FE83A47338304E55853D23839BFAB726",
+   "name": "3rd Annual GFA Win a Blade",
+   "score": 1.0,
+   "events": {},
+   "fetched_at": "2026-12-20T21:03:48Z"
+  },
+  "ofc-youth-cup---december-2026--2026-12-19-dublin-oh": {
+   "ftl_id": "B4458CDDF99A406FBB1B2ACF583E4A56",
+   "ftl_url": "https://www.fencingtimelive.com/tournaments/eventSchedule/B4458CDDF99A406FBB1B2ACF583E4A56",
+   "name": "OFC Youth Cup - December 2026",
+   "score": 1.0,
+   "events": {},
+   "fetched_at": "2026-12-20T21:03:53Z"
+  },
+  "santa-slay-2026-tournament-beg-2026-12-19-enfield-ct": {
+   "ftl_id": "2E2EA9A41C12450EA2A189352042EE54",
+   "ftl_url": "https://www.fencingtimelive.com/tournaments/eventSchedule/2E2EA9A41C12450EA2A189352042EE54",
+   "name": "EFC's Santa Slay 2026",
+   "score": 0.9,
+   "events": {},
+   "fetched_at": "2026-12-20T21:03:54Z"
+  },
+  "masters-fc-end-of-year-2026-to-2026-12-19-coral-gables-fl": {
+   "ftl_id": "4B34A9AC26DA4FCCA31CDA6F3D49AF3F",
+   "ftl_url": "https://www.fencingtimelive.com/tournaments/eventSchedule/4B34A9AC26DA4FCCA31CDA6F3D49AF3F",
+   "name": "MASTERS FC End of Year 2026 Tournament",
+   "score": 0.9,
+   "events": {},
+   "fetched_at": "2026-12-20T21:03:55Z"
+  },
+  "escrimeur-sabre-cup-2026-2027--2026-12-20-east-brunswick-nj": {
+   "ftl_id": "394918F98E4B4622903760905DFD98CE",
+   "ftl_url": "https://www.fencingtimelive.com/tournaments/eventSchedule/394918F98E4B4622903760905DFD98CE",
+   "name": "Escrimeur Sabre Cup 2026-2027 (4)",
+   "score": 1.0,
+   "events": {},
+   "fetched_at": "2026-12-20T21:03:56Z"
+  },
+  "manchen-sunday-foil-open-regis-2026-12-20-whitehouse-station-nj": {
+   "ftl_id": "7BF0CF29116F4D4C98974CFF99662492",
+   "ftl_url": "https://www.fencingtimelive.com/tournaments/eventSchedule/7BF0CF29116F4D4C98974CFF99662492",
+   "name": "Manchen Sunday Foil Open",
+   "score": 0.9,
+   "events": {},
+   "fetched_at": "2026-12-20T21:03:58Z"
+  },
+  "premier-winter-tournament-tour-2026-12-20-marietta-ga": {
+   "ftl_id": "632F463FC00A40B7BE58601095001130",
+   "ftl_url": "https://www.fencingtimelive.com/tournaments/eventSchedule/632F463FC00A40B7BE58601095001130",
+   "name": "Premier Winter Epee DII and DIII",
+   "score": 0.9,
+   "events": {},
+   "fetched_at": "2026-12-20T21:03:59Z"
+  },
+  "metropolitan-senior-foil-winte-2026-12-20-flushing-ny": {
+   "ftl_id": "4FBE78D50C22440E9444E272D27CBA97",
+   "ftl_url": "https://www.fencingtimelive.com/tournaments/eventSchedule/4FBE78D50C22440E9444E272D27CBA97",
+   "name": "Metropolitan Senior Foil Winter Open",
+   "score": 1.0,
+   "events": {},
+   "fetched_at": "2026-12-20T21:04:00Z"
+  },
+  "manchen-sunday-foil-open-tourn-2026-12-20-whitehouse-station-nj": {
+   "ftl_id": "7BF0CF29116F4D4C98974CFF99662492",
+   "ftl_url": "https://www.fencingtimelive.com/tournaments/eventSchedule/7BF0CF29116F4D4C98974CFF99662492",
+   "name": "Manchen Sunday Foil Open",
+   "score": 1.0,
+   "events": {},
+   "fetched_at": "2026-12-20T21:04:01Z"
+  }
+ }
+}
