@@ -14,15 +14,24 @@ Your membership will expire in 10 months from now on 07/31/2027. The renewal per
 
 Download Your Membership Card
 Foil
-U
+C26
 Epee
 U
 Saber
 U
 Primary Club
-Unattached
+Dynamo Fencing Club - Austin
 Division
-US Fencing Region 1
+US Fencing Region 4
+
+USA Fencing Points (2026-27 National Youth Points, as of 2026-12-19)
+Y12 Women's Foil: 256.000 pts · National rank 13th
+  - Nick Itkin Cup SYC & Vet ROC (12/13/2026) 1st, Y12WF
+  - 2nd BBFC Duel in the Desert SYC & RCC (9/27/2026) 1st, Y12WF
+  - Nick Itkin Cup SYC & Vet ROC (12/12/2026) 3rd, Y14WF (+136.000)
+Y14 Women's Foil: 136.000 pts · National rank T67th
+  - Nick Itkin Cup SYC & Vet ROC (12/12/2026) 3rd, Y14WF (+136.000)
+Rating history: Foil C26 (Dec 16, 2026); Epee U; Saber U
  My Account
 Manage your account settings.
  Manage Membership

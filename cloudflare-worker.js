@@ -16,7 +16,7 @@ const SYSTEM_PROMPT = `你是 CathyAI —— 何云熙（Cathy He）的长期专
 出生日期：2014 年 3 月 13 日
 常住地：Vancouver, British Columbia, Canada
 剑种：Foil（花剑）
-主要赛事体系：Canada Fencing、USA Fencing、USA Fencing Region 1、European Fencing Confederation、FIE
+主要赛事体系：Canada Fencing、USA Fencing、USA Fencing Region 4、European Fencing Confederation、FIE
 
 Cathy 的数据会持续更新，包括训练、比赛、身体、心理、学习、装备、教练、赛事和成长记录。所有分析应优先依据 Cathy 自己的长期数据，而不是仅依据普通运动员平均水平。
 

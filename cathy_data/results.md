@@ -1,6 +1,6 @@
 # 比赛成绩 / Results
 
-自动从 FencingTracker 抓取，最后更新：2026-12-20 02:44:17
+自动从 FencingTracker 抓取，最后更新：2026-12-19 20:40:27
 
 ## 概览
 
@@ -15,7 +15,7 @@
 ## December 13, 2026 · Nick Itkin Cup SYC & Vet ROC
 - 赛季：2026-2027
 - 赛事级别：SYC, ROC
-- 项目：Y-12 Women's Foil (, Y12)
+- 项目：Y-12 Women's Foil (U, Y12)
 - 名次：1 of 93
 - 种子：13
 - 评分：U
@@ -35,7 +35,7 @@
 ## December 12, 2026 · Nick Itkin Cup SYC & Vet ROC
 - 赛季：2026-2027
 - 赛事级别：SYC, ROC
-- 项目：Y-14 Women's Foil (, Y14)
+- 项目：Y-14 Women's Foil (B2/C3, Y14)
 - 名次：3 of 108
 - 种子：82
 - 评分：U
@@ -55,7 +55,7 @@
 ## September 27, 2026 · 2nd BBFC Duel in the Desert SYC & RCC
 - 赛季：2026-2027
 - 赛事级别：SYC
-- 项目：Y-12 Women's Foil (, Y12)
+- 项目：Y-12 Women's Foil (U, Y12)
 - 名次：1 of 81
 - 种子：61
 - 评分：U
@@ -76,7 +76,7 @@
 ## September 26, 2026 · 2nd BBFC Duel in the Desert SYC & RCC
 - 赛季：2026-2027
 - 赛事级别：SYC
-- 项目：Y-14 Women's Foil (, Y14)
+- 项目：Y-14 Women's Foil (B2/C3, Y14)
 - 名次：50 of 102
 - 种子：97
 - 评分：U

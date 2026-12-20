@@ -146,7 +146,7 @@ def parse_event_section(section):
             p = p.strip()
             if re.match(r"^Y\d{1,2}$", p):
                 age_group = p
-            elif re.match(r"^[A-Z]\d{1,2}$", p):
+            elif re.match(r"^(?:U|[A-Z]\d{1,2}(?:/[A-Z]\d{1,2})?)$", p):
                 event_class = p
         # 日期 chip 示例：September 7, 2026
         if re.search(r"\d{4}", text) and ("," in text and re.search(r"[A-Za-z]+", text)):
