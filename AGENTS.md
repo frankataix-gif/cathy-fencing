@@ -40,7 +40,7 @@ You are the dedicated fencing AI for Cathy He (何云熙), a 2014-born Y14 Foil 
 
 ### 赛事
 - USA Fencing 赛事列表 + 地图（筛选：全部 / 推荐 Cathy / 未报名 / 已报名 / 等位；第二层 Region / Circuit 颜色），报名人数、live 链接、距离与车程。
-- **报名状态按时计算**（`effectiveStatus`：JS 与 `import_to_html.py` 的 `effective_status` 同一规则，按温哥华日期）：`today < reg_open` → 未开放；`entry_deadline < today <= late_entry_deadline` → Late 报名；过了 `late_entry_deadline` 或 `today >= start` → 已截止（无截止日数据时开赛后也算已截止）。截止日来自赛事详情页 Timeline，由 `fetch_tournament_entries.py` 写入 `entry_counts.json` 的 `deadlines`（`reg_open` / `entry_deadline` / `late_entry_deadline`，日期），`import_to_html.py` 再写入 TOURNAMENTS。**已过截止日不会显示「可报名」也不进推荐。**
+- **报名状态按时计算**（`effectiveStatus`：JS 与 `import_to_html.py` 的 `effective_status` 同一规则，按温哥华日期）：`today < reg_open` → 未开放；`entry_deadline < today <= late_entry_deadline` → Late 报名；过了 `late_entry_deadline` 或 `today >= start` → 已截止（无截止日数据时开赛后也算已截止）。截止日来自赛事详情页 Timeline，由 `fetch_tournament_entries.py` 写入 `entry_counts.json` 的 `deadlines`（`reg_open` / `entry_deadline` / `late_entry_deadline`，日期），`import_to_html.py` 再写入 TOURNAMENTS。**已过截止日不会显示「可报名」也不进推荐；已截止的赛事在列表里排到最后（组内按日期倒序）。**
 - **「推荐 Cathy」规则**：花剑（Foil）+ 年龄组符合（`cathyAgeGroupsAt`）+ 状态为 open；推荐原因按距离（≤100km 本地）与赛事级别（NAC/ROC=4、SYC=3、RJCC/RCC=2、RYC=1、Local=0）分级。（逻辑在 `fencing_tournament_helper.html` 的 `isCathyRecommended` / `recommendReason`）
 - 报名 / 等位状态（`registered` / `waitlist`，自动同步自 USA Fencing 账号；卡片显示「已报名」或「等位中 #9」）；已报名与等位中赛事自动同步进日程（等位事件 `type:'waitlist'` 橙色，已报名 `type:'competition'` 红色），账号中取消报名 / 退出等位后同步移除。
 - 成绩页：每场对阵可写反思、📹 上传视频（自动带赛事 / 回合 / 对手 / 比分）。
