@@ -1176,7 +1176,7 @@
 <script>
 const DATA_UPDATED = '2026-12-20T14:22:34Z';
 // 客户端版本号：与 cathy_data/version.json 对应；只有我主动推送（代码或数据）时才变化
-const APP_VERSION = '2026-12-20T21:05:00Z';
+const APP_VERSION = '2026-12-20T21:12:00Z';
 const CATHY_SYNC_WORKER_URL = 'https://cathysync.frankataix.workers.dev/';
 const CATHY_VIDEO_WORKER_URL = 'https://cathyvideos.frankataix.workers.dev';
 // 家庭钥匙：打开「设置链接」(网址 #fk=...) 时存到本机；只存本机，不同步到 GitHub
@@ -9221,7 +9221,7 @@ ${qaRows || '（暂无）'}
   _upRestore();
   loadCoachComments().then(() => renderVideoWall());
   if (videos.some(v => v.share === true)) pushCoachFeed();
-  syncAllToGitHub(true).finally(() => loadUserDataFromGitHub().finally(() => loadMyRegistrations(true)));
+  syncAllToGitHub(true).finally(() => loadUserDataFromGitHub().finally(() => loadMyRegistrations(true).finally(() => { if (document.getElementById('coach-body')) renderJourneyView(); })));
   renderResults();
   renderDailyQuote();
   renderCathyRank();
