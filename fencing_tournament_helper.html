@@ -1079,7 +1079,7 @@
 <script>
 const DATA_UPDATED = '2026-12-20T04:00:53Z';
 // 客户端版本号：与 cathy_data/version.json 对应；只有我主动推送（代码或数据）时才变化
-const APP_VERSION = '2026-12-20T06:10:00Z';
+const APP_VERSION = '2026-12-20T06:21:00Z';
 const CATHY_SYNC_WORKER_URL = 'https://cathysync.frankataix.workers.dev/';
 const CATHY_VIDEO_WORKER_URL = 'https://cathyvideos.frankataix.workers.dev';
 // 家庭钥匙：打开「设置链接」(网址 #fk=...) 时存到本机；只存本机，不同步到 GitHub
@@ -7880,7 +7880,7 @@ ${qaRows || '（暂无）'}
     const cd = scheduleCountdown(e);
     const dot = scheduleTypeDot(e.type);
     let html = `<div class="schedule-list-item ${tc}">`;
-    html += `<div class="title" style="display:flex; align-items:center; justify-content:space-between; gap:8px; flex-wrap:wrap;"><span style="display:flex; align-items:center; gap:6px;">${dot} ${escapeHtml(e.title)}</span><span class="schedule-countdown ${cd.class}">${cd.text}</span></div>`;
+    html += `<div class="title" style="display:flex; align-items:center; justify-content:space-between; gap:8px; flex-wrap:nowrap;"><span style="display:flex; align-items:center; gap:6px; flex:1; min-width:0; word-break:break-word;">${dot} ${escapeHtml(e.title)}</span><span style="display:flex; align-items:center; gap:6px; flex-shrink:0;"><span class="schedule-countdown ${cd.class}">${cd.text}</span><button class="btn secondary" style="padding:4px 10px; font-size:0.8rem;" data-edit="${e.id}">编辑</button></span></div>`;
     const tLabel = (SCHEDULE_EVENT_TYPES[e.type] || SCHEDULE_EVENT_TYPES.other).label;
     html += `<div class="meta">${escapeHtml(tLabel)} · ${e.date}${e.end && e.end !== e.date ? ' ~ ' + e.end : ''}${e.time ? ' · ' + e.time : ''}${e.endTime ? ' - ' + e.endTime : ''}</div>`;
     if (e.location) html += `<div class="meta">地点：<a href="${escapeHtml(e.mapUrl || mapsSearchUrl(e.location))}" target="_blank" rel="noopener" style="color:var(--primary); text-decoration:none;">${escapeHtml(e.location)} 📍</a></div>`;
@@ -7893,7 +7893,6 @@ ${qaRows || '（暂无）'}
       if (e.mapUrl) html += `<a href="${escapeHtml(e.mapUrl)}" target="_blank" class="btn" style="padding:4px 10px; font-size:0.8rem; text-decoration:none;">地图</a>`;
       html += '</div>';
     }
-    html += `<div style="margin-top:6px;"><button class="btn secondary" style="padding:4px 10px; font-size:0.8rem;" data-edit="${e.id}">编辑</button> <button class="btn danger" style="padding:4px 10px; font-size:0.8rem;" data-delete="${e.id}">删除</button></div>`;
     html += '</div>';
     return html;
   }
