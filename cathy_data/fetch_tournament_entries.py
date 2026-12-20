@@ -151,14 +151,20 @@ def parse_event_info(detail_html):
             btn = ev.xpath('.//a[contains(@class, "js-evt-viewEntrants")]')
             if btn:
                 event_id = btn[0].get("data-event_id")
-        info[code] = {"count": count, "event_id": event_id}
+        # 赛事级别（USA Fencing 预估）: e.g. "Possible A2" / "Possible C2" / "Possible Not Rated"
+        rating = ""
+        rating_nodes = ev.xpath('.//a[contains(@href, "age-classification-eligibility")]')
+        if rating_nodes:
+            rating = " ".join(rating_nodes[0].text_content().split())
+            rating = re.sub(r"^Possible\s+", "", rating).strip()
+        info[code] = {"count": count, "event_id": event_id, "rating": rating}
         found_any = True
     if not found_any:
-        return {code: {"count": 0, "event_id": None} for code in TARGET_CODES}
+        return {code: {"count": 0, "event_id": None, "rating": ""} for code in TARGET_CODES}
     # ensure all target codes present
     for code in TARGET_CODES:
         if code not in info:
-            info[code] = {"count": 0, "event_id": None}
+            info[code] = {"count": 0, "event_id": None, "rating": ""}
     return info
 
 
@@ -248,9 +254,11 @@ def process_tournament(t, cache, links, ttl_hours, force, fetch_names=True):
 
     base_url = url.rstrip("/")
     counts = {}
+    classes = {}
     names = {}
     for code in TARGET_CODES:
         counts[code] = info[code]["count"]
+        classes[code] = info[code].get("rating", "")
         # fetch names only if there are entrants and we have an event_id
         if fetch_names and info[code]["count"] > 0 and info[code]["event_id"]:
             names[code] = fetch_entrant_names(base_url, info[code]["event_id"])
@@ -262,6 +270,7 @@ def process_tournament(t, cache, links, ttl_hours, force, fetch_names=True):
     entry = {
         "fetched_at": now.isoformat().replace("+00:00", "Z"),
         "counts": counts,
+        "classes": classes,
         "names": names,
         "total": total,
     }

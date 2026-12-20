@@ -115,13 +115,16 @@ def attach_cathy_entries(merged):
         if not data or not data.get("counts"):
             t["cathy_entries"] = None
         else:
-            t["cathy_entries"] = {
+            ce = {
                 "total": data.get("total", 0),
                 "y12wf": data["counts"].get("Y12WF", 0),
                 "y14wf": data["counts"].get("Y14WF", 0),
                 "cdtwf": data["counts"].get("CDTWF", 0),
                 "fetched_at": data.get("fetched_at", "")
             }
+            if data.get("classes"):
+                ce["classes"] = data["classes"]
+            t["cathy_entries"] = ce
             tracker = trackers.get(t["id"])
             if tracker:
                 t["cathy_entries"]["tracker"] = tracker

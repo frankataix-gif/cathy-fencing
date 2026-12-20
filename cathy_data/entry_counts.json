@@ -1890,11 +1890,16 @@
     "total": 0
   },
   "miracle-fencing-ryc-rjcc-late--2026-09-12-virginia-beach-convention-center-virginia-beach-va": {
-    "fetched_at": "2026-12-20T02:44:26.298849Z",
+    "fetched_at": "2026-12-20T03:50:06.189876Z",
     "counts": {
       "Y12WF": 8,
       "Y14WF": 13,
       "CDTWF": 11
+    },
+    "classes": {
+      "Y12WF": "Not Rated",
+      "Y14WF": "Not Rated",
+      "CDTWF": "Not Rated"
     },
     "names": {
       "Y12WF": [
@@ -2545,11 +2550,16 @@
     "total": 0
   },
   "nittany-lion-cup-ryc-rjcc-late-2026-09-12-nittany-valley-sports-centre-state-college-pa": {
-    "fetched_at": "2026-12-20T02:44:26.299042Z",
+    "fetched_at": "2026-12-20T03:50:06.189876Z",
     "counts": {
       "Y12WF": 16,
       "Y14WF": 32,
       "CDTWF": 42
+    },
+    "classes": {
+      "Y12WF": "Not Rated",
+      "Y14WF": "C2",
+      "CDTWF": "B2"
     },
     "names": {
       "Y12WF": [
@@ -3318,11 +3328,16 @@
     "total": 0
   },
   "motor-city-syc-rcc-late-regist-2026-09-18-elite-sportsplex-waterford-mi": {
-    "fetched_at": "2026-12-20T02:44:31.449694Z",
+    "fetched_at": "2026-12-20T03:50:06.189876Z",
     "counts": {
       "Y12WF": 56,
       "Y14WF": 71,
       "CDTWF": 36
+    },
+    "classes": {
+      "Y12WF": "B2",
+      "Y14WF": "A2",
+      "CDTWF": "A2"
     },
     "names": {
       "Y12WF": [
@@ -4588,11 +4603,16 @@
     "total": 0
   },
   "bladerunner-roc-rjc-open-regis-2026-09-19-liontree-arena-(rimac)-@-uc-san-diego-la-jolla-ca": {
-    "fetched_at": "2026-12-20T02:44:35.014435Z",
+    "fetched_at": "2026-12-20T03:50:06.189876Z",
     "counts": {
       "Y12WF": 0,
       "Y14WF": 0,
       "CDTWF": 0
+    },
+    "classes": {
+      "Y12WF": "",
+      "Y14WF": "",
+      "CDTWF": ""
     },
     "names": {
       "Y12WF": [],
@@ -4658,11 +4678,16 @@
     "total": 0
   },
   "battle-in-space-city-ryc-rjcc--2026-09-19-university-of-houston---campus-recreation-and-wellness-center-houston-tx": {
-    "fetched_at": "2026-12-20T02:44:34.455986Z",
+    "fetched_at": "2026-12-20T03:50:06.189876Z",
     "counts": {
       "Y12WF": 22,
       "Y14WF": 20,
       "CDTWF": 12
+    },
+    "classes": {
+      "Y12WF": "Not Rated",
+      "Y14WF": "B1",
+      "CDTWF": "Not Rated"
     },
     "names": {
       "Y12WF": [
@@ -5187,11 +5212,16 @@
     "total": 0
   },
   "lotus-cup-roc-rjcc-ryc-late-re-2026-09-19-myrtle-beach-sports-center-myrtle-beach-sc": {
-    "fetched_at": "2026-12-20T02:44:35.131916Z",
+    "fetched_at": "2026-12-20T03:50:14.240354Z",
     "counts": {
       "Y12WF": 10,
       "Y14WF": 19,
       "CDTWF": 24
+    },
+    "classes": {
+      "Y12WF": "Not Rated",
+      "Y14WF": "Not Rated",
+      "CDTWF": "B1"
     },
     "names": {
       "Y12WF": [
@@ -5582,11 +5612,16 @@
     "total": 53
   },
   "designated-fie-junior-world-cu-2026-09-25-samsun-": {
-    "fetched_at": "2026-12-20T02:44:41.110334Z",
+    "fetched_at": "2026-12-20T03:50:16.595484Z",
     "counts": {
       "Y12WF": 0,
       "Y14WF": 0,
       "CDTWF": 0
+    },
+    "classes": {
+      "Y12WF": "",
+      "Y14WF": "",
+      "CDTWF": ""
     },
     "names": {
       "Y12WF": [],
@@ -5764,11 +5799,16 @@
     "total": 0
   },
   "river-city-regional-rumble-ryc-2026-09-25-richmond-convention-center-richmond-va": {
-    "fetched_at": "2026-12-20T02:44:42.402187Z",
+    "fetched_at": "2026-12-20T03:50:17.834149Z",
     "counts": {
       "Y12WF": 20,
       "Y14WF": 25,
       "CDTWF": 25
+    },
+    "classes": {
+      "Y12WF": "Not Rated",
+      "Y14WF": "C2",
+      "CDTWF": "C2"
     },
     "names": {
       "Y12WF": [
@@ -8241,11 +8281,16 @@
     "total": 0
   },
   "remenyik-roc-and-rjcc-late-reg-2026-09-26-ryan-fieldhouse-evanston-il": {
-    "fetched_at": "2026-12-20T02:44:44.518246Z",
+    "fetched_at": "2026-12-20T03:50:18.040231Z",
     "counts": {
       "Y12WF": 0,
       "Y14WF": 0,
       "CDTWF": 27
+    },
+    "classes": {
+      "Y12WF": "",
+      "Y14WF": "",
+      "CDTWF": "A2"
     },
     "names": {
       "Y12WF": [],
@@ -8536,11 +8581,16 @@
     "total": 0
   },
   "leon-auriol-open-open-registra-2026-10-03-salle-auriol-seattle-seattle-wa": {
-    "fetched_at": "2026-12-20T02:44:51.796373Z",
+    "fetched_at": "2026-12-20T03:50:20.467826Z",
     "counts": {
       "Y12WF": 0,
       "Y14WF": 0,
       "CDTWF": 0
+    },
+    "classes": {
+      "Y12WF": "",
+      "Y14WF": "",
+      "CDTWF": ""
     },
     "names": {
       "Y12WF": [],
@@ -8550,11 +8600,16 @@
     "total": 0
   },
   "premier-challenge-roc-rjcc-ryc-2026-09-25-rockland-community-college-ny": {
-    "fetched_at": "2026-12-20T02:44:41.955206Z",
+    "fetched_at": "2026-12-20T03:50:17.335256Z",
     "counts": {
       "Y12WF": 27,
       "Y14WF": 55,
       "CDTWF": 82
+    },
+    "classes": {
+      "Y12WF": "Not Rated",
+      "Y14WF": "A2",
+      "CDTWF": "A4"
     },
     "names": {
       "Y12WF": [
@@ -9855,11 +9910,16 @@
     "total": 0
   },
   "austin-ryc---rjcc-open-registr-2026-10-03-round-rock-sports-center-round-rock-tx": {
-    "fetched_at": "2026-12-20T02:44:50.972444Z",
+    "fetched_at": "2026-12-20T03:50:19.073387Z",
     "counts": {
       "Y12WF": 16,
       "Y14WF": 12,
       "CDTWF": 17
+    },
+    "classes": {
+      "Y12WF": "Not Rated",
+      "Y14WF": "Not Rated",
+      "CDTWF": "B1"
     },
     "names": {
       "Y12WF": [
@@ -10250,11 +10310,16 @@
     "total": 0
   },
   "non-designated-fie-cadet-world-2026-10-08-hong-kong-": {
-    "fetched_at": "2026-12-20T02:45:00.784503Z",
+    "fetched_at": "2026-12-20T03:50:30.479755Z",
     "counts": {
       "Y12WF": 0,
       "Y14WF": 0,
       "CDTWF": 0
+    },
+    "classes": {
+      "Y12WF": "",
+      "Y14WF": "",
+      "CDTWF": ""
     },
     "names": {
       "Y12WF": [],
@@ -10264,11 +10329,16 @@
     "total": 0
   },
   "ben-gutenberg-memorial-syc---r-2026-10-02-golisano-training-center-at-nazareth-university-rochester-ny": {
-    "fetched_at": "2026-12-20T02:44:48.811777Z",
+    "fetched_at": "2026-12-20T03:50:18.590588Z",
     "counts": {
       "Y12WF": 53,
       "Y14WF": 75,
       "CDTWF": 47
+    },
+    "classes": {
+      "Y12WF": "C2",
+      "Y14WF": "A2",
+      "CDTWF": "A2"
     },
     "names": {
       "Y12WF": [
@@ -11611,11 +11681,16 @@
     "total": 175
   },
   "non-designated-fie-cadet-world-2026-10-08-lima-": {
-    "fetched_at": "2026-12-20T02:45:01.196429Z",
+    "fetched_at": "2026-12-20T03:50:30.926067Z",
     "counts": {
       "Y12WF": 0,
       "Y14WF": 0,
       "CDTWF": 31
+    },
+    "classes": {
+      "Y12WF": "",
+      "Y14WF": "",
+      "CDTWF": ""
     },
     "names": {
       "Y12WF": [],
@@ -11640,11 +11715,16 @@
     "total": 31
   },
   "non-designated-fie-cadet-world-2026-10-08-tashkent-": {
-    "fetched_at": "2026-12-20T02:45:00.507047Z",
+    "fetched_at": "2026-12-20T03:50:31.446137Z",
     "counts": {
       "Y12WF": 0,
       "Y14WF": 0,
       "CDTWF": 0
+    },
+    "classes": {
+      "Y12WF": "",
+      "Y14WF": "",
+      "CDTWF": ""
     },
     "names": {
       "Y12WF": [],
@@ -11654,11 +11734,16 @@
     "total": 0
   },
   "peachtree-ryc-rjcc-open-regist-2026-10-03-suwanee-sports-academy-suwanee-ga": {
-    "fetched_at": "2026-12-20T02:44:53.157090Z",
+    "fetched_at": "2026-12-20T03:50:23.443726Z",
     "counts": {
       "Y12WF": 14,
       "Y14WF": 17,
       "CDTWF": 17
+    },
+    "classes": {
+      "Y12WF": "Not Rated",
+      "Y14WF": "Not Rated",
+      "CDTWF": "B1"
     },
     "names": {
       "Y12WF": [
@@ -12021,11 +12106,16 @@
     "total": 0
   },
   "non-designated-fie-junior-worl-2026-10-09-lima-": {
-    "fetched_at": "2026-12-20T02:45:01.237525Z",
+    "fetched_at": "2026-12-20T03:50:31.617884Z",
     "counts": {
       "Y12WF": 0,
       "Y14WF": 0,
       "CDTWF": 0
+    },
+    "classes": {
+      "Y12WF": "",
+      "Y14WF": "",
+      "CDTWF": ""
     },
     "names": {
       "Y12WF": [],
@@ -12035,11 +12125,16 @@
     "total": 0
   },
   "non-designated-fie-junior-worl-2026-10-09-tashkent-": {
-    "fetched_at": "2026-12-20T02:45:01.590934Z",
+    "fetched_at": "2026-12-20T03:50:32.315715Z",
     "counts": {
       "Y12WF": 0,
       "Y14WF": 0,
       "CDTWF": 0
+    },
+    "classes": {
+      "Y12WF": "",
+      "Y14WF": "",
+      "CDTWF": ""
     },
     "names": {
       "Y12WF": [],
@@ -12049,11 +12144,16 @@
     "total": 0
   },
   "non-designated-fie-junior-worl-2026-10-09-hong-kong-": {
-    "fetched_at": "2026-12-20T02:45:02.272495Z",
+    "fetched_at": "2026-12-20T03:50:32.551243Z",
     "counts": {
       "Y12WF": 0,
       "Y14WF": 0,
       "CDTWF": 0
+    },
+    "classes": {
+      "Y12WF": "",
+      "Y14WF": "",
+      "CDTWF": ""
     },
     "names": {
       "Y12WF": [],
@@ -12077,11 +12177,16 @@
     "total": 0
   },
   "non-designated-efc-cadet-event-2026-10-10-warsaw-": {
-    "fetched_at": "2026-12-20T02:45:02.701381Z",
+    "fetched_at": "2026-12-20T03:50:32.776160Z",
     "counts": {
       "Y12WF": 0,
       "Y14WF": 0,
       "CDTWF": 0
+    },
+    "classes": {
+      "Y12WF": "",
+      "Y14WF": "",
+      "CDTWF": ""
     },
     "names": {
       "Y12WF": [],
@@ -12091,11 +12196,16 @@
     "total": 0
   },
   "non-designated-fie-junior-worl-2026-10-10-hong-kong-": {
-    "fetched_at": "2026-12-20T02:45:03.156296Z",
+    "fetched_at": "2026-12-20T03:50:33.633115Z",
     "counts": {
       "Y12WF": 0,
       "Y14WF": 0,
       "CDTWF": 0
+    },
+    "classes": {
+      "Y12WF": "",
+      "Y14WF": "",
+      "CDTWF": ""
     },
     "names": {
       "Y12WF": [],
@@ -12105,11 +12215,16 @@
     "total": 0
   },
   "non-designated-fie-junior-worl-2026-10-10-lima-": {
-    "fetched_at": "2026-12-20T02:45:04.004426Z",
+    "fetched_at": "2026-12-20T03:50:33.659835Z",
     "counts": {
       "Y12WF": 0,
       "Y14WF": 0,
       "CDTWF": 0
+    },
+    "classes": {
+      "Y12WF": "",
+      "Y14WF": "",
+      "CDTWF": ""
     },
     "names": {
       "Y12WF": [],
@@ -12119,11 +12234,16 @@
     "total": 0
   },
   "non-designated-fie-junior-worl-2026-10-10-tashkent-": {
-    "fetched_at": "2026-12-20T02:45:04.205718Z",
+    "fetched_at": "2026-12-20T03:50:33.984225Z",
     "counts": {
       "Y12WF": 0,
       "Y14WF": 0,
       "CDTWF": 0
+    },
+    "classes": {
+      "Y12WF": "",
+      "Y14WF": "",
+      "CDTWF": ""
     },
     "names": {
       "Y12WF": [],
@@ -12217,11 +12337,16 @@
     "total": 0
   },
   "designated-fie-senior-world-cu-2026-10-15-casablanca-": {
-    "fetched_at": "2026-12-20T02:45:05.392600Z",
+    "fetched_at": "2026-12-20T03:50:34.444213Z",
     "counts": {
       "Y12WF": 0,
       "Y14WF": 0,
       "CDTWF": 0
+    },
+    "classes": {
+      "Y12WF": "",
+      "Y14WF": "",
+      "CDTWF": ""
     },
     "names": {
       "Y12WF": [],
@@ -12231,11 +12356,16 @@
     "total": 0
   },
   "designated-fie-senior-world-cu-2026-10-15-takamatsu-city-": {
-    "fetched_at": "2026-12-20T02:45:05.811349Z",
+    "fetched_at": "2026-12-20T03:50:34.871348Z",
     "counts": {
       "Y12WF": 0,
       "Y14WF": 0,
       "CDTWF": 0
+    },
+    "classes": {
+      "Y12WF": "",
+      "Y14WF": "",
+      "CDTWF": ""
     },
     "names": {
       "Y12WF": [],
@@ -12245,11 +12375,16 @@
     "total": 0
   },
   "designated-fie-senior-world-cu-2026-10-15-oran-": {
-    "fetched_at": "2026-12-20T02:45:06.831244Z",
+    "fetched_at": "2026-12-20T03:50:35.029389Z",
     "counts": {
       "Y12WF": 0,
       "Y14WF": 0,
       "CDTWF": 0
+    },
+    "classes": {
+      "Y12WF": "",
+      "Y14WF": "",
+      "CDTWF": ""
     },
     "names": {
       "Y12WF": [],
@@ -12259,11 +12394,16 @@
     "total": 0
   },
   "october-nac-late-registration--2026-10-09-orange-county-convention-center-orlando-fl": {
-    "fetched_at": "2026-12-20T02:45:02.511106Z",
+    "fetched_at": "2026-12-20T03:50:32.637530Z",
     "counts": {
       "Y12WF": 0,
       "Y14WF": 109,
       "CDTWF": 175
+    },
+    "classes": {
+      "Y12WF": "",
+      "Y14WF": "",
+      "CDTWF": ""
     },
     "names": {
       "Y12WF": [],
@@ -14277,11 +14417,16 @@
     "total": 284
   },
   "non-designated-efc-cadet-event-2026-10-16-samorin-": {
-    "fetched_at": "2026-12-20T02:45:07.195588Z",
+    "fetched_at": "2026-12-20T03:50:35.575463Z",
     "counts": {
       "Y12WF": 0,
       "Y14WF": 0,
       "CDTWF": 0
+    },
+    "classes": {
+      "Y12WF": "",
+      "Y14WF": "",
+      "CDTWF": ""
     },
     "names": {
       "Y12WF": [],
@@ -14291,11 +14436,16 @@
     "total": 0
   },
   "designated-fie-senior-world-cu-2026-10-16-casablanca-": {
-    "fetched_at": "2026-12-20T02:45:07.493873Z",
+    "fetched_at": "2026-12-20T03:50:36.192747Z",
     "counts": {
       "Y12WF": 0,
       "Y14WF": 0,
       "CDTWF": 0
+    },
+    "classes": {
+      "Y12WF": "",
+      "Y14WF": "",
+      "CDTWF": ""
     },
     "names": {
       "Y12WF": [],
@@ -14319,11 +14469,16 @@
     "total": 0
   },
   "designated-fie-senior-world-cu-2026-10-16-takamatsu-city-": {
-    "fetched_at": "2026-12-20T02:45:07.952919Z",
+    "fetched_at": "2026-12-20T03:50:36.354379Z",
     "counts": {
       "Y12WF": 0,
       "Y14WF": 0,
       "CDTWF": 0
+    },
+    "classes": {
+      "Y12WF": "",
+      "Y14WF": "",
+      "CDTWF": ""
     },
     "names": {
       "Y12WF": [],
@@ -14375,11 +14530,16 @@
     "total": 0
   },
   "non-designated-efc-cadet-event-2026-10-17-budapest-": {
-    "fetched_at": "2026-12-20T02:45:08.341211Z",
+    "fetched_at": "2026-12-20T03:50:36.776887Z",
     "counts": {
       "Y12WF": 0,
       "Y14WF": 0,
       "CDTWF": 0
+    },
+    "classes": {
+      "Y12WF": "",
+      "Y14WF": "",
+      "CDTWF": ""
     },
     "names": {
       "Y12WF": [],
@@ -14459,11 +14619,16 @@
     "total": 0
   },
   "designated-efc-cadet-event---i-2026-10-17-samorin-": {
-    "fetched_at": "2026-12-20T02:45:08.793147Z",
+    "fetched_at": "2026-12-20T03:50:37.312789Z",
     "counts": {
       "Y12WF": 0,
       "Y14WF": 0,
       "CDTWF": 0
+    },
+    "classes": {
+      "Y12WF": "",
+      "Y14WF": "",
+      "CDTWF": ""
     },
     "names": {
       "Y12WF": [],
@@ -14817,11 +14982,16 @@
     "total": 0
   },
   "battle-in-space-city-roc-rjcc--2026-10-17-university-of-houston---campus-recreation-and-wellness-center-houston-tx": {
-    "fetched_at": "2026-12-20T02:45:08.655702Z",
+    "fetched_at": "2026-12-20T03:50:36.910085Z",
     "counts": {
       "Y12WF": 0,
       "Y14WF": 16,
       "CDTWF": 16
+    },
+    "classes": {
+      "Y12WF": "",
+      "Y14WF": "Not Rated",
+      "CDTWF": "A1"
     },
     "names": {
       "Y12WF": [],
@@ -15141,11 +15311,16 @@
     "total": 0
   },
   "non-designated-efc-cadet-event-2026-10-18-budapest-": {
-    "fetched_at": "2026-12-20T02:45:11.315563Z",
+    "fetched_at": "2026-12-20T03:50:38.059402Z",
     "counts": {
       "Y12WF": 0,
       "Y14WF": 0,
       "CDTWF": 0
+    },
+    "classes": {
+      "Y12WF": "",
+      "Y14WF": "",
+      "CDTWF": ""
     },
     "names": {
       "Y12WF": [],
@@ -15225,11 +15400,16 @@
     "total": 0
   },
   "nashville-challenge-ryc-rjcc-o-2026-10-17-mtsu-campus-recreation-murfreesboro-tn": {
-    "fetched_at": "2026-12-20T02:45:09.141459Z",
+    "fetched_at": "2026-12-20T03:50:37.512920Z",
     "counts": {
       "Y12WF": 14,
       "Y14WF": 14,
       "CDTWF": 8
+    },
+    "classes": {
+      "Y12WF": "Not Rated",
+      "Y14WF": "Not Rated",
+      "CDTWF": "Not Rated"
     },
     "names": {
       "Y12WF": [
@@ -15522,11 +15702,16 @@
     "total": 0
   },
   "non-designated-fie-cadet-world-2026-10-22-san-jose-": {
-    "fetched_at": "2026-12-20T02:45:11.775727Z",
+    "fetched_at": "2026-12-20T03:50:39.308206Z",
     "counts": {
       "Y12WF": 0,
       "Y14WF": 0,
       "CDTWF": 0
+    },
+    "classes": {
+      "Y12WF": "",
+      "Y14WF": "",
+      "CDTWF": ""
     },
     "names": {
       "Y12WF": [],
@@ -15536,11 +15721,16 @@
     "total": 0
   },
   "non-designated-fie-cadet-world-2026-10-22-hammamet-": {
-    "fetched_at": "2026-12-20T02:45:12.798141Z",
+    "fetched_at": "2026-12-20T03:50:39.542399Z",
     "counts": {
       "Y12WF": 0,
       "Y14WF": 0,
       "CDTWF": 57
+    },
+    "classes": {
+      "Y12WF": "",
+      "Y14WF": "",
+      "CDTWF": ""
     },
     "names": {
       "Y12WF": [],
@@ -15550,11 +15740,16 @@
     "total": 57
   },
   "non-designated-fie-cadet-world-2026-10-22-oran-": {
-    "fetched_at": "2026-12-20T02:45:13.197060Z",
+    "fetched_at": "2026-12-20T03:50:39.933019Z",
     "counts": {
       "Y12WF": 0,
       "Y14WF": 0,
       "CDTWF": 0
+    },
+    "classes": {
+      "Y12WF": "",
+      "Y14WF": "",
+      "CDTWF": ""
     },
     "names": {
       "Y12WF": [],
@@ -15578,11 +15773,16 @@
     "total": 0
   },
   "non-designated-fie-junior-worl-2026-10-23-hammamet-": {
-    "fetched_at": "2026-12-20T02:45:13.801539Z",
+    "fetched_at": "2026-12-20T03:50:40.421062Z",
     "counts": {
       "Y12WF": 0,
       "Y14WF": 0,
       "CDTWF": 0
+    },
+    "classes": {
+      "Y12WF": "",
+      "Y14WF": "",
+      "CDTWF": ""
     },
     "names": {
       "Y12WF": [],
@@ -15606,11 +15806,16 @@
     "total": 0
   },
   "non-designated-fie-junior-worl-2026-10-23-oran-": {
-    "fetched_at": "2026-12-20T02:45:14.396513Z",
+    "fetched_at": "2026-12-20T03:50:41.012928Z",
     "counts": {
       "Y12WF": 0,
       "Y14WF": 0,
       "CDTWF": 0
+    },
+    "classes": {
+      "Y12WF": "",
+      "Y14WF": "",
+      "CDTWF": ""
     },
     "names": {
       "Y12WF": [],
@@ -15620,11 +15825,16 @@
     "total": 0
   },
   "designated-fie-junior-world-cu-2026-10-23-san-jose-": {
-    "fetched_at": "2026-12-20T02:45:15.957334Z",
+    "fetched_at": "2026-12-20T03:50:41.741426Z",
     "counts": {
       "Y12WF": 0,
       "Y14WF": 0,
       "CDTWF": 0
+    },
+    "classes": {
+      "Y12WF": "",
+      "Y14WF": "",
+      "CDTWF": ""
     },
     "names": {
       "Y12WF": [],
@@ -15648,11 +15858,16 @@
     "total": 0
   },
   "non-designated-fie-junior-worl-2026-10-24-hammamet-": {
-    "fetched_at": "2026-12-20T02:45:16.695193Z",
+    "fetched_at": "2026-12-20T03:50:42.084095Z",
     "counts": {
       "Y12WF": 0,
       "Y14WF": 0,
       "CDTWF": 0
+    },
+    "classes": {
+      "Y12WF": "",
+      "Y14WF": "",
+      "CDTWF": ""
     },
     "names": {
       "Y12WF": [],
@@ -15788,11 +16003,16 @@
     "total": 0
   },
   "non-designated-efc-cadet-event-2026-10-31-gothenbrug-": {
-    "fetched_at": "2026-12-20T02:45:19.246147Z",
+    "fetched_at": "2026-12-20T03:50:43.646331Z",
     "counts": {
       "Y12WF": 0,
       "Y14WF": 0,
       "CDTWF": 0
+    },
+    "classes": {
+      "Y12WF": "",
+      "Y14WF": "",
+      "CDTWF": ""
     },
     "names": {
       "Y12WF": [],
@@ -15858,11 +16078,16 @@
     "total": 0
   },
   "2026-escrime-d-halloween-ryc-r-2026-10-24-the-edge-sports-and-arts-academy-twinsburg-oh": {
-    "fetched_at": "2026-12-20T02:45:17.503798Z",
+    "fetched_at": "2026-12-20T03:50:42.817858Z",
     "counts": {
       "Y12WF": 37,
       "Y14WF": 40,
       "CDTWF": 45
+    },
+    "classes": {
+      "Y12WF": "Not Rated",
+      "Y14WF": "B2",
+      "CDTWF": "A2"
     },
     "names": {
       "Y12WF": [
@@ -16806,11 +17031,16 @@
     "total": 122
   },
   "non-designated-fie-cadet-world-2026-11-05-manama-": {
-    "fetched_at": "2026-12-20T02:45:20.865458Z",
+    "fetched_at": "2026-12-20T03:50:45.901035Z",
     "counts": {
       "Y12WF": 0,
       "Y14WF": 0,
       "CDTWF": 0
+    },
+    "classes": {
+      "Y12WF": "",
+      "Y14WF": "",
+      "CDTWF": ""
     },
     "names": {
       "Y12WF": [],
@@ -16834,11 +17064,16 @@
     "total": 0
   },
   "designated-fie-cadet-world-cup-2026-11-06-budapest-": {
-    "fetched_at": "2026-12-20T02:45:21.551573Z",
+    "fetched_at": "2026-12-20T03:50:46.174646Z",
     "counts": {
       "Y12WF": 0,
       "Y14WF": 0,
       "CDTWF": 0
+    },
+    "classes": {
+      "Y12WF": "",
+      "Y14WF": "",
+      "CDTWF": ""
     },
     "names": {
       "Y12WF": [],
@@ -16862,11 +17097,16 @@
     "total": 0
   },
   "non-designated-fie-cadet-world-2026-11-06-dormagen-": {
-    "fetched_at": "2026-12-20T02:45:22.306737Z",
+    "fetched_at": "2026-12-20T03:50:46.320317Z",
     "counts": {
       "Y12WF": 0,
       "Y14WF": 0,
       "CDTWF": 0
+    },
+    "classes": {
+      "Y12WF": "",
+      "Y14WF": "",
+      "CDTWF": ""
     },
     "names": {
       "Y12WF": [],
@@ -16876,11 +17116,16 @@
     "total": 0
   },
   "non-designated-fie-cadet-world-2026-11-06-aix-en-provence-": {
-    "fetched_at": "2026-12-20T02:45:23.025269Z",
+    "fetched_at": "2026-12-20T03:50:46.952385Z",
     "counts": {
       "Y12WF": 0,
       "Y14WF": 0,
       "CDTWF": 91
+    },
+    "classes": {
+      "Y12WF": "",
+      "Y14WF": "",
+      "CDTWF": ""
     },
     "names": {
       "Y12WF": [],
@@ -16919,11 +17164,16 @@
     "total": 91
   },
   "non-designated-fie-junior-worl-2026-11-06-manama-": {
-    "fetched_at": "2026-12-20T02:45:24.697801Z",
+    "fetched_at": "2026-12-20T03:50:47.367712Z",
     "counts": {
       "Y12WF": 0,
       "Y14WF": 0,
       "CDTWF": 0
+    },
+    "classes": {
+      "Y12WF": "",
+      "Y14WF": "",
+      "CDTWF": ""
     },
     "names": {
       "Y12WF": [],
@@ -16933,11 +17183,16 @@
     "total": 0
   },
   "non-designated-fie-cadet-world-2026-11-06-budapest-": {
-    "fetched_at": "2026-12-20T02:45:24.016628Z",
+    "fetched_at": "2026-12-20T03:50:47.053266Z",
     "counts": {
       "Y12WF": 0,
       "Y14WF": 0,
       "CDTWF": 0
+    },
+    "classes": {
+      "Y12WF": "",
+      "Y14WF": "",
+      "CDTWF": ""
     },
     "names": {
       "Y12WF": [],
@@ -16975,11 +17230,16 @@
     "total": 0
   },
   "morris-cup-ryc-rjcc-open-regis-2026-10-24-rockland-community-college-ny": {
-    "fetched_at": "2026-12-20T02:45:17.878587Z",
+    "fetched_at": "2026-12-20T03:50:43.136876Z",
     "counts": {
       "Y12WF": 66,
       "Y14WF": 74,
       "CDTWF": 92
+    },
+    "classes": {
+      "Y12WF": "C2",
+      "Y14WF": "B2",
+      "CDTWF": "A2"
     },
     "names": {
       "Y12WF": [
@@ -18749,11 +19009,16 @@
     "total": 0
   },
   "non-designated-fie-junior-worl-2026-11-07-manama-": {
-    "fetched_at": "2026-12-20T02:45:26.720990Z",
+    "fetched_at": "2026-12-20T03:50:48.199238Z",
     "counts": {
       "Y12WF": 0,
       "Y14WF": 0,
       "CDTWF": 0
+    },
+    "classes": {
+      "Y12WF": "",
+      "Y14WF": "",
+      "CDTWF": ""
     },
     "names": {
       "Y12WF": [],
@@ -18777,11 +19042,16 @@
     "total": 0
   },
   "designated-fie-junior-world-cu-2026-11-07-budapest-": {
-    "fetched_at": "2026-12-20T02:45:36.232842Z",
+    "fetched_at": "2026-12-20T03:50:50.603134Z",
     "counts": {
       "Y12WF": 0,
       "Y14WF": 0,
       "CDTWF": 0
+    },
+    "classes": {
+      "Y12WF": "",
+      "Y14WF": "",
+      "CDTWF": ""
     },
     "names": {
       "Y12WF": [],
@@ -18791,11 +19061,16 @@
     "total": 0
   },
   "designated-fie-junior-world-cu-2026-11-07-dormagen-": {
-    "fetched_at": "2026-12-20T02:45:36.964659Z",
+    "fetched_at": "2026-12-20T03:50:49.287482Z",
     "counts": {
       "Y12WF": 0,
       "Y14WF": 0,
       "CDTWF": 0
+    },
+    "classes": {
+      "Y12WF": "",
+      "Y14WF": "",
+      "CDTWF": ""
     },
     "names": {
       "Y12WF": [],
@@ -18805,11 +19080,16 @@
     "total": 0
   },
   "designated-fie-junior-world-cu-2026-11-07-aix-en-provence-": {
-    "fetched_at": "2026-12-20T02:45:37.815538Z",
+    "fetched_at": "2026-12-20T03:50:50.068723Z",
     "counts": {
       "Y12WF": 0,
       "Y14WF": 0,
       "CDTWF": 0
+    },
+    "classes": {
+      "Y12WF": "",
+      "Y14WF": "",
+      "CDTWF": ""
     },
     "names": {
       "Y12WF": [],
@@ -18847,11 +19127,16 @@
     "total": 0
   },
   "3rd-annual-bbfc-ryc-and-y8-ope-2026-11-07-tarkanian-basketball-center-las-vegas-nv": {
-    "fetched_at": "2026-12-20T02:45:27.451905Z",
+    "fetched_at": "2026-12-20T03:50:48.443021Z",
     "counts": {
       "Y12WF": 33,
       "Y14WF": 35,
       "CDTWF": 0
+    },
+    "classes": {
+      "Y12WF": "Not Rated",
+      "Y14WF": "C2",
+      "CDTWF": ""
     },
     "names": {
       "Y12WF": [
@@ -19367,11 +19652,16 @@
     "total": 0
   },
   "afm-super-regional-ryc-rjcc-ro-2026-10-23-santa-clara-convention-center-santa-clara-ca": {
-    "fetched_at": "2026-12-20T02:45:14.440925Z",
+    "fetched_at": "2026-12-20T03:50:41.393878Z",
     "counts": {
       "Y12WF": 89,
       "Y14WF": 95,
       "CDTWF": 85
+    },
+    "classes": {
+      "Y12WF": "C2",
+      "Y14WF": "B2",
+      "CDTWF": "B3"
     },
     "names": {
       "Y12WF": [
@@ -21442,11 +21732,16 @@
     "total": 269
   },
   "emerald-city-roc-open-registra-2026-11-07-salle-auriol-seattle-seattle-wa": {
-    "fetched_at": "2026-12-20T02:45:37.864989Z",
+    "fetched_at": "2026-12-20T03:50:51.305219Z",
     "counts": {
       "Y12WF": 0,
       "Y14WF": 0,
       "CDTWF": 0
+    },
+    "classes": {
+      "Y12WF": "",
+      "Y14WF": "",
+      "CDTWF": ""
     },
     "names": {
       "Y12WF": [],
@@ -21484,11 +21779,16 @@
     "total": 0
   },
   "fall-grafa-ryc-rjcc-roc--third-2026-11-06-msa-fieldhouse-grand-rapids-mi": {
-    "fetched_at": "2026-12-20T02:45:25.468818Z",
+    "fetched_at": "2026-12-20T03:50:47.487873Z",
     "counts": {
       "Y12WF": 43,
       "Y14WF": 49,
       "CDTWF": 45
+    },
+    "classes": {
+      "Y12WF": "Not Rated",
+      "Y14WF": "B2",
+      "CDTWF": "B2"
     },
     "names": {
       "Y12WF": [
@@ -22586,11 +22886,16 @@
     "total": 0
   },
   "designated-fie-senior-world-cu-2026-11-12-berne-": {
-    "fetched_at": "2026-12-20T02:45:38.603251Z",
+    "fetched_at": "2026-12-20T03:50:53.967698Z",
     "counts": {
       "Y12WF": 0,
       "Y14WF": 0,
       "CDTWF": 0
+    },
+    "classes": {
+      "Y12WF": "",
+      "Y14WF": "",
+      "CDTWF": ""
     },
     "names": {
       "Y12WF": [],
@@ -22600,11 +22905,16 @@
     "total": 0
   },
   "designated-fie-senior-world-cu-2026-11-12-palma-de-mallorca-": {
-    "fetched_at": "2026-12-20T02:45:39.239198Z",
+    "fetched_at": "2026-12-20T03:50:55.959763Z",
     "counts": {
       "Y12WF": 0,
       "Y14WF": 0,
       "CDTWF": 0
+    },
+    "classes": {
+      "Y12WF": "",
+      "Y14WF": "",
+      "CDTWF": ""
     },
     "names": {
       "Y12WF": [],
@@ -22614,11 +22924,16 @@
     "total": 0
   },
   "designated-fie-senior-world-cu-2026-11-12-cairo-": {
-    "fetched_at": "2026-12-20T02:45:40.579823Z",
+    "fetched_at": "2026-12-20T03:50:56.217683Z",
     "counts": {
       "Y12WF": 0,
       "Y14WF": 0,
       "CDTWF": 0
+    },
+    "classes": {
+      "Y12WF": "",
+      "Y14WF": "",
+      "CDTWF": ""
     },
     "names": {
       "Y12WF": [],
@@ -22684,11 +22999,16 @@
     "total": 0
   },
   "designated-fie-senior-world-cu-2026-11-13-wuxi-": {
-    "fetched_at": "2026-12-20T02:45:41.257877Z",
+    "fetched_at": "2026-12-20T03:50:57.071974Z",
     "counts": {
       "Y12WF": 0,
       "Y14WF": 0,
       "CDTWF": 0
+    },
+    "classes": {
+      "Y12WF": "",
+      "Y14WF": "",
+      "CDTWF": ""
     },
     "names": {
       "Y12WF": [],
@@ -22712,11 +23032,16 @@
     "total": 0
   },
   "designated-efc-cadet-event---i-2026-11-14-dresden-": {
-    "fetched_at": "2026-12-20T02:45:43.033044Z",
+    "fetched_at": "2026-12-20T03:50:58.534390Z",
     "counts": {
       "Y12WF": 0,
       "Y14WF": 0,
       "CDTWF": 196
+    },
+    "classes": {
+      "Y12WF": "",
+      "Y14WF": "",
+      "CDTWF": ""
     },
     "names": {
       "Y12WF": [],
@@ -22895,11 +23220,16 @@
     "total": 0
   },
   "non-designated-efc-cadet-event-2026-11-14-dresden-": {
-    "fetched_at": "2026-12-20T02:45:44.094675Z",
+    "fetched_at": "2026-12-20T03:50:58.858609Z",
     "counts": {
       "Y12WF": 0,
       "Y14WF": 0,
       "CDTWF": 0
+    },
+    "classes": {
+      "Y12WF": "",
+      "Y14WF": "",
+      "CDTWF": ""
     },
     "names": {
       "Y12WF": [],
@@ -22909,11 +23239,16 @@
     "total": 0
   },
   "non-designated-efc-cadet-event-2026-11-14-pau-": {
-    "fetched_at": "2026-12-20T02:45:44.739376Z",
+    "fetched_at": "2026-12-20T03:50:59.335207Z",
     "counts": {
       "Y12WF": 0,
       "Y14WF": 0,
       "CDTWF": 0
+    },
+    "classes": {
+      "Y12WF": "",
+      "Y14WF": "",
+      "CDTWF": ""
     },
     "names": {
       "Y12WF": [],
@@ -22923,11 +23258,16 @@
     "total": 0
   },
   "ryc-rjc-of-the-rockies-open-re-2026-11-13-denver-fencing-center-denver-co": {
-    "fetched_at": "2026-12-20T02:45:41.369642Z",
+    "fetched_at": "2026-12-20T03:50:57.087775Z",
     "counts": {
       "Y12WF": 6,
       "Y14WF": 15,
       "CDTWF": 0
+    },
+    "classes": {
+      "Y12WF": "Not Rated",
+      "Y14WF": "Not Rated",
+      "CDTWF": ""
     },
     "names": {
       "Y12WF": [
@@ -23303,11 +23643,16 @@
     "total": 0
   },
   "rain-city-fall-ryc-open-regist-2026-11-14-rain-city-fencing-center-bellevue-wa": {
-    "fetched_at": "2026-12-20T02:45:45.369356Z",
+    "fetched_at": "2026-12-20T03:50:59.996199Z",
     "counts": {
       "Y12WF": 20,
       "Y14WF": 32,
       "CDTWF": 0
+    },
+    "classes": {
+      "Y12WF": "Not Rated",
+      "Y14WF": "C2",
+      "CDTWF": ""
     },
     "names": {
       "Y12WF": [
@@ -23718,11 +24063,16 @@
     "total": 0
   },
   "kiefer-meinhardt-cup-syc-rjcc--2026-11-14-henrico-sports-and-events-center-glen-allen-va": {
-    "fetched_at": "2026-12-20T02:45:43.062572Z",
+    "fetched_at": "2026-12-20T03:50:58.609285Z",
     "counts": {
       "Y12WF": 47,
       "Y14WF": 55,
       "CDTWF": 44
+    },
+    "classes": {
+      "Y12WF": "C2",
+      "Y14WF": "B2",
+      "CDTWF": "A2"
     },
     "names": {
       "Y12WF": [
@@ -24960,11 +25310,16 @@
     "total": 146
   },
   "november-nac-open-registration-2026-11-20-greater-columbus-convention-center-columbus-oh": {
-    "fetched_at": "2026-12-20T02:45:53.959825Z",
+    "fetched_at": "2026-12-20T03:51:04.841421Z",
     "counts": {
       "Y12WF": 0,
       "Y14WF": 0,
       "CDTWF": 189
+    },
+    "classes": {
+      "Y12WF": "",
+      "Y14WF": "",
+      "CDTWF": ""
     },
     "names": {
       "Y12WF": [],
@@ -26340,11 +26695,16 @@
     "total": 0
   },
   "the-crescent-city-open-open-re-2026-11-14-fitness-by-hilton-/-riverside-hilton-metairie-la": {
-    "fetched_at": "2026-12-20T02:45:46.017721Z",
+    "fetched_at": "2026-12-20T03:51:00.533397Z",
     "counts": {
       "Y12WF": 0,
       "Y14WF": 0,
       "CDTWF": 7
+    },
+    "classes": {
+      "Y12WF": "",
+      "Y14WF": "",
+      "CDTWF": "Not Rated"
     },
     "names": {
       "Y12WF": [],
@@ -26439,11 +26799,16 @@
     "total": 7
   },
   "non-designated-efc-cadet-event-2026-11-21-grenoble-": {
-    "fetched_at": "2026-12-20T02:45:55.308795Z",
+    "fetched_at": "2026-12-20T03:51:10.560382Z",
     "counts": {
       "Y12WF": 0,
       "Y14WF": 0,
       "CDTWF": 0
+    },
+    "classes": {
+      "Y12WF": "",
+      "Y14WF": "",
+      "CDTWF": ""
     },
     "names": {
       "Y12WF": [],
@@ -26453,11 +26818,16 @@
     "total": 0
   },
   "non-designated-efc-cadet-event-2026-11-21-budapest-": {
-    "fetched_at": "2026-12-20T02:45:56.022060Z",
+    "fetched_at": "2026-12-20T03:51:10.237708Z",
     "counts": {
       "Y12WF": 0,
       "Y14WF": 0,
       "CDTWF": 0
+    },
+    "classes": {
+      "Y12WF": "",
+      "Y14WF": "",
+      "CDTWF": ""
     },
     "names": {
       "Y12WF": [],
@@ -26481,11 +26851,16 @@
     "total": 0
   },
   "pizza-ryc-rjcc-open-registrati-2026-11-14-floyd-little-athletic-center-new-haven-ct": {
-    "fetched_at": "2026-12-20T02:45:45.186819Z",
+    "fetched_at": "2026-12-20T03:50:59.976231Z",
     "counts": {
       "Y12WF": 39,
       "Y14WF": 36,
       "CDTWF": 60
+    },
+    "classes": {
+      "Y12WF": "Not Rated",
+      "Y14WF": "C2",
+      "CDTWF": "B2"
     },
     "names": {
       "Y12WF": [
@@ -27527,11 +27902,16 @@
     "total": 0
   },
   "designated-fie-cadet-world-cup-2026-11-26-boston-": {
-    "fetched_at": "2026-12-20T02:45:57.098471Z",
+    "fetched_at": "2026-12-20T03:51:11.457552Z",
     "counts": {
       "Y12WF": 0,
       "Y14WF": 0,
       "CDTWF": 0
+    },
+    "classes": {
+      "Y12WF": "",
+      "Y14WF": "",
+      "CDTWF": ""
     },
     "names": {
       "Y12WF": [],
@@ -27541,11 +27921,16 @@
     "total": 0
   },
   "non-designated-fie-cadet-world-2026-11-26-novi-sad-": {
-    "fetched_at": "2026-12-20T02:45:57.685374Z",
+    "fetched_at": "2026-12-20T03:51:11.963947Z",
     "counts": {
       "Y12WF": 0,
       "Y14WF": 0,
       "CDTWF": 0
+    },
+    "classes": {
+      "Y12WF": "",
+      "Y14WF": "",
+      "CDTWF": ""
     },
     "names": {
       "Y12WF": [],
@@ -27555,11 +27940,16 @@
     "total": 0
   },
   "non-designated-fie-cadet-world-2026-11-26-samorin-": {
-    "fetched_at": "2026-12-20T02:45:57.769417Z",
+    "fetched_at": "2026-12-20T03:51:12.481358Z",
     "counts": {
       "Y12WF": 0,
       "Y14WF": 0,
       "CDTWF": 113
+    },
+    "classes": {
+      "Y12WF": "",
+      "Y14WF": "",
+      "CDTWF": ""
     },
     "names": {
       "Y12WF": [],
@@ -27598,11 +27988,16 @@
     "total": 113
   },
   "non-designated-fie-junior-worl-2026-11-27-samorin-": {
-    "fetched_at": "2026-12-20T02:45:57.958214Z",
+    "fetched_at": "2026-12-20T03:51:12.768013Z",
     "counts": {
       "Y12WF": 0,
       "Y14WF": 0,
       "CDTWF": 0
+    },
+    "classes": {
+      "Y12WF": "",
+      "Y14WF": "",
+      "CDTWF": ""
     },
     "names": {
       "Y12WF": [],
@@ -27612,11 +28007,16 @@
     "total": 0
   },
   "designated-fie-junior-world-cu-2026-11-27-novi-sad-": {
-    "fetched_at": "2026-12-20T02:45:58.727598Z",
+    "fetched_at": "2026-12-20T03:51:13.962553Z",
     "counts": {
       "Y12WF": 0,
       "Y14WF": 0,
       "CDTWF": 0
+    },
+    "classes": {
+      "Y12WF": "",
+      "Y14WF": "",
+      "CDTWF": ""
     },
     "names": {
       "Y12WF": [],
@@ -27626,11 +28026,16 @@
     "total": 0
   },
   "designated-fie-junior-world-cu-2026-11-27-boston-": {
-    "fetched_at": "2026-12-20T02:45:59.055504Z",
+    "fetched_at": "2026-12-20T03:51:14.286568Z",
     "counts": {
       "Y12WF": 0,
       "Y14WF": 0,
       "CDTWF": 0
+    },
+    "classes": {
+      "Y12WF": "",
+      "Y14WF": "",
+      "CDTWF": ""
     },
     "names": {
       "Y12WF": [],
@@ -27640,11 +28045,16 @@
     "total": 0
   },
   "designated-fie-junior-world-cu-2026-11-27-samorin-": {
-    "fetched_at": "2026-12-20T02:45:58.876132Z",
+    "fetched_at": "2026-12-20T03:51:14.202365Z",
     "counts": {
       "Y12WF": 0,
       "Y14WF": 0,
       "CDTWF": 0
+    },
+    "classes": {
+      "Y12WF": "",
+      "Y14WF": "",
+      "CDTWF": ""
     },
     "names": {
       "Y12WF": [],
@@ -27710,11 +28120,16 @@
     "total": 0
   },
   "designated-senior-fie-grand-pr-2026-12-03-orléans-": {
-    "fetched_at": "2026-12-20T02:46:00.551740Z",
+    "fetched_at": "2026-12-20T03:51:15.582139Z",
     "counts": {
       "Y12WF": 0,
       "Y14WF": 0,
       "CDTWF": 0
+    },
+    "classes": {
+      "Y12WF": "",
+      "Y14WF": "",
+      "CDTWF": ""
     },
     "names": {
       "Y12WF": [],
@@ -27724,11 +28139,16 @@
     "total": 0
   },
   "designated-fie-senior-world-cu-2026-12-03-vancouver-": {
-    "fetched_at": "2026-12-20T02:46:00.790927Z",
+    "fetched_at": "2026-12-20T03:51:15.797889Z",
     "counts": {
       "Y12WF": 0,
       "Y14WF": 0,
       "CDTWF": 0
+    },
+    "classes": {
+      "Y12WF": "",
+      "Y14WF": "",
+      "CDTWF": ""
     },
     "names": {
       "Y12WF": [],
@@ -27766,11 +28186,16 @@
     "total": 0
   },
   "december-sjcc-open-registratio-2026-12-04-baird-center-milwaukee-wi": {
-    "fetched_at": "2026-12-20T02:46:01.319083Z",
+    "fetched_at": "2026-12-20T03:51:16.081424Z",
     "counts": {
       "Y12WF": 0,
       "Y14WF": 0,
       "CDTWF": 103
+    },
+    "classes": {
+      "Y12WF": "",
+      "Y14WF": "",
+      "CDTWF": ""
     },
     "names": {
       "Y12WF": [],
@@ -28523,11 +28948,16 @@
     "total": 0
   },
   "designated-efc-cadet-event---i-2026-12-05-cabries-": {
-    "fetched_at": "2026-12-20T02:46:05.436518Z",
+    "fetched_at": "2026-12-20T03:51:18.028410Z",
     "counts": {
       "Y12WF": 0,
       "Y14WF": 0,
       "CDTWF": 192
+    },
+    "classes": {
+      "Y12WF": "",
+      "Y14WF": "",
+      "CDTWF": ""
     },
     "names": {
       "Y12WF": [],
@@ -28713,11 +29143,16 @@
     "total": 192
   },
   "non-designated-efc-cadet-event-2026-12-05-copenhagen-": {
-    "fetched_at": "2026-12-20T02:46:05.783902Z",
+    "fetched_at": "2026-12-20T03:51:18.139161Z",
     "counts": {
       "Y12WF": 0,
       "Y14WF": 0,
       "CDTWF": 0
+    },
+    "classes": {
+      "Y12WF": "",
+      "Y14WF": "",
+      "CDTWF": ""
     },
     "names": {
       "Y12WF": [],
@@ -28825,11 +29260,16 @@
     "total": 0
   },
   "designated-fie-senior-world-cu-2026-12-10-shanghai-": {
-    "fetched_at": "2026-12-20T02:46:06.815991Z",
+    "fetched_at": "2026-12-20T03:51:18.766244Z",
     "counts": {
       "Y12WF": 0,
       "Y14WF": 0,
       "CDTWF": 0
+    },
+    "classes": {
+      "Y12WF": "",
+      "Y14WF": "",
+      "CDTWF": ""
     },
     "names": {
       "Y12WF": [],
@@ -28881,11 +29321,16 @@
     "total": 0
   },
   "cobra-challenge-syc-rcc-open-r-2026-11-27-meadowlands-expo-center-secaucus-nj": {
-    "fetched_at": "2026-12-20T02:45:58.312317Z",
+    "fetched_at": "2026-12-20T03:51:12.892953Z",
     "counts": {
       "Y12WF": 111,
       "Y14WF": 116,
       "CDTWF": 94
+    },
+    "classes": {
+      "Y12WF": "B2",
+      "Y14WF": "A2",
+      "CDTWF": "A2"
     },
     "names": {
       "Y12WF": [
@@ -31327,11 +31772,16 @@
     "total": 321
   },
   "non-designated-fie-cadet-world-2026-12-11-xiongan-": {
-    "fetched_at": "2026-12-20T02:46:06.997822Z",
+    "fetched_at": "2026-12-20T03:51:19.015288Z",
     "counts": {
       "Y12WF": 0,
       "Y14WF": 0,
       "CDTWF": 0
+    },
+    "classes": {
+      "Y12WF": "",
+      "Y14WF": "",
+      "CDTWF": ""
     },
     "names": {
       "Y12WF": [],
@@ -31383,11 +31833,16 @@
     "total": 0
   },
   "non-designated-fie-junior-worl-2026-12-12-xiongan-": {
-    "fetched_at": "2026-12-20T02:46:12.954096Z",
+    "fetched_at": "2026-12-20T03:51:19.928298Z",
     "counts": {
       "Y12WF": 0,
       "Y14WF": 0,
       "CDTWF": 0
+    },
+    "classes": {
+      "Y12WF": "",
+      "Y14WF": "",
+      "CDTWF": ""
     },
     "names": {
       "Y12WF": [],
@@ -31397,11 +31852,16 @@
     "total": 0
   },
   "designated-efc-cadet-event---i-2026-12-12-eislingen-": {
-    "fetched_at": "2026-12-20T02:46:14.347398Z",
+    "fetched_at": "2026-12-20T03:51:20.550011Z",
     "counts": {
       "Y12WF": 0,
       "Y14WF": 0,
       "CDTWF": 0
+    },
+    "classes": {
+      "Y12WF": "",
+      "Y14WF": "",
+      "CDTWF": ""
     },
     "names": {
       "Y12WF": [],
@@ -31411,11 +31871,16 @@
     "total": 0
   },
   "non-designated-efc-cadet-event-2026-12-12-zagreb-": {
-    "fetched_at": "2026-12-20T02:46:15.390312Z",
+    "fetched_at": "2026-12-20T03:51:21.654544Z",
     "counts": {
       "Y12WF": 0,
       "Y14WF": 0,
       "CDTWF": 1
+    },
+    "classes": {
+      "Y12WF": "",
+      "Y14WF": "",
+      "CDTWF": ""
     },
     "names": {
       "Y12WF": [],
@@ -31517,11 +31982,16 @@
     "total": 0
   },
   "designated-fie-cadet-world-cup-2026-12-17-tbilisi-": {
-    "fetched_at": "2026-12-20T02:46:17.831174Z",
+    "fetched_at": "2026-12-20T03:51:26.862882Z",
     "counts": {
       "Y12WF": 0,
       "Y14WF": 0,
       "CDTWF": 111
+    },
+    "classes": {
+      "Y12WF": "",
+      "Y14WF": "",
+      "CDTWF": ""
     },
     "names": {
       "Y12WF": [],
@@ -31658,11 +32128,16 @@
     "total": 111
   },
   "non-designated-fie-cadet-world-2026-12-17-busan-": {
-    "fetched_at": "2026-12-20T02:46:20.000967Z",
+    "fetched_at": "2026-12-20T03:51:28.226032Z",
     "counts": {
       "Y12WF": 0,
       "Y14WF": 0,
       "CDTWF": 0
+    },
+    "classes": {
+      "Y12WF": "",
+      "Y14WF": "",
+      "CDTWF": ""
     },
     "names": {
       "Y12WF": [],
@@ -31672,11 +32147,16 @@
     "total": 0
   },
   "non-designated-fie-cadet-world-2026-12-18-burgos-": {
-    "fetched_at": "2026-12-20T02:46:20.763057Z",
+    "fetched_at": "2026-12-20T03:51:28.550680Z",
     "counts": {
       "Y12WF": 0,
       "Y14WF": 0,
       "CDTWF": 0
+    },
+    "classes": {
+      "Y12WF": "",
+      "Y14WF": "",
+      "CDTWF": ""
     },
     "names": {
       "Y12WF": [],
@@ -31700,11 +32180,16 @@
     "total": 0
   },
   "designated-fie-junior-world-cu-2026-12-18-tbilisi-": {
-    "fetched_at": "2026-12-20T02:46:23.583193Z",
+    "fetched_at": "2026-12-20T03:51:31.089938Z",
     "counts": {
       "Y12WF": 0,
       "Y14WF": 0,
       "CDTWF": 0
+    },
+    "classes": {
+      "Y12WF": "",
+      "Y14WF": "",
+      "CDTWF": ""
     },
     "names": {
       "Y12WF": [],
@@ -31714,11 +32199,16 @@
     "total": 0
   },
   "z1-ryc-rjcc-open-registration--2026-12-12-nya-sports-&-fitness-newtown-ct": {
-    "fetched_at": "2026-12-20T02:46:15.657714Z",
+    "fetched_at": "2026-12-20T03:51:22.062552Z",
     "counts": {
       "Y12WF": 36,
       "Y14WF": 46,
       "CDTWF": 53
+    },
+    "classes": {
+      "Y12WF": "C1",
+      "Y14WF": "B2",
+      "CDTWF": "B2"
     },
     "names": {
       "Y12WF": [
@@ -32781,11 +33271,16 @@
     "total": 135
   },
   "nick-itkin-cup-syc---vet-roc-o-2026-12-11-palm-springs-convention-center-palm-springs-ca": {
-    "fetched_at": "2026-12-20T02:46:07.196414Z",
+    "fetched_at": "2026-12-20T03:51:19.238134Z",
     "counts": {
       "Y12WF": 93,
       "Y14WF": 108,
       "CDTWF": 48
+    },
+    "classes": {
+      "Y12WF": "C2",
+      "Y14WF": "B2",
+      "CDTWF": "B2"
     },
     "names": {
       "Y12WF": [
@@ -34723,11 +35218,16 @@
     "total": 249
   },
   "the-southern-y8-ryc-rjcc-roc---2026-12-11-john-t.-rhodes-myrtle-beach-sports-center-myrtle-beach-sc": {
-    "fetched_at": "2026-12-20T02:46:08.107262Z",
+    "fetched_at": "2026-12-20T03:51:19.305514Z",
     "counts": {
       "Y12WF": 9,
       "Y14WF": 18,
       "CDTWF": 11
+    },
+    "classes": {
+      "Y12WF": "Not Rated",
+      "Y14WF": "C1",
+      "CDTWF": "Not Rated"
     },
     "names": {
       "Y12WF": [
@@ -35027,11 +35527,16 @@
     "total": 38
   },
   "designated-fie-junior-world-cu-2026-12-18-busan-": {
-    "fetched_at": "2026-12-20T02:46:24.954335Z",
+    "fetched_at": "2026-12-20T03:51:31.298133Z",
     "counts": {
       "Y12WF": 0,
       "Y14WF": 0,
       "CDTWF": 0
+    },
+    "classes": {
+      "Y12WF": "",
+      "Y14WF": "",
+      "CDTWF": ""
     },
     "names": {
       "Y12WF": [],
@@ -35069,11 +35574,16 @@
     "total": 0
   },
   "designated-fie-junior-world-cu-2026-12-19-burgos-": {
-    "fetched_at": "2026-12-20T02:46:29.720131Z",
+    "fetched_at": "2026-12-20T03:51:33.446334Z",
     "counts": {
       "Y12WF": 0,
       "Y14WF": 0,
       "CDTWF": 0
+    },
+    "classes": {
+      "Y12WF": "",
+      "Y14WF": "",
+      "CDTWF": ""
     },
     "names": {
       "Y12WF": [],
@@ -35097,11 +35607,16 @@
     "total": 0
   },
   "austin-challenge-syc-and-rcc-o-2026-12-18-round-rock-sports-center-round-rock-tx": {
-    "fetched_at": "2026-12-20T02:46:21.633437Z",
+    "fetched_at": "2026-12-20T03:51:29.375920Z",
     "counts": {
       "Y12WF": 74,
       "Y14WF": 87,
       "CDTWF": 61
+    },
+    "classes": {
+      "Y12WF": "C2",
+      "Y14WF": "B2",
+      "CDTWF": "A2"
     },
     "names": {
       "Y12WF": [
@@ -36696,11 +37211,16 @@
     "total": 0
   },
   "salle-auriol-seattle-rjcc-open-2026-12-19-salle-auriol-seattle-seattle-wa": {
-    "fetched_at": "2026-12-20T02:46:31.262523Z",
+    "fetched_at": "2026-12-20T03:51:34.601667Z",
     "counts": {
       "Y12WF": 0,
       "Y14WF": 0,
       "CDTWF": 27
+    },
+    "classes": {
+      "Y12WF": "",
+      "Y14WF": "",
+      "CDTWF": "C2"
     },
     "names": {
       "Y12WF": [],
@@ -36914,11 +37434,16 @@
     "total": 0
   },
   "designated-efc-cadet-event---i-2026-12-31-tbd-": {
-    "fetched_at": "2026-12-20T02:46:44.306258Z",
+    "fetched_at": "2026-12-20T03:51:41.385898Z",
     "counts": {
       "Y12WF": 0,
       "Y14WF": 0,
       "CDTWF": 0
+    },
+    "classes": {
+      "Y12WF": "",
+      "Y14WF": "",
+      "CDTWF": ""
     },
     "names": {
       "Y12WF": [],
@@ -36928,11 +37453,16 @@
     "total": 0
   },
   "boston-fencing-club-ryc-rcc-op-2026-12-19-wheaton-college-norton-ma": {
-    "fetched_at": "2026-12-20T02:46:28.353819Z",
+    "fetched_at": "2026-12-20T03:51:32.444713Z",
     "counts": {
       "Y12WF": 43,
       "Y14WF": 42,
       "CDTWF": 37
+    },
+    "classes": {
+      "Y12WF": "Not Rated",
+      "Y14WF": "C2",
+      "CDTWF": "C2"
     },
     "names": {
       "Y12WF": [
@@ -37799,11 +38329,16 @@
     "total": 122
   },
   "midwest-roc-rjcc-open-registra-2026-12-19-canlan-sports-liberyville-libertyville-il": {
-    "fetched_at": "2026-12-20T02:46:30.603599Z",
+    "fetched_at": "2026-12-20T03:51:34.006226Z",
     "counts": {
       "Y12WF": 0,
       "Y14WF": 11,
       "CDTWF": 23
+    },
+    "classes": {
+      "Y12WF": "",
+      "Y14WF": "Not Rated",
+      "CDTWF": "B1"
     },
     "names": {
       "Y12WF": [],
@@ -38123,11 +38658,16 @@
     "total": 0
   },
   "fairfax-challenge-roc--rjcc--r-2026-12-18-fredericksburg-convention-center-fredericksburg-va": {
-    "fetched_at": "2026-12-20T02:46:25.617869Z",
+    "fetched_at": "2026-12-20T03:51:31.757071Z",
     "counts": {
       "Y12WF": 17,
       "Y14WF": 35,
       "CDTWF": 26
+    },
+    "classes": {
+      "Y12WF": "Not Rated",
+      "Y14WF": "C2",
+      "CDTWF": "C2"
     },
     "names": {
       "Y12WF": [
@@ -38714,11 +39254,16 @@
     "total": 0
   },
   "international-regional-circuit-2027-01-01-jiangyin-feima-water-city-sports-and-culture-hall-:-江阴飞马水城文体馆-wuxi-": {
-    "fetched_at": "2026-12-20T02:46:44.914160Z",
+    "fetched_at": "2026-12-20T03:51:41.482631Z",
     "counts": {
       "Y12WF": 15,
       "Y14WF": 10,
       "CDTWF": 13
+    },
+    "classes": {
+      "Y12WF": "Not Rated",
+      "Y14WF": "Not Rated",
+      "CDTWF": "Not Rated"
     },
     "names": {
       "Y12WF": [
@@ -38997,25 +39542,43 @@
     "total": 38
   },
   "non-designated-fie-cadet-world-2027-01-07-fujairah-": {
-    "fetched_at": "2026-12-20T02:46:45.420573Z",
+    "fetched_at": "2026-12-20T03:51:43.096772Z",
     "counts": {
       "Y12WF": 0,
       "Y14WF": 0,
-      "CDTWF": 0
+      "CDTWF": 1
+    },
+    "classes": {
+      "Y12WF": "",
+      "Y14WF": "",
+      "CDTWF": ""
     },
     "names": {
       "Y12WF": [],
       "Y14WF": [],
-      "CDTWF": []
+      "CDTWF": [
+        {
+          "name": "Chen, Alisen",
+          "club": "SoCAL Fencing Center",
+          "division": "National",
+          "member_num": "100342962",
+          "status": ""
+        }
+      ]
     },
-    "total": 0
+    "total": 1
   },
   "neil-lazar-div1-div2-veteran-r-2027-01-01-university-of-bridgeport---wheeler-recreation-center-bridgeport-ct": {
-    "fetched_at": "2026-12-20T02:46:45.098596Z",
+    "fetched_at": "2026-12-20T03:51:41.518207Z",
     "counts": {
       "Y12WF": 0,
       "Y14WF": 0,
       "CDTWF": 0
+    },
+    "classes": {
+      "Y12WF": "",
+      "Y14WF": "",
+      "CDTWF": ""
     },
     "names": {
       "Y12WF": [],
@@ -39025,11 +39588,16 @@
     "total": 0
   },
   "non-designated-fie-cadet-world-2027-01-07-new-delhi-": {
-    "fetched_at": "2026-12-20T02:46:46.714975Z",
+    "fetched_at": "2026-12-20T03:51:43.498344Z",
     "counts": {
       "Y12WF": 0,
       "Y14WF": 0,
       "CDTWF": 0
+    },
+    "classes": {
+      "Y12WF": "",
+      "Y14WF": "",
+      "CDTWF": ""
     },
     "names": {
       "Y12WF": [],
@@ -39039,11 +39607,16 @@
     "total": 0
   },
   "non-designated-fie-cadet-world-2027-01-08-basel-": {
-    "fetched_at": "2026-12-20T02:46:47.426199Z",
+    "fetched_at": "2026-12-20T03:51:44.608088Z",
     "counts": {
       "Y12WF": 0,
       "Y14WF": 0,
       "CDTWF": 0
+    },
+    "classes": {
+      "Y12WF": "",
+      "Y14WF": "",
+      "CDTWF": ""
     },
     "names": {
       "Y12WF": [],
@@ -39053,11 +39626,16 @@
     "total": 0
   },
   "non-designated-fie-cadet-world-2027-01-08-udine-": {
-    "fetched_at": "2026-12-20T02:46:48.182452Z",
+    "fetched_at": "2026-12-20T03:51:44.942863Z",
     "counts": {
       "Y12WF": 0,
       "Y14WF": 0,
       "CDTWF": 0
+    },
+    "classes": {
+      "Y12WF": "",
+      "Y14WF": "",
+      "CDTWF": ""
     },
     "names": {
       "Y12WF": [],
@@ -39067,11 +39645,16 @@
     "total": 0
   },
   "non-designated-fie-junior-worl-2027-01-08-fujairah-": {
-    "fetched_at": "2026-12-20T02:46:49.087243Z",
+    "fetched_at": "2026-12-20T03:51:45.715558Z",
     "counts": {
       "Y12WF": 0,
       "Y14WF": 0,
       "CDTWF": 0
+    },
+    "classes": {
+      "Y12WF": "",
+      "Y14WF": "",
+      "CDTWF": ""
     },
     "names": {
       "Y12WF": [],
@@ -39081,11 +39664,16 @@
     "total": 0
   },
   "non-designated-fie-junior-worl-2027-01-08-new-delhi-": {
-    "fetched_at": "2026-12-20T02:46:49.241917Z",
+    "fetched_at": "2026-12-20T03:51:46.154921Z",
     "counts": {
       "Y12WF": 0,
       "Y14WF": 0,
       "CDTWF": 0
+    },
+    "classes": {
+      "Y12WF": "",
+      "Y14WF": "",
+      "CDTWF": ""
     },
     "names": {
       "Y12WF": [],
@@ -39095,11 +39683,16 @@
     "total": 0
   },
   "non-designated-fie-junior-worl-2027-01-09-udine-": {
-    "fetched_at": "2026-12-20T02:46:49.707717Z",
+    "fetched_at": "2026-12-20T03:51:46.454229Z",
     "counts": {
       "Y12WF": 0,
       "Y14WF": 0,
       "CDTWF": 0
+    },
+    "classes": {
+      "Y12WF": "",
+      "Y14WF": "",
+      "CDTWF": ""
     },
     "names": {
       "Y12WF": [],
@@ -39109,11 +39702,16 @@
     "total": 0
   },
   "designated-fie-junior-world-cu-2027-01-09-basel-": {
-    "fetched_at": "2026-12-20T02:46:49.848135Z",
+    "fetched_at": "2026-12-20T03:51:46.561374Z",
     "counts": {
       "Y12WF": 0,
       "Y14WF": 0,
       "CDTWF": 0
+    },
+    "classes": {
+      "Y12WF": "",
+      "Y14WF": "",
+      "CDTWF": ""
     },
     "names": {
       "Y12WF": [],
@@ -39123,11 +39721,16 @@
     "total": 0
   },
   "non-designated-efc-cadet-event-2027-01-09-segovia-": {
-    "fetched_at": "2026-12-20T02:46:50.409288Z",
+    "fetched_at": "2026-12-20T03:51:46.953231Z",
     "counts": {
       "Y12WF": 0,
       "Y14WF": 0,
       "CDTWF": 0
+    },
+    "classes": {
+      "Y12WF": "",
+      "Y14WF": "",
+      "CDTWF": ""
     },
     "names": {
       "Y12WF": [],
@@ -39137,11 +39740,16 @@
     "total": 0
   },
   "designated-fie-senior-world-cu-2027-01-15-paris-": {
-    "fetched_at": "2026-12-20T02:46:50.923894Z",
+    "fetched_at": "2026-12-20T03:51:47.612799Z",
     "counts": {
       "Y12WF": 0,
       "Y14WF": 0,
       "CDTWF": 0
+    },
+    "classes": {
+      "Y12WF": "",
+      "Y14WF": "",
+      "CDTWF": ""
     },
     "names": {
       "Y12WF": [],
@@ -39151,11 +39759,16 @@
     "total": 0
   },
   "designated-fie-senior-world-cu-2027-01-15-singapore-": {
-    "fetched_at": "2026-12-20T02:46:51.247087Z",
+    "fetched_at": "2026-12-20T03:51:47.631573Z",
     "counts": {
       "Y12WF": 0,
       "Y14WF": 0,
       "CDTWF": 0
+    },
+    "classes": {
+      "Y12WF": "",
+      "Y14WF": "",
+      "CDTWF": ""
     },
     "names": {
       "Y12WF": [],
@@ -39165,11 +39778,16 @@
     "total": 0
   },
   "designated-senior-fie-grand-pr-2027-01-15-tunis-": {
-    "fetched_at": "2026-12-20T02:46:51.536298Z",
+    "fetched_at": "2026-12-20T03:51:48.021017Z",
     "counts": {
       "Y12WF": 0,
       "Y14WF": 0,
       "CDTWF": 0
+    },
+    "classes": {
+      "Y12WF": "",
+      "Y14WF": "",
+      "CDTWF": ""
     },
     "names": {
       "Y12WF": [],
@@ -39207,11 +39825,16 @@
     "total": 0
   },
   "designated-efc-cadet-event---i-2027-01-16-bratislava-": {
-    "fetched_at": "2026-12-20T02:46:51.937824Z",
+    "fetched_at": "2026-12-20T03:51:48.692325Z",
     "counts": {
       "Y12WF": 0,
       "Y14WF": 0,
       "CDTWF": 0
+    },
+    "classes": {
+      "Y12WF": "",
+      "Y14WF": "",
+      "CDTWF": ""
     },
     "names": {
       "Y12WF": [],
@@ -39221,11 +39844,16 @@
     "total": 0
   },
   "non-designated-efc-cadet-event-2027-01-16-konin-": {
-    "fetched_at": "2026-12-20T02:46:52.778597Z",
+    "fetched_at": "2026-12-20T03:51:49.098979Z",
     "counts": {
       "Y12WF": 0,
       "Y14WF": 0,
       "CDTWF": 0
+    },
+    "classes": {
+      "Y12WF": "",
+      "Y14WF": "",
+      "CDTWF": ""
     },
     "names": {
       "Y12WF": [],
@@ -39235,11 +39863,16 @@
     "total": 0
   },
   "battle-in-seattle-open-registr-2027-01-16-rain-city-fencing-center-bellevue-wa": {
-    "fetched_at": "2026-12-20T02:46:51.575704Z",
+    "fetched_at": "2026-12-20T03:51:48.079677Z",
     "counts": {
       "Y12WF": 0,
       "Y14WF": 0,
       "CDTWF": 0
+    },
+    "classes": {
+      "Y12WF": "",
+      "Y14WF": "",
+      "CDTWF": ""
     },
     "names": {
       "Y12WF": [],
@@ -39249,11 +39882,16 @@
     "total": 0
   },
   "non-designated-efc-cadet-event-2027-01-16-poznan-": {
-    "fetched_at": "2026-12-20T02:46:52.696160Z",
+    "fetched_at": "2026-12-20T03:51:48.912593Z",
     "counts": {
       "Y12WF": 0,
       "Y14WF": 0,
       "CDTWF": 1
+    },
+    "classes": {
+      "Y12WF": "",
+      "Y14WF": "",
+      "CDTWF": ""
     },
     "names": {
       "Y12WF": [],
@@ -39299,11 +39937,16 @@
     "total": 0
   },
   "designated-fie-cadet-world-cup-2027-01-21-plovdiv-": {
-    "fetched_at": "2026-12-20T02:46:54.629454Z",
+    "fetched_at": "2026-12-20T03:51:50.168024Z",
     "counts": {
       "Y12WF": 0,
       "Y14WF": 0,
       "CDTWF": 0
+    },
+    "classes": {
+      "Y12WF": "",
+      "Y14WF": "",
+      "CDTWF": ""
     },
     "names": {
       "Y12WF": [],
@@ -39313,11 +39956,16 @@
     "total": 0
   },
   "non-designated-fie-cadet-world-2027-01-21-cairo-": {
-    "fetched_at": "2026-12-20T02:46:56.153084Z",
+    "fetched_at": "2026-12-20T03:51:50.484758Z",
     "counts": {
       "Y12WF": 0,
       "Y14WF": 0,
       "CDTWF": 0
+    },
+    "classes": {
+      "Y12WF": "",
+      "Y14WF": "",
+      "CDTWF": ""
     },
     "names": {
       "Y12WF": [],
@@ -39327,11 +39975,16 @@
     "total": 0
   },
   "non-designated-fie-cadet-world-2027-01-22-bangkok-": {
-    "fetched_at": "2026-12-20T02:46:56.528153Z",
+    "fetched_at": "2026-12-20T03:51:50.669603Z",
     "counts": {
       "Y12WF": 0,
       "Y14WF": 0,
       "CDTWF": 0
+    },
+    "classes": {
+      "Y12WF": "",
+      "Y14WF": "",
+      "CDTWF": ""
     },
     "names": {
       "Y12WF": [],
@@ -39341,11 +39994,16 @@
     "total": 0
   },
   "non-designated-fie-cadet-world-2027-01-22-curitiba-": {
-    "fetched_at": "2026-12-20T02:46:56.931719Z",
+    "fetched_at": "2026-12-20T03:51:50.980167Z",
     "counts": {
       "Y12WF": 0,
       "Y14WF": 0,
       "CDTWF": 0
+    },
+    "classes": {
+      "Y12WF": "",
+      "Y14WF": "",
+      "CDTWF": ""
     },
     "names": {
       "Y12WF": [],
@@ -39355,11 +40013,16 @@
     "total": 0
   },
   "designated-fie-junior-world-cu-2027-01-22-cairo-": {
-    "fetched_at": "2026-12-20T02:46:58.076812Z",
+    "fetched_at": "2026-12-20T03:51:51.509154Z",
     "counts": {
       "Y12WF": 0,
       "Y14WF": 0,
       "CDTWF": 0
+    },
+    "classes": {
+      "Y12WF": "",
+      "Y14WF": "",
+      "CDTWF": ""
     },
     "names": {
       "Y12WF": [],
@@ -39369,11 +40032,16 @@
     "total": 0
   },
   "capitol-clash-syc-rcc---y8-ope-2027-01-16-gaylord-national-resort-and-convention-center-oxon-hill-md": {
-    "fetched_at": "2026-12-20T02:46:53.159042Z",
+    "fetched_at": "2026-12-20T03:51:49.171294Z",
     "counts": {
       "Y12WF": 119,
       "Y14WF": 153,
       "CDTWF": 112
+    },
+    "classes": {
+      "Y12WF": "B2",
+      "Y14WF": "A2",
+      "CDTWF": "A2"
     },
     "names": {
       "Y12WF": [
@@ -42074,11 +42742,16 @@
     "total": 384
   },
   "designated-fie-junior-world-cu-2027-01-22-plovdiv-": {
-    "fetched_at": "2026-12-20T02:46:58.581144Z",
+    "fetched_at": "2026-12-20T03:51:51.712885Z",
     "counts": {
       "Y12WF": 0,
       "Y14WF": 0,
       "CDTWF": 0
+    },
+    "classes": {
+      "Y12WF": "",
+      "Y14WF": "",
+      "CDTWF": ""
     },
     "names": {
       "Y12WF": [],
@@ -42116,11 +42789,16 @@
     "total": 0
   },
   "non-designated-fie-junior-worl-2027-01-23-curitiba-": {
-    "fetched_at": "2026-12-20T02:46:59.158040Z",
+    "fetched_at": "2026-12-20T03:51:52.264316Z",
     "counts": {
       "Y12WF": 0,
       "Y14WF": 0,
       "CDTWF": 0
+    },
+    "classes": {
+      "Y12WF": "",
+      "Y14WF": "",
+      "CDTWF": ""
     },
     "names": {
       "Y12WF": [],
@@ -42130,11 +42808,16 @@
     "total": 0
   },
   "designated-fie-junior-world-cu-2027-01-23-bangkok-": {
-    "fetched_at": "2026-12-20T02:46:59.489269Z",
+    "fetched_at": "2026-12-20T03:51:52.571821Z",
     "counts": {
       "Y12WF": 0,
       "Y14WF": 0,
       "CDTWF": 0
+    },
+    "classes": {
+      "Y12WF": "",
+      "Y14WF": "",
+      "CDTWF": ""
     },
     "names": {
       "Y12WF": [],
@@ -42144,11 +42827,16 @@
     "total": 0
   },
   "elite-cup-ryc-rjcc-open-regist-2027-01-16-san-diego-convention-center---hall-d&e-san-diego-ca": {
-    "fetched_at": "2026-12-20T02:46:52.006884Z",
+    "fetched_at": "2026-12-20T03:51:48.767174Z",
     "counts": {
       "Y12WF": 84,
       "Y14WF": 89,
       "CDTWF": 91
+    },
+    "classes": {
+      "Y12WF": "Not Rated",
+      "Y14WF": "C2",
+      "CDTWF": "A2"
     },
     "names": {
       "Y12WF": [
@@ -44009,11 +44697,16 @@
     "total": 264
   },
   "non-designated-efc-cadet-event-2027-01-23-krakow-": {
-    "fetched_at": "2026-12-20T02:47:00.367727Z",
+    "fetched_at": "2026-12-20T03:51:52.759493Z",
     "counts": {
       "Y12WF": 0,
       "Y14WF": 0,
       "CDTWF": 0
+    },
+    "classes": {
+      "Y12WF": "",
+      "Y14WF": "",
+      "CDTWF": ""
     },
     "names": {
       "Y12WF": [],
@@ -44107,11 +44800,16 @@
     "total": 0
   },
   "designated-fie-senior-world-cu-2027-01-28-tbd-": {
-    "fetched_at": "2026-12-20T02:47:01.872385Z",
+    "fetched_at": "2026-12-20T03:51:53.687883Z",
     "counts": {
       "Y12WF": 0,
       "Y14WF": 0,
       "CDTWF": 0
+    },
+    "classes": {
+      "Y12WF": "",
+      "Y14WF": "",
+      "CDTWF": ""
     },
     "names": {
       "Y12WF": [],
@@ -44149,11 +44847,16 @@
     "total": 0
   },
   "designated-senior-fie-grand-pr-2027-01-29-doha-": {
-    "fetched_at": "2026-12-20T02:47:02.599812Z",
+    "fetched_at": "2026-12-20T03:51:54.037635Z",
     "counts": {
       "Y12WF": 0,
       "Y14WF": 0,
       "CDTWF": 0
+    },
+    "classes": {
+      "Y12WF": "",
+      "Y14WF": "",
+      "CDTWF": ""
     },
     "names": {
       "Y12WF": [],
@@ -44177,11 +44880,16 @@
     "total": 0
   },
   "non-designated-efc-cadet-event-2027-01-30-sofia-": {
-    "fetched_at": "2026-12-20T02:47:03.741429Z",
+    "fetched_at": "2026-12-20T03:51:55.371722Z",
     "counts": {
       "Y12WF": 0,
       "Y14WF": 0,
       "CDTWF": 0
+    },
+    "classes": {
+      "Y12WF": "",
+      "Y14WF": "",
+      "CDTWF": ""
     },
     "names": {
       "Y12WF": [],
@@ -44191,11 +44899,16 @@
     "total": 0
   },
   "non-designated-efc-cadet-event-2027-01-30-prague-": {
-    "fetched_at": "2026-12-20T02:47:04.302766Z",
+    "fetched_at": "2026-12-20T03:51:56.042838Z",
     "counts": {
       "Y12WF": 0,
       "Y14WF": 0,
       "CDTWF": 0
+    },
+    "classes": {
+      "Y12WF": "",
+      "Y14WF": "",
+      "CDTWF": ""
     },
     "names": {
       "Y12WF": [],
@@ -44289,11 +45002,16 @@
     "total": 0
   },
   "salle-auriol-seattle-ryc-open--2027-01-30-salle-auriol-seattle-seattle-wa": {
-    "fetched_at": "2026-12-20T02:47:04.891371Z",
+    "fetched_at": "2026-12-20T03:51:56.217658Z",
     "counts": {
       "Y12WF": 21,
       "Y14WF": 28,
       "CDTWF": 0
+    },
+    "classes": {
+      "Y12WF": "Not Rated",
+      "Y14WF": "C2",
+      "CDTWF": ""
     },
     "names": {
       "Y12WF": [
@@ -44676,11 +45394,16 @@
     "total": 0
   },
   "designated-fie-senior-world-cu-2027-02-18-heidenheim-": {
-    "fetched_at": "2026-12-20T02:47:13.683062Z",
+    "fetched_at": "2026-12-20T03:52:03.973295Z",
     "counts": {
       "Y12WF": 0,
       "Y14WF": 0,
       "CDTWF": 0
+    },
+    "classes": {
+      "Y12WF": "",
+      "Y14WF": "",
+      "CDTWF": ""
     },
     "names": {
       "Y12WF": [],
@@ -44704,11 +45427,16 @@
     "total": 0
   },
   "designated-fie-senior-world-cu-2027-02-19-padua-": {
-    "fetched_at": "2026-12-20T02:47:14.271455Z",
+    "fetched_at": "2026-12-20T03:52:04.560746Z",
     "counts": {
       "Y12WF": 0,
       "Y14WF": 0,
       "CDTWF": 0
+    },
+    "classes": {
+      "Y12WF": "",
+      "Y14WF": "",
+      "CDTWF": ""
     },
     "names": {
       "Y12WF": [],
@@ -44718,11 +45446,16 @@
     "total": 0
   },
   "queen-city-cup-y8-ryc-rjcc-ope-2027-02-05-liberty-center-liberty-township-oh": {
-    "fetched_at": "2026-12-20T02:47:08.599544Z",
+    "fetched_at": "2026-12-20T03:51:58.100938Z",
     "counts": {
       "Y12WF": 14,
       "Y14WF": 16,
       "CDTWF": 5
+    },
+    "classes": {
+      "Y12WF": "Not Rated",
+      "Y14WF": "Not Rated",
+      "CDTWF": "Not Rated"
     },
     "names": {
       "Y12WF": [
@@ -44980,11 +45713,16 @@
     "total": 35
   },
   "designated-fie-senior-world-cu-2027-02-19-rio-de-janeiro-": {
-    "fetched_at": "2026-12-20T02:47:14.375803Z",
+    "fetched_at": "2026-12-20T03:52:05.137826Z",
     "counts": {
       "Y12WF": 0,
       "Y14WF": 0,
       "CDTWF": 0
+    },
+    "classes": {
+      "Y12WF": "",
+      "Y14WF": "",
+      "CDTWF": ""
     },
     "names": {
       "Y12WF": [],
@@ -44994,11 +45732,16 @@
     "total": 0
   },
   "designated-fie-senior-world-cu-2027-02-19-athènes-": {
-    "fetched_at": "2026-12-20T02:47:14.622616Z",
+    "fetched_at": "2026-12-20T03:52:05.534192Z",
     "counts": {
       "Y12WF": 0,
       "Y14WF": 0,
       "CDTWF": 0
+    },
+    "classes": {
+      "Y12WF": "",
+      "Y14WF": "",
+      "CDTWF": ""
     },
     "names": {
       "Y12WF": [],
@@ -45050,11 +45793,16 @@
     "total": 0
   },
   "usf-green-and-gold-ryc-open-re-2027-02-06-usf-recreation-and-wellness-center---east-gym-tampa-fl": {
-    "fetched_at": "2026-12-20T02:47:11.402795Z",
+    "fetched_at": "2026-12-20T03:52:00.546431Z",
     "counts": {
       "Y12WF": 1,
       "Y14WF": 3,
       "CDTWF": 0
+    },
+    "classes": {
+      "Y12WF": "Not Rated",
+      "Y14WF": "Not Rated",
+      "CDTWF": ""
     },
     "names": {
       "Y12WF": [
@@ -45164,11 +45912,16 @@
     "total": 0
   },
   "designated-senior-fie-grand-pr-2027-02-26-turin-": {
-    "fetched_at": "2026-12-20T02:47:15.044975Z",
+    "fetched_at": "2026-12-20T03:52:06.679610Z",
     "counts": {
       "Y12WF": 0,
       "Y14WF": 0,
       "CDTWF": 0
+    },
+    "classes": {
+      "Y12WF": "",
+      "Y14WF": "",
+      "CDTWF": ""
     },
     "names": {
       "Y12WF": [],
@@ -45248,11 +46001,16 @@
     "total": 0
   },
   "designated-fie-senior-world-cu-2027-03-11-istanbul-": {
-    "fetched_at": "2026-12-20T02:47:21.307492Z",
+    "fetched_at": "2026-12-20T03:52:08.174401Z",
     "counts": {
       "Y12WF": 0,
       "Y14WF": 0,
       "CDTWF": 0
+    },
+    "classes": {
+      "Y12WF": "",
+      "Y14WF": "",
+      "CDTWF": ""
     },
     "names": {
       "Y12WF": [],
@@ -45276,11 +46034,16 @@
     "total": 0
   },
   "designated-senior-fie-grand-pr-2027-03-12-budapest-": {
-    "fetched_at": "2026-12-20T02:47:21.990705Z",
+    "fetched_at": "2026-12-20T03:52:10.393327Z",
     "counts": {
       "Y12WF": 0,
       "Y14WF": 0,
       "CDTWF": 0
+    },
+    "classes": {
+      "Y12WF": "",
+      "Y14WF": "",
+      "CDTWF": ""
     },
     "names": {
       "Y12WF": [],
@@ -45290,11 +46053,16 @@
     "total": 0
   },
   "team-k-open-registration-close-2027-02-26-la-county-convention-center-(fairplex)-pomona-ca": {
-    "fetched_at": "2026-12-20T02:47:15.447100Z",
+    "fetched_at": "2026-12-20T03:52:06.964889Z",
     "counts": {
       "Y12WF": 51,
       "Y14WF": 63,
       "CDTWF": 63
+    },
+    "classes": {
+      "Y12WF": "Not Rated",
+      "Y14WF": "C2",
+      "CDTWF": "B2"
     },
     "names": {
       "Y12WF": [
@@ -46588,11 +47356,16 @@
     "total": 0
   },
   "duel-of-the-east-coast-roc-rjc-2027-02-26-greater-philadelphia-expo-center---hall-b-phoenixville-pa": {
-    "fetched_at": "2026-12-20T02:47:15.164698Z",
+    "fetched_at": "2026-12-20T03:52:06.759251Z",
     "counts": {
       "Y12WF": 17,
       "Y14WF": 22,
       "CDTWF": 20
+    },
+    "classes": {
+      "Y12WF": "Not Rated",
+      "Y14WF": "B1",
+      "CDTWF": "B1"
     },
     "names": {
       "Y12WF": [
@@ -47018,11 +47791,16 @@
     "total": 59
   },
   "designated-fie-senior-world-cu-2027-03-19-budapest-": {
-    "fetched_at": "2026-12-20T02:47:22.902943Z",
+    "fetched_at": "2026-12-20T03:52:11.645875Z",
     "counts": {
       "Y12WF": 0,
       "Y14WF": 0,
       "CDTWF": 0
+    },
+    "classes": {
+      "Y12WF": "",
+      "Y14WF": "",
+      "CDTWF": ""
     },
     "names": {
       "Y12WF": [],
@@ -47032,11 +47810,16 @@
     "total": 0
   },
   "designated-fie-senior-world-cu-2027-03-19-sofia-": {
-    "fetched_at": "2026-12-20T02:47:23.534180Z",
+    "fetched_at": "2026-12-20T03:52:13.129193Z",
     "counts": {
       "Y12WF": 0,
       "Y14WF": 0,
       "CDTWF": 0
+    },
+    "classes": {
+      "Y12WF": "",
+      "Y14WF": "",
+      "CDTWF": ""
     },
     "names": {
       "Y12WF": [],
@@ -47116,11 +47899,16 @@
     "total": 0
   },
   "designated-fie-senior-world-cu-2027-03-25-astana-": {
-    "fetched_at": "2026-12-20T02:47:29.410975Z",
+    "fetched_at": "2026-12-20T03:52:14.446066Z",
     "counts": {
       "Y12WF": 0,
       "Y14WF": 0,
       "CDTWF": 0
+    },
+    "classes": {
+      "Y12WF": "",
+      "Y14WF": "",
+      "CDTWF": ""
     },
     "names": {
       "Y12WF": [],
@@ -47186,11 +47974,16 @@
     "total": 0
   },
   "designated-senior-fie-grand-pr-2027-03-26-lima-": {
-    "fetched_at": "2026-12-20T02:47:30.181683Z",
+    "fetched_at": "2026-12-20T03:52:14.940856Z",
     "counts": {
       "Y12WF": 0,
       "Y14WF": 0,
       "CDTWF": 0
+    },
+    "classes": {
+      "Y12WF": "",
+      "Y14WF": "",
+      "CDTWF": ""
     },
     "names": {
       "Y12WF": [],
@@ -47564,11 +48357,16 @@
     "total": 0
   },
   "designated-senior-fie-grand-pr-2027-05-07-hong-kong-": {
-    "fetched_at": "2026-12-20T02:47:40.763418Z",
+    "fetched_at": "2026-12-20T03:52:21.555850Z",
     "counts": {
       "Y12WF": 0,
       "Y14WF": 0,
       "CDTWF": 0
+    },
+    "classes": {
+      "Y12WF": "",
+      "Y14WF": "",
+      "CDTWF": ""
     },
     "names": {
       "Y12WF": [],
@@ -47648,11 +48446,16 @@
     "total": 0
   },
   "designated-senior-fie-grand-pr-2027-05-14-medellín-": {
-    "fetched_at": "2026-12-20T02:47:41.392102Z",
+    "fetched_at": "2026-12-20T03:52:21.870109Z",
     "counts": {
       "Y12WF": 0,
       "Y14WF": 0,
       "CDTWF": 0
+    },
+    "classes": {
+      "Y12WF": "",
+      "Y14WF": "",
+      "CDTWF": ""
     },
     "names": {
       "Y12WF": [],
@@ -48026,11 +48829,16 @@
     "total": 0
   },
   "cascade-clash-syc-2026": {
-    "fetched_at": "2026-12-20T02:44:26.298514Z",
+    "fetched_at": "2026-12-20T03:50:06.189876Z",
     "counts": {
       "Y12WF": 58,
       "Y14WF": 59,
       "CDTWF": 0
+    },
+    "classes": {
+      "Y12WF": "C2",
+      "Y14WF": "B2",
+      "CDTWF": ""
     },
     "names": {
       "Y12WF": [
@@ -48896,11 +49704,16 @@
     "total": 117
   },
   "air-force-roc-rjcc-2026": {
-    "fetched_at": "2026-12-20T02:44:26.298680Z",
+    "fetched_at": "2026-12-20T03:50:06.189876Z",
     "counts": {
       "Y12WF": 0,
       "Y14WF": 0,
       "CDTWF": 18
+    },
+    "classes": {
+      "Y12WF": "",
+      "Y14WF": "",
+      "CDTWF": "B2"
     },
     "names": {
       "Y12WF": [],
@@ -49086,11 +49899,16 @@
     "total": 18
   },
   "fortune-roc-rjcc-ryc-2026": {
-    "fetched_at": "2026-12-20T02:44:26.298320Z",
+    "fetched_at": "2026-12-20T03:50:06.188877Z",
     "counts": {
       "Y12WF": 77,
       "Y14WF": 86,
       "CDTWF": 99
+    },
+    "classes": {
+      "Y12WF": "Not Rated",
+      "Y14WF": "B2",
+      "CDTWF": "A2"
     },
     "names": {
       "Y12WF": [
@@ -51021,11 +51839,16 @@
     "total": 0
   },
   "bladerunner-roc-rjc-late-regis-2026-09-19-liontree-arena-(rimac)-@-uc-san-diego-la-jolla-ca": {
-    "fetched_at": "2026-12-20T02:44:36.643343Z",
+    "fetched_at": "2026-12-20T03:50:14.491136Z",
     "counts": {
       "Y12WF": 0,
       "Y14WF": 0,
       "CDTWF": 0
+    },
+    "classes": {
+      "Y12WF": "",
+      "Y14WF": "",
+      "CDTWF": ""
     },
     "names": {
       "Y12WF": [],
@@ -52942,11 +53765,16 @@
     "total": 0
   },
   "austin-ryc---rjcc-late-registr-2026-10-03-round-rock-sports-center-round-rock-tx": {
-    "fetched_at": "2026-12-20T02:44:54.405677Z",
+    "fetched_at": "2026-12-20T03:50:26.566574Z",
     "counts": {
       "Y12WF": 16,
       "Y14WF": 12,
       "CDTWF": 17
+    },
+    "classes": {
+      "Y12WF": "Not Rated",
+      "Y14WF": "Not Rated",
+      "CDTWF": "B1"
     },
     "names": {
       "Y12WF": [
@@ -53309,11 +54137,16 @@
     "total": 45
   },
   "leon-auriol-open-late-registra-2026-10-03-salle-auriol-seattle-seattle-wa": {
-    "fetched_at": "2026-12-20T02:44:58.651822Z",
+    "fetched_at": "2026-12-20T03:50:28.278703Z",
     "counts": {
       "Y12WF": 0,
       "Y14WF": 0,
       "CDTWF": 0
+    },
+    "classes": {
+      "Y12WF": "",
+      "Y14WF": "",
+      "CDTWF": ""
     },
     "names": {
       "Y12WF": [],
@@ -53323,11 +54156,16 @@
     "total": 0
   },
   "battle-at-the-beach-5-open-reg-2027-01-29-duval-hall-(greater-jacksonville-agricultural-fair-and-expo-center)-jacksonville-fl": {
-    "fetched_at": "2026-12-20T02:47:03.384564Z",
+    "fetched_at": "2026-12-20T03:51:54.837634Z",
     "counts": {
       "Y12WF": 2,
       "Y14WF": 4,
       "CDTWF": 5
+    },
+    "classes": {
+      "Y12WF": "Not Rated",
+      "Y14WF": "Not Rated",
+      "CDTWF": "Not Rated"
     },
     "names": {
       "Y12WF": [
@@ -53417,11 +54255,16 @@
     "total": 11
   },
   "designated-efc-cadet-event---i-2026-10-17-budapest-": {
-    "fetched_at": "2026-12-20T02:45:09.760185Z",
+    "fetched_at": "2026-12-20T03:50:37.784418Z",
     "counts": {
       "Y12WF": 0,
       "Y14WF": 0,
       "CDTWF": 0
+    },
+    "classes": {
+      "Y12WF": "",
+      "Y14WF": "",
+      "CDTWF": ""
     },
     "names": {
       "Y12WF": [],
@@ -53431,11 +54274,16 @@
     "total": 0
   },
   "non-designated-efc-cadet-event-2026-12-19-novi-sad-": {
-    "fetched_at": "2026-12-20T02:46:35.097829Z",
+    "fetched_at": "2026-12-20T03:51:35.068072Z",
     "counts": {
       "Y12WF": 0,
       "Y14WF": 0,
       "CDTWF": 0
+    },
+    "classes": {
+      "Y12WF": "",
+      "Y14WF": "",
+      "CDTWF": ""
     },
     "names": {
       "Y12WF": [],
@@ -53445,11 +54293,16 @@
     "total": 0
   },
   "peachtree-ryc-rjcc-late-regist-2026-10-03-suwanee-sports-academy-suwanee-ga": {
-    "fetched_at": "2026-12-20T02:44:59.139698Z",
+    "fetched_at": "2026-12-20T03:50:28.352684Z",
     "counts": {
       "Y12WF": 14,
       "Y14WF": 17,
       "CDTWF": 17
+    },
+    "classes": {
+      "Y12WF": "Not Rated",
+      "Y14WF": "Not Rated",
+      "CDTWF": "B1"
     },
     "names": {
       "Y12WF": [
@@ -53798,11 +54651,16 @@
     "total": 48
   },
   "november-nac-late-registration-2026-11-20-greater-columbus-convention-center-columbus-oh": {
-    "fetched_at": "2026-12-20T02:45:54.674800Z",
+    "fetched_at": "2026-12-20T03:51:08.498197Z",
     "counts": {
       "Y12WF": 0,
       "Y14WF": 0,
       "CDTWF": 189
+    },
+    "classes": {
+      "Y12WF": "",
+      "Y14WF": "",
+      "CDTWF": ""
     },
     "names": {
       "Y12WF": [],
@@ -55164,11 +56022,16 @@
     "total": 189
   },
   "motor-city-rjcc-ryc-open-regis-2027-02-20-elite-sportsplex-waterford-mi": {
-    "fetched_at": "2026-12-20T02:47:14.939307Z",
+    "fetched_at": "2026-12-20T03:52:06.421459Z",
     "counts": {
       "Y12WF": 11,
       "Y14WF": 18,
       "CDTWF": 9
+    },
+    "classes": {
+      "Y12WF": "Not Rated",
+      "Y14WF": "Not Rated",
+      "CDTWF": "Not Rated"
     },
     "names": {
       "Y12WF": [
@@ -55447,11 +56310,16 @@
     "total": 38
   },
   "mary-rafanelli-ryc-rjcc-open-r-2027-03-12-pasadena-convention-center-pasadena-ca": {
-    "fetched_at": "2026-12-20T02:47:22.685063Z",
+    "fetched_at": "2026-12-20T03:52:11.341228Z",
     "counts": {
       "Y12WF": 62,
       "Y14WF": 77,
       "CDTWF": 63
+    },
+    "classes": {
+      "Y12WF": "Not Rated",
+      "Y14WF": "B2",
+      "CDTWF": "B2"
     },
     "names": {
       "Y12WF": [
@@ -56878,11 +57746,16 @@
     "total": 202
   },
   "designated-fie-senior-world-cu-2026-11-13-palma-de-mallorca-": {
-    "fetched_at": "2026-12-20T02:45:41.830462Z",
+    "fetched_at": "2026-12-20T03:50:57.415766Z",
     "counts": {
       "Y12WF": 0,
       "Y14WF": 0,
       "CDTWF": 0
+    },
+    "classes": {
+      "Y12WF": "",
+      "Y14WF": "",
+      "CDTWF": ""
     },
     "names": {
       "Y12WF": [],
@@ -56892,11 +57765,16 @@
     "total": 0
   },
   "designated-fie-senior-world-cu-2026-11-13-cairo-": {
-    "fetched_at": "2026-12-20T02:45:41.957171Z",
+    "fetched_at": "2026-12-20T03:50:57.504144Z",
     "counts": {
       "Y12WF": 0,
       "Y14WF": 0,
       "CDTWF": 0
+    },
+    "classes": {
+      "Y12WF": "",
+      "Y14WF": "",
+      "CDTWF": ""
     },
     "names": {
       "Y12WF": [],
@@ -56906,11 +57784,16 @@
     "total": 0
   },
   "non-designated-efc-cadet-event-2026-11-22-budapest-": {
-    "fetched_at": "2026-12-20T02:45:56.730835Z",
+    "fetched_at": "2026-12-20T03:51:10.604383Z",
     "counts": {
       "Y12WF": 0,
       "Y14WF": 0,
       "CDTWF": 0
+    },
+    "classes": {
+      "Y12WF": "",
+      "Y14WF": "",
+      "CDTWF": ""
     },
     "names": {
       "Y12WF": [],
@@ -56920,11 +57803,16 @@
     "total": 0
   },
   "designated-fie-junior-world-cu-2026-11-28-boston-": {
-    "fetched_at": "2026-12-20T02:45:59.427591Z",
+    "fetched_at": "2026-12-20T03:51:14.421481Z",
     "counts": {
       "Y12WF": 0,
       "Y14WF": 0,
       "CDTWF": 0
+    },
+    "classes": {
+      "Y12WF": "",
+      "Y14WF": "",
+      "CDTWF": ""
     },
     "names": {
       "Y12WF": [],
@@ -56934,11 +57822,16 @@
     "total": 0
   },
   "designated-efc-cadet-event---i-2026-12-04-cabries-": {
-    "fetched_at": "2026-12-20T02:46:01.685492Z",
+    "fetched_at": "2026-12-20T03:51:16.270665Z",
     "counts": {
       "Y12WF": 0,
       "Y14WF": 0,
       "CDTWF": 0
+    },
+    "classes": {
+      "Y12WF": "",
+      "Y14WF": "",
+      "CDTWF": ""
     },
     "names": {
       "Y12WF": [],
@@ -56948,11 +57841,16 @@
     "total": 0
   },
   "non-designated-fie-junior-worl-2027-01-23-tbd-": {
-    "fetched_at": "2026-12-20T02:47:00.535998Z",
+    "fetched_at": "2026-12-20T03:51:52.983203Z",
     "counts": {
       "Y12WF": 0,
       "Y14WF": 0,
       "CDTWF": 0
+    },
+    "classes": {
+      "Y12WF": "",
+      "Y14WF": "",
+      "CDTWF": ""
     },
     "names": {
       "Y12WF": [],
@@ -56962,11 +57860,16 @@
     "total": 0
   },
   "nashville-challenge-ryc-rjcc-l-2026-10-17-mtsu-campus-recreation-murfreesboro-tn": {
-    "fetched_at": "2026-12-20T02:45:09.917330Z",
+    "fetched_at": "2026-12-20T03:50:37.844528Z",
     "counts": {
       "Y12WF": 14,
       "Y14WF": 14,
       "CDTWF": 8
+    },
+    "classes": {
+      "Y12WF": "Not Rated",
+      "Y14WF": "Not Rated",
+      "CDTWF": "Not Rated"
     },
     "names": {
       "Y12WF": [
@@ -57231,11 +58134,16 @@
     "total": 36
   },
   "wildcat-syc-rcc-open-registrat-2027-01-30-canlan-sports---libertyville-libertyville-il": {
-    "fetched_at": "2026-12-20T02:47:04.953469Z",
+    "fetched_at": "2026-12-20T03:51:56.417642Z",
     "counts": {
       "Y12WF": 47,
       "Y14WF": 74,
       "CDTWF": 46
+    },
+    "classes": {
+      "Y12WF": "C2",
+      "Y14WF": "B2",
+      "CDTWF": "A2"
     },
     "names": {
       "Y12WF": [
@@ -58417,11 +59325,16 @@
     "total": 167
   },
   "designated-fie-senior-world-cu-2027-01-28-tashkent-": {
-    "fetched_at": "2026-12-20T02:47:01.928142Z",
+    "fetched_at": "2026-12-20T03:51:53.817682Z",
     "counts": {
       "Y12WF": 0,
       "Y14WF": 0,
       "CDTWF": 0
+    },
+    "classes": {
+      "Y12WF": "",
+      "Y14WF": "",
+      "CDTWF": ""
     },
     "names": {
       "Y12WF": [],
@@ -58431,11 +59344,16 @@
     "total": 0
   },
   "designated-fie-senior-world-cu-2027-02-19-athens-": {
-    "fetched_at": "2026-12-20T02:47:14.854981Z",
+    "fetched_at": "2026-12-20T03:52:05.721593Z",
     "counts": {
       "Y12WF": 0,
       "Y14WF": 0,
       "CDTWF": 0
+    },
+    "classes": {
+      "Y12WF": "",
+      "Y14WF": "",
+      "CDTWF": ""
     },
     "names": {
       "Y12WF": [],
@@ -58445,11 +59363,16 @@
     "total": 0
   },
   "cherry-blossom---d1a-vet-open--2027-03-13-university-of-maryland-reckord-armory-college-park-md": {
-    "fetched_at": "2026-12-20T02:47:22.731862Z",
+    "fetched_at": "2026-12-20T03:52:11.537301Z",
     "counts": {
       "Y12WF": 0,
       "Y14WF": 0,
       "CDTWF": 0
+    },
+    "classes": {
+      "Y12WF": "",
+      "Y14WF": "",
+      "CDTWF": ""
     },
     "names": {
       "Y12WF": [],
@@ -58459,11 +59382,16 @@
     "total": 0
   },
   "american-challenge-syc-rjcc-op-2027-03-19-connecticut-convention-center-hartford-ct": {
-    "fetched_at": "2026-12-20T02:47:24.104641Z",
+    "fetched_at": "2026-12-20T03:52:13.176446Z",
     "counts": {
       "Y12WF": 39,
       "Y14WF": 28,
       "CDTWF": 33
+    },
+    "classes": {
+      "Y12WF": "C2",
+      "Y14WF": "C2",
+      "CDTWF": "B2"
     },
     "names": {
       "Y12WF": [
@@ -59176,11 +60104,16 @@
     "total": 100
   },
   "morris-cup-ryc-rjcc-late-regis-2026-10-24-rockland-community-college-ny": {
-    "fetched_at": "2026-12-20T02:45:18.383931Z",
+    "fetched_at": "2026-12-20T03:50:43.234802Z",
     "counts": {
       "Y12WF": 66,
       "Y14WF": 74,
       "CDTWF": 92
+    },
+    "classes": {
+      "Y12WF": "C2",
+      "Y14WF": "B2",
+      "CDTWF": "A2"
     },
     "names": {
       "Y12WF": [
@@ -60908,11 +61841,16 @@
     "total": 232
   },
   "december-sjcc-late-registratio-2026-12-04-baird-center-milwaukee-wi": {
-    "fetched_at": "2026-12-20T02:46:02.363911Z",
+    "fetched_at": "2026-12-20T03:51:16.661788Z",
     "counts": {
       "Y12WF": 0,
       "Y14WF": 0,
       "CDTWF": 103
+    },
+    "classes": {
+      "Y12WF": "",
+      "Y14WF": "",
+      "CDTWF": ""
     },
     "names": {
       "Y12WF": [],
@@ -61651,11 +62589,16 @@
     "total": 103
   },
   "midwest-roc-rjcc---local-y14-o-2026-12-19-canlan-sports-liberyville-libertyville-il": {
-    "fetched_at": "2026-12-20T02:46:36.105148Z",
+    "fetched_at": "2026-12-20T03:51:35.952435Z",
     "counts": {
       "Y12WF": 0,
       "Y14WF": 11,
       "CDTWF": 23
+    },
+    "classes": {
+      "Y12WF": "",
+      "Y14WF": "Not Rated",
+      "CDTWF": "B1"
     },
     "names": {
       "Y12WF": [],
@@ -61905,11 +62848,16 @@
     "total": 34
   },
   "designated-fie-senior-world-cu-2027-03-19-panagyurishte-": {
-    "fetched_at": "2026-12-20T02:47:24.291204Z",
+    "fetched_at": "2026-12-20T03:52:13.227292Z",
     "counts": {
       "Y12WF": 0,
       "Y14WF": 0,
       "CDTWF": 0
+    },
+    "classes": {
+      "Y12WF": "",
+      "Y14WF": "",
+      "CDTWF": ""
     },
     "names": {
       "Y12WF": [],
@@ -61919,11 +62867,16 @@
     "total": 0
   },
   "designated-fie-senior-world-cu-2026-11-12-tbd-": {
-    "fetched_at": "2026-12-20T02:45:40.634006Z",
+    "fetched_at": "2026-12-20T03:50:56.287748Z",
     "counts": {
       "Y12WF": 0,
       "Y14WF": 0,
       "CDTWF": 0
+    },
+    "classes": {
+      "Y12WF": "",
+      "Y14WF": "",
+      "CDTWF": ""
     },
     "names": {
       "Y12WF": [],
@@ -61933,11 +62886,16 @@
     "total": 0
   },
   "designated-fie-senior-world-cu-2026-11-13-tbd-": {
-    "fetched_at": "2026-12-20T02:45:42.422829Z",
+    "fetched_at": "2026-12-20T03:50:57.821087Z",
     "counts": {
       "Y12WF": 0,
       "Y14WF": 0,
       "CDTWF": 0
+    },
+    "classes": {
+      "Y12WF": "",
+      "Y14WF": "",
+      "CDTWF": ""
     },
     "names": {
       "Y12WF": [],
@@ -61947,11 +62905,16 @@
     "total": 0
   },
   "junior-olympics---january-nac--2027-01-08-oklahoma-city-convention-center-oklahoma-city-ok": {
-    "fetched_at": "2026-12-20T02:46:49.541285Z",
+    "fetched_at": "2026-12-20T03:51:46.229796Z",
     "counts": {
       "Y12WF": 0,
       "Y14WF": 0,
       "CDTWF": 214
+    },
+    "classes": {
+      "Y12WF": "",
+      "Y14WF": "",
+      "CDTWF": ""
     },
     "names": {
       "Y12WF": [],
@@ -63467,11 +64430,16 @@
     "total": 214
   },
   "fortune-rjcc-ryc-open-registra-2027-03-27-ontario-convention-center-ontario-ca": {
-    "fetched_at": "2026-12-20T02:47:30.237361Z",
+    "fetched_at": "2026-12-20T03:52:15.556722Z",
     "counts": {
       "Y12WF": 56,
       "Y14WF": 56,
       "CDTWF": 52
+    },
+    "classes": {
+      "Y12WF": "Not Rated",
+      "Y14WF": "C2",
+      "CDTWF": "B2"
     },
     "names": {
       "Y12WF": [
@@ -64632,11 +65600,16 @@
     "total": 164
   },
   "designated-fie-senior-world-cu-2026-11-12-plovdiv-": {
-    "fetched_at": "2026-12-20T02:45:41.199516Z",
+    "fetched_at": "2026-12-20T03:50:56.821657Z",
     "counts": {
       "Y12WF": 0,
       "Y14WF": 0,
       "CDTWF": 0
+    },
+    "classes": {
+      "Y12WF": "",
+      "Y14WF": "",
+      "CDTWF": ""
     },
     "names": {
       "Y12WF": [],
@@ -64646,11 +65619,16 @@
     "total": 0
   },
   "designated-fie-senior-world-cu-2026-11-13-plovdiv-": {
-    "fetched_at": "2026-12-20T02:45:42.440063Z",
+    "fetched_at": "2026-12-20T03:50:58.275929Z",
     "counts": {
       "Y12WF": 0,
       "Y14WF": 0,
       "CDTWF": 0
+    },
+    "classes": {
+      "Y12WF": "",
+      "Y14WF": "",
+      "CDTWF": ""
     },
     "names": {
       "Y12WF": [],
@@ -64660,11 +65638,16 @@
     "total": 0
   },
   "non-designated-efc-cadet-event-2026-12-19-zagreb-": {
-    "fetched_at": "2026-12-20T02:46:36.206286Z",
+    "fetched_at": "2026-12-20T03:51:36.204586Z",
     "counts": {
       "Y12WF": 0,
       "Y14WF": 0,
       "CDTWF": 0
+    },
+    "classes": {
+      "Y12WF": "",
+      "Y14WF": "",
+      "CDTWF": ""
     },
     "names": {
       "Y12WF": [],
@@ -64674,11 +65657,16 @@
     "total": 0
   },
   "emerald-city-roc-late-registra-2026-11-07-salle-auriol-seattle-seattle-wa": {
-    "fetched_at": "2026-12-20T02:45:38.283275Z",
+    "fetched_at": "2026-12-20T03:50:51.818201Z",
     "counts": {
       "Y12WF": 0,
       "Y14WF": 0,
       "CDTWF": 0
+    },
+    "classes": {
+      "Y12WF": "",
+      "Y14WF": "",
+      "CDTWF": ""
     },
     "names": {
       "Y12WF": [],
@@ -64688,11 +65676,16 @@
     "total": 0
   },
   "pizza-ryc-rjcc-late-registrati-2026-11-14-floyd-little-athletic-center-new-haven-ct": {
-    "fetched_at": "2026-12-20T02:45:46.831560Z",
+    "fetched_at": "2026-12-20T03:51:00.614472Z",
     "counts": {
       "Y12WF": 39,
       "Y14WF": 36,
       "CDTWF": 60
+    },
+    "classes": {
+      "Y12WF": "Not Rated",
+      "Y14WF": "C2",
+      "CDTWF": "B2"
     },
     "names": {
       "Y12WF": [
@@ -65720,11 +66713,16 @@
     "total": 135
   },
   "3rd-annual-bbfc-ryc-and-y8-lat-2026-11-07-tarkanian-basketball-center-las-vegas-nv": {
-    "fetched_at": "2026-12-20T02:45:38.358680Z",
+    "fetched_at": "2026-12-20T03:50:51.841808Z",
     "counts": {
       "Y12WF": 33,
       "Y14WF": 35,
       "CDTWF": 0
+    },
+    "classes": {
+      "Y12WF": "Not Rated",
+      "Y14WF": "C2",
+      "CDTWF": ""
     },
     "names": {
       "Y12WF": [
@@ -66226,11 +67224,16 @@
     "total": 68
   },
   "the-crescent-city-open-open-re-2026-11-14-fitness-by-hilton-/-riverside-hilton-new-orleans-la": {
-    "fetched_at": "2026-12-20T02:45:49.854130Z",
+    "fetched_at": "2026-12-20T03:51:02.311217Z",
     "counts": {
       "Y12WF": 0,
       "Y14WF": 0,
       "CDTWF": 7
+    },
+    "classes": {
+      "Y12WF": "",
+      "Y14WF": "",
+      "CDTWF": "Not Rated"
     },
     "names": {
       "Y12WF": [],
@@ -66325,11 +67328,16 @@
     "total": 7
   },
   "designated-fie-senior-world-cu-2026-12-04-vancouver-": {
-    "fetched_at": "2026-12-20T02:46:04.281348Z",
+    "fetched_at": "2026-12-20T03:51:16.934781Z",
     "counts": {
       "Y12WF": 0,
       "Y14WF": 0,
       "CDTWF": 0
+    },
+    "classes": {
+      "Y12WF": "",
+      "Y14WF": "",
+      "CDTWF": ""
     },
     "names": {
       "Y12WF": [],
@@ -66339,11 +67347,16 @@
     "total": 0
   },
   "designated-fie-junior-world-cu-2026-11-28-novi-sad-": {
-    "fetched_at": "2026-12-20T02:45:59.995903Z",
+    "fetched_at": "2026-12-20T03:51:14.482861Z",
     "counts": {
       "Y12WF": 0,
       "Y14WF": 0,
       "CDTWF": 0
+    },
+    "classes": {
+      "Y12WF": "",
+      "Y14WF": "",
+      "CDTWF": ""
     },
     "names": {
       "Y12WF": [],
@@ -66353,11 +67366,16 @@
     "total": 0
   },
   "designated-senior-fie-grand-pr-2026-12-04-orléans-": {
-    "fetched_at": "2026-12-20T02:46:03.659605Z",
+    "fetched_at": "2026-12-20T03:51:16.879609Z",
     "counts": {
       "Y12WF": 0,
       "Y14WF": 0,
       "CDTWF": 0
+    },
+    "classes": {
+      "Y12WF": "",
+      "Y14WF": "",
+      "CDTWF": ""
     },
     "names": {
       "Y12WF": [],
@@ -66367,11 +67385,16 @@
     "total": 0
   },
   "designated-fie-junior-world-cu-2026-12-19-tbd-": {
-    "fetched_at": "2026-12-20T02:46:36.936966Z",
+    "fetched_at": "2026-12-20T03:51:37.211309Z",
     "counts": {
       "Y12WF": 0,
       "Y14WF": 0,
       "CDTWF": 0
+    },
+    "classes": {
+      "Y12WF": "",
+      "Y14WF": "",
+      "CDTWF": ""
     },
     "names": {
       "Y12WF": [],
@@ -66381,11 +67404,16 @@
     "total": 0
   },
   "designated-fie-junior-world-cu-2026-12-19-tbilisi-": {
-    "fetched_at": "2026-12-20T02:46:37.657082Z",
+    "fetched_at": "2026-12-20T03:51:37.988132Z",
     "counts": {
       "Y12WF": 0,
       "Y14WF": 0,
       "CDTWF": 0
+    },
+    "classes": {
+      "Y12WF": "",
+      "Y14WF": "",
+      "CDTWF": ""
     },
     "names": {
       "Y12WF": [],
@@ -66395,11 +67423,16 @@
     "total": 0
   },
   "designated-fie-senior-world-cu-2026-12-11-shanghai-": {
-    "fetched_at": "2026-12-20T02:46:08.173598Z",
+    "fetched_at": "2026-12-20T03:51:19.501034Z",
     "counts": {
       "Y12WF": 0,
       "Y14WF": 0,
       "CDTWF": 0
+    },
+    "classes": {
+      "Y12WF": "",
+      "Y14WF": "",
+      "CDTWF": ""
     },
     "names": {
       "Y12WF": [],
@@ -66409,11 +67442,16 @@
     "total": 0
   },
   "designated-fie-junior-world-cu-2026-11-28-samorin-": {
-    "fetched_at": "2026-12-20T02:45:59.752568Z",
+    "fetched_at": "2026-12-20T03:51:14.438383Z",
     "counts": {
       "Y12WF": 0,
       "Y14WF": 0,
       "CDTWF": 0
+    },
+    "classes": {
+      "Y12WF": "",
+      "Y14WF": "",
+      "CDTWF": ""
     },
     "names": {
       "Y12WF": [],
@@ -66423,11 +67461,16 @@
     "total": 0
   },
   "non-designated-efc-cadet-event-2026-12-20-zagreb-": {
-    "fetched_at": "2026-12-20T02:46:43.204444Z",
+    "fetched_at": "2026-12-20T03:51:39.544966Z",
     "counts": {
       "Y12WF": 0,
       "Y14WF": 0,
       "CDTWF": 1
+    },
+    "classes": {
+      "Y12WF": "",
+      "Y14WF": "",
+      "CDTWF": ""
     },
     "names": {
       "Y12WF": [],
@@ -66445,11 +67488,16 @@
     "total": 1
   },
   "designated-fie-senior-world-cu-2027-02-26-athens-": {
-    "fetched_at": "2026-12-20T02:47:15.675876Z",
+    "fetched_at": "2026-12-20T03:52:06.984261Z",
     "counts": {
       "Y12WF": 0,
       "Y14WF": 0,
       "CDTWF": 0
+    },
+    "classes": {
+      "Y12WF": "",
+      "Y14WF": "",
+      "CDTWF": ""
     },
     "names": {
       "Y12WF": [],
@@ -66459,11 +67507,16 @@
     "total": 0
   },
   "yefimov-memorial-open-registra-2027-01-30-music-city-mall-lewisville-tx": {
-    "fetched_at": "2026-12-20T02:47:08.470999Z",
+    "fetched_at": "2026-12-20T03:51:56.437630Z",
     "counts": {
       "Y12WF": 1,
       "Y14WF": 2,
       "CDTWF": 0
+    },
+    "classes": {
+      "Y12WF": "Not Rated",
+      "Y14WF": "Not Rated",
+      "CDTWF": ""
     },
     "names": {
       "Y12WF": [
@@ -66496,11 +67549,16 @@
     "total": 3
   },
   "fairfax-challenge-syc-rjcc-ope-2027-04-09-virginia-beach-convention-center-virginia-beach-va": {
-    "fetched_at": "2026-12-20T02:47:34.510722Z",
+    "fetched_at": "2026-12-20T03:52:16.327307Z",
     "counts": {
       "Y12WF": 5,
       "Y14WF": 5,
       "CDTWF": 5
+    },
+    "classes": {
+      "Y12WF": "Not Rated",
+      "Y14WF": "Not Rated",
+      "CDTWF": "Not Rated"
     },
     "names": {
       "Y12WF": [
@@ -66618,11 +67676,16 @@
     "total": 15
   },
   "american-challenge-rjcc-ryc-op-2027-04-23-rockland-community-college-ny": {
-    "fetched_at": "2026-12-20T02:47:38.181376Z",
+    "fetched_at": "2026-12-20T03:52:21.239562Z",
     "counts": {
       "Y12WF": 15,
       "Y14WF": 15,
       "CDTWF": 17
+    },
+    "classes": {
+      "Y12WF": "Not Rated",
+      "Y14WF": "Not Rated",
+      "CDTWF": "C1"
     },
     "names": {
       "Y12WF": [
@@ -66964,11 +68027,16 @@
     "total": 47
   },
   "portland-winter-ryc-open-regis-2027-02-20-northwest-fencing-center-tigard-or": {
-    "fetched_at": "2026-12-20T02:47:14.983120Z",
+    "fetched_at": "2026-12-20T03:52:06.425966Z",
     "counts": {
       "Y12WF": 12,
       "Y14WF": 25,
       "CDTWF": 0
+    },
+    "classes": {
+      "Y12WF": "Not Rated",
+      "Y14WF": "C2",
+      "CDTWF": ""
     },
     "names": {
       "Y12WF": [
@@ -67239,11 +68307,16 @@
     "total": 37
   },
   "portland-spring-ryc-open-regis-2027-03-27-northwest-fencing-center-tigard-or": {
-    "fetched_at": "2026-12-20T02:47:30.349492Z",
+    "fetched_at": "2026-12-20T03:52:15.627051Z",
     "counts": {
       "Y12WF": 11,
       "Y14WF": 15,
       "CDTWF": 0
+    },
+    "classes": {
+      "Y12WF": "Not Rated",
+      "Y14WF": "Not Rated",
+      "CDTWF": ""
     },
     "names": {
       "Y12WF": [
@@ -67437,11 +68510,16 @@
     "total": 26
   },
   "ryc-rjc-of-the-rockies-late-re-2026-11-13-denver-fencing-center-denver-co": {
-    "fetched_at": "2026-12-20T02:45:42.591877Z",
+    "fetched_at": "2026-12-20T03:50:58.311411Z",
     "counts": {
       "Y12WF": 6,
       "Y14WF": 15,
       "CDTWF": 0
+    },
+    "classes": {
+      "Y12WF": "Not Rated",
+      "Y14WF": "Not Rated",
+      "CDTWF": ""
     },
     "names": {
       "Y12WF": [
@@ -68134,11 +69212,16 @@
     "total": 55
   },
   "cobra-challenge-syc-rcc-late-r-2026-11-27-meadowlands-expo-center-secaucus-nj": {
-    "fetched_at": "2026-12-20T02:45:59.318997Z",
+    "fetched_at": "2026-12-20T03:51:14.352207Z",
     "counts": {
       "Y12WF": 111,
       "Y14WF": 116,
       "CDTWF": 94
+    },
+    "classes": {
+      "Y12WF": "B2",
+      "Y14WF": "A2",
+      "CDTWF": "A2"
     },
     "names": {
       "Y12WF": [
@@ -70580,11 +71663,16 @@
     "total": 321
   },
   "designated-fie-senior-world-cu-2027-02-18-padua-": {
-    "fetched_at": "2026-12-20T02:47:14.022907Z",
+    "fetched_at": "2026-12-20T03:52:04.352901Z",
     "counts": {
       "Y12WF": 0,
       "Y14WF": 0,
       "CDTWF": 0
+    },
+    "classes": {
+      "Y12WF": "",
+      "Y14WF": "",
+      "CDTWF": ""
     },
     "names": {
       "Y12WF": [],
@@ -70594,11 +71682,16 @@
     "total": 0
   },
   "8th-annual-precision-invitatio-2027-03-19-jump-beyond-torrance-ca": {
-    "fetched_at": "2026-12-20T02:47:25.103566Z",
+    "fetched_at": "2026-12-20T03:52:13.258434Z",
     "counts": {
-      "Y12WF": 34,
-      "Y14WF": 35,
+      "Y12WF": 35,
+      "Y14WF": 37,
       "CDTWF": 35
+    },
+    "classes": {
+      "Y12WF": "Not Rated",
+      "Y14WF": "B2",
+      "CDTWF": "B2"
     },
     "names": {
       "Y12WF": [
@@ -70656,6 +71749,13 @@
           "club": "Team Touche Fencing Center",
           "division": "San Diego",
           "member_num": "101838801",
+          "status": ""
+        },
+        {
+          "name": "Fu, Angela",
+          "club": "SoCAL Fencing Center",
+          "division": "Orange Coast",
+          "member_num": "100352220",
           "status": ""
         },
         {
@@ -70896,6 +71996,20 @@
           "club": "Golubitsky Fencing Center",
           "division": "Orange Coast",
           "member_num": "100334151",
+          "status": ""
+        },
+        {
+          "name": "Fu, Angela",
+          "club": "SoCAL Fencing Center",
+          "division": "Orange Coast",
+          "member_num": "100352220",
+          "status": ""
+        },
+        {
+          "name": "Fu, Joy",
+          "club": "SoCAL Fencing Center",
+          "division": "Orange Coast",
+          "member_num": "100352216",
           "status": ""
         },
         {
@@ -71336,14 +72450,19 @@
         }
       ]
     },
-    "total": 104
+    "total": 107
   },
   "the-crescent-city-open-late-re-2026-11-14-fitness-by-hilton-/-riverside-hilton-new-orleans-la": {
-    "fetched_at": "2026-12-20T02:45:53.131587Z",
+    "fetched_at": "2026-12-20T03:51:04.383074Z",
     "counts": {
       "Y12WF": 0,
       "Y14WF": 0,
       "CDTWF": 7
+    },
+    "classes": {
+      "Y12WF": "",
+      "Y14WF": "",
+      "CDTWF": "Not Rated"
     },
     "names": {
       "Y12WF": [],
@@ -71438,11 +72557,16 @@
     "total": 7
   },
   "february-nac-open-registration-2027-02-12-greater-richmond-convention-center-richmond-va": {
-    "fetched_at": "2026-12-20T02:47:12.526927Z",
+    "fetched_at": "2026-12-20T03:52:03.292950Z",
     "counts": {
       "Y12WF": 0,
       "Y14WF": 0,
       "CDTWF": 0
+    },
+    "classes": {
+      "Y12WF": "",
+      "Y14WF": "",
+      "CDTWF": ""
     },
     "names": {
       "Y12WF": [],
@@ -71452,11 +72576,16 @@
     "total": 0
   },
   "designated-fie-junior-world-cu-2026-12-19-budapest-": {
-    "fetched_at": "2026-12-20T02:46:38.397602Z",
+    "fetched_at": "2026-12-20T03:51:38.323525Z",
     "counts": {
       "Y12WF": 0,
       "Y14WF": 0,
       "CDTWF": 0
+    },
+    "classes": {
+      "Y12WF": "",
+      "Y14WF": "",
+      "CDTWF": ""
     },
     "names": {
       "Y12WF": [],
@@ -71466,11 +72595,16 @@
     "total": 0
   },
   "the-fencing-center-roc-rjc-ope-2027-02-05-the-fencing-center-san-jose-ca": {
-    "fetched_at": "2026-12-20T02:47:09.195116Z",
+    "fetched_at": "2026-12-20T03:52:00.307645Z",
     "counts": {
       "Y12WF": 0,
       "Y14WF": 0,
       "CDTWF": 0
+    },
+    "classes": {
+      "Y12WF": "",
+      "Y14WF": "",
+      "CDTWF": ""
     },
     "names": {
       "Y12WF": [],
@@ -71480,11 +72614,16 @@
     "total": 0
   },
   "designated-fie-senior-world-cu-2026-12-04-tashkent-": {
-    "fetched_at": "2026-12-20T02:46:04.313119Z",
+    "fetched_at": "2026-12-20T03:51:16.938271Z",
     "counts": {
       "Y12WF": 0,
       "Y14WF": 0,
       "CDTWF": 0
+    },
+    "classes": {
+      "Y12WF": "",
+      "Y14WF": "",
+      "CDTWF": ""
     },
     "names": {
       "Y12WF": [],
@@ -71494,11 +72633,16 @@
     "total": 0
   },
   "designated-fie-senior-world-cu-2026-12-03-tashkent-": {
-    "fetched_at": "2026-12-20T02:46:01.202289Z",
+    "fetched_at": "2026-12-20T03:51:15.830451Z",
     "counts": {
       "Y12WF": 0,
       "Y14WF": 0,
       "CDTWF": 0
+    },
+    "classes": {
+      "Y12WF": "",
+      "Y14WF": "",
+      "CDTWF": ""
     },
     "names": {
       "Y12WF": [],
@@ -71508,11 +72652,16 @@
     "total": 0
   },
   "non-designated-fie-cadet-world-2026-12-18-budapest-": {
-    "fetched_at": "2026-12-20T02:46:27.740519Z",
+    "fetched_at": "2026-12-20T03:51:32.234263Z",
     "counts": {
       "Y12WF": 0,
       "Y14WF": 0,
       "CDTWF": 0
+    },
+    "classes": {
+      "Y12WF": "",
+      "Y14WF": "",
+      "CDTWF": ""
     },
     "names": {
       "Y12WF": [],
@@ -71522,11 +72671,16 @@
     "total": 0
   },
   "west-texas-duel-ryc--rjcc-open-2027-02-27-rev.-robert-t.-gibson-gymnasium-el-paso-tx": {
-    "fetched_at": "2026-12-20T02:47:16.477309Z",
+    "fetched_at": "2026-12-20T03:52:07.040108Z",
     "counts": {
       "Y12WF": 5,
       "Y14WF": 3,
       "CDTWF": 4
+    },
+    "classes": {
+      "Y12WF": "Not Rated",
+      "Y14WF": "Not Rated",
+      "CDTWF": "Not Rated"
     },
     "names": {
       "Y12WF": [
@@ -71623,11 +72777,16 @@
     "total": 12
   },
   "nick-itkin-cup-syc---vet-roc-l-2026-12-11-palm-springs-convention-center-palm-springs-ca": {
-    "fetched_at": "2026-12-20T02:46:08.734387Z",
+    "fetched_at": "2026-12-20T03:51:19.800934Z",
     "counts": {
       "Y12WF": 93,
       "Y14WF": 108,
       "CDTWF": 48
+    },
+    "classes": {
+      "Y12WF": "C2",
+      "Y14WF": "B2",
+      "CDTWF": "B2"
     },
     "names": {
       "Y12WF": [
@@ -73565,11 +74724,16 @@
     "total": 249
   },
   "z1-tournament-of-champions--op-2026-12-12-nya-sports-&-fitness-newtown-ct": {
-    "fetched_at": "2026-12-20T02:46:16.378253Z",
+    "fetched_at": "2026-12-20T03:51:23.084362Z",
     "counts": {
       "Y12WF": 36,
       "Y14WF": 46,
       "CDTWF": 53
+    },
+    "classes": {
+      "Y12WF": "C1",
+      "Y14WF": "B2",
+      "CDTWF": "B2"
     },
     "names": {
       "Y12WF": [
@@ -74632,11 +75796,16 @@
     "total": 135
   },
   "march-nac-open-registration-cl-2027-03-05-atlantic-city-convention-center-atlantic-city-nj": {
-    "fetched_at": "2026-12-20T02:47:19.287650Z",
+    "fetched_at": "2026-12-20T03:52:07.780800Z",
     "counts": {
       "Y12WF": 120,
       "Y14WF": 119,
       "CDTWF": 0
+    },
+    "classes": {
+      "Y12WF": "",
+      "Y14WF": "",
+      "CDTWF": ""
     },
     "names": {
       "Y12WF": [
@@ -76321,11 +77490,16 @@
     "total": 239
   },
   "rain-city-spring-rjcc-open-reg-2027-02-27-rain-city-fencing-center-bellevue-wa": {
-    "fetched_at": "2026-12-20T02:47:18.620222Z",
+    "fetched_at": "2026-12-20T03:52:07.090451Z",
     "counts": {
       "Y12WF": 0,
       "Y14WF": 0,
       "CDTWF": 19
+    },
+    "classes": {
+      "Y12WF": "",
+      "Y14WF": "",
+      "CDTWF": "C1"
     },
     "names": {
       "Y12WF": [],
@@ -76469,11 +77643,16 @@
     "total": 19
   },
   "rain-city-super-youth-circuit--2027-04-23-rain-city-fencing-center-bellevue-wa": {
-    "fetched_at": "2026-12-20T02:47:38.286204Z",
+    "fetched_at": "2026-12-20T03:52:21.457878Z",
     "counts": {
       "Y12WF": 41,
       "Y14WF": 51,
       "CDTWF": 0
+    },
+    "classes": {
+      "Y12WF": "C2",
+      "Y14WF": "C2",
+      "CDTWF": ""
     },
     "names": {
       "Y12WF": [
@@ -77129,11 +78308,16 @@
     "total": 92
   },
   "z1-tournament-of-champions--la-2026-12-12-nya-sports-&-fitness-newtown-ct": {
-    "fetched_at": "2026-12-20T02:46:16.544104Z",
+    "fetched_at": "2026-12-20T03:51:23.723152Z",
     "counts": {
       "Y12WF": 36,
       "Y14WF": 46,
       "CDTWF": 53
+    },
+    "classes": {
+      "Y12WF": "C1",
+      "Y14WF": "B2",
+      "CDTWF": "B2"
     },
     "names": {
       "Y12WF": [
@@ -78196,11 +79380,16 @@
     "total": 135
   },
   "boston-fencing-club-ryc-rcc-la-2026-12-19-wheaton-college-norton-ma": {
-    "fetched_at": "2026-12-20T02:46:39.397316Z",
+    "fetched_at": "2026-12-20T03:51:38.339901Z",
     "counts": {
       "Y12WF": 43,
       "Y14WF": 42,
       "CDTWF": 37
+    },
+    "classes": {
+      "Y12WF": "Not Rated",
+      "Y14WF": "C2",
+      "CDTWF": "C2"
     },
     "names": {
       "Y12WF": [
@@ -79067,11 +80256,16 @@
     "total": 122
   },
   "midwest-roc-rjcc---local-y14-l-2026-12-19-canlan-sports-liberyville-libertyville-il": {
-    "fetched_at": "2026-12-20T02:46:40.609766Z",
+    "fetched_at": "2026-12-20T03:51:39.046054Z",
     "counts": {
       "Y12WF": 0,
       "Y14WF": 11,
       "CDTWF": 23
+    },
+    "classes": {
+      "Y12WF": "",
+      "Y14WF": "Not Rated",
+      "CDTWF": "B1"
     },
     "names": {
       "Y12WF": [],
@@ -79321,11 +80515,16 @@
     "total": 34
   },
   "austin-challenge-syc-and-rcc-l-2026-12-18-round-rock-sports-center-round-rock-tx": {
-    "fetched_at": "2026-12-20T02:46:28.289670Z",
+    "fetched_at": "2026-12-20T03:51:32.279145Z",
     "counts": {
       "Y12WF": 74,
       "Y14WF": 87,
       "CDTWF": 61
+    },
+    "classes": {
+      "Y12WF": "C2",
+      "Y14WF": "B2",
+      "CDTWF": "A2"
     },
     "names": {
       "Y12WF": [
@@ -80892,11 +82091,16 @@
     "total": 222
   },
   "2nd-bbfc-roc-and-rjc-open-regi-2027-04-03-supreme-courts-basketball-academy-henderson-nv": {
-    "fetched_at": "2026-12-20T02:47:30.989988Z",
+    "fetched_at": "2026-12-20T03:52:15.713518Z",
     "counts": {
       "Y12WF": 0,
       "Y14WF": 0,
       "CDTWF": 0
+    },
+    "classes": {
+      "Y12WF": "",
+      "Y14WF": "",
+      "CDTWF": ""
     },
     "names": {
       "Y12WF": [],
@@ -80906,11 +82110,16 @@
     "total": 0
   },
   "portland-spring-rjcc-open-regi-2027-04-10-northwest-fencing-center-tigard-or": {
-    "fetched_at": "2026-12-20T02:47:34.586404Z",
+    "fetched_at": "2026-12-20T03:52:18.767887Z",
     "counts": {
       "Y12WF": 0,
       "Y14WF": 0,
       "CDTWF": 8
+    },
+    "classes": {
+      "Y12WF": "",
+      "Y14WF": "",
+      "CDTWF": "Not Rated"
     },
     "names": {
       "Y12WF": [],
@@ -80977,11 +82186,16 @@
     "total": 8
   },
   "redstar-fencing-ryc-rjcc-y8-op-2027-04-03-canlan-sports---lake-barrington-lake-barrington-il": {
-    "fetched_at": "2026-12-20T02:47:32.232430Z",
+    "fetched_at": "2026-12-20T03:52:16.054545Z",
     "counts": {
       "Y12WF": 3,
       "Y14WF": 2,
       "CDTWF": 1
+    },
+    "classes": {
+      "Y12WF": "Not Rated",
+      "Y14WF": "Not Rated",
+      "CDTWF": "Not Rated"
     },
     "names": {
       "Y12WF": [
@@ -81036,11 +82250,16 @@
     "total": 6
   },
   "2027-junior---cadet-zonal-cham-2027-02-08-lima-": {
-    "fetched_at": "2026-12-20T02:47:12.369790Z",
+    "fetched_at": "2026-12-20T03:52:00.667236Z",
     "counts": {
       "Y12WF": 0,
       "Y14WF": 0,
       "CDTWF": 0
+    },
+    "classes": {
+      "Y12WF": "",
+      "Y14WF": "",
+      "CDTWF": ""
     },
     "names": {
       "Y12WF": [],
@@ -81050,11 +82269,16 @@
     "total": 0
   },
   "designated-senior-fie-grand-pr-2027-01-16-tunis-": {
-    "fetched_at": "2026-12-20T02:46:53.647323Z",
+    "fetched_at": "2026-12-20T03:51:49.330147Z",
     "counts": {
       "Y12WF": 0,
       "Y14WF": 0,
       "CDTWF": 0
+    },
+    "classes": {
+      "Y12WF": "",
+      "Y14WF": "",
+      "CDTWF": ""
     },
     "names": {
       "Y12WF": [],
@@ -81064,11 +82288,16 @@
     "total": 0
   },
   "designated-fie-senior-world-cu-2027-01-29-tashkent-": {
-    "fetched_at": "2026-12-20T02:47:03.481815Z",
+    "fetched_at": "2026-12-20T03:51:54.932897Z",
     "counts": {
       "Y12WF": 0,
       "Y14WF": 0,
       "CDTWF": 0
+    },
+    "classes": {
+      "Y12WF": "",
+      "Y14WF": "",
+      "CDTWF": ""
     },
     "names": {
       "Y12WF": [],
@@ -81078,11 +82307,16 @@
     "total": 0
   },
   "designated-senior-fie-grand-pr-2027-01-30-doha-": {
-    "fetched_at": "2026-12-20T02:47:08.573714Z",
+    "fetched_at": "2026-12-20T03:51:57.096333Z",
     "counts": {
       "Y12WF": 0,
       "Y14WF": 0,
       "CDTWF": 0
+    },
+    "classes": {
+      "Y12WF": "",
+      "Y14WF": "",
+      "CDTWF": ""
     },
     "names": {
       "Y12WF": [],
@@ -81092,11 +82326,16 @@
     "total": 0
   },
   "lion-fencing-academy---senior--2027-01-09-lion-fencing-academy-west-windsor-nj": {
-    "fetched_at": "2026-12-20T02:46:50.587567Z",
+    "fetched_at": "2026-12-20T03:51:47.209074Z",
     "counts": {
       "Y12WF": 0,
       "Y14WF": 0,
       "CDTWF": 0
+    },
+    "classes": {
+      "Y12WF": "",
+      "Y14WF": "",
+      "CDTWF": ""
     },
     "names": {
       "Y12WF": [],
@@ -81106,11 +82345,16 @@
     "total": 0
   },
   "affa---youth---div-3-tournamen-2027-01-10-advance-fencing-and-fitness-academy-garwood-nj": {
-    "fetched_at": "2026-12-20T02:46:50.697917Z",
+    "fetched_at": "2026-12-20T03:51:47.525696Z",
     "counts": {
       "Y12WF": 0,
       "Y14WF": 0,
       "CDTWF": 0
+    },
+    "classes": {
+      "Y12WF": "",
+      "Y14WF": "",
+      "CDTWF": ""
     },
     "names": {
       "Y12WF": [],
@@ -81120,11 +82364,16 @@
     "total": 0
   },
   "battle-in-space-city-roc-rjcc--2027-04-10-university-of-houston---campus-recreation-and-wellness-center-houston-tx": {
-    "fetched_at": "2026-12-20T02:47:35.210009Z",
+    "fetched_at": "2026-12-20T03:52:19.985037Z",
     "counts": {
       "Y12WF": 0,
       "Y14WF": 0,
       "CDTWF": 0
+    },
+    "classes": {
+      "Y12WF": "Not Rated",
+      "Y14WF": "Not Rated",
+      "CDTWF": "Not Rated"
     },
     "names": {
       "Y12WF": [],
@@ -81134,11 +82383,16 @@
     "total": 0
   },
   "capitol-clash-syc-rcc---y8-lat-2027-01-16-gaylord-national-resort-and-convention-center-oxon-hill-md": {
-    "fetched_at": "2026-12-20T02:46:54.398248Z",
+    "fetched_at": "2026-12-20T03:51:49.892434Z",
     "counts": {
       "Y12WF": 119,
       "Y14WF": 153,
       "CDTWF": 112
+    },
+    "classes": {
+      "Y12WF": "B2",
+      "Y14WF": "A2",
+      "CDTWF": "A2"
     },
     "names": {
       "Y12WF": [
@@ -83839,11 +85093,16 @@
     "total": 384
   },
   "non-designated-fie-cadet-world-2027-01-22-rajgir-": {
-    "fetched_at": "2026-12-20T02:46:58.931299Z",
+    "fetched_at": "2026-12-20T03:51:51.987392Z",
     "counts": {
       "Y12WF": 0,
       "Y14WF": 0,
       "CDTWF": 0
+    },
+    "classes": {
+      "Y12WF": "",
+      "Y14WF": "",
+      "CDTWF": ""
     },
     "names": {
       "Y12WF": [],
@@ -83853,11 +85112,16 @@
     "total": 0
   },
   "non-designated-fie-junior-worl-2027-01-23-rajgir-": {
-    "fetched_at": "2026-12-20T02:47:01.079721Z",
+    "fetched_at": "2026-12-20T03:51:53.254632Z",
     "counts": {
       "Y12WF": 0,
       "Y14WF": 0,
       "CDTWF": 0
+    },
+    "classes": {
+      "Y12WF": "",
+      "Y14WF": "",
+      "CDTWF": ""
     },
     "names": {
       "Y12WF": [],
@@ -83867,11 +85131,16 @@
     "total": 0
   },
   "february-nac-late-registration-2027-02-12-greater-richmond-convention-center-richmond-va": {
-    "fetched_at": "2026-12-20T02:47:12.762366Z",
+    "fetched_at": "2026-12-20T03:52:03.413993Z",
     "counts": {
       "Y12WF": 0,
       "Y14WF": 0,
       "CDTWF": 0
+    },
+    "classes": {
+      "Y12WF": "",
+      "Y14WF": "",
+      "CDTWF": ""
     },
     "names": {
       "Y12WF": [],
