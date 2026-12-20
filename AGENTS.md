@@ -115,6 +115,7 @@ You are the dedicated fencing AI for Cathy He (何云熙), a 2014-born Y14 Foil 
 8. 家庭钥匙已按用户决定关闭（`video_worker.js` `FAMILY_KEY_REQUIRED = false`，改回 true 即恢复；哈希仍在 R2 `coach/family.json`）。家长端接口因此无鉴权，懂技术的人可调用拿到教练链接。
 9. **GITHUB_TOKEN 会过期/被吊销**（2026-10-01 发生过一次：401 → PDF/附件打不开 + 全部同步静默失败）。健康检查：`curl -X POST https://cathysync.frankataix.workers.dev/ -d '{"action":"read","path":"cathy_data/version.json"}' -H 'Content-Type: application/json'`。恢复：本机 `git credential fill`（protocol=https host=github.com）里的有效 token → `PUT /accounts/{acc}/workers/scripts/cathysync/secrets` 更新 `GITHUB_TOKEN`（cf token 在 `Temp/cf_token.txt`）。注意 gho_ 开头的 OAuth token 也可能过期，复发就换长期 PAT。
 10. **静态审查查不出线上故障**：审查代码前先 curl 三个活接口（read /file /feed），401/403 一眼可见。
+11. **在 Agent 终端里 `git push` 可能挂起**：本机 `GITHUB_TOKEN` 环境变量可能已过期（API 返回 401），`git` 会卡在凭据提示。有效 token 存在 Windows 凭据管理器 `git:https://github.com`（用户 frankataix-gif，`gho_` 开头 OAuth token，会过期）；可用 P/Invoke `CredRead` 读出再 `git push https://frankataix-gif:$token@github.com/frankataix-gif/cathy-fencing.git main`（别把 token 写进 remote URL / 输出）。若该 token 也 401，只能让用户重新授权或提供 PAT。
 
 ## 5. 待做 / 已商定
 
