@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-20T21:04:18Z",
+ "updated_at": "2026-12-20T21:12:45Z",
  "tournaments": {
   "friday-night-fencing-tournamen-2026-12-11-noblesville-in": {
    "ftl_id": "5A310998CA474D5ABD5C26D31FE55BF6",
@@ -350,6 +350,104 @@
    "score": 1.0,
    "events": {},
    "fetched_at": "2026-12-20T21:04:01Z"
+  },
+  "affa---youth-tournament---div--2026-12-06-garwood-nj": {
+   "ftl_id": "835B9379154D4203801FCC6AE6006BB9",
+   "ftl_url": "https://www.fencingtimelive.com/tournaments/eventSchedule/835B9379154D4203801FCC6AE6006BB9",
+   "name": "AFFA - Youth Tournament + Div 2 + Senior Open - Saber",
+   "score": 0.93,
+   "events": {},
+   "fetched_at": "2026-12-20T21:11:48Z"
+  },
+  "youth-epee-tournament-begins-i-2026-12-06-new-york-ny": {
+   "ftl_id": "E63D2B859F5E499FBCC85B6B15702E59",
+   "ftl_url": "https://www.fencingtimelive.com/tournaments/eventSchedule/E63D2B859F5E499FBCC85B6B15702E59",
+   "name": "Fencers Club Youth Epee Cup",
+   "score": 0.9,
+   "events": {},
+   "fetched_at": "2026-12-20T21:11:49Z"
+  },
+  "youth-epee-challenge-tournamen-2026-12-06-rockville-md": {
+   "ftl_id": "FB6C48A31BEC4099AEAF69330DE8FBB0",
+   "ftl_url": "https://www.fencingtimelive.com/tournaments/eventSchedule/FB6C48A31BEC4099AEAF69330DE8FBB0",
+   "name": "DCFC Youth Epee Challenge",
+   "score": 0.9,
+   "events": {},
+   "fetched_at": "2026-12-20T21:11:49Z"
+  },
+  "tri-state-veteran-cup-at-capit-2026-12-06--": {
+   "ftl_id": "F953BE77B8D7460FB640E3AE0AC2815E",
+   "ftl_url": "https://www.fencingtimelive.com/tournaments/eventSchedule/F953BE77B8D7460FB640E3AE0AC2815E",
+   "name": "Tri-State Veteran Cup at Capital Fencing Academy",
+   "score": 1.0,
+   "events": {},
+   "fetched_at": "2026-12-20T21:11:50Z"
+  },
+  "maximum-foil-challenge-tournam-2026-12-06-los-altos-ca": {
+   "ftl_id": "2323F7798CE34BDB9577DE588E104965",
+   "ftl_url": "https://www.fencingtimelive.com/tournaments/eventSchedule/2323F7798CE34BDB9577DE588E104965",
+   "name": "Maximum Foil Challenge SANCTIONED",
+   "score": 0.9,
+   "events": {},
+   "fetched_at": "2026-12-20T21:11:52Z"
+  },
+  "ufa-junior-foil-winter-cup-tou-2026-12-06-canoga-park-ca": {
+   "ftl_id": "5AE015781FDF4C4E951C95B782AEC261",
+   "ftl_url": "https://www.fencingtimelive.com/tournaments/eventSchedule/5AE015781FDF4C4E951C95B782AEC261",
+   "name": "UFA Junior Foil Winter Cup",
+   "score": 1.0,
+   "events": {
+    "JNRWF": {
+     "name": "Junior    Women's Foil",
+     "date": "2026-12-06",
+     "time": "9:00 AM",
+     "status": "Finished at 11:54 AM",
+     "count": 8,
+     "event_id": "DEE24DD6658C4C1385F40DFC8E1EA6FC",
+     "url": "https://www.fencingtimelive.com/events/view/DEE24DD6658C4C1385F40DFC8E1EA6FC"
+    }
+   },
+   "fetched_at": "2026-12-20T21:11:53Z"
+  },
+  "f-a-o-p--north-youth-10-12-foi-2026-12-06-wyncote-pa": {
+   "ftl_id": "4057F4EAEE454E1D92139DAB9C7D0273",
+   "ftl_url": "https://www.fencingtimelive.com/tournaments/eventSchedule/4057F4EAEE454E1D92139DAB9C7D0273",
+   "name": "F.A.O.P. North Youth 10,12 Foils",
+   "score": 1.0,
+   "events": {},
+   "fetched_at": "2026-12-20T21:11:54Z"
+  },
+  "rdf-december-youth-tournament--2026-12-06-des-moines-ia": {
+   "ftl_id": "4F8A3BB7F76F4BFDB8709A8267C7FF27",
+   "ftl_url": "https://www.fencingtimelive.com/tournaments/eventSchedule/4F8A3BB7F76F4BFDB8709A8267C7FF27",
+   "name": "RDF December Youth (HYC #2)",
+   "score": 0.9,
+   "events": {},
+   "fetched_at": "2026-12-20T21:11:55Z"
+  },
+  "njfa---div--3-and-y8-y14-epee--2026-12-08-maplewood-nj": {
+   "ftl_id": "73D2BB055A9640C9B817896709825742",
+   "ftl_url": "https://www.fencingtimelive.com/tournaments/eventSchedule/73D2BB055A9640C9B817896709825742",
+   "name": "NJFA - Div. 3 and Y8-Y14 Epee",
+   "score": 1.0,
+   "events": {},
+   "fetched_at": "2026-12-20T21:11:56Z"
+  },
+  "njfa---div--3-and-y8-y14-saber-2026-12-09-maplewood-nj": {
+   "ftl_id": "879AEEC8CA754E308C3A456E6CDFC645",
+   "ftl_url": "https://www.fencingtimelive.com/tournaments/eventSchedule/879AEEC8CA754E308C3A456E6CDFC645",
+   "name": "NJFA - Div. 3 and Y8-Y14 Saber",
+   "score": 1.0,
+   "events": {},
+   "fetched_at": "2026-12-20T21:11:57Z"
+  },
+  "finals-week-foil-frenzy-tourna-2026-12-09-east-lansing-mi": {
+   "ftl_id": "46F5D7CFC667430C9B78A8A531656072",
+   "ftl_url": "https://www.fencingtimelive.com/tournaments/eventSchedule/46F5D7CFC667430C9B78A8A531656072",
+   "name": "Finals Week Foil Frenzy",
+   "score": 1.0,
+   "events": {},
+   "fetched_at": "2026-12-20T21:11:57Z"
   }
  }
 }

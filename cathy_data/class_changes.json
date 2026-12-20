@@ -1,0 +1,21 @@
+{
+  "updated_at": "2026-12-20T21:10:11Z",
+  "changes": {
+    "miles-chamley-watson-cup-ryc-r-2027-02-05-rhode-island-convention-center-providence-ri": {
+      "name": "Miles Chamley-Watson Cup RYC/RJCC/ROC",
+      "url": "https://member.usfencing.org/details/tournaments/12243",
+      "Y14WF": {
+        "cur": "B2",
+        "prev": "C2",
+        "at": "2026-12-20T21:09:42Z",
+        "up": true,
+        "hist": [
+          {
+            "c": "B2",
+            "at": "2026-12-20T21:09:42Z"
+          }
+        ]
+      }
+    }
+  }
+}
