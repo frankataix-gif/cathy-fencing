@@ -1168,7 +1168,7 @@
 <script>
 const DATA_UPDATED = '2026-12-20T14:22:34Z';
 // 客户端版本号：与 cathy_data/version.json 对应；只有我主动推送（代码或数据）时才变化
-const APP_VERSION = '2026-12-20T19:25:00Z';
+const APP_VERSION = '2026-12-20T19:45:00Z';
 const CATHY_SYNC_WORKER_URL = 'https://cathysync.frankataix.workers.dev/';
 const CATHY_VIDEO_WORKER_URL = 'https://cathyvideos.frankataix.workers.dev';
 // 家庭钥匙：打开「设置链接」(网址 #fk=...) 时存到本机；只存本机，不同步到 GitHub
@@ -6468,20 +6468,30 @@ function circuitLabel(c) {
       const closedStyle = effStatus === 'closed' ? 'opacity:0.65;' : '';
       const regTracked = t.reg_status === 'registered' || t.reg_status === 'waitlist';
       const considered = !regTracked && isConsidered(t.id);
+      const decisionBadge = t.reg_status === 'registered'
+        ? '<span style="display:inline-flex; align-items:center; gap:4px; background:#16a34a; color:#fff; font-weight:800; font-size:0.95rem; padding:4px 12px; border-radius:999px; white-space:nowrap;">✅ 已报名</span>'
+        : t.reg_status === 'waitlist'
+          ? '<span style="display:inline-flex; align-items:center; gap:4px; background:#d97706; color:#fff; font-weight:800; font-size:0.95rem; padding:4px 12px; border-radius:999px; white-space:nowrap;">⏳ 等位中</span>'
+          : considered
+            ? '<span style="display:inline-flex; align-items:center; gap:4px; background:#f59e0b; color:#fff; font-weight:800; font-size:0.95rem; padding:4px 12px; border-radius:999px; white-space:nowrap;">🤔 考虑中</span>'
+            : '';
+      const decisionAccent = t.reg_status === 'registered' ? '#16a34a' : (regTracked || considered ? '#f59e0b' : '');
+      if (decisionAccent) card.style.boxShadow = 'inset 5px 0 0 ' + decisionAccent;
       const metaLine = `<div style="display:flex; justify-content:space-between; align-items:flex-start; gap:12px; flex-wrap:wrap; color:var(--gray); font-size:0.8rem; margin-top:6px;">
           <div>${formatDate(t.start, t.end)} · ${t.city}, ${t.state}</div>
           <div style="white-space:nowrap;">~${t.distance_km}km${travelText ? ' · ' + travelText : ''}</div>
         </div>`;
 
       card.innerHTML = `
-        <div class="card-header" style="${closedStyle}">
-          <div class="card-title">${escapeHtml(t.name)}</div>
+        <div class="card-header" style="align-items:center; gap:10px;">
+          <div style="display:flex; align-items:center; gap:10px; flex-wrap:wrap; min-width:0;">
+            ${decisionBadge}
+            <div class="card-title" style="${closedStyle}">${escapeHtml(t.name)}</div>
+          </div>
           <span class="status ${st.class}">${st.text}</span>
         </div>
         ${metaLine}
         <div class="tags" style="margin-top:10px;">
-          ${regTag}
-          ${considered ? '<span class="tag" style="background:#fef3c7;color:#92400e;font-weight:700;" title="已归类到「报名 → 考虑」清单">🤔 考虑中</span>' : ''}
           ${waitPosTag}
           ${promotedTag}
           ${endedTag}
