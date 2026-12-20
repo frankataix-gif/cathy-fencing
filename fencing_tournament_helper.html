@@ -47,8 +47,7 @@
       background: linear-gradient(135deg, var(--primary), var(--primary-dark));
       color: white;
       padding: 10px 16px;
-      position: -webkit-sticky;
-      position: sticky; top: 0; z-index: 101;
+      position: relative; z-index: 10;
       box-shadow: 0 2px 8px rgba(0,0,0,0.1);
       display: flex; align-items: flex-start; justify-content: space-between;
       gap: 12px;
@@ -71,6 +70,7 @@
       position: -webkit-sticky;
       position: sticky;
       top: 0;
+      top: env(safe-area-inset-top, 0px);
       z-index: 100;
     }
     .tabs-inner {
@@ -615,7 +615,7 @@
 
   <div class="tabs" id="tabs">
     <div class="tabs-inner">
-      <button class="tab active" data-tab="tournaments">赛事</button>
+      <button class="tab active" data-tab="tournaments">USA</button>
       <button class="tab" data-tab="cathydata">报名</button>
       <button class="tab" data-tab="videos">视频</button>
       <button class="tab" data-tab="profile">我的</button>
@@ -634,7 +634,6 @@
     <div class="sub-tabs" style="display:flex; gap:8px; margin-bottom:12px; border-bottom:1px solid #e5e7eb; padding-bottom:8px;">
       <button class="btn active" data-subtab="tournaments" style="padding:4px 12px; font-size:0.8rem;">USA Fencing</button>
       <button class="btn secondary" data-subtab="results" style="padding:4px 12px; font-size:0.8rem;">成绩</button>
-      <button class="btn secondary" data-subtab="coach" style="padding:4px 12px; font-size:0.8rem;">历程</button>
       <button class="btn secondary" data-subtab="membership" style="padding:4px 12px; font-size:0.8rem;">会员</button>
     </div>
 
@@ -751,13 +750,6 @@
       </div>
     </div>
 
-    <div id="sub-tab-coach" class="fencing-sub-content" style="display:none;">
-      <div class="card">
-        <h2 style="margin-bottom:12px;">🗺️ Cathy 击剑之路 / Fencing Journey</h2>
-        <p style="font-size:0.8rem; color:var(--gray); margin-bottom:12px;">AI 根据全部赛事数据自动整理的生涯档案——教练打开链接即可一页读懂 Cathy 的击剑经历。</p>
-        <div id="coach-body" style="font-size:0.9rem; color:var(--dark);">加载中…</div>
-      </div>
-    </div>
   </div>
 
   <div id="tab-videos" class="tab-content">
@@ -864,7 +856,7 @@
           <h3 style="margin:0;">考虑 · 感兴趣，还在考虑要不要报名</h3>
           <span id="consider-count" style="font-size:0.8rem; color:#6b7280;"></span>
         </div>
-        <div style="font-size:0.75rem; color:#9ca3af; margin-bottom:10px;">在「赛事」页点「🤔 考虑」归类到这里；一旦已报名 / 等位会自动移出</div>
+        <div style="font-size:0.75rem; color:#9ca3af; margin-bottom:10px;">在「USA」页点「🤔 考虑」归类到这里；一旦已报名 / 等位会自动移出</div>
         <div id="consider-list"></div>
       </div>
     </div>
@@ -1127,6 +1119,12 @@
       </div>
     </div>
 
+    <div class="card" id="my-journey-view">
+      <h2 style="margin-bottom:8px;">🗺️ 历程 / Fencing Journey</h2>
+      <p style="font-size:0.8rem; color:var(--gray); margin-bottom:12px;">中国、欧洲、美国全部比赛记录与生涯档案——教练打开链接即可一页读懂 Cathy 的击剑经历。</p>
+      <div id="coach-body" style="font-size:0.9rem; color:var(--dark);">加载中…</div>
+    </div>
+
     <div class="card" id="my-settings-view" style="display:none;">
       <button class="btn secondary" id="my-back-settings" style="padding:4px 12px; font-size:0.8rem; margin-bottom:12px;">‹ 返回</button>
       <h3 style="margin-bottom:12px;">设置</h3>
@@ -1178,7 +1176,7 @@
 <script>
 const DATA_UPDATED = '2026-12-20T14:22:34Z';
 // 客户端版本号：与 cathy_data/version.json 对应；只有我主动推送（代码或数据）时才变化
-const APP_VERSION = '2026-12-20T20:25:00Z';
+const APP_VERSION = '2026-12-20T21:05:00Z';
 const CATHY_SYNC_WORKER_URL = 'https://cathysync.frankataix.workers.dev/';
 const CATHY_VIDEO_WORKER_URL = 'https://cathyvideos.frankataix.workers.dev';
 // 家庭钥匙：打开「设置链接」(网址 #fk=...) 时存到本机；只存本机，不同步到 GitHub
@@ -1205,8 +1203,7 @@ function showAppUpdateBanner() {
   document.body.appendChild(banner);
   const h = banner.offsetHeight;
   document.body.style.paddingTop = h + 'px';
-  if (header) header.style.top = h + 'px';
-  if (tabs) tabs.style.top = (h + headerH) + 'px';
+  if (tabs) tabs.style.top = h + 'px';
   document.getElementById('sw-update-btn').addEventListener('click', async (ev) => {
     const btn = ev.currentTarget;
     if (typeof _upUnsafe === 'function' && _upUnsafe() && !confirm('有视频还没存到本地，现在更新会中断它的上传。确定更新？')) return;
@@ -7699,9 +7696,10 @@ ${qaRows || '（暂无）'}
   let showCompletedTasks = getUIFromLocal('cathy_show_completed_tasks', 'false') === 'true';
 
   function setFencingSubTab(tab) {
+    if (!['tournaments', 'membership', 'results'].includes(tab)) tab = 'tournaments';
     currentFencingSubTab = tab;
     saveUIToLocal('cathy_fencing_subtab', tab);
-    const subs = ['tournaments', 'membership', 'results', 'coach'];
+    const subs = ['tournaments', 'membership', 'results'];
     subs.forEach(s => {
       const el = document.getElementById('sub-tab-' + s);
       const btn = document.querySelector('#tab-tournaments .sub-tabs button[data-subtab="' + s + '"]');
@@ -7716,7 +7714,6 @@ ${qaRows || '（暂无）'}
       updateMapMarkers();
     }
     if (tab === 'results') loadResultsView();
-    if (tab === 'coach') loadJourneyView();
   }
 
   function setCathydataSubTab(tab) {
@@ -7796,6 +7793,7 @@ ${qaRows || '（暂无）'}
       if (currentTab === 'tournaments') setFencingSubTab(currentFencingSubTab);
       if (currentTab === 'videos') renderVideoPage();
       if (currentTab === 'cathydata') setCathydataSubTab(currentCathySubTab);
+      if (currentTab === 'profile') loadJourneyView();
     });
   }
 
@@ -7816,6 +7814,7 @@ ${qaRows || '（暂无）'}
     if (currentTab === 'tournaments') setFencingSubTab(currentFencingSubTab);
     else if (currentTab === 'videos') renderVideoPage();
     else if (currentTab === 'cathydata') setCathydataSubTab(currentCathySubTab);
+    else if (currentTab === 'profile') loadJourneyView();
   }
 
   function mapViewActive() {
@@ -7993,17 +7992,21 @@ ${qaRows || '（暂无）'}
   function initProfile() {
     // 我的：主页 ↔ 设置子页
     const mainView = document.getElementById('my-main-view');
+    const journeyView = document.getElementById('my-journey-view');
     const settingsView = document.getElementById('my-settings-view');
     document.getElementById('my-open-settings')?.addEventListener('click', () => {
       if (mainView) mainView.style.display = 'none';
+      if (journeyView) journeyView.style.display = 'none';
       if (settingsView) settingsView.style.display = 'block';
       window.scrollTo(0, 0);
     });
     document.getElementById('my-back-settings')?.addEventListener('click', () => {
       if (settingsView) settingsView.style.display = 'none';
       if (mainView) mainView.style.display = 'block';
+      if (journeyView) journeyView.style.display = 'block';
     });
     initVault();
+    loadJourneyView();
   }
 
   function initGDrive() {
@@ -8070,10 +8073,6 @@ ${qaRows || '（暂无）'}
 
     const modalInput = document.getElementById('base-city-modal-input');
     if (modalInput) modalInput.addEventListener('keypress', (e) => { if (e.key === 'Enter') saveBaseCity(); });
-
-    const header = document.querySelector('.header');
-    const tabs = document.getElementById('tabs');
-    if (header && tabs) tabs.style.top = header.offsetHeight + 'px';
   }
 
   function initPullToRefresh() {
@@ -8731,7 +8730,7 @@ ${qaRows || '（暂无）'}
     const past = all.filter(t => (t.end || t.start || '') < today).sort((a, b) => (b.start || '').localeCompare(a.start || ''));
     if (countEl) countEl.textContent = `考虑中 ${active.length} 场` + (past.length ? ` · 已结束 ${past.length} 场` : '');
     if (!all.length) {
-      listEl.innerHTML = `<div class="empty-state">还没有在考虑的赛事<br>去「赛事」页点「🤔 考虑」把感兴趣的比赛归类到这里</div>`;
+      listEl.innerHTML = `<div class="empty-state">还没有在考虑的赛事<br>去「USA」页点「🤔 考虑」把感兴趣的比赛归类到这里</div>`;
       return;
     }
     let html = active.length ? active.map(renderConsiderTournamentItem).join('') : `<div class="empty-state">没有进行中的考虑中赛事</div>`;
