@@ -1202,7 +1202,7 @@
 <script>
 const DATA_UPDATED = '2026-12-20T21:12:51Z';
 // 客户端版本号：与 cathy_data/version.json 对应；只有我主动推送（代码或数据）时才变化
-const APP_VERSION = '2026-12-20T22:46:00Z';
+const APP_VERSION = '2026-12-20T23:05:00Z';
 const CATHY_SYNC_WORKER_URL = 'https://cathysync.frankataix.workers.dev/';
 const CATHY_VIDEO_WORKER_URL = 'https://cathyvideos.frankataix.workers.dev';
 // 家庭钥匙：打开「设置链接」(网址 #fk=...) 时存到本机；只存本机，不同步到 GitHub
@@ -8951,6 +8951,21 @@ ${qaRows || '（暂无）'}
     } catch (err) {}
   }
 
+  function _scNextDay(iso) {
+    const d = new Date(iso + 'T00:00:00Z');
+    d.setUTCDate(d.getUTCDate() + 1);
+    return d.toISOString().slice(0, 10);
+  }
+  // 两段假期之间只有周末（周六/周日）才允许并成一条连续假期
+  function _scGapIsWeekend(endIso, startIso) {
+    let cur = _scNextDay(endIso);
+    while (cur < startIso) {
+      const w = new Date(cur + 'T00:00:00Z').getUTCDay();
+      if (w !== 0 && w !== 6) return false;
+      cur = _scNextDay(cur);
+    }
+    return true;
+  }
   async function loadSchoolCalendar() {
     try {
       const res = await fetch('cathy_data/school_calendar.json', { cache: 'no-cache' });
@@ -8963,7 +8978,7 @@ ${qaRows || '（暂无）'}
         sources.forEach(s => { if (s.from && d >= s.from) u = s.url; });
         return u;
       };
-      schoolCalendarEvents = list.filter(ev => ev && ev.date && ev.title).map(ev => ({
+      const base = list.filter(ev => ev && ev.date && ev.title).map(ev => ({
         id: 'school_' + ev.date + (ev.end ? '_' + ev.end : ''),
         title: ev.title,
         date: ev.date,
@@ -8974,6 +8989,38 @@ ${qaRows || '（暂无）'}
         description: ev.en && ev.en !== ev.title ? ev.en : null,
         url: ev.url || pdfOf(ev.date)
       }));
+      // 学校关闭 / 假期 / 不上课：被周末隔开的（如 Pro-D 周五 + 家庭日周一、春假 + 耶稣受难日 + 复活节周一）
+      // 并成一条连续假期条，周末本身也不上课
+      const isHoliday = e => ['closed', 'break', 'no_class'].includes(e.schoolCat);
+      const spans = [];
+      base.filter(isHoliday)
+        .map(e => ({ start: e.date, end: e.end || e.date, items: [e] }))
+        .sort((a, b) => a.start.localeCompare(b.start))
+        .forEach(h => {
+          const last = spans[spans.length - 1];
+          if (last && _scGapIsWeekend(last.end, h.start)) {
+            if (h.end > last.end) last.end = h.end;
+            last.items.push(...h.items);
+          } else spans.push(h);
+        });
+      const holidayEvents = spans.map(s => {
+        if (s.items.length === 1) return s.items[0];
+        const first = s.items[0];
+        const extras = s.items.slice(1).map(x => x.title.split(' · ')[0]);
+        return {
+          id: 'school_' + s.start + '_' + s.end,
+          title: `${first.title}（含 ${extras.join('、')}）`,
+          date: s.start,
+          end: s.end,
+          type: 'school',
+          _school: true,
+          schoolCat: s.items.some(x => x.schoolCat === 'break') ? 'break' : first.schoolCat,
+          description: s.items.map(x => x.description).filter(Boolean).join(' / ') || null,
+          url: first.url || null
+        };
+      });
+      schoolCalendarEvents = holidayEvents.concat(base.filter(e => !isHoliday(e)))
+        .sort((a, b) => a.date.localeCompare(b.date));
       renderSchedule();
     } catch (err) {}
   }

@@ -1,5 +1,5 @@
 // Service Worker for Cathy Fencing PWA
-const CACHE_NAME = 'cathy-fencing-v37';
+const CACHE_NAME = 'cathy-fencing-v38';
 const ASSETS = [
   './cathy_avatar.jpg',
   './manifest.json',
