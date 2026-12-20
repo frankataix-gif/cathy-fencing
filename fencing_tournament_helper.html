@@ -1200,7 +1200,7 @@
 <script>
 const DATA_UPDATED = '2026-12-20T19:56:51Z';
 // 客户端版本号：与 cathy_data/version.json 对应；只有我主动推送（代码或数据）时才变化
-const APP_VERSION = '2026-12-20T22:15:00Z';
+const APP_VERSION = '2026-12-20T22:40:00Z';
 const CATHY_SYNC_WORKER_URL = 'https://cathysync.frankataix.workers.dev/';
 const CATHY_VIDEO_WORKER_URL = 'https://cathyvideos.frankataix.workers.dev';
 // 家庭钥匙：打开「设置链接」(网址 #fk=...) 时存到本机；只存本机，不同步到 GitHub
@@ -6080,7 +6080,7 @@ function circuitLabel(c) {
   }
 
   function initFilters() {
-    const regs = ['全部','推荐Cathy','未报名','已报名','等位','考虑','未决定'];
+    const regs = ['全部','推荐Cathy','未报名'];
     const regions = ['全部','1','2','3','4','5','6'];
     const ages = ['全部','Y12','Y14','CDT','JNR'];
     const circuits = [
@@ -6133,15 +6133,9 @@ function circuitLabel(c) {
   }
 
   function matchesReg(t, reg) {
-    const rs = t.reg_status;
-    const tracked = rs === 'registered' || rs === 'waitlist';
+    const tracked = t.reg_status === 'registered' || t.reg_status === 'waitlist';
     if (reg === '推荐Cathy') return !!t.cathy_recommended;
     if (reg === '未报名') return !tracked;
-    if (reg === '已报名') return rs === 'registered';
-    if (reg === '等位') return rs === 'waitlist';
-    if (reg === '考虑') return isConsidered(t.id) && !tracked;
-    if (reg === '已决') return tracked || isConsidered(t.id);
-    if (reg === '未决定') return !tracked && !isConsidered(t.id);
     return true;
   }
 
