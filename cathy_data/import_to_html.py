@@ -11,6 +11,7 @@ import re
 import shutil
 from datetime import datetime, timezone
 from pathlib import Path
+from zoneinfo import ZoneInfo
 
 try:
     import json5
@@ -153,6 +154,46 @@ def attach_live_url(merged):
             t["live_url"] = url
 
 
+def attach_deadlines(merged):
+    """把详情页 Timeline 里的截止日写到赛事对象（reg_open / entry_deadline / late_entry_deadline）。"""
+    counts = load_entry_counts()
+    by_url = {}
+    for v in counts.values():
+        if isinstance(v, dict) and v.get("url") and v.get("deadlines"):
+            u = v["url"].rstrip("/")
+            if u not in by_url or (v.get("fetched_at") or "") > (by_url[u].get("fetched_at") or ""):
+                by_url[u] = v
+    for t in merged:
+        data = counts.get(t["id"])
+        if (not data or not data.get("deadlines")) and t.get("url"):
+            data = by_url.get(t["url"].rstrip("/"))
+        dl = (data or {}).get("deadlines") or {}
+        t["reg_open"] = dl.get("reg_open", "")
+        t["entry_deadline"] = dl.get("entry_deadline", "")
+        t["late_entry_deadline"] = dl.get("late_entry_deadline", "")
+
+
+def effective_status(t, today):
+    """按今天的日期（温哥华）判定报名状态：截止日过了就不能再显示可报名。"""
+    start = t.get("start") or ""
+    reg_open = t.get("reg_open") or ""
+    ed = t.get("entry_deadline") or ""
+    ld = t.get("late_entry_deadline") or ""
+    if reg_open and today < reg_open:
+        return "not_yet_open"
+    if ed or ld:
+        if start and today >= start:
+            return "closed"
+        if ld:
+            if today > ld:
+                return "closed"
+            return "late" if (ed and today > ed) else "open"
+        return "open" if today <= ed else "closed"
+    if start and today >= start:
+        return "closed"
+    return t.get("status") or "not_yet_open"
+
+
 def get_lat_lng(city, state):
     key = f"{city}, {state}".strip()
     if key in CITY_COORDS:
@@ -226,13 +267,19 @@ def parse_age_groups(name, circuits):
     return ages
 
 
-def parse_status(action):
-    a = action.lower()
-    if "closed" in a:
+def parse_status(action, name=""):
+    a = (action or "").lower()
+    n = (name or "").lower()
+    # 先判负面：名字里本身可能带 "Open"（如 "... Open Registration periods have not been set."）
+    if "not been set" in n or "registration opens on" in n:
+        return "not_yet_open"
+    if "closed" in a or "registration closed" in n:
         return "closed"
-    if "late" in a:
+    if "late" in a or "late registration" in n:
         return "late"
-    if "open registration" in a or "register now" in a:
+    if "happening now" in n or "see preview" in a or "begins in" in n:
+        return "closed"
+    if "open registration closes" in n or "open registration" in a or "register now" in a:
         return "open"
     if "not been set" in a or "view details" in a or "see preview" in a:
         return "not_yet_open"
@@ -285,7 +332,7 @@ def generate_tournaments_from_csv():
             ages = parse_age_groups(clean_name, circuits)
             size = infer_size(circuits)
             difficulty = infer_difficulty(circuits)
-            status = parse_status(r.get("action", ""))
+            status = parse_status(r.get("action", ""), raw_name)
 
             # use raw CSV location for city/state
             loc = r.get("location", "")
@@ -365,7 +412,9 @@ def quote(val):
 def obj_to_str(obj):
     fields = ["id", "name", "start", "end", "city", "state", "region", "lat", "lng",
               "circuits", "age_groups", "weapons", "size", "difficulty", "recommended", "status", "notes", "url", "live_url", "cathy_entries"]
+    extra = ["reg_open", "entry_deadline", "late_entry_deadline"]
     parts = [f"{k}:{quote(obj[k])}" for k in fields if k in obj]
+    parts += [f"{k}:{quote(obj[k])}" for k in extra if obj.get(k)]
     return "  { " + ", ".join(parts) + " }"
 
 
@@ -420,7 +469,10 @@ def _merge_into(old, t):
     if old.get("lat") == 0 and t["lat"]:
         old["lat"] = t["lat"]
         old["lng"] = t["lng"]
-    if old.get("status") in ("not_yet_open", "open") and t["status"] in ("late", "closed"):
+    # 来自最新 CSV 抓取的记录，状态以它为准（随后还会按截止日重算）
+    if t.get("url") and t.get("status"):
+        old["status"] = t["status"]
+    elif old.get("status") in ("not_yet_open", "open") and t.get("status") in ("late", "closed"):
         old["status"] = t["status"]
     if not old.get("url") and t.get("url"):
         old["url"] = t["url"]
@@ -493,6 +545,10 @@ def main():
     attach_cathy_entries(imported)
     merged = merge(existing, imported)
     attach_live_url(merged)
+    attach_deadlines(merged)
+    today = datetime.now(ZoneInfo("America/Vancouver")).strftime("%Y-%m-%d")
+    for t in merged:
+        t["status"] = effective_status(t, today)
     update_html(merged)
     save_city_coords()
 

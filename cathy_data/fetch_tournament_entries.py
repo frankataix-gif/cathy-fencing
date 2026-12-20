@@ -83,6 +83,46 @@ def save_links(links):
     LINKS.write_text(json.dumps(links, ensure_ascii=False, indent=2), encoding="utf-8")
 
 
+MONTHS = {
+    "jan": 1, "feb": 2, "mar": 3, "apr": 4, "may": 5, "jun": 6,
+    "jul": 7, "aug": 8, "sep": 9, "oct": 10, "nov": 11, "dec": 12,
+}
+
+DEADLINE_LABELS = {
+    "Registration Opens": "reg_open",
+    "Entry Deadline": "entry_deadline",
+    "Late Entry Deadline": "late_entry_deadline",
+}
+
+
+def _parse_usa_date(txt):
+    """'Dec 28, 2026 11:59pm PST' -> '2026-12-28'."""
+    m = re.search(r"([A-Za-z]{3})\s+(\d{1,2}),\s*(\d{4})", txt or "")
+    if not m:
+        return ""
+    mon = MONTHS.get(m.group(1).lower())
+    if not mon:
+        return ""
+    return f"{m.group(3)}-{mon:02d}-{int(m.group(2)):02d}"
+
+
+def parse_deadlines(detail_html):
+    """从详情页 Timeline 解析报名相关截止日（只保留日期，太平洋时间）。"""
+    out = {}
+    try:
+        doc = lh.fromstring(detail_html)
+    except Exception:
+        return out
+    for d in doc.xpath('//div[contains(@class, "deadline")]'):
+        txt = " ".join(d.text_content().split())
+        for label, key in DEADLINE_LABELS.items():
+            if txt.startswith(label + " "):
+                dt = _parse_usa_date(txt[len(label):])
+                if dt:
+                    out[key] = dt
+    return out
+
+
 def parse_live_url(html):
     try:
         doc = lh.fromstring(html)
@@ -236,7 +276,8 @@ def process_tournament(t, cache, links, ttl_hours, force, fetch_names=True):
         if fetched_at:
             try:
                 ft = datetime.fromisoformat(fetched_at.replace("Z", "+00:00"))
-                if now - ft < timedelta(hours=ttl_hours):
+                # 缺 deadlines 的旧缓存也重新抓一次，补齐报名截止日
+                if now - ft < timedelta(hours=ttl_hours) and "deadlines" in cached:
                     # Live link is cheap to refresh; if we already have it, keep it.
                     live_url = links.get(tid) if links else None
                     if cached.get("url") != url:
@@ -250,6 +291,7 @@ def process_tournament(t, cache, links, ttl_hours, force, fetch_names=True):
         return tid, None, None
     info = parse_event_info(detail_html)
     live_url = parse_live_url(detail_html)
+    deadlines = parse_deadlines(detail_html)
 
     if info is None:
         return tid, None, live_url
@@ -276,6 +318,7 @@ def process_tournament(t, cache, links, ttl_hours, force, fetch_names=True):
         "classes": classes,
         "names": names,
         "total": total,
+        "deadlines": deadlines,
     }
     return tid, entry, live_url
 
@@ -294,8 +337,11 @@ def main():
         return
 
     tournaments = extract_tournaments_from_html(HTML)
-    # Skip not_yet_open tournaments to avoid wasted detail fetches.
-    rows = [t for t in tournaments if t.get("url") and t.get("status") != "not_yet_open"]
+    # Skip not_yet_open tournaments and already-started ones (报名已截止):
+    # they have no useful entrant/deadline data to refresh.
+    today = datetime.now(timezone.utc).strftime("%Y-%m-%d")
+    rows = [t for t in tournaments if t.get("url") and t.get("status") != "not_yet_open"
+            and (t.get("start") or "9999-12-31") > today]
     if args.limit:
         rows = rows[:args.limit]
 
