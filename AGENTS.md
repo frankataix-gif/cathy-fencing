@@ -39,7 +39,7 @@ You are the dedicated fencing AI for Cathy He (何云熙), a 2014-born Y14 Foil 
 ## 2. 功能总览
 
 ### 赛事
-- USA Fencing 赛事列表 + 地图（筛选：全部 / 推荐 Cathy / 未报名 / 已报名 / 等位；第二层 Region / Circuit 颜色），报名人数、live 链接、距离与车程。
+- USA Fencing 赛事列表 + 地图（筛选：全部 / 推荐 Cathy / 未报名；第二层 Region / Circuit 颜色），报名人数、live 链接、距离与车程。
 - **报名状态按时计算**（`effectiveStatus`：JS 与 `import_to_html.py` 的 `effective_status` 同一规则，按温哥华日期）：`today < reg_open` → 未开放；`entry_deadline < today <= late_entry_deadline` → Late 报名；过了 `late_entry_deadline` 或 `today >= start` → 已截止（无截止日数据时开赛后也算已截止）。截止日来自赛事详情页 Timeline，由 `fetch_tournament_entries.py` 写入 `entry_counts.json` 的 `deadlines`（`reg_open` / `entry_deadline` / `late_entry_deadline`，日期），`import_to_html.py` 再写入 TOURNAMENTS。**已过截止日不会显示「可报名」也不进推荐；已截止的赛事在列表里排到最后（组内按日期倒序）。**
 - **「推荐 Cathy」规则**：花剑（Foil）+ 年龄组符合（`cathyAgeGroupsAt`）+ 状态为 open + 排除小型赛事（`size === 'small'`：没有 SYC/NAC/RJCC/ROC 的 Local / 纯 RYC 赛事）+ 排除国际赛事（`isInternationalEvent`：名称含 FIE / EFC / World Cup / Grand Prix / International / Satellite / Zonal / Pan Am / World Champ / Coupe du Monde / European；Cathy 参加不了）；推荐原因按距离（≤100km 本地）与赛事级别（NAC/ROC=4、SYC=3、RJCC/RCC=2、RYC=1、Local=0）分级。（逻辑在 `fencing_tournament_helper.html` 的 `isCathyRecommended` / `recommendReason`）
 - **选手名单信息（2026-12-20 起）**：`fetch_tournament_entries.py` 抓 USA Fencing 详情页/entrants 接口后，`entry_counts.json` 每条含 `classes`（Possible 级别）、`spots`（`{cap, open}`：Open Spots=0 即满员，只能等位）、`names`（`name / club / division / member_num / status / rating / country?`；rating 形如 A26；country 仅非 US 才写）；`class_changes.json` 记录组别级别变化（`{cur, prev, at, up, hist}`，只有真的变化才建记录）；`import_to_html.py` 把 `rating_summary`（各评级人数 + 平均评级）、`spots`、`upgrades` 写进 HTML 的 `cathy_entries`。
