@@ -367,6 +367,39 @@
       background: rgba(0,0,0,0.5); z-index: 1000;
       display: none; align-items: center; justify-content: center;
     }
+    #travel-modal-overlay {
+      position: fixed; top: 0; left: 0; right: 0; bottom: 0;
+      background: rgba(0,0,0,0.5); z-index: 1000;
+      display: none; align-items: center; justify-content: center; padding: 12px; box-sizing: border-box;
+    }
+    #travel-modal {
+      background: white; border-radius: 12px; width: min(96%, 560px);
+      max-height: 90vh; display: flex; flex-direction: column;
+      box-shadow: 0 10px 40px rgba(0,0,0,0.2);
+    }
+    #travel-modal-header {
+      padding: 14px 16px; border-bottom: 1px solid #e5e7eb;
+      display: flex; justify-content: space-between; align-items: center; gap: 8px;
+      font-weight: 700;
+    }
+    #travel-modal-header button { background: none; border: none; font-size: 1.4rem; cursor: pointer; color: var(--gray); line-height: 1; }
+    #travel-modal-body { padding: 14px 16px; overflow-y: auto; flex: 1; font-size: 0.86rem; }
+    .travel-card { border: 1px solid #e5e7eb; border-radius: 10px; padding: 12px; margin-top: 10px; background: #fff; }
+    .travel-card h4 { margin: 0 0 6px; font-size: 0.95rem; display: flex; align-items: center; gap: 6px; flex-wrap: wrap; }
+    .travel-badge { font-size: 0.7rem; font-weight: 600; padding: 2px 8px; border-radius: 10px; background: #dcfce7; color: #166534; }
+    .travel-badge.alt { background: #eff6ff; color: #1d4ed8; }
+    .travel-kv { display: flex; flex-direction: column; gap: 4px; color: #374151; line-height: 1.55; }
+    .travel-kv .muted { color: #6b7280; font-size: 0.78rem; }
+    .travel-links { display: flex; gap: 6px; flex-wrap: wrap; margin-top: 8px; }
+    .travel-links a, .travel-links button { padding: 4px 10px; font-size: 0.78rem; text-decoration: none; border-radius: 8px; }
+    .travel-hotel { display: flex; align-items: center; gap: 8px; padding: 8px 0; border-bottom: 1px solid #f1f5f9; }
+    .travel-hotel:last-child { border-bottom: none; }
+    .travel-hotel .rank { width: 22px; height: 22px; border-radius: 50%; background: #f1f5f9; color: #475569; display: flex; align-items: center; justify-content: center; font-size: 0.75rem; font-weight: 700; flex-shrink: 0; }
+    .travel-hotel .info { flex: 1; min-width: 0; }
+    .travel-hotel .name { font-weight: 600; word-break: break-word; }
+    .travel-hotel .dist { font-size: 0.75rem; color: #6b7280; }
+    .travel-hotel a { font-size: 0.75rem; padding: 3px 8px; text-decoration: none; white-space: nowrap; }
+    .travel-note { color: #6b7280; font-size: 0.75rem; margin-top: 10px; line-height: 1.5; }
 
     .result-card { background:white; border-radius:12px; padding:14px; margin-bottom:12px; box-shadow:0 1px 3px rgba(0,0,0,0.06); }
     .result-card h3 { margin:0 0 6px; font-size:1rem; }
@@ -1079,7 +1112,7 @@
 <script>
 const DATA_UPDATED = '2026-12-20T04:00:53Z';
 // 客户端版本号：与 cathy_data/version.json 对应；只有我主动推送（代码或数据）时才变化
-const APP_VERSION = '2026-12-20T06:21:00Z';
+const APP_VERSION = '2026-12-20T07:06:00Z';
 const CATHY_SYNC_WORKER_URL = 'https://cathysync.frankataix.workers.dev/';
 const CATHY_VIDEO_WORKER_URL = 'https://cathyvideos.frankataix.workers.dev';
 // 家庭钥匙：打开「设置链接」(网址 #fk=...) 时存到本机；只存本机，不同步到 GitHub
@@ -1237,6 +1270,9 @@ const CITY_COORDS = {
   'New York, NY': [40.71, -74.01],
   'Toronto, ON': [43.65, -79.38]
 };
+
+// 美加有定期航班的大/中型机场（OurAirports）：[IATA, 名称, 城市, 州/省, 纬度, 经度]
+const TRAVEL_AIRPORTS = [["YBY","Bonnyville Airport","Bonnyville","AB",54.304,-110.744],["YEG","Edmonton Intl Airport","Edmonton","AB",53.31,-113.58],["YLL","Lloydminster Airport","Lloydminster","AB",53.309,-110.073],["YMM","Fort McMurray Intl Airport","Fort McMurray","AB",56.653,-111.222],["YOJ","High Level Airport","High Level","AB",58.621,-117.165],["YPE","Peace River Airport","Peace River","AB",56.227,-117.447],["YPY","Fort Chipewyan Airport","Fort Chipewyan","AB",58.767,-111.117],["YQL","Lethbridge County Airport","Lethbridge","AB",49.63,-112.8],["YQU","Grande Prairie Airport","Grande Prairie","AB",55.18,-118.885],["YXH","Medicine Hat Rgnl Airport","Medicine Hat","AB",50.019,-110.721],["YYC","Calgary Intl Airport","Calgary","AB",51.119,-114.01],["YZU","Whitecourt Airport","Whitecourt","AB",54.144,-115.787],["ABL","Ambler Airport","Ambler","AK",67.106,-157.855],["ADK","Adak Airport","Adak","AK",51.884,-176.643],["ADQ","Kodiak Airport","Kodiak","AK",57.75,-152.494],["AIN","Wainwright Airport","Wainwright","AK",70.638,-159.995],["AKN","King Salmon Airport","King Salmon","AK",58.678,-156.652],["AKP","Anaktuvuk Pass Airport","Anaktuvuk Pass","AK",68.134,-151.743],["ANC","Ted Stevens Anchorage Intl Airport","Anchorage","AK",61.179,-149.993],["ANI","Aniak Airport","Aniak","AK",61.582,-159.543],["ANV","Anvik Airport","Anvik","AK",62.647,-160.191],["ARC","Arctic Village Airport","Arctic Village","AK",68.115,-145.579],["ATK","Atqasuk Edward Burnell Sr Memorial Airport","Atqasuk","AK",70.467,-157.436],["BET","Bethel Airport","Bethel","AK",60.78,-161.838],["BRW","Wiley Post Will Rogers Memorial Airport","Utqiaġvik","AK",71.285,-156.766],["BTI","Barter Island Long Range Radar Station Airport","Barter Island","AK",70.134,-143.582],["CDB","Cold Bay Airport","Cold Bay","AK",55.208,-162.725],["CDV","Merle K (Mudhole) Smith Airport","Cordova","AK",60.492,-145.478],["DLG","Dillingham Airport","Dillingham","AK",59.045,-158.505],["DRG","Deering Airport","Deering","AK",66.069,-162.767],["DUT","Tom Madsen (Dutch Harbor) Airport","Unalaska","AK",53.899,-166.545],["EGX","Egegik Airport","Egegik","AK",58.184,-157.375],["EMK","Emmonak Airport","Emmonak","AK",62.786,-164.491],["ENA","Kenai Municipal Airport","Kenai","AK",60.571,-151.245],["FAI","Fairbanks Intl Airport","Fairbanks","AK",64.815,-147.856],["FYU","Fort Yukon Airport","Fort Yukon","AK",66.572,-145.25],["GAL","Edward G. Pitka Sr Airport","Galena","AK",64.736,-156.937],["GAM","Gambell Airport","Gambell","AK",63.768,-171.733],["GKN","Gulkana Airport","Gulkana","AK",62.156,-145.455],["GST","Gustavus Airport","Gustavus","AK",58.425,-135.707],["HCR","Holy Cross Airport","Holy Cross","AK",62.188,-159.775],["HNS","Haines Airport","Haines","AK",59.244,-135.524],["HOM","Homer Airport","Homer","AK",59.644,-151.479],["HSL","Huslia Airport","Huslia","AK",65.698,-156.351],["IAN","Bob Baker Memorial Airport","Kiana","AK",66.976,-160.439],["ILI","Iliamna Airport","Iliamna","AK",59.754,-154.911],["JNU","Juneau Intl Airport","Juneau","AK",58.355,-134.574],["KLW","Klawock Airport","Klawock","AK",55.579,-133.076],["KTN","Ketchikan Intl Airport","Ketchikan","AK",55.356,-131.714],["LUR","Cape Lisburne LRRS Airport","Cape Lisburne","AK",68.875,-166.11],["MCG","McGrath Airport","McGrath","AK",62.953,-155.606],["MRI","Merrill Field","Anchorage","AK",61.213,-149.844],["MYU","Mekoryuk Airport","Mekoryuk","AK",60.372,-166.27],["NUI","Nuiqsut Airport","Nuiqsut","AK",70.21,-151.006],["OME","Nome Airport","Nome","AK",64.512,-165.445],["ORT","Northway Airport","Northway","AK",62.961,-141.929],["OTZ","Ralph Wien Memorial Airport","Kotzebue","AK",66.885,-162.599],["PIZ","Point Lay LRRS Airport","Point Lay","AK",69.733,-163.005],["PSG","Petersburg James A Johnson Airport","Petersburg","AK",56.802,-132.945],["PTH","Port Heiden Airport","Port Heiden","AK",56.958,-158.63],["PTU","Platinum Airport","Platinum","AK",59.018,-161.828],["RBY","Ruby Airport","Ruby","AK",64.727,-155.47],["SCC","Deadhorse Airport","Deadhorse","AK",70.195,-148.465],["SDP","Sand Point Airport","Sand Point","AK",55.314,-160.522],["SIT","Sitka Rocky Gutierrez Airport","Sitka","AK",57.047,-135.362],["SNP","St Paul Island Airport","St Paul Island","AK",57.166,-170.223],["STG","St George Airport","St George","AK",56.577,-169.664],["SVA","Savoonga Airport","Savoonga","AK",63.686,-170.493],["UNK","Unalakleet Airport","Unalakleet","AK",63.888,-160.799],["UTO","Indian Mountain LRRS Airport","Utopia Creek","AK",65.993,-153.704],["VDZ","Valdez Pioneer Field","Valdez","AK",61.133,-146.247],["WKK","Aleknagik / New Airport","Aleknagik","AK",59.283,-158.618],["WRG","Wrangell Airport","Wrangell","AK",56.484,-132.37],["YAK","Yakutat Airport","Yakutat","AK",59.509,-139.66],["BHM","Birmingham-Shuttlesworth Intl Airport","Birmingham","AL",33.563,-86.751],["DHN","Dothan Rgnl Airport","Dothan","AL",31.321,-85.45],["HSV","Huntsville Intl Airport","Huntsville","AL",34.636,-86.774],["MGM","Montgomery Regional (Dannelly Field) Airport","Montgomery","AL",32.301,-86.394],["MOB","Mobile Rgnl Airport","Mobile","AL",30.691,-88.243],["MSL","Northwest Alabama Rgnl Airport","Muscle Shoals","AL",34.745,-87.613],["ELD","South Arkansas Rgnl Airport at Goodwin Field","El Dorado","AR",33.221,-92.813],["FSM","Fort Smith Rgnl Airport","Fort Smith","AR",35.337,-94.367],["HOT","Memorial Field Airport","Hot Springs","AR",34.479,-93.096],["HRO","Boone County Airport","Harrison","AR",36.262,-93.155],["JBR","Jonesboro Municipal Airport","Jonesboro","AR",35.832,-90.646],["LIT","Bill & Hillary Clinton National Airport/Adams Field","Little Rock","AR",34.729,-92.224],["TXK","Texarkana Rgnl Airport (Webb Field)","Texarkana","AR",33.454,-93.991],["XNA","Northwest Arkansas National Airport","Fayetteville/Springdale/Rogers","AR",36.282,-94.307],["AZA","Mesa Gateway Airport","Mesa","AZ",33.308,-111.655],["FLG","Flagstaff Pulliam Airport","Flagstaff","AZ",35.14,-111.67],["GCN","Grand Canyon National Park Airport","Grand Canyon - Tusayan","AZ",35.952,-112.147],["HII","Lake Havasu City Airport","Lake Havasu City","AZ",34.571,-114.358],["PGA","Page Municipal Airport","Page","AZ",36.924,-111.448],["PHX","Phoenix Sky Harbor Intl Airport","Phoenix","AZ",33.435,-112.006],["PRC","Prescott Rgnl Airport - Ernest A. Love Field","Prescott","AZ",34.654,-112.42],["SOW","Show Low Rgnl Airport","Show Low","AZ",34.264,-110.007],["TUS","Tucson Intl Airport","Tucson","AZ",32.115,-110.938],["YUM","Yuma Intl Airport / Marine Corps Air Station Yuma","Yuma","AZ",32.651,-114.609],["QBC","Bella Coola Airport","Bella Coola","BC",52.388,-126.596],["XQU","Qualicum Beach Airport","Qualicum Beach","BC",49.337,-124.393],["YAA","Anahim Lake Airport","Anahim Lake","BC",52.452,-125.304],["YAZ","Tofino / Long Beach Airport","Tofino","BC",49.08,-125.776],["YBL","Campbell River Airport","Campbell River","BC",49.951,-125.271],["YCD","Nanaimo Airport","Nanaimo","BC",49.055,-123.87],["YCG","Castlegar/West Kootenay Rgnl Airport","Castlegar","BC",49.296,-117.632],["YKA","Kamloops John Moose Fulton Field Rgnl Airport","Kamloops","BC",50.703,-120.449],["YLW","Kelowna Intl Airport","Kelowna","BC",49.956,-119.378],["YPR","Prince Rupert Airport","Prince Rupert","BC",54.286,-130.445],["YPW","Powell River Airport","Powell River","BC",49.834,-124.5],["YPZ","Burns Lake Airport","Burns Lake","BC",54.376,-125.951],["YQQ","Comox Valley Intl Airport / CFB Comox","Comox","BC",49.711,-124.887],["YQZ","Quesnel Airport","Quesnel","BC",53.026,-122.51],["YVR","Vancouver Intl Airport","Vancouver","BC",49.194,-123.184],["YWL","Williams Lake Airport","Williams Lake","BC",52.183,-122.054],["YXC","Cranbrook/Canadian Rockies Intl Airport","Cranbrook","BC",49.611,-115.782],["YXJ","Fort St John / North Peace Rgnl Airport","Fort Saint John","BC",56.238,-120.74],["YXS","Prince George (International) Airport","Prince George","BC",53.884,-122.667],["YXT","Northwest Rgnl Airport Terrace-Kitimat","Terrace","BC",54.468,-128.576],["YXX","Abbotsford Intl Airport","Abbotsford","BC",49.025,-122.361],["YYD","Smithers Airport","Smithers","BC",54.825,-127.183],["YYE","Fort Nelson Airport","Fort Nelson","BC",58.836,-122.597],["YYF","Penticton Rgnl Airport","Penticton","BC",49.463,-119.602],["YYJ","Victoria Intl Airport","Victoria","BC",48.647,-123.428],["YZP","Sandspit Airport","Sandspit","BC",53.254,-131.814],["YZT","Port Hardy Airport","Port Hardy","BC",50.681,-127.367],["ZEL","Bella Bella (Campbell Island) Airport","Bella Bella","BC",52.185,-128.157],["ZMT","Masset Airport","Masset","BC",54.028,-132.125],["ACV","California Redwood Coast-Humboldt County Airport","Arcata/Eureka","CA",40.978,-124.109],["BFL","Meadows Field","Bakersfield","CA",35.434,-119.057],["BIH","Eastern Sierra Rgnl Airport","Bishop","CA",37.373,-118.364],["BUR","Hollywood Burbank/Bob Hope Airport","Burbank","CA",34.203,-118.358],["CCR","Buchanan Field","Concord","CA",37.99,-122.057],["CEC","Jack Mc Namara Field Airport","Crescent City","CA",41.779,-124.236],["CLD","McClellan-Palomar Airport","Carlsbad","CA",33.128,-117.28],["FAT","Fresno Yosemite Intl Airport","Fresno","CA",36.776,-119.718],["HHR","Jack Northrop Field Hawthorne Municipal Airport","Hawthorne","CA",33.923,-118.335],["IPL","Imperial County Airport","Imperial","CA",32.835,-115.574],["LAX","Los Angeles Intl Airport","Los Angeles","CA",33.943,-118.408],["LGB","Long Beach Intl Airport","Long Beach","CA",33.817,-118.15],["MCE","Merced Regional Macready Field","Merced","CA",37.285,-120.514],["MMH","Mammoth Yosemite Airport","Mammoth Lakes","CA",37.625,-118.843],["MRY","Monterey Rgnl Airport","Monterey","CA",36.587,-121.844],["OAK","Oakland San Francisco Bay Airport","Oakland","CA",37.72,-122.221],["ONT","Ontario Intl Airport","Ontario","CA",34.056,-117.601],["PSP","Palm Springs Intl Airport","Palm Springs","CA",33.83,-116.507],["RDD","Redding Municipal Airport","Redding","CA",40.509,-122.293],["SAN","San Diego Intl Airport","San Diego","CA",32.734,-117.19],["SBA","Santa Barbara Municipal Airport","Santa Barbara","CA",34.426,-119.84],["SBD","San Bernardino Intl Airport","San Bernardino","CA",34.097,-117.237],["SBP","San Luis County Rgnl Airport","San Luis Obispo","CA",35.237,-120.642],["SCK","Stockton Metropolitan Airport","Stockton","CA",37.893,-121.238],["SFO","San Francisco Intl Airport","San Francisco","CA",37.62,-122.375],["SJC","Mineta San Jose Intl Airport","San Jose","CA",37.362,-121.929],["SMF","Sacramento Intl Airport","Sacramento","CA",38.695,-121.591],["SMX","Santa Maria Public Airport Captain G Allan Hancock Field","Santa Maria","CA",34.899,-120.457],["SNA","John Wayne Orange County Intl Airport","Santa Ana","CA",33.675,-117.869],["SQL","San Carlos Airport","San Carlos","CA",37.513,-122.251],["STS","Charles M. Schulz Sonoma County Airport","Santa Rosa","CA",38.509,-122.813],["TKF","Truckee Tahoe Airport","Truckee","CA",39.319,-120.141],["ALS","San Luis Valley Rgnl Airport/Bergman Field","Alamosa","CO",37.435,-105.867],["ASE","Aspen-Pitkin County Airport (Sardy Field)","Aspen","CO",39.223,-106.869],["CEZ","Cortez Municipal Airport","Cortez","CO",37.303,-108.628],["COS","Colorado Springs Airport","Colorado Springs","CO",38.806,-104.701],["DEN","Denver Intl Airport","Denver","CO",39.86,-104.674],["DRO","Durango La Plata County Airport","Durango","CO",37.152,-107.754],["EGE","Eagle County Rgnl Airport","Eagle","CO",39.643,-106.918],["GJT","Grand Junction Rgnl Airport","Grand Junction","CO",39.127,-108.529],["GUC","Gunnison Crested Butte Rgnl Airport","Gunnison","CO",38.535,-106.935],["HDN","Yampa Valley Airport","Hayden","CO",40.481,-107.218],["MTJ","Montrose Rgnl Airport","Montrose","CO",38.51,-107.894],["PUB","Pueblo Memorial Airport","Pueblo","CO",38.289,-104.497],["TEX","Telluride Rgnl Airport","Telluride","CO",37.954,-107.908],["BDL","Bradley Intl Airport","Hartford","CT",41.939,-72.688],["HVN","Tweed New Haven Airport","New Haven","CT",41.263,-72.888],["DCA","Ronald Reagan Washington National Airport","Washington","DC",38.852,-77.038],["DOV","Dover Civil Air Terminal/Dover Air Force Base","Dover","DE",39.13,-75.466],["ILG","Wilmington Airport","Wilmington","DE",39.679,-75.606],["APF","Naples Municipal Airport","Naples","FL",26.153,-81.775],["DAB","Daytona Beach Intl Airport","Daytona Beach","FL",29.183,-81.059],["DJT","President Donald J. Trump Intl Airport","West Palm Beach","FL",26.683,-80.096],["DSI","Destin Executive Airport","Destin","FL",30.4,-86.471],["ECP","Northwest Florida Beaches Intl Airport","Panama City Beach","FL",30.357,-85.795],["EYW","Key West Intl Airport","Key West","FL",24.556,-81.76],["FLL","Fort Lauderdale Hollywood Intl Airport","Fort Lauderdale","FL",26.073,-80.153],["GNV","Gainesville Rgnl Airport","Gainesville","FL",29.69,-82.272],["JAX","Jacksonville Intl Airport","Jacksonville","FL",30.492,-81.688],["LAL","Lakeland Linder Intl Airport","Lakeland","FL",27.989,-82.021],["MCO","Orlando Intl Airport","Orlando","FL",28.429,-81.309],["MIA","Miami Intl Airport","Miami","FL",25.796,-80.29],["MLB","Melbourne Orlando Intl Airport","Melbourne","FL",28.102,-80.641],["OPF","Miami-Opa Locka Executive Airport","Miami","FL",25.907,-80.278],["PGD","Punta Gorda Airport","Punta Gorda","FL",26.92,-81.991],["PIE","St. Petersburg Clearwater Intl Airport","Pinellas Park","FL",27.91,-82.687],["PNS","Pensacola Intl Airport","Pensacola","FL",30.473,-87.187],["RSW","Southwest Florida Intl Airport","Fort Myers","FL",26.535,-81.753],["SFB","Orlando Sanford Intl Airport","Orlando","FL",28.774,-81.235],["SRQ","Sarasota Bradenton Intl Airport","Sarasota/Bradenton","FL",27.395,-82.554],["TLH","Tallahassee Intl Airport","Tallahassee","FL",30.401,-84.354],["TPA","Tampa Intl Airport","Tampa","FL",27.976,-82.533],["UST","Northeast Florida Rgnl Airport","St Augustine","FL",29.959,-81.34],["VPS","Destin-Fort Walton Beach Airport","Valparaiso","FL",30.481,-86.516],["VRB","Vero Beach Rgnl Airport","Vero Beach","FL",27.656,-80.418],["ABY","Southwest Georgia Rgnl Airport","Albany","GA",31.533,-84.196],["AGS","Augusta Regional At Bush Field","Augusta","GA",33.37,-81.965],["ATL","Hartsfield Jackson Atlanta Intl Airport","Atlanta","GA",33.637,-84.428],["BQK","Brunswick Golden Isles Airport","Brunswick","GA",31.259,-81.466],["CSG","Columbus Airport","Columbus","GA",32.516,-84.94],["MCN","Middle Georgia Rgnl Airport","Macon","GA",32.693,-83.649],["PDK","DeKalb Peachtree Airport","Atlanta","GA",33.876,-84.302],["SAV","Savannah Hilton Head Intl Airport","Savannah","GA",32.127,-81.2],["VLD","Valdosta Rgnl Airport","Valdosta","GA",30.782,-83.277],["HNL","Daniel K. Inouye Intl Airport","Honolulu, Oahu","HI",21.318,-157.926],["HNM","Hana Airport","Hana","HI",20.796,-156.014],["ITO","Hilo Intl Airport","Hilo","HI",19.721,-155.045],["JHM","Kapalua Airport","Lahaina","HI",20.963,-156.673],["KOA","Ellison Onizuka Kona Intl Airport at Keāhole","Kailua-Kona","HI",19.739,-156.046],["LIH","Lihue Airport","Lihue, Kauai","HI",21.974,-159.337],["LNY","Lanai Airport","Lanai City","HI",20.786,-156.951],["MKK","Molokai Airport","Kaunakakai","HI",21.153,-157.096],["MUE","Waimea Kohala Airport","Waimea (Kamuela)","HI",20.001,-155.668],["OGG","Kahului Intl Airport","Kahului","HI",20.896,-156.432],["ALO","Waterloo Rgnl Airport","Waterloo","IA",42.557,-92.4],["BRL","Southeast Iowa Rgnl Airport","Burlington","IA",40.783,-91.126],["CID","The Eastern Iowa Airport","Cedar Rapids","IA",41.885,-91.711],["DBQ","Dubuque Rgnl Airport","Dubuque","IA",42.402,-90.71],["DSM","Des Moines Intl Airport","Des Moines","IA",41.534,-93.657],["FOD","Fort Dodge Rgnl Airport","Fort Dodge","IA",42.553,-94.191],["MCW","Mason City Municipal Airport","Mason City","IA",43.16,-93.33],["SUX","Sioux Gateway Airport / Brigadier General Bud Day Field","Sioux City","IA",42.398,-96.382],["BOI","Boise Air Terminal/Gowen Field","Boise","ID",43.564,-116.223],["IDA","Idaho Falls Rgnl Airport","Idaho Falls","ID",43.515,-112.071],["LWS","Lewiston Nez Perce County Airport","Lewiston","ID",46.375,-117.015],["MYL","McCall Municipal Airport","McCall","ID",44.889,-116.101],["PIH","Pocatello Rgnl Airport","Pocatello","ID",42.91,-112.596],["SMN","Lemhi County Airport","Salmon","ID",45.122,-113.882],["SUN","Friedman Memorial Airport","Hailey","ID",43.504,-114.296],["TWF","Joslin Field Magic Valley Rgnl Airport","Twin Falls","ID",42.482,-114.488],["BLV","Scott AFB/Midamerica Airport","Belleville","IL",38.545,-89.835],["BMI","Central Illinois Rgnl Airport at Bloomington-Normal","Bloomington/Normal","IL",40.477,-88.916],["CMI","University of Illinois Willard Airport","Savoy","IL",40.04,-88.276],["DEC","Decatur Airport","Decatur","IL",39.835,-88.866],["MDW","Chicago Midway Intl Airport","Chicago","IL",41.786,-87.752],["MLI","Quad City Intl Airport","Moline","IL",41.449,-90.507],["MWA","Veterans Airport of Southern Illinois","Marion","IL",37.751,-89.017],["ORD","Chicago O'Hare Intl Airport","Chicago","IL",41.979,-87.905],["PIA","General Wayne A. Downing Peoria Intl Airport","Peoria","IL",40.664,-89.693],["RFD","Chicago Rockford Intl Airport","Chicago/Rockford","IL",42.195,-89.097],["SPI","Abraham Lincoln Capital Airport","Springfield","IL",39.844,-89.678],["UIN","Quincy Rgnl Airport Baldwin Field","Quincy","IL",39.943,-91.195],["EVV","Evansville Rgnl Airport","Evansville","IN",38.037,-87.532],["FWA","Fort Wayne Intl Airport","Fort Wayne","IN",40.979,-85.194],["GYY","Gary/Chicago Intl Airport","Gary","IN",41.617,-87.413],["IND","Indianapolis Intl Airport","Indianapolis","IN",39.717,-86.294],["LAF","Purdue University Airport","West Lafayette","IN",40.413,-86.939],["MGC","Michigan City Municipal Airport","Michigan City","IN",41.703,-86.821],["SBN","South Bend Intl Airport","South Bend","IN",41.708,-86.317],["DDC","Dodge City Rgnl Airport","Dodge City","KS",37.763,-99.966],["GCK","Garden City Rgnl Airport","Garden City","KS",37.928,-100.724],["HYS","Hays Rgnl Airport","Hays","KS",38.845,-99.273],["ICT","Wichita Dwight D. Eisenhower National Airport","Wichita","KS",37.65,-97.429],["LBL","Liberal Mid-America Rgnl Airport","Liberal","KS",37.044,-100.96],["MHK","Manhattan Rgnl Airport","Manhattan","KS",39.141,-96.671],["SLN","Salina Municipal Airport","Salina","KS",38.791,-97.652],["CVG","Cincinnati Northern Kentucky Intl Airport","Cincinnati / Covington","KY",39.049,-84.668],["LEX","Blue Grass Airport","Lexington","KY",38.035,-84.607],["OWB","Owensboro Daviess County Airport","Owensboro","KY",37.74,-87.167],["PAH","Barkley Rgnl Airport","Paducah","KY",37.061,-88.774],["SDF","Louisville Muhammad Ali Intl Airport","Louisville","KY",38.171,-85.735],["AEX","Alexandria Intl Airport","Alexandria","LA",31.326,-92.547],["BTR","Baton Rouge Metropolitan Airport","Baton Rouge","LA",30.533,-91.15],["LCH","Lake Charles Rgnl Airport","Lake Charles","LA",30.126,-93.223],["LFT","Lafayette Rgnl Airport","Lafayette","LA",30.205,-91.988],["MLU","Monroe Rgnl Airport","Monroe","LA",32.511,-92.038],["MSY","Louis Armstrong New Orleans Intl Airport","New Orleans","LA",29.993,-90.265],["SHV","Shreveport Rgnl Airport","Shreveport","LA",32.445,-93.827],["ACK","Nantucket Memorial Airport","Nantucket","MA",41.253,-70.06],["BED","Laurence G Hanscom Field","Bedford","MA",42.47,-71.289],["BOS","Boston Logan Intl Airport","Boston","MA",42.362,-71.008],["EWB","New Bedford Rgnl Airport","New Bedford","MA",41.676,-70.957],["HYA","Cape Cod Gateway Airport","Hyannis","MA",41.669,-70.28],["ORH","Worcester Rgnl Airport","Worcester","MA",42.267,-71.876],["YBR","Brandon Municipal Airport","Brandon","MB",49.91,-99.952],["YDN","Dauphin Barker Airport","Dauphin","MB",51.101,-100.052],["YIV","Island Lake Airport","Island Lake","MB",53.857,-94.654],["YQD","The Pas Airport","The Pas","MB",53.971,-101.091],["YTH","Thompson Airport","Thompson","MB",55.801,-97.864],["YWG","Winnipeg / James Armstrong Richardson Intl Airport","Winnipeg","MB",49.91,-97.24],["YYL","Lynn Lake Airport","Lynn Lake","MB",56.864,-101.076],["YYQ","Churchill Airport","Churchill","MB",58.739,-94.065],["BWI","Baltimore/Washington International Thurgood Marshall Airport","Baltimore","MD",39.175,-76.668],["HGR","Hagerstown Regional Richard A Henson Field","Hagerstown","MD",39.709,-77.728],["OCE","Ocean City Municipal Airport","Ocean City","MD",38.31,-75.124],["SBY","Salisbury Ocean City Wicomico Rgnl Airport","Salisbury","MD",38.34,-75.51],["AUG","Augusta State Airport","Augusta","ME",44.321,-69.797],["BGR","Bangor Intl Airport","Bangor","ME",44.806,-68.827],["BHB","Hancock County-Bar Harbor Airport","Bar Harbor","ME",44.45,-68.362],["PQI","Presque Isle Intl Airport","Presque Isle","ME",46.689,-68.045],["PWM","Portland International Jetport","Portland","ME",43.646,-70.309],["RKD","Knox County Rgnl Airport","Rockland","ME",44.06,-69.099],["APN","Alpena County Rgnl Airport","Alpena","MI",45.078,-83.56],["AZO","Kalamazoo/Battle Creek Intl Airport","Kalamazoo","MI",42.232,-85.55],["CIU","Chippewa County Intl Airport","Kincheloe","MI",46.242,-84.462],["CMX","Houghton County Memorial Airport","Hancock","MI",47.168,-88.489],["DTW","Detroit Metropolitan Wayne County Airport","Detroit","MI",42.214,-83.354],["ESC","Delta County Airport","Escanaba","MI",45.723,-87.089],["FNT","Bishop Intl Airport","Flint","MI",42.969,-83.743],["GRR","Gerald R. Ford Intl Airport","Grand Rapids","MI",42.881,-85.523],["IMT","Ford Airport","Kingsford","MI",45.819,-88.115],["LAN","Capital Region Intl Airport","Lansing","MI",42.778,-84.586],["MBS","MBS Intl Airport","Freeland","MI",43.533,-84.083],["MKG","Muskegon County Airport","Muskegon","MI",43.169,-86.238],["MQT","Marquette Sawyer Rgnl Airport","Gwinn","MI",46.351,-87.396],["PLN","Pellston Rgnl Airport of Emmet County Airport","Pellston","MI",45.571,-84.797],["TVC","Cherry Capital Airport","Traverse City","MI",44.741,-85.582],["BRD","Brainerd Lakes Rgnl Airport","Brainerd","MN",46.403,-94.13],["DLH","Duluth Intl Airport","Duluth","MN",46.842,-92.199],["HIB","Range Rgnl Airport","Hibbing","MN",47.385,-92.837],["INL","Falls Intl Airport","International Falls","MN",48.566,-93.403],["MSP","Minneapolis–Saint Paul Intl Airport / Wold–Chamberlain Field","Minneapolis","MN",44.88,-93.222],["RST","Rochester Intl Airport","Rochester","MN",43.908,-92.5],["STC","Saint Cloud Rgnl Airport","Saint Cloud","MN",45.547,-94.06],["TVF","Thief River Falls Rgnl Airport","Thief River Falls","MN",48.066,-96.185],["BKG","Branson Airport","Branson","MO",36.532,-93.201],["CGI","Cape Girardeau Rgnl Airport","Cape Girardeau","MO",37.225,-89.571],["COU","Columbia Rgnl Airport","Columbia","MO",38.818,-92.22],["IRK","Kirksville Rgnl Airport","Kirksville","MO",40.093,-92.545],["JLN","Joplin Rgnl Airport","Joplin","MO",37.152,-94.498],["MCI","Kansas City Intl Airport","Kansas City","MO",39.302,-94.714],["SGF","Springfield Branson National Airport","Springfield","MO",37.245,-93.389],["STL","St. Louis Lambert Intl Airport","St Louis","MO",38.749,-90.37],["TBN","Waynesville-St. Robert Rgnl Airport-Forney Field","Fort Leonard Wood","MO",37.742,-92.141],["GLH","Mid Delta Rgnl Airport","Greenville","MS",33.483,-90.986],["GPT","Gulfport Biloxi Intl Airport","Gulfport","MS",30.406,-89.07],["GTR","Golden Triangle Rgnl Airport","Columbus/W Point/Starkville","MS",33.45,-88.591],["JAN","Jackson-Medgar Wiley Evers Intl Airport","Jackson","MS",32.311,-90.076],["MEI","Key Field / Meridian Rgnl Airport","Meridian","MS",32.333,-88.752],["PIB","Hattiesburg Laurel Rgnl Airport","Moselle","MS",31.467,-89.337],["TUP","Tupelo Rgnl Airport","Tupelo","MS",34.268,-88.77],["BIL","Billings Logan Intl Airport","Billings","MT",45.809,-108.541],["BTM","Bert Mooney Airport","Butte","MT",45.955,-112.497],["BZN","Bozeman Yellowstone Intl Airport","Bozeman","MT",45.779,-111.154],["FCA","Glacier Park Intl Airport","Kalispell","MT",48.311,-114.256],["GDV","Dawson Community Airport","Glendive","MT",47.138,-104.807],["GGW","Glasgow Valley County Airport Wokal Field","Glasgow","MT",48.213,-106.615],["GTF","Great Falls Intl Airport","Great Falls","MT",47.482,-111.371],["HLN","Helena Rgnl Airport","Helena","MT",46.607,-111.983],["HVR","Havre City County Airport","Havre","MT",48.541,-109.763],["MSO","Missoula Montana Airport","Missoula","MT",46.916,-114.091],["OLF","L M Clayton Airport","Wolf Point","MT",48.095,-105.575],["SDY","Sidney - Richland Rgnl Airport","Sidney","MT",47.705,-104.194],["WYS","Yellowstone Airport","West Yellowstone","MT",44.688,-111.118],["YFC","Fredericton Intl Airport","Fredericton","NB",45.869,-66.53],["YQM","Greater Moncton Roméo LeBlanc Intl Airport","Moncton","NB",46.113,-64.677],["YSJ","Saint John Airport","Saint John","NB",45.316,-65.89],["ZBF","Bathurst Airport","South Tetagouche","NB",47.63,-65.739],["AVL","Asheville Rgnl Airport","Asheville","NC",35.435,-82.542],["CLT","Charlotte Douglas Intl Airport","Charlotte","NC",35.214,-80.943],["EWN","Coastal Carolina Rgnl Airport","New Bern","NC",35.073,-77.043],["FAY","Fayetteville Rgnl Airport - Grannis Field","Fayetteville","NC",34.991,-78.88],["GSO","Piedmont Triad Intl Airport","Greensboro","NC",36.099,-79.937],["ILM","Wilmington Intl Airport","Wilmington","NC",34.272,-77.905],["OAJ","Albert J Ellis Airport","Richlands","NC",34.829,-77.612],["PGV","Pitt-Greenville Airport","Greenville","NC",35.636,-77.384],["RDU","Raleigh-Durham Intl Airport","Raleigh/Durham","NC",35.879,-78.787],["USA","Concord-Padgett Rgnl Airport","Concord","NC",35.388,-80.709],["BIS","Bismarck Municipal Airport","Bismarck","ND",46.773,-100.747],["DIK","Dickinson Theodore Roosevelt Rgnl Airport","Dickinson","ND",46.798,-102.802],["DVL","Devils Lake Rgnl Airport","Devils Lake","ND",48.115,-98.909],["FAR","Hector Intl Airport","Fargo","ND",46.921,-96.816],["GFK","Grand Forks Intl Airport","Grand Forks","ND",47.949,-97.176],["JMS","Jamestown Rgnl Airport","Jamestown","ND",46.93,-98.678],["MOT","Minot Intl Airport","Minot","ND",48.258,-101.279],["XWA","Williston Basin Intl Airport","Williston","ND",48.261,-103.751],["AIA","Alliance Municipal Airport","Alliance","NE",42.053,-102.804],["BFF","Western Neb. Rgnl/William B. Heilig Airport","Scottsbluff","NE",41.874,-103.596],["CDR","Chadron Municipal Airport","Chadron","NE",42.838,-103.095],["EAR","Kearney Rgnl Airport","Kearney","NE",40.727,-99.007],["GRI","Central Nebraska Rgnl Airport","Grand Island","NE",40.967,-98.31],["LBF","North Platte Rgnl Airport Lee Bird Field","North Platte","NE",41.126,-100.684],["LNK","Lincoln Airport","Lincoln","NE",40.845,-96.762],["MCK","McCook Ben Nelson Rgnl Airport","McCook","NE",40.208,-100.593],["OMA","Eppley Airfield","Omaha","NE",41.303,-95.894],["LEB","Lebanon Municipal Airport","Lebanon","NH",43.626,-72.304],["MHT","Manchester-Boston Rgnl Airport","Manchester","NH",42.933,-71.436],["PSM","Portsmouth Intl Airport at Pease","Portsmouth","NH",43.078,-70.823],["ACY","Atlantic City Intl Airport","Atlantic City","NJ",39.456,-74.578],["EWR","Newark Liberty Intl Airport","Newark","NJ",40.689,-74.171],["TEB","Teterboro Airport","Teterboro","NJ",40.85,-74.061],["TTN","Trenton Mercer Airport","Ewing Township","NJ",40.277,-74.813],["YAY","St. Anthony Airport","St. Anthony","NL",51.392,-56.083],["YDF","Deer Lake Airport","Deer Lake","NL",49.208,-57.396],["YQX","Gander Intl Airport","Gander","NL",48.936,-54.568],["YWK","Wabush Airport","Wabush","NL",52.922,-66.864],["YYR","Goose Bay Airport","Goose Bay","NL",53.319,-60.426],["YYT","St. John's Intl Airport","St. John's","NL",47.619,-52.752],["ABQ","Albuquerque International Sunport","Albuquerque","NM",35.04,-106.609],["CNM","Cavern City Air Terminal","Carlsbad","NM",32.338,-104.263],["CVN","Clovis Municipal Airport","Clovis","NM",34.427,-103.079],["GUP","Gallup Municipal Airport","Gallup","NM",35.512,-108.788],["HOB","Lea County Rgnl Airport","Hobbs","NM",32.688,-103.217],["LRU","Las Cruces Intl Airport","Las Cruces","NM",32.289,-106.922],["ROW","Roswell Air Center Airport","Roswell","NM",33.302,-104.531],["SAF","Santa Fe Municipal Airport","Santa Fe","NM",35.617,-106.089],["SVC","Grant County Airport","Silver City","NM",32.637,-108.155],["TSM","Taos Rgnl Airport","Taos","NM",36.452,-105.677],["YHZ","Halifax / Stanfield Intl Airport","Halifax","NS",44.881,-63.509],["YQY","Sydney / J.A. Douglas McCurdy Airport","Sydney","NS",46.161,-60.05],["YEV","Inuvik Mike Zubko Airport","Inuvik","NT",68.304,-133.483],["YFS","Fort Simpson Airport","Fort Simpson","NT",61.76,-121.237],["YHY","Hay River / Merlyn Carter Airport","Hay River","NT",60.84,-115.783],["YSM","Fort Smith Airport","Fort Smith","NT",60.02,-111.962],["YVQ","Norman Wells Airport","Norman Wells","NT",65.282,-126.798],["YZF","Yellowknife Intl Airport","Yellowknife","NT",62.463,-114.44],["YBK","Baker Lake Airport","Baker Lake","NU",64.299,-96.078],["YCB","Cambridge Bay Airport","Cambridge Bay","NU",69.108,-105.138],["YFB","Iqaluit Airport","Iqaluit","NU",63.756,-68.556],["YRB","Resolute Bay Airport","Resolute Bay","NU",74.717,-94.969],["YRT","Rankin Inlet Airport","Rankin Inlet","NU",62.811,-92.116],["YUX","Hall Beach Airport","Sanirajak","NU",68.776,-81.243],["YZS","Coral Harbour Airport","Coral Harbour","NU",64.193,-83.359],["BLD","Boulder City Municipal Airport","Boulder City","NV",35.947,-114.859],["EKO","Elko Rgnl Airport","Elko","NV",40.825,-115.792],["LAS","Harry Reid Intl Airport","Las Vegas","NV",36.083,-115.152],["RNO","Reno Tahoe Intl Airport","Reno","NV",39.499,-119.768],["ALB","Albany Intl Airport","Albany","NY",42.748,-73.802],["ART","Watertown Intl Airport","Watertown","NY",43.992,-76.022],["BGM","Greater Binghamton/Edwin A Link field","Binghamton","NY",42.209,-75.98],["BUF","Buffalo Niagara Intl Airport","Buffalo","NY",42.94,-78.732],["ELM","Elmira Corning Rgnl Airport","Elmira/Corning","NY",42.16,-76.892],["HPN","Westchester County Airport","White Plains","NY",41.067,-73.708],["IAG","Niagara Falls Intl Airport","Niagara Falls","NY",43.107,-78.946],["ISP","Long Island MacArthur Airport","Islip","NY",40.796,-73.102],["ITH","Ithaca Tompkins Rgnl Airport","Ithaca","NY",42.491,-76.458],["JFK","John F. Kennedy Intl Airport","New York","NY",40.639,-73.779],["LGA","LaGuardia Airport","New York","NY",40.777,-73.873],["MSS","Massena Intl Airport Richards Field","Massena","NY",44.936,-74.844],["OGS","Ogdensburg Intl Airport","Ogdensburg","NY",44.682,-75.466],["PBG","Plattsburgh Intl Airport","Plattsburgh","NY",44.651,-73.468],["ROC","Frederick Douglass Greater Rochester Intl Airport","Rochester","NY",43.119,-77.672],["SLK","Adirondack Rgnl Airport","Saranac Lake","NY",44.387,-74.205],["SWF","New York Stewart Intl Airport","Newburgh","NY",41.504,-74.109],["SYR","Syracuse Hancock Intl Airport","Syracuse","NY",43.111,-76.106],["CAK","Akron Canton Rgnl Airport","Akron","OH",40.916,-81.442],["CLE","Cleveland Hopkins Intl Airport","Cleveland","OH",41.412,-81.85],["CMH","John Glenn Columbus Intl Airport","Columbus","OH",39.998,-82.892],["DAY","James M. Cox Dayton Intl Airport","Dayton","OH",39.902,-84.219],["LCK","Rickenbacker Intl Airport","Columbus","OH",39.814,-82.928],["LUK","Cincinnati Municipal Airport Lunken Field","Cincinnati","OH",39.102,-84.419],["TOL","Eugene F. Kranz Toledo Express Airport","Toledo","OH",41.587,-83.808],["LAW","Lawton Fort Sill Rgnl Airport","Lawton","OK",34.568,-98.417],["OKC","OKC Will Rogers World Airport","Oklahoma City","OK",35.393,-97.598],["SWO","Stillwater Rgnl Airport","Stillwater","OK",36.162,-97.086],["TUL","Tulsa Intl Airport","Tulsa","OK",36.197,-95.886],["XKS","Kasabonika Airport","Kasabonika","ON",53.525,-88.643],["YAG","Fort Frances Municipal Airport","Fort Frances","ON",48.656,-93.443],["YAM","Sault Ste Marie Airport","Sault Ste Marie","ON",46.483,-84.508],["YCM","Niagara District Airport","Niagara-on-the-Lake","ON",43.192,-79.172],["YHM","John C. Munro Hamilton Intl Airport","Hamilton","ON",43.171,-79.929],["YKF","Region of Waterloo Intl Airport","Breslau","ON",43.461,-80.379],["YLK","Barrie-Lake Simcoe Rgnl Airport","Barrie","ON",44.485,-79.555],["YMO","Moosonee Airport","Moosonee","ON",51.291,-80.608],["YOW","Ottawa Macdonald-Cartier Intl Airport","Ottawa","ON",45.322,-75.669],["YPL","Pickle Lake Airport","Pickle Lake","ON",51.446,-90.214],["YPQ","Peterborough Rgnl Airport","Peterborough","ON",44.232,-78.362],["YQA","Muskoka Airport","Gravenhurst","ON",44.975,-79.307],["YQG","Windsor Intl Airport","Windsor","ON",42.276,-82.956],["YQK","Kenora Airport","Kenora","ON",49.788,-94.363],["YQN","Nakina Airport","Nakina","ON",50.183,-86.696],["YQT","Thunder Bay Intl Airport","Thunder Bay","ON",48.372,-89.324],["YRL","Red Lake Airport","Red Lake","ON",51.067,-93.793],["YSB","Sudbury Airport","Sudbury","ON",46.625,-80.799],["YTS","Timmins/Victor M. Power","Timmins","ON",48.57,-81.377],["YTZ","Billy Bishop Toronto City Airport","Toronto","ON",43.628,-79.396],["YVV","Wiarton Airport","Wiarton","ON",44.746,-81.107],["YXL","Sioux Lookout Airport","Sioux Lookout","ON",50.114,-91.905],["YXU","London Intl Airport","London","ON",43.033,-81.149],["YYB","North Bay Jack Garland Airport","North Bay","ON",46.364,-79.423],["YYZ","Toronto Pearson Intl Airport","Toronto","ON",43.676,-79.629],["ZSJ","Sandy Lake Airport","Sandy Lake","ON",53.064,-93.344],["EUG","Eugene Airport","Eugene","OR",44.125,-123.212],["MFR","Rogue Valley International-Medford Airport","Medford","OR",42.374,-122.873],["OTH","Southwest Oregon Rgnl Airport","North Bend","OR",43.417,-124.246],["PDT","Eastern Oregon Rgnl Airport at Pendleton","Pendleton","OR",45.695,-118.841],["PDX","Portland Intl Airport","Portland","OR",45.589,-122.598],["RDM","Roberts Field","Redmond","OR",44.254,-121.15],["SLE","Salem-Willamette Valley Airport/McNary Field","Salem","OR",44.91,-123.003],["ABE","Lehigh Valley Intl Airport","Allentown/Bethlehem","PA",40.652,-75.443],["AOO","Altoona Blair County Airport","Altoona","PA",40.296,-78.32],["AVP","Wilkes-Barre/Scranton Intl Airport","Wilkes-Barre/Scranton","PA",41.337,-75.724],["BFD","Bradford Rgnl Airport","Bradford","PA",41.803,-78.64],["DUJ","DuBois Rgnl Airport","Dubois","PA",41.178,-78.899],["ERI","Erie International Tom Ridge Field","Erie","PA",42.083,-80.174],["IPT","Williamsport Rgnl Airport","Williamsport","PA",41.242,-76.922],["JST","John Murtha Johnstown Cambria County Airport","Johnstown","PA",40.316,-78.834],["LBE","Arnold Palmer Rgnl Airport","Latrobe","PA",40.276,-79.405],["LNS","Lancaster Airport","Lancaster","PA",40.122,-76.296],["MDT","Harrisburg Intl Airport","Harrisburg","PA",40.193,-76.762],["PHL","Philadelphia Intl Airport","Philadelphia","PA",39.872,-75.241],["PIT","Pittsburgh Intl Airport","Pittsburgh","PA",40.492,-80.233],["SCE","State College Rgnl Airport","State College","PA",40.849,-77.849],["YYG","Charlottetown Airport","Charlottetown","PE",46.289,-63.125],["YBC","Baie-Comeau Airport","Baie-Comeau","QC",49.133,-68.204],["YBG","Saguenay-Bagotville Airport","Saguenay","QC",48.33,-70.992],["YBX","Lourdes-de-Blanc-Sablon Airport","Blanc-Sablon","QC",51.444,-57.185],["YGL","La Grande Rivière Airport","La Grande Rivière","QC",53.625,-77.704],["YGP","Michel-Pouliot Gaspé Airport","Gaspé","QC",48.775,-64.482],["YGR","Îles-de-la-Madeleine Airport","Les Îles-de-la-Madeleine","QC",47.425,-61.779],["YGV","Havre-Saint-Pierre Airport","Havre-Saint-Pierre","QC",50.282,-63.611],["YGW","Kuujjuarapik Airport","Kuujjuarapik","QC",55.282,-77.765],["YHU","Montréal / Saint-Hubert Metropolitan Airport","Montréal","QC",45.518,-73.417],["YIF","St Augustin Airport","St-Augustin","QC",51.212,-58.658],["YKL","Schefferville Airport","Schefferville","QC",54.805,-66.805],["YMT","Chapais Airport","Chibougamau","QC",49.772,-74.528],["YMX","Montreal Mirabel Intl Airport","Montréal","QC",45.68,-74.039],["YNA","Natashquan Airport","Natashquan","QC",50.19,-61.789],["YND","Ottawa / Gatineau Airport","Gatineau","QC",45.522,-75.564],["YPN","Port-Menier Airport","Port-Menier","QC",49.836,-64.289],["YPX","Puvirnituq Airport","Puvirnituq","QC",60.051,-77.287],["YQB","Quebec Jean Lesage Intl Airport","Quebec","QC",46.791,-71.393],["YRJ","Roberval Airport","Roberval","QC",48.52,-72.266],["YUL","Montreal / Pierre Elliott Trudeau Intl Airport","Montréal","QC",45.468,-73.742],["YUY","Rouyn Noranda Airport","Rouyn-Noranda","QC",48.206,-78.836],["YVB","Bonaventure Airport","Bonaventure","QC",48.071,-65.46],["YVO","Val-d'Or Airport","Val-d'Or","QC",48.053,-77.783],["YVP","Kuujjuaq Airport","Kuujjuaq","QC",58.096,-68.427],["YYY","Mont Joli Airport","Mont-Joli","QC",48.609,-68.208],["YZV","Sept-Îles Airport","Sept-Îles","QC",50.223,-66.266],["NPT","Newport State Airport","Newport","RI",41.532,-71.281],["PVD","Rhode Island T. F. Green Intl Airport","Providence/Warwick","RI",41.725,-71.426],["WST","Westerly State Airport","Westerly","RI",41.35,-71.803],["CAE","Columbia Metropolitan Airport","Columbia","SC",33.938,-81.123],["CHS","Charleston Intl Airport","Charleston","SC",32.896,-80.038],["FLO","Florence Rgnl Airport","Florence","SC",34.185,-79.724],["GSP","Greenville-Spartanburg Intl Airport","Greenville/Greer/Spartanburg","SC",34.896,-82.219],["HHH","Hilton Head Airport","Hilton Head Island","SC",32.224,-80.698],["MYR","Myrtle Beach Intl Airport","Myrtle Beach","SC",33.68,-78.928],["ABR","Aberdeen Rgnl Airport","Aberdeen","SD",45.449,-98.422],["ATY","Watertown Rgnl Airport","Watertown","SD",44.914,-97.155],["FSD","Sioux Falls Rgnl Airport","Sioux Falls","SD",43.585,-96.741],["PIR","Pierre Rgnl Airport","Pierre","SD",44.383,-100.286],["RAP","Rapid City Rgnl Airport","Rapid City","SD",44.045,-103.057],["YNL","Points North Landing Airport","Points North Landing","SK",58.277,-104.082],["YPA","Prince Albert Glass Field","Prince Albert","SK",53.214,-105.673],["YQR","Regina Intl Airport","Regina","SK",50.432,-104.661],["YSF","Stony Rapids Airport","Stony Rapids","SK",59.25,-105.841],["YVC","La Ronge Airport","La Ronge","SK",55.151,-105.262],["YXE","Saskatoon John G. Diefenbaker Intl Airport","Saskatoon","SK",52.171,-106.701],["BNA","Nashville Intl Airport","Nashville","TN",36.124,-86.678],["CHA","Chattanooga Metropolitan Airport (Lovell Field)","Chattanooga","TN",35.035,-85.204],["MEM","Frederick W. Smith Intl Airport","Memphis","TN",35.044,-89.976],["MKL","McKellar-Sipes Rgnl Airport","Jackson","TN",35.6,-88.916],["TRI","Tri-Cities Regional TN/VA Airport","Blountville","TN",36.475,-82.407],["TYS","McGhee Tyson Airport","Knoxville/Maryville","TN",35.811,-83.994],["ABI","Abilene Rgnl Airport","Abilene","TX",32.411,-99.682],["ACT","Waco Rgnl Airport","Waco","TX",31.611,-97.23],["AMA","Rick Husband Amarillo Intl Airport","Amarillo","TX",35.218,-101.706],["AUS","Austin Bergstrom Intl Airport","Austin","TX",30.198,-97.662],["BPT","Jack Brooks Rgnl Airport","Beaumont/Port Arthur","TX",29.951,-94.021],["BRO","Brownsville South Padre Island Intl Airport","Brownsville","TX",25.907,-97.425],["CLL","Easterwood Field","College Station","TX",30.589,-96.364],["CRP","Corpus Christi Intl Airport","Corpus Christi","TX",27.77,-97.501],["DAL","Dallas Love Field","Dallas","TX",32.845,-96.848],["DFW","Dallas Fort Worth Intl Airport","Dallas-Fort Worth","TX",32.897,-97.038],["ELP","El Paso Intl Airport","El Paso","TX",31.81,-106.376],["FTW","Fort Worth Meacham Intl Airport","Fort Worth","TX",32.82,-97.361],["GGG","East Texas Rgnl Airport","Longview","TX",32.384,-94.712],["GRK","Killeen Rgnl Airport / Robert Gray Army Airfield","Fort Cavazos","TX",31.067,-97.829],["HOU","William P. Hobby Airport","Houston","TX",29.645,-95.277],["HRL","Valley Intl Airport","Harlingen","TX",26.229,-97.654],["IAH","George Bush Intercontinental Airport","Houston","TX",29.984,-95.341],["LBB","Lubbock Preston Smith Intl Airport","Lubbock","TX",33.664,-101.823],["LRD","Laredo Intl Airport","Laredo","TX",27.544,-99.462],["MAF","Midland International Air and Space Port","Midland","TX",31.942,-102.202],["MFE","McAllen Miller Intl Airport","McAllen","TX",26.176,-98.238],["MWL","Mineral Wells Rgnl Airport","Mineral Wells","TX",32.782,-98.06],["SAT","San Antonio Intl Airport","San Antonio","TX",29.534,-98.47],["SJT","San Angelo Regional Mathis Field","San Angelo","TX",31.358,-100.496],["SPS","Wichita Falls Municipal Airport / Sheppard Air Force Base","Wichita Falls","TX",33.989,-98.492],["TYR","Tyler Pounds Rgnl Airport","Tyler","TX",32.354,-95.402],["VCT","Victoria Rgnl Airport","Victoria","TX",28.853,-96.919],["CDC","Cedar City Rgnl Airport","Cedar City","UT",37.701,-113.099],["CNY","Canyonlands Rgnl Airport","Moab","UT",38.755,-109.755],["OGD","Ogden Hinckley Airport","Ogden","UT",41.196,-112.012],["PVU","Provo Municipal Airport","Provo","UT",40.219,-111.722],["SGU","St George Rgnl Airport","St George","UT",37.036,-113.51],["SLC","Salt Lake City Intl Airport","Salt Lake City","UT",40.789,-111.98],["VEL","Vernal Rgnl Airport","Vernal","UT",40.436,-109.512],["CHO","Charlottesville Albemarle Airport","Charlottesville","VA",38.139,-78.453],["IAD","Washington Dulles Intl Airport","Dulles","VA",38.944,-77.456],["LYH","Lynchburg Rgnl Airport - Preston Glenn Field","Lynchburg","VA",37.327,-79.2],["ORF","Norfolk Intl Airport","Norfolk","VA",36.895,-76.201],["PHF","Newport News Williamsburg Intl Airport","Newport News","VA",37.132,-76.493],["RIC","Richmond Intl Airport","Richmond","VA",37.505,-77.32],["ROA","Roanoke–Blacksburg Rgnl Airport","Roanoke","VA",37.325,-79.975],["SHD","Shenandoah Valley Rgnl Airport","Weyers Cave","VA",38.264,-78.896],["BTV","Patrick Leahy Burlington Intl Airport","Burlington","VT",44.472,-73.153],["RUT","Rutland - Southern Vermont Rgnl Airport","Rutland","VT",43.529,-72.95],["ALW","Walla Walla Rgnl Airport","Walla Walla","WA",46.095,-118.288],["BFI","King County Intl Airport - Boeing Field","Seattle","WA",47.527,-122.3],["BLI","Bellingham Intl Airport","Bellingham","WA",48.793,-122.538],["EAT","Pangborn Memorial Airport","Wenatchee","WA",47.399,-120.207],["ESD","Orcas Island Airport","Eastsound","WA",48.708,-122.91],["FRD","Friday Harbor Airport","Friday Harbor","WA",48.524,-123.025],["GEG","Spokane Intl Airport","Spokane","WA",47.62,-117.534],["OLM","Olympia Rgnl Airport","Olympia","WA",46.969,-122.903],["PAE","Seattle Paine Field Intl Airport","Everett","WA",47.906,-122.282],["PSC","Tri Cities Airport","Pasco","WA",46.265,-119.119],["PUW","Pullman-Moscow Rgnl Airport","Pullman","WA",46.742,-117.112],["SEA","Seattle–Tacoma Intl Airport","Seattle","WA",47.448,-122.31],["TIW","Tacoma Narrows Airport","Tacoma","WA",47.267,-122.577],["YKM","Yakima Air Terminal McAllister Field","Yakima","WA",46.568,-120.544],["ATW","Appleton Intl Airport","Appleton","WI",44.259,-88.519],["CWA","Central Wisconsin Airport","Mosinee","WI",44.777,-89.67],["EAU","Chippewa Valley Rgnl Airport","Eau Claire","WI",44.866,-91.484],["GRB","Austin Straubel Intl Airport","Green Bay","WI",44.483,-88.131],["LSE","La Crosse Rgnl Airport","La Crosse","WI",43.879,-91.257],["MKE","General Mitchell Intl Airport","Milwaukee","WI",42.947,-87.897],["MSN","Dane County Regional Truax Field","Madison","WI",43.14,-89.338],["RHI","Rhinelander Oneida County Airport","Rhinelander","WI",45.631,-89.467],["BKW","Raleigh County Memorial Airport","Beaver","WV",37.787,-81.124],["CKB","North Central West Virginia Airport","Bridgeport","WV",39.297,-80.228],["CRW","Yeager Airport","Charleston","WV",38.373,-81.593],["HTS","Tri-State Airport / Milton J. Ferguson Field","Huntington","WV",38.367,-82.558],["LWB","Greenbrier Valley Airport","Lewisburg","WV",37.858,-80.4],["MGW","Morgantown Municipal Airport Walter L. (Bill) Hart Field","Morgantown","WV",39.643,-79.918],["PKB","Mid Ohio Valley Rgnl Airport","Parkersburg (Williamstown)","WV",39.345,-81.439],["COD","Yellowstone Rgnl Airport","Cody","WY",44.52,-109.024],["CPR","Casper-Natrona County Intl Airport","Casper","WY",42.907,-106.462],["CYS","Cheyenne Regional Jerry Olson Field","Cheyenne","WY",41.156,-104.812],["GCC","Northeast Wyoming Rgnl Airport","Gillette","WY",44.349,-105.539],["JAC","Jackson Hole Airport","Jackson","WY",43.607,-110.738],["LAR","Laramie Rgnl Airport","Laramie","WY",41.312,-105.675],["RIW","Central Wyoming Rgnl Airport","Riverton","WY",43.064,-108.46],["RKS","Southwest Wyoming Rgnl Airport","Rock Springs","WY",41.594,-109.065],["SHR","Sheridan County Airport","Sheridan","WY",44.769,-106.98],["YDA","Dawson City Airport","Dawson City","YT",64.043,-139.128],["YQH","Watson Lake Airport","Watson Lake","YT",60.117,-128.822],["YXY","Whitehorse / Erik Nielsen Intl Airport","Whitehorse","YT",60.709,-135.066]];
 
 const TOURNAMENTS = [
   { id:"portland-aug-rjcc-2026", name:"Portland August RJCC", start:"2026-08-22", end:"2026-08-23", city:"Tigard", state:"OR", region:"1", lat:45.43, lng:-122.77, circuits:["RJCC"], age_groups:["JNR","CDT"], weapons:["Foil","Epee","Saber"], size:"medium", difficulty:"advanced", recommended:false, status:"not_yet_open", notes:"8 月 RJCC，Table A：暂不能直报 CDT/JNR，除非已有 Y14 全国积分排名。", cathy_entries:null },
@@ -2944,6 +2980,276 @@ function circuitLabel(c) {
       }
     }
   }
+
+  // ---------- 旅行方案：出发城市 → 赛场（自驾 / 飞机 + 机场到赛场 / 附近酒店） ----------
+  const TRAVEL_CACHE_KEY = 'cathy_travel_cache_v1';
+  let _travelTournament = null;
+
+  function travelCacheGet() {
+    try { return JSON.parse(localStorage.getItem(TRAVEL_CACHE_KEY) || '{}'); } catch(e) { return {}; }
+  }
+  function travelCacheSet(c) {
+    try {
+      let cur = {};
+      try { cur = JSON.parse(localStorage.getItem(TRAVEL_CACHE_KEY) || '{}'); } catch(e) {}
+      Object.assign(cur, c);
+      localStorage.setItem(TRAVEL_CACHE_KEY, JSON.stringify(cur));
+    } catch(e) {}
+  }
+  function travelFmtMin(min) {
+    if (min === null || min === undefined || !isFinite(min)) return '—';
+    min = Math.round(min);
+    if (min < 60) return min + ' 分钟';
+    const h = Math.floor(min / 60), m = min % 60;
+    if (h >= 24) {
+      const d = Math.floor(h / 24), rh = h % 24;
+      return d + ' 天' + (rh ? ' ' + rh + ' 小时' : '');
+    }
+    return h + ' 小时' + (m ? ' ' + m + ' 分' : '');
+  }
+  function travelAddDays(iso, delta) {
+    const d = new Date(iso + 'T12:00:00Z');
+    d.setUTCDate(d.getUTCDate() + delta);
+    return d.toISOString().slice(0, 10);
+  }
+  function travelFetchJson(url, timeoutMs) {
+    return new Promise((resolve, reject) => {
+      const ctrl = new AbortController();
+      const timer = setTimeout(() => ctrl.abort(), timeoutMs || 20000);
+      fetch(url, { signal: ctrl.signal })
+        .then(r => { if (!r.ok) throw new Error('HTTP ' + r.status); return r.json(); })
+        .then(d => { clearTimeout(timer); resolve(d); })
+        .catch(e => { clearTimeout(timer); reject(e); });
+    });
+  }
+  function travelNearestAirport(lat, lng) {
+    let best = null, bestD = Infinity;
+    for (let i = 0; i < TRAVEL_AIRPORTS.length; i++) {
+      const a = TRAVEL_AIRPORTS[i];
+      const d = haversine([lat, lng], [a[4], a[5]]);
+      if (d < bestD) { bestD = d; best = a; }
+    }
+    if (!best) return null;
+    return { code: best[0], name: best[1], city: best[2], region: best[3], lat: best[4], lng: best[5], km: bestD };
+  }
+  function travelVenueQueries(t) {
+    const isUS = /^[1-6]$/.test(t.region) && !!t.state;
+    const suffix = [t.state, isUS ? 'USA' : ''].filter(Boolean).join(', ');
+    const raw = String(t.city || '').trim();
+    const cleaned = raw
+      .replace(/\s+-\s+.*$/, '')
+      .replace(/\([^)]*\)/g, ' ')
+      .replace(/&/g, ' and ')
+      .replace(/\s+/g, ' ').trim();
+    const paren = (raw.match(/\(([^)]+)\)/) || [])[1];
+    const words = cleaned.split(' ').filter(Boolean);
+    const list = [];
+    const add = (q) => {
+      const s = [q, suffix].filter(Boolean).join(', ');
+      if (q && !list.includes(s)) list.push(s);
+    };
+    add(raw);
+    add(cleaned);
+    if (paren && words.length) add(paren + ' ' + words[words.length - 1]);
+    if (words.length >= 4) add(words.slice(0, words.length - 2).join(' '));
+    add(words[words.length - 1]);
+    add(words.slice(-2).join(' '));
+    return list;
+  }
+  async function travelGeocodeVenue(t) {
+    const ck = 'geo:' + t.id;
+    const cache = travelCacheGet();
+    const hit = cache[ck];
+    if (hit && hit.data && Date.now() - hit.ts < 30 * 864e5) return hit.data;
+    const queries = travelVenueQueries(t);
+    let result = null;
+    for (let i = 0; i < queries.length && !result; i++) {
+      try {
+        const data = await travelFetchJson('https://nominatim.openstreetmap.org/search?format=json&limit=1&countrycodes=us,ca&q=' + encodeURIComponent(queries[i]), 12000);
+        if (Array.isArray(data) && data.length) {
+          result = { lat: parseFloat(data[0].lat), lng: parseFloat(data[0].lon), label: queries[i] };
+        }
+      } catch(e) {}
+    }
+    for (let i = 0; i < queries.length && !result; i++) {
+      try {
+        const data = await travelFetchJson('https://photon.komoot.io/api/?limit=1&q=' + encodeURIComponent(queries[i]), 12000);
+        const f = data && data.features && data.features[0];
+        if (f && f.geometry && f.geometry.coordinates) {
+          result = { lat: f.geometry.coordinates[1], lng: f.geometry.coordinates[0], label: queries[i] };
+        }
+      } catch(e) {}
+    }
+    if (!result && t.lat && t.lng) result = { lat: t.lat, lng: t.lng, label: t.city, approx: true };
+    if (result) { cache[ck] = { ts: Date.now(), data: result }; travelCacheSet(cache); }
+    return result;
+  }
+  async function travelDrivingRoute(from, to) {
+    const key = `route:${from[0].toFixed(3)},${from[1].toFixed(3)}:${to[0].toFixed(3)},${to[1].toFixed(3)}`;
+    const cache = travelCacheGet();
+    if (cache[key] && cache[key].data && Date.now() - cache[key].ts < 30 * 864e5) return cache[key].data;
+    try {
+      const data = await travelFetchJson(`https://router.project-osrm.org/route/v1/driving/${from[1]},${from[0]};${to[1]},${to[0]}?overview=false`, 25000);
+      if (data && data.code === 'Ok' && data.routes && data.routes[0]) {
+        const r = { km: Math.round(data.routes[0].distance / 1000), min: Math.round(data.routes[0].duration / 60) };
+        cache[key] = { ts: Date.now(), data: r }; travelCacheSet(cache);
+        return r;
+      }
+    } catch(e) {}
+    return null;
+  }
+  function travelDistKm([lat1, lon1], [lat2, lon2]) {
+    const R = 6371, toRad = x => x * Math.PI / 180;
+    const dLat = toRad(lat2 - lat1), dLon = toRad(lon2 - lon1);
+    const a = Math.sin(dLat/2)**2 + Math.cos(toRad(lat1)) * Math.cos(toRad(lat2)) * Math.sin(dLon/2)**2;
+    return 2 * R * Math.atan2(Math.sqrt(a), Math.sqrt(1-a));
+  }
+  async function travelHotelsNear(lat, lng) {
+    const key = `hotels:v5:${lat.toFixed(3)},${lng.toFixed(3)}`;
+    const cache = travelCacheGet();
+    if (cache[key] && Array.isArray(cache[key].data) && Date.now() - cache[key].ts < 14 * 864e5) return cache[key].data;
+    const seen = {};
+    const out = [];
+    const add = (name, hlat, hlng) => {
+      name = String(name || '').trim();
+      if (!name) return;
+      const k = name.toLowerCase();
+      if (seen[k]) return;
+      if (!isFinite(hlat) || !isFinite(hlng)) return;
+      const km = travelDistKm([lat, lng], [hlat, hlng]);
+      if (km > 5) return;
+      seen[k] = 1;
+      out.push({ name, lat: hlat, lng: hlng, km });
+    };
+    const dLat = 0.05, dLng = 0.05 / Math.max(0.2, Math.cos(lat * Math.PI / 180));
+    const vb = [lng - dLng, lat + dLat, lng + dLng, lat - dLat].map(v => v.toFixed(6)).join(',');
+    try {
+      // Nominatim 对匿名浏览器请求会少返回结果，带 email 才按 limit 返回
+      const data = await travelFetchJson(`https://nominatim.openstreetmap.org/search?format=json&limit=30&bounded=1&viewbox=${vb}&q=${encodeURIComponent('hotel')}&email=frankataix%40gmail.com&accept-language=en`, 15000);
+      (Array.isArray(data) ? data : []).forEach(x => {
+        const type = String(x.type || '');
+        if (type && type !== 'hotel' && type !== 'motel') return;
+        if (!x.name) return;
+        add(x.name, parseFloat(x.lat), parseFloat(x.lon));
+      });
+    } catch(e) {}
+    if (!out.length) {
+      try {
+        const data = await travelFetchJson(`https://photon.komoot.io/api/?q=${encodeURIComponent('hotel')}&lat=${lat}&lon=${lng}&limit=30&osm_tag=tourism:hotel`, 12000);
+        ((data && data.features) || []).forEach(f => {
+          if (!f || !f.geometry || !f.geometry.coordinates) return;
+          add((f.properties || {}).name, f.geometry.coordinates[1], f.geometry.coordinates[0]);
+        });
+      } catch(e) {}
+    }
+    out.sort((a, b) => a.km - b.km);
+    const top = out.slice(0, 3);
+    cache[key] = { ts: Date.now(), data: top }; travelCacheSet(cache);
+    return top;
+  }
+  async function travelBuildPlan(t) {
+    const baseName = currentBase || 'Vancouver, BC';
+    const baseCoord = CITY_COORDS[baseName] || CITY_COORDS[currentBase];
+    if (!baseCoord) return `<div class="empty-state">未找到出发城市「${escapeHtml(baseName)}」的坐标，请先设置出发城市。</div>`;
+    const venue = await travelGeocodeVenue(t);
+    if (!venue) return `<div class="empty-state">未找到赛事地点「${escapeHtml(t.city)}, ${escapeHtml(t.state)}」，请点「地图」确认地址。</div>`;
+    const originAirport = travelNearestAirport(baseCoord[0], baseCoord[1]);
+    const destAirport = travelNearestAirport(venue.lat, venue.lng);
+    const [drive, airportDrive, hotels] = await Promise.all([
+      travelDrivingRoute(baseCoord, [venue.lat, venue.lng]),
+      travelDrivingRoute([destAirport.lat, destAirport.lng], [venue.lat, venue.lng]),
+      travelHotelsNear(venue.lat, venue.lng)
+    ]);
+    const flightKm = haversine([originAirport.lat, originAirport.lng], [destAirport.lat, destAirport.lng]);
+    const flightMin = Math.round((flightKm / 780 * 60 + 35) / 5) * 5;
+    const airportBuffer = 120;
+    const flightDoor = flightMin + (airportDrive ? airportDrive.min : 0) + airportBuffer;
+    let rec = 'flight';
+    if (drive) {
+      rec = (drive.min <= 6 * 60) ? 'drive' : (flightDoor < drive.min ? 'flight' : 'drive');
+    }
+    const dep = travelAddDays(t.start || t.end, -1);
+    const ret = t.end || t.start;
+    const venueText = [t.city, t.state].filter(Boolean).join(', ');
+    const driveLink = `https://www.google.com/maps/dir/?api=1&origin=${encodeURIComponent(baseName)}&destination=${encodeURIComponent(venueText)}&travelmode=driving`;
+    const gfLink = `https://www.google.com/travel/flights?q=${encodeURIComponent(`Flights from ${originAirport.code} to ${destAirport.code} on ${dep} through ${ret}`)}&curr=USD&hl=en&gl=us`;
+    const kayakLink = `https://www.kayak.com/flights/${originAirport.code}-${destAirport.code}/${dep}/${ret}?sort=bestflight_a`;
+    const hotelHtml = hotels.length ? hotels.map((h, i) => {
+      const gmaps = `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(h.name + ' ' + venueText)}`;
+      const booking = `https://www.booking.com/searchresults.html?ss=${encodeURIComponent(h.name)}&checkin=${dep}&checkout=${ret}&group_adults=2&no_rooms=1`;
+      const dist = h.km < 0.1 ? '不到 100 米' : '约 ' + (h.km < 1 ? Math.round(h.km * 1000) + ' 米' : h.km.toFixed(1) + ' km');
+      return `<div class="travel-hotel"><div class="rank">${i + 1}</div><div class="info"><div class="name">${escapeHtml(h.name)}</div><div class="dist">距赛场${dist}</div></div><a class="tag" href="${gmaps}" target="_blank" rel="noopener">地图</a><a class="tag" href="${booking}" target="_blank" rel="noopener">Booking</a></div>`;
+    }).join('') : `<div style="color:#6b7280;">附近未搜到酒店，<a href="https://www.google.com/maps/search/${encodeURIComponent('hotels near ' + venueText)}" target="_blank" rel="noopener">在 Google Maps 查看附近酒店</a></div>`;
+    const venueApprox = venue.approx ? '（地址未精确解析，按城市中心估算）' : '';
+    return `
+      <div style="font-size:0.82rem; color:#374151; line-height:1.6;">
+        <div>📍 <b>出发</b>：${escapeHtml(baseName)} · ${escapeHtml(originAirport.code)} ${escapeHtml(originAirport.name)}</div>
+        <div>🏁 <b>目的地</b>：${escapeHtml(venueText)}${venueApprox}</div>
+        <div>📅 <b>建议行程</b>：${dep} 出发（比赛前一天）→ ${ret} 返回</div>
+      </div>
+      <div class="travel-card">
+        <h4>🚗 自驾 ${rec === 'drive' ? '<span class="travel-badge">推荐</span>' : ''}</h4>
+        <div class="travel-kv">
+          ${drive ? `<div>车程约 <b>${travelFmtMin(drive.min)}</b> · ${drive.km} km</div>` : `<div>暂时无法计算驾车路线，请用 Google Maps 查看。</div>`}
+        </div>
+        <div class="travel-links"><a class="btn secondary" href="${driveLink}" target="_blank" rel="noopener">Google Maps 路线</a></div>
+      </div>
+      <div class="travel-card">
+        <h4>✈️ 飞机 ${rec === 'flight' ? '<span class="travel-badge">推荐</span>' : ''}</h4>
+        <div class="travel-kv">
+          <div>${escapeHtml(originAirport.code)} ${escapeHtml(originAirport.name)} → ${escapeHtml(destAirport.code)} ${escapeHtml(destAirport.name)}</div>
+          <div>飞行约 <b>${travelFmtMin(flightMin)}</b>（估算，${flightKm} km）</div>
+          <div>落地后开车到赛场：${airportDrive ? `约 <b>${travelFmtMin(airportDrive.min)}</b> · ${airportDrive.km} km` : '—'}</div>
+          <div class="muted">全程约 ${travelFmtMin(flightDoor)}（含提前 2 小时到机场，不含安检排队）</div>
+        </div>
+        <div class="travel-links">
+          <a class="btn secondary" href="${gfLink}" target="_blank" rel="noopener">Google Flights 查票价</a>
+          <a class="btn secondary" href="${kayakLink}" target="_blank" rel="noopener">Kayak 查票价</a>
+        </div>
+      </div>
+      <div class="travel-card">
+        <h4>🏨 赛场附近酒店（按距离 1–3 名）</h4>
+        ${hotelHtml}
+        <div class="travel-note">酒店按距赛场由近到远排列（OpenStreetMap 数据，不含评分和实时房价）。</div>
+      </div>
+      <div class="travel-note">数据来源：OpenStreetMap（Nominatim 酒店查询）· OSRM 驾车路线 · OurAirports。飞行时间为估算；机票价格请点上方链接查看实时票价。</div>
+    `;
+  }
+  function openTravelPlan(id) {
+    const t = Array.isArray(id) ? TOURNAMENTS.find(x => x.id === id[0]) : TOURNAMENTS.find(x => x.id === id);
+    if (!t) return;
+    _travelTournament = t;
+    const overlay = document.getElementById('travel-modal-overlay');
+    const title = document.getElementById('travel-modal-title');
+    const body = document.getElementById('travel-modal-body');
+    if (!overlay || !body) return;
+    if (title) title.textContent = '🧳 旅行方案 · ' + t.name;
+    body.innerHTML = `<div class="empty-state" style="color:#6b7280; padding:24px 0; text-align:center;">正在计算路线和酒店…</div>`;
+    overlay.style.display = 'flex';
+    overlayPush('travel-modal-overlay');
+    const reqId = Date.now() + Math.random();
+    overlay.dataset.req = String(reqId);
+    travelBuildPlan(t).then(html => {
+      if (overlay.dataset.req !== String(reqId) || overlay.style.display === 'none') return;
+      body.innerHTML = html;
+    }).catch(err => {
+      if (overlay.dataset.req !== String(reqId)) return;
+      body.innerHTML = `<div class="empty-state" style="color:#b91c1c; padding:20px 0;">计算失败：${escapeHtml((err && err.message) || '网络错误')}，请稍后重试。</div>`;
+    });
+  }
+  function closeTravelPlan(e) {
+    if (e && e.target !== e.currentTarget) return;
+    const overlay = document.getElementById('travel-modal-overlay');
+    if (!overlay || overlay.style.display === 'none') return;
+    overlayPop('travel-modal-overlay');
+    overlay.style.display = 'none';
+  }
+  document.addEventListener('keydown', (e) => {
+    if (e.key === 'Escape') {
+      const overlay = document.getElementById('travel-modal-overlay');
+      if (overlay && overlay.style.display === 'flex') closeTravelPlan();
+    }
+  });
 
   function saveToLocal(key, value) {
     try { localStorage.setItem(key, value); } catch(e) {}
@@ -5928,6 +6234,7 @@ function circuitLabel(c) {
           <div style="display:flex; gap:8px; flex-wrap:wrap;">
             ${t.url ? `<a href="${escapeHtml(t.url)}" target="_blank" class="btn" style="display:inline-block;">USA Fencing 赛事页</a>` : ''}
             <a href="${tournamentMapUrl}" target="_blank" class="btn" style="display:inline-block;">地图</a>
+            <button class="btn secondary travel-plan-btn" data-id="${escapeHtml(t.id)}" style="display:inline-block;">🧳 旅行方案</button>
           </div>
           <div style="margin-top:8px; font-size:0.8rem; color:var(--gray);">
             报名状态由 USA Fencing 账号自动同步${t.reg_status === 'registered' ? '：已报名' : t.reg_status === 'waitlist' ? '：' + escapeHtml(myRegStatusSummary(t)) + (myRegWaitlistDetail(t) ? '（' + escapeHtml(myRegWaitlistDetail(t)) + '）' : '') : '：未报名'}
@@ -5942,6 +6249,8 @@ function circuitLabel(c) {
       card.addEventListener('click', () => card.classList.toggle('expanded'));
       const vbtn = card.querySelector('.video-add-btn');
       if (vbtn) vbtn.addEventListener('click', (e) => { e.stopPropagation(); pickAndUploadVideo(t.id, vbtn); });
+      const tbtn = card.querySelector('.travel-plan-btn');
+      if (tbtn) tbtn.addEventListener('click', (e) => { e.stopPropagation(); openTravelPlan(t.id); });
       c.appendChild(card);
     });
     renderPagination(list.length, totalPages);
@@ -7982,6 +8291,7 @@ ${qaRows || '（暂无）'}
     html += `<div style="margin-top:8px; display:flex; gap:8px; flex-wrap:wrap; align-items:center;">`;
     if (t.url) html += `<a href="${escapeHtml(t.url)}" target="_blank" rel="noopener" class="btn" style="padding:4px 10px; font-size:0.8rem; text-decoration:none;">USA Fencing 页面</a>`;
     html += `<a href="${makeMapUrl(t)}" target="_blank" rel="noopener" class="btn secondary" style="padding:4px 10px; font-size:0.8rem; text-decoration:none;">地图</a>`;
+    html += `<button class="btn secondary travel-plan-btn" data-id="${escapeHtml(t.id)}" style="padding:4px 10px; font-size:0.8rem;">🧳 旅行方案</button>`;
     if (t.live_url) html += `<a href="${escapeHtml(t.live_url)}" target="_blank" rel="noopener" class="btn secondary" style="padding:4px 10px; font-size:0.8rem; text-decoration:none;">直播/结果</a>`;
     html += `<span style="font-size:0.75rem; color:#9ca3af; margin-left:auto;">状态自动同步</span>`;
     html += `</div></div>`;
@@ -8009,6 +8319,9 @@ ${qaRows || '（暂无）'}
       if (showPastReg[status]) html += '<div style="margin-top:8px;">' + past.map(renderRegTournamentItem).join('') + '</div>';
     }
     listEl.innerHTML = html;
+    listEl.querySelectorAll('.travel-plan-btn').forEach(btn => {
+      btn.addEventListener('click', () => openTravelPlan(btn.dataset.id));
+    });
     const toggleBtn = document.getElementById('reglist-past-toggle-' + status);
     if (toggleBtn) toggleBtn.addEventListener('click', () => {
       showPastReg[status] = !showPastReg[status];
@@ -8406,6 +8719,16 @@ ${qaRows || '（暂无）'}
         <button class="btn secondary" onclick="closeBaseCityModal()" style="padding:6px 14px; font-size:0.8rem;">取消</button>
         <button class="btn" id="base-city-save" onclick="saveBaseCity()" style="padding:6px 14px; font-size:0.8rem;">保存</button>
       </div>
+    </div>
+  </div>
+
+  <div id="travel-modal-overlay" onclick="closeTravelPlan(event)">
+    <div id="travel-modal">
+      <div id="travel-modal-header">
+        <span id="travel-modal-title">🧳 旅行方案</span>
+        <button onclick="closeTravelPlan()">&times;</button>
+      </div>
+      <div id="travel-modal-body"></div>
     </div>
   </div>
 

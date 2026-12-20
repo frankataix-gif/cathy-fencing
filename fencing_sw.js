@@ -1,5 +1,5 @@
 // Service Worker for Cathy Fencing PWA
-const CACHE_NAME = 'cathy-fencing-v34';
+const CACHE_NAME = 'cathy-fencing-v36';
 const ASSETS = [
   './cathy_avatar.jpg',
   './manifest.json',
@@ -25,6 +25,9 @@ self.addEventListener('activate', (e) => {
 self.addEventListener('fetch', (e) => {
   if (e.request.method !== 'GET') return;
   const url = new URL(e.request.url);
+
+  // 外部接口（同步、地理编码、酒店、路线、视频等）直接走网络，不缓存
+  if (url.origin !== self.location.origin) return;
 
   // 永远不要缓存 Service Worker 自身，保证后续能检查更新
   if (url.pathname.endsWith('fencing_sw.js')) {
