@@ -840,12 +840,24 @@
   <!-- 报名（Waitlist / 已报名 / 日历 / 待办事项） -->
   <div id="tab-cathydata" class="tab-content">
     <div id="cathydata-sub-tabs" class="sub-tabs" style="display:flex; gap:8px; margin-bottom:12px; border-bottom:1px solid #e5e7eb; padding-bottom:8px; flex-wrap:wrap;">
+      <button class="btn secondary" data-cathy-subtab="consider" style="padding:4px 12px; font-size:0.8rem;">考虑</button>
       <button class="btn active" data-cathy-subtab="waitlist" style="padding:4px 12px; font-size:0.8rem;">Waitlist</button>
       <button class="btn secondary" data-cathy-subtab="registered" style="padding:4px 12px; font-size:0.8rem;">已报名</button>
       <button class="btn secondary" data-cathy-subtab="calendar" style="padding:4px 12px; font-size:0.8rem;">日历</button>
       <button class="btn secondary" data-cathy-subtab="tasks" style="padding:4px 12px; font-size:0.8rem;">待办事项</button>
     </div>
     <div id="myreg-sync-info" style="font-size:0.75rem; color:#6b7280; margin:-4px 0 10px;"></div>
+
+    <div id="cathydata-sub-consider" class="cathydata-sub-content" style="display:none;">
+      <div class="card">
+        <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:12px; flex-wrap:wrap; gap:8px;">
+          <h3 style="margin:0;">考虑 · 感兴趣，还在考虑要不要报名</h3>
+          <span id="consider-count" style="font-size:0.8rem; color:#6b7280;"></span>
+        </div>
+        <div style="font-size:0.75rem; color:#9ca3af; margin-bottom:10px;">在「赛事」页点「🤔 考虑」归类到这里；一旦已报名 / 等位会自动移出</div>
+        <div id="consider-list"></div>
+      </div>
+    </div>
 
     <div id="cathydata-sub-waitlist" class="cathydata-sub-content" style="display:block;">
       <div class="card">
@@ -1156,7 +1168,7 @@
 <script>
 const DATA_UPDATED = '2026-12-20T14:22:34Z';
 // 客户端版本号：与 cathy_data/version.json 对应；只有我主动推送（代码或数据）时才变化
-const APP_VERSION = '2026-12-20T18:05:00Z';
+const APP_VERSION = '2026-12-20T18:45:00Z';
 const CATHY_SYNC_WORKER_URL = 'https://cathysync.frankataix.workers.dev/';
 const CATHY_VIDEO_WORKER_URL = 'https://cathyvideos.frankataix.workers.dev';
 // 家庭钥匙：打开「设置链接」(网址 #fk=...) 时存到本机；只存本机，不同步到 GitHub
@@ -3364,6 +3376,48 @@ function circuitLabel(c) {
     if (keys.length > 300) keys.sort((a, b) => m[a] < m[b] ? -1 : 1).slice(0, keys.length - 300).forEach(k => delete m[k]);
     try { localStorage.setItem('cathy_schedule_tombstones', JSON.stringify(m)); } catch(e) {}
   }
+  // 考虑清单：想报名、还在考虑中的赛事。id -> 加入时间；删除用墓碑，防止多设备合并时复活
+  function getConsiderMap() {
+    try { return JSON.parse(localStorage.getItem('cathy_consider') || '{}') || {}; } catch(e) { return {}; }
+  }
+  function getConsiderTombstones() {
+    try { return JSON.parse(localStorage.getItem('cathy_consider_tombs') || '{}') || {}; } catch(e) { return {}; }
+  }
+  function isConsidered(id) {
+    if (!id) return false;
+    const m = getConsiderMap();
+    if (!m[id]) return false;
+    const tb = getConsiderTombstones();
+    return !(tb[id] && m[id] <= tb[id]);
+  }
+  function setConsidered(id, on) {
+    if (!id) return;
+    const m = getConsiderMap(), tb = getConsiderTombstones();
+    const now = new Date().toISOString();
+    if (on) {
+      m[id] = now;
+      if (tb[id] && tb[id] <= now) delete tb[id];
+    } else {
+      delete m[id];
+      tb[id] = now;
+    }
+    try { localStorage.setItem('cathy_consider', JSON.stringify(m)); } catch(e) {}
+    try { localStorage.setItem('cathy_consider_tombs', JSON.stringify(tb)); } catch(e) {}
+    queueAutoSync('cathy_consider');
+  }
+  // 已报名 / 等位中的赛事自动移出考虑清单
+  function pruneConsiderByRegistrations() {
+    const regIds = new Set(TOURNAMENTS.filter(t => t.reg_status === 'registered' || t.reg_status === 'waitlist').map(t => t.id));
+    const m = getConsiderMap(), tb = getConsiderTombstones();
+    let changed = false;
+    Object.keys(m).forEach(id => {
+      if (regIds.has(id)) { delete m[id]; tb[id] = new Date().toISOString(); changed = true; }
+    });
+    if (!changed) return;
+    try { localStorage.setItem('cathy_consider', JSON.stringify(m)); } catch(e) {}
+    try { localStorage.setItem('cathy_consider_tombs', JSON.stringify(tb)); } catch(e) {}
+    queueAutoSync('cathy_consider');
+  }
   // 报名状态时间戳：多设备同步按 ts 谁新用谁（旧客户端不写 ts，视为最旧，不能盖过有戳的本地值）
   function getRegTsMap() {
     try { return JSON.parse(localStorage.getItem('cathy_reg_ts') || '{}') || {}; } catch(e) { return {}; }
@@ -4623,6 +4677,18 @@ function circuitLabel(c) {
         scheduleEvents.sort((a,b) => new Date(a.date + 'T' + (a.time || '00:00:00')) - new Date(b.date + 'T' + (b.time || '00:00:00')));
         saveToLocal('cathy_schedule_events', JSON.stringify(scheduleEvents));
       }
+      // 考虑清单：与远端并集 + 墓碑
+      if (data.considerTombstones && typeof data.considerTombstones === 'object') {
+        const ctb = getConsiderTombstones();
+        Object.entries(data.considerTombstones).forEach(([id, ts]) => { if (!ctb[id] || ctb[id] < ts) ctb[id] = ts; });
+        try { localStorage.setItem('cathy_consider_tombs', JSON.stringify(ctb)); } catch(e) {}
+      }
+      if (data.consider && typeof data.consider === 'object') {
+        const cm = getConsiderMap(), ctb = getConsiderTombstones();
+        Object.entries(data.consider).forEach(([id, ts]) => { if (!cm[id] || cm[id] < ts) cm[id] = ts; });
+        Object.keys(cm).forEach(id => { if (ctb[id] && cm[id] <= ctb[id]) delete cm[id]; });
+        try { localStorage.setItem('cathy_consider', JSON.stringify(cm)); } catch(e) {}
+      }
       if (data.baseCity) {
         saveToLocal('cathy_base_city', data.baseCity);
         const input = document.getElementById('base-city-modal-input');
@@ -5343,7 +5409,7 @@ function circuitLabel(c) {
   }
 
   function isAutoSyncKey(key) {
-    return key === 'cathy_reflections' || key === 'cathy_schedule_events' || key === 'cathy_base_city' || key === 'cathy_tasks' || key === 'cathy_task_categories' || key === 'cathy_videos' || key === 'cathy_career' || key === 'cathy_opp_birth' || (key && key.startsWith('reg_'));
+    return key === 'cathy_reflections' || key === 'cathy_schedule_events' || key === 'cathy_base_city' || key === 'cathy_tasks' || key === 'cathy_task_categories' || key === 'cathy_videos' || key === 'cathy_career' || key === 'cathy_opp_birth' || key === 'cathy_consider' || (key && key.startsWith('reg_'));
   }
 
   function queueAutoSync(key) {
@@ -5376,6 +5442,8 @@ function circuitLabel(c) {
     const careerTombs = getCareerTombstones();
     careerList = careerList.filter(c => !(c && c.id && careerTombs[c.id] && (!c.updatedAt || c.updatedAt <= careerTombs[c.id])));
     const schedTombs = getScheduleTombstones();
+    let considerMap = getConsiderMap();
+    const considerTombs = getConsiderTombstones();
     let vidTombs = getVideoTombstones();
     let remoteTaskCats = null;
     let oppBirthMap = getOppBirth();
@@ -5416,6 +5484,18 @@ function circuitLabel(c) {
           scheduleEvents = schedule;
           saveUIToLocal('cathy_schedule_events', JSON.stringify(schedule));
         }
+        // 考虑清单：并集 + 墓碑（删除/已报名移出的不复活）
+        if (remote && remote.considerTombstones && typeof remote.considerTombstones === 'object') {
+          Object.entries(remote.considerTombstones).forEach(([id, ts]) => { if (!considerTombs[id] || considerTombs[id] < ts) considerTombs[id] = ts; });
+        }
+        if (remote && remote.consider && typeof remote.consider === 'object') {
+          Object.entries(remote.consider).forEach(([id, ts]) => { if (!considerMap[id] || considerMap[id] < ts) considerMap[id] = ts; });
+        }
+        Object.keys(considerMap).forEach(id => { if (considerTombs[id] && considerMap[id] <= considerTombs[id]) delete considerMap[id]; });
+        try {
+          localStorage.setItem('cathy_consider', JSON.stringify(considerMap));
+          localStorage.setItem('cathy_consider_tombs', JSON.stringify(considerTombs));
+        } catch(e2) {}
         // 反思：按键并集
         if (remote && remote.reflections && typeof remote.reflections === 'object') {
           reflections = mergeReflections(remote.reflections, reflections);
@@ -5473,7 +5553,7 @@ function circuitLabel(c) {
     } catch(e) {}
     const baseCity = getLocal('cathy_base_city', '');
     if (remoteTaskCats) mergeRemoteTaskCats(remoteTaskCats);
-    const userData = { registrations, registrationTs: regTs, schedule, baseCity, reflections, tasks: taskList, taskCategories: taskCatsPayload(), taskTombstones, scheduleTombstones: schedTombs, videos, videoTombstones: vidTombs || getVideoTombstones(), career: careerList, careerTombstones: careerTombs, oppBirth: oppBirthMap, bio: bioData, bioQA, bioQATombs };
+    const userData = { registrations, registrationTs: regTs, schedule, consider: considerMap, considerTombstones: considerTombs, baseCity, reflections, tasks: taskList, taskCategories: taskCatsPayload(), taskTombstones, scheduleTombstones: schedTombs, videos, videoTombstones: vidTombs || getVideoTombstones(), career: careerList, careerTombstones: careerTombs, oppBirth: oppBirthMap, bio: bioData, bioQA, bioQATombs };
     try {
       const res = await fetch(workerUrl, {
         method: 'POST',
@@ -6381,6 +6461,8 @@ function circuitLabel(c) {
       const waitPosTag = waitlistPosTagsHTML(t);
       const promotedTag = promotedTagsHTML(t);
       const closedStyle = effStatus === 'closed' ? 'opacity:0.65;' : '';
+      const regTracked = t.reg_status === 'registered' || t.reg_status === 'waitlist';
+      const considered = !regTracked && isConsidered(t.id);
       const metaLine = `<div style="display:flex; justify-content:space-between; align-items:flex-start; gap:12px; flex-wrap:wrap; color:var(--gray); font-size:0.8rem; margin-top:6px;">
           <div>${formatDate(t.start, t.end)} · ${t.city}, ${t.state}</div>
           <div style="white-space:nowrap;">~${t.distance_km}km${travelText ? ' · ' + travelText : ''}</div>
@@ -6394,6 +6476,7 @@ function circuitLabel(c) {
         ${metaLine}
         <div class="tags" style="margin-top:10px;">
           ${regTag}
+          ${considered ? '<span class="tag" style="background:#fef3c7;color:#92400e;" title="已归类到「报名 → 考虑」清单">🤔 考虑中</span>' : ''}
           ${waitPosTag}
           ${promotedTag}
           ${endedTag}
@@ -6414,6 +6497,7 @@ function circuitLabel(c) {
             ${t.url ? `<a href="${escapeHtml(t.url)}" target="_blank" class="btn" style="display:inline-block;">USA Fencing 赛事页</a>` : ''}
             <a href="${tournamentMapUrl}" target="_blank" class="btn" style="display:inline-block;">地图</a>
             <button class="btn secondary travel-plan-btn" data-id="${escapeHtml(t.id)}" style="display:inline-block;">🧳 旅行方案</button>
+            ${regTracked ? '' : `<button class="btn ${considered ? '' : 'secondary'} consider-btn" data-id="${escapeHtml(t.id)}" style="display:inline-block;" title="感兴趣、还在考虑要不要报名 → 归类到「报名 → 考虑」">${considered ? '✓ 已考虑' : '🤔 考虑'}</button>`}
           </div>
           <div style="margin-top:8px; font-size:0.8rem; color:var(--gray);">
             报名状态由 USA Fencing 账号自动同步${t.reg_status === 'registered' ? '：已报名' : t.reg_status === 'waitlist' ? '：' + escapeHtml(myRegStatusSummary(t)) + (myRegWaitlistDetail(t) ? '（' + escapeHtml(myRegWaitlistDetail(t)) + '）' : '') : '：未报名'}
@@ -6430,6 +6514,12 @@ function circuitLabel(c) {
       if (vbtn) vbtn.addEventListener('click', (e) => { e.stopPropagation(); pickAndUploadVideo(t.id, vbtn); });
       const tbtn = card.querySelector('.travel-plan-btn');
       if (tbtn) tbtn.addEventListener('click', (e) => { e.stopPropagation(); openTravelPlan(t.id); });
+      const conbtn = card.querySelector('.consider-btn');
+      if (conbtn) conbtn.addEventListener('click', (e) => {
+        e.stopPropagation();
+        setConsidered(t.id, !isConsidered(t.id));
+        renderResults();
+      });
       c.appendChild(card);
     });
     renderPagination(list.length, totalPages);
@@ -7604,7 +7694,7 @@ ${qaRows || '（暂无）'}
   }
 
   function setCathydataSubTab(tab) {
-    const subs = ['waitlist', 'registered', 'calendar', 'tasks'];
+    const subs = ['consider', 'waitlist', 'registered', 'calendar', 'tasks'];
     if (!subs.includes(tab)) tab = 'waitlist';
     currentCathySubTab = tab;
     saveUIToLocal('cathy_cathydata_subtab', tab);
@@ -7617,6 +7707,7 @@ ${qaRows || '（暂无）'}
         else { btn.classList.add('secondary'); btn.classList.remove('active'); }
       }
     });
+    if (tab === 'consider') { renderConsiderList(); }
     if (tab === 'calendar') { renderSchedule(); }
     if (tab === 'waitlist' || tab === 'registered') { renderRegList(tab); }
     if (tab === 'tasks' && typeof renderTasks === 'function') renderTasks();
@@ -7687,7 +7778,7 @@ ${qaRows || '（暂无）'}
     if (!document.getElementById('tab-' + currentTab)) currentTab = 'tournaments';
     currentFencingSubTab = getUIFromLocal('cathy_fencing_subtab', 'tournaments');
     currentCathySubTab = getUIFromLocal('cathy_cathydata_subtab', 'waitlist');
-    if (!['waitlist', 'registered', 'calendar', 'tasks'].includes(currentCathySubTab)) currentCathySubTab = 'waitlist';
+    if (!['consider', 'waitlist', 'registered', 'calendar', 'tasks'].includes(currentCathySubTab)) currentCathySubTab = 'waitlist';
     currentVideoTab = getUIFromLocal('cathy_video_subtab', 'private');
     currentVideoCat = getUIFromLocal('cathy_video_cat', 'bout');
     document.querySelectorAll('.tab').forEach(t => t.classList.remove('active'));
@@ -8534,9 +8625,71 @@ ${qaRows || '（暂无）'}
     });
   }
 
+  // 报名 → 考虑：感兴趣、还在考虑要不要报名的赛事
+  function considerTournaments() {
+    applyRegistrations();
+    return TOURNAMENTS.filter(t => isConsidered(t.id) && !isTrackedRegStatus(t.reg_status));
+  }
+
+  function renderConsiderTournamentItem(t) {
+    const cd = scheduleCountdown({ date: t.start, end: t.end });
+    const loc = [t.city, t.state].filter(Boolean).join(', ');
+    const dateText = t.end && t.end !== t.start ? `${t.start} ~ ${t.end}` : (t.start || '');
+    const circuits = (t.circuits || []).map(circuitLabel).join('/');
+    const effStatus = effectiveStatus(t);
+    const dl = effStatus === 'late' ? (t.late_entry_deadline || t.entry_deadline) : (t.entry_deadline || t.late_entry_deadline);
+    const deadlineTag = (dl && (effStatus === 'open' || effStatus === 'late'))
+      ? `<span class="tag" style="background:#eff6ff;color:#1d4ed8;" title="USA Fencing 报名截止日（太平洋时间）">${effStatus === 'late' ? 'Late 截止' : '报名截止'} ${escapeHtml(dl)}</span>`
+      : '';
+    const ce = t.cathy_entries || {};
+    const entries = [];
+    if (ce.y12wf > 0) entries.push(`Y12 女花 ${ce.y12wf} 人`);
+    if (ce.y14wf > 0) entries.push(`Y14 女花 ${ce.y14wf} 人`);
+    if (ce.cdtwf > 0) entries.push(`Cadet 女花 ${ce.cdtwf} 人`);
+    const entriesHtml = entries.map(e => `<span class="tag cathy-entries">${escapeHtml(e)}</span>`).join(' ');
+    let html = `<div class="schedule-list-item schedule-color-competition">`;
+    html += `<div class="title" style="display:flex; align-items:center; justify-content:space-between; gap:8px; flex-wrap:wrap;"><span>🤔 ${escapeHtml(t.name)}</span><span class="schedule-countdown ${cd.class}">${cd.text}</span></div>`;
+    html += `<div class="meta">${dateText}${circuits ? ' · ' + escapeHtml(circuits) : ''}${loc ? ' · ' + escapeHtml(loc) : ''}</div>`;
+    if (deadlineTag || entriesHtml) html += `<div style="margin-top:6px; display:flex; gap:6px; flex-wrap:wrap;">${deadlineTag}${entriesHtml}</div>`;
+    html += `<div style="margin-top:8px; display:flex; gap:8px; flex-wrap:wrap; align-items:center;">`;
+    if (t.url) html += `<a href="${escapeHtml(t.url)}" target="_blank" rel="noopener" class="btn" style="padding:4px 10px; font-size:0.8rem; text-decoration:none;">USA Fencing 页面</a>`;
+    html += `<a href="${makeMapUrl(t)}" target="_blank" rel="noopener" class="btn secondary" style="padding:4px 10px; font-size:0.8rem; text-decoration:none;">地图</a>`;
+    html += `<button class="btn secondary travel-plan-btn" data-id="${escapeHtml(t.id)}" style="padding:4px 10px; font-size:0.8rem;">🧳 旅行方案</button>`;
+    html += `<button class="btn secondary consider-remove-btn" data-id="${escapeHtml(t.id)}" style="padding:4px 10px; font-size:0.8rem;">取消考虑</button>`;
+    html += `</div></div>`;
+    return html;
+  }
+
+  function renderConsiderList() {
+    const listEl = document.getElementById('consider-list');
+    const countEl = document.getElementById('consider-count');
+    if (!listEl) return;
+    const all = considerTournaments();
+    const today = vancouverISO().slice(0, 10);
+    const active = all.filter(t => (t.end || t.start || '') >= today).sort((a, b) => (a.start || '').localeCompare(b.start || ''));
+    const past = all.filter(t => (t.end || t.start || '') < today).sort((a, b) => (b.start || '').localeCompare(a.start || ''));
+    if (countEl) countEl.textContent = `考虑中 ${active.length} 场` + (past.length ? ` · 已结束 ${past.length} 场` : '');
+    if (!all.length) {
+      listEl.innerHTML = `<div class="empty-state">还没有在考虑的赛事<br>去「赛事」页点「🤔 考虑」把感兴趣的比赛归类到这里</div>`;
+      return;
+    }
+    let html = active.length ? active.map(renderConsiderTournamentItem).join('') : `<div class="empty-state">没有进行中的考虑中赛事</div>`;
+    if (past.length) {
+      html += `<div class="schedule-group-head ended">已结束 <span class="cnt">${past.length} 场</span></div>` + past.map(renderConsiderTournamentItem).join('');
+    }
+    listEl.innerHTML = html;
+    listEl.querySelectorAll('.travel-plan-btn').forEach(btn => {
+      btn.addEventListener('click', () => openTravelPlan(btn.dataset.id));
+    });
+    listEl.querySelectorAll('.consider-remove-btn').forEach(btn => {
+      btn.addEventListener('click', () => { setConsidered(btn.dataset.id, false); renderConsiderList(); });
+    });
+  }
+
   function renderRegLists() {
     renderRegList('waitlist');
     renderRegList('registered');
+    renderConsiderList();
     renderMyRegSyncInfo();
   }
 
@@ -8585,6 +8738,7 @@ ${qaRows || '（暂无）'}
   function syncAllRegisteredTournaments() {
     applyRegistrations();
     applyAutoRegStorage();
+    pruneConsiderByRegistrations();
     purgeTournamentTasks();
     const byId = {};
     TOURNAMENTS.forEach(t => { byId[t.id] = t; });
