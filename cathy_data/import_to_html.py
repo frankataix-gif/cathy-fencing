@@ -52,6 +52,12 @@ def normalize_name(name):
     n = name.strip()
     # 去掉结尾的 "Happening now!" / "Tournament begins in N days." / "begins in N days." / "Late registration closes ..." / "Registration opens on ..."
     n = re.sub(r"\s+(?:Tournament\s+)?(?:Happening now!|begins? in \d+ day(?:s?)\.|Late registration closes?.*?from? now\.|Registration opens? on .*?)\s*$", "", n, flags=re.IGNORECASE)
+    # 去掉 "Open registration closes ..." / "Late registration closes ..." / "Registration closed on ..." / "Registration periods have not been set." 等状态后缀
+    n = re.sub(
+        r"\s+(?:(?:Open|Late)\s+)?Registration\s+"
+        r"(?:periods\s+have\s+not\s+been\s+set\.?|closes?\b.*|closed\b.*|opens?\b.*)\s*$",
+        "", n, flags=re.IGNORECASE,
+    )
     # 去掉 standalone 的 "Tournament" / "Competition" / "Championship" 后缀
     n = re.sub(r"\s+(?:Tournament|Competition|Championship)\s*$", "", n, flags=re.IGNORECASE)
     return n.strip()
@@ -110,8 +116,17 @@ def load_tracker_links():
 def attach_cathy_entries(merged):
     counts = load_entry_counts()
     trackers = load_tracker_links()
+    # id 用原始名字（含状态后缀）生成，后缀变化会变 id；按详情页 URL 兜底匹配最新的一条
+    by_url = {}
+    for k, v in counts.items():
+        if isinstance(v, dict) and v.get("url"):
+            u = v["url"].rstrip("/")
+            if u not in by_url or (v.get("fetched_at") or "") > (by_url[u].get("fetched_at") or ""):
+                by_url[u] = v
     for t in merged:
         data = counts.get(t["id"])
+        if (not data or not data.get("counts")) and t.get("url"):
+            data = by_url.get(t["url"].rstrip("/"))
         if not data or not data.get("counts"):
             t["cathy_entries"] = None
         else:

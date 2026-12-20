@@ -239,6 +239,8 @@ def process_tournament(t, cache, links, ttl_hours, force, fetch_names=True):
                 if now - ft < timedelta(hours=ttl_hours):
                     # Live link is cheap to refresh; if we already have it, keep it.
                     live_url = links.get(tid) if links else None
+                    if cached.get("url") != url:
+                        cached["url"] = url
                     return tid, cached, live_url
             except Exception:
                 pass
@@ -269,6 +271,7 @@ def process_tournament(t, cache, links, ttl_hours, force, fetch_names=True):
     total = sum(counts.values())
     entry = {
         "fetched_at": now.isoformat().replace("+00:00", "Z"),
+        "url": url,
         "counts": counts,
         "classes": classes,
         "names": names,
