@@ -337,6 +337,7 @@
     .schedule-color-physical { border-color:#f59e0b; }
     .schedule-color-stretch { border-color:#94a3b8; }
     .schedule-color-other { border-color:#64748b; }
+    .schedule-color-school { border-color:#6366f1; }
     .bg-competition { background:#ef4444; }
 .bg-waitlist { background:#f97316; }
     .bg-camp { background:#3b82f6; }
@@ -344,6 +345,7 @@
     .bg-physical { background:#f59e0b; }
     .bg-stretch { background:#94a3b8; }
     .bg-other { background:#64748b; }
+    .bg-school { background:#6366f1; }
     .schedule-countdown { display:inline-block; font-size:0.75rem; padding:2px 8px; border-radius:4px; white-space:nowrap; }
     .badge-past { background:#f3f4f6; color:#6b7280; }
     .schedule-list-item.is-ended { background:#f9fafb; border-left-color:#d1d5db; opacity:0.72; }
@@ -922,7 +924,7 @@
       <div class="card">
         <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:12px; flex-wrap:wrap; gap:8px;">
           <h3 style="margin:0;">事件列表</h3>
-          <span style="font-size:0.75rem; color:#9ca3af;">已报名/等位赛事自动收录 · 有日期的待办也会显示</span>
+          <span style="font-size:0.75rem; color:#9ca3af;">已报名/等位赛事自动收录 · 有日期的待办也会显示 · 含学校校历（只读）</span>
         </div>
         <div id="schedule-list"></div>
       </div>
@@ -1200,7 +1202,7 @@
 <script>
 const DATA_UPDATED = '2026-12-20T21:12:51Z';
 // 客户端版本号：与 cathy_data/version.json 对应；只有我主动推送（代码或数据）时才变化
-const APP_VERSION = '2026-12-20T21:12:51Z';
+const APP_VERSION = '2026-12-20T22:46:00Z';
 const CATHY_SYNC_WORKER_URL = 'https://cathysync.frankataix.workers.dev/';
 const CATHY_VIDEO_WORKER_URL = 'https://cathyvideos.frankataix.workers.dev';
 // 家庭钥匙：打开「设置链接」(网址 #fk=...) 时存到本机；只存本机，不同步到 GitHub
@@ -1306,6 +1308,7 @@ const SCHEDULE_EVENT_TYPES = {
   club: { label: '俱乐部训练', colorClass: 'bg-club', borderClass: 'schedule-color-club', dot: '#22c55e' },
   physical: { label: '体能', colorClass: 'bg-physical', borderClass: 'schedule-color-physical', dot: '#f59e0b' },
   stretch: { label: '拉伸', colorClass: 'bg-stretch', borderClass: 'schedule-color-stretch', dot: '#94a3b8' },
+  school: { label: '学校', colorClass: 'bg-school', borderClass: 'schedule-color-school', dot: '#6366f1' },
   other: { label: '其他', colorClass: 'bg-other', borderClass: 'schedule-color-other', dot: '#64748b' },
   task: { label: '待办', colorClass: 'bg-other', borderClass: 'schedule-color-other', dot: '#64748b' }
 };
@@ -1313,6 +1316,8 @@ const SCHEDULE_EVENT_TYPES = {
 // 旧击剑数据保留，但不再展示
 let cathyDataRecords = {};
 let scheduleEvents = [];
+let schoolCalendarEvents = [];
+const SCHOOL_EVENT_CATS = { closed: '学校关闭', break: '假期', no_class: '不上课', milestone: '学期节点', info: '校历信息' };
 let tasks = [];
 let careerEvents = [];
 let bioData = null;
@@ -8518,7 +8523,7 @@ ${qaRows || '（暂无）'}
   }
   function calendarEventsAll() {
     const taskEvents = (tasks || []).filter(t => t && t.dueDate && !t.completed).map(taskAsCalendarEvent);
-    return scheduleEvents.concat(taskEvents);
+    return scheduleEvents.concat(taskEvents, schoolCalendarEvents);
   }
 
   function renderScheduleCalendar() {
@@ -8637,8 +8642,10 @@ ${qaRows || '（暂无）'}
     const ended = cd.class === 'badge-past';
     const dot = scheduleTypeDot(e.type);
     let html = `<div class="schedule-list-item ${tc}${ended ? ' is-ended' : ''}">`;
-    html += `<div class="title" style="display:flex; align-items:center; justify-content:space-between; gap:8px; flex-wrap:nowrap;"><span style="display:flex; align-items:center; gap:6px; flex:1; min-width:0; word-break:break-word;">${dot} ${escapeHtml(e.title)}</span><span style="display:flex; align-items:center; gap:6px; flex-shrink:0;">${ended ? '<span class="ended-stamp">已结束</span>' : ''}<span class="schedule-countdown ${cd.class}">${cd.text}</span><button class="btn secondary" style="padding:4px 10px; font-size:0.8rem;" data-edit="${e.id}">编辑</button></span></div>`;
-    const tLabel = (SCHEDULE_EVENT_TYPES[e.type] || SCHEDULE_EVENT_TYPES.other).label;
+    html += `<div class="title" style="display:flex; align-items:center; justify-content:space-between; gap:8px; flex-wrap:nowrap;"><span style="display:flex; align-items:center; gap:6px; flex:1; min-width:0; word-break:break-word;">${dot} ${escapeHtml(e.title)}</span><span style="display:flex; align-items:center; gap:6px; flex-shrink:0;">${ended ? '<span class="ended-stamp">已结束</span>' : ''}<span class="schedule-countdown ${cd.class}">${cd.text}</span>${e._school ? '' : `<button class="btn secondary" style="padding:4px 10px; font-size:0.8rem;" data-edit="${e.id}">编辑</button>`}</span></div>`;
+    const tLabel = e._school
+      ? '学校 · ' + (SCHOOL_EVENT_CATS[e.schoolCat] || e.schoolCat || '校历')
+      : (SCHEDULE_EVENT_TYPES[e.type] || SCHEDULE_EVENT_TYPES.other).label;
     html += `<div class="meta">${escapeHtml(tLabel)} · ${e.date}${e.end && e.end !== e.date ? ' ~ ' + e.end : ''}${e.time ? ' · ' + e.time : ''}${e.endTime ? ' - ' + e.endTime : ''}</div>`;
     if (e.location) html += `<div class="meta">地点：<a href="${escapeHtml(e.mapUrl || mapsSearchUrl(e.location))}" target="_blank" rel="noopener" style="color:var(--primary); text-decoration:none;">${escapeHtml(e.location)} 📍</a></div>`;
     if (e.description) html += `<div class="meta" style="white-space:pre-wrap;">备注：${escapeHtml(e.description)}</div>`;
@@ -8646,7 +8653,7 @@ ${qaRows || '（暂无）'}
     if (e.attach) html += attachDisplayHTML(e.attach);
     if (e.url || e.mapUrl) {
       html += `<div style="margin-top:4px; display:flex; gap:6px; flex-wrap:wrap;">`;
-      if (e.url) html += `<a href="${escapeHtml(e.url)}" target="_blank" class="btn" style="padding:4px 10px; font-size:0.8rem; text-decoration:none;">官网/报名</a>`;
+      if (e.url) html += `<a href="${escapeHtml(e.url)}" target="_blank" class="btn" style="padding:4px 10px; font-size:0.8rem; text-decoration:none;">${e._school ? '校历 PDF' : '官网/报名'}</a>`;
       if (e.mapUrl) html += `<a href="${escapeHtml(e.mapUrl)}" target="_blank" class="btn" style="padding:4px 10px; font-size:0.8rem; text-decoration:none;">地图</a>`;
       html += '</div>';
     }
@@ -8944,6 +8951,33 @@ ${qaRows || '（暂无）'}
     } catch (err) {}
   }
 
+  async function loadSchoolCalendar() {
+    try {
+      const res = await fetch('cathy_data/school_calendar.json', { cache: 'no-cache' });
+      if (!res.ok) return;
+      const data = await res.json();
+      const list = Array.isArray(data) ? data : (data.events || []);
+      const sources = (data && data.sources) || [];
+      const pdfOf = (d) => {
+        let u = null;
+        sources.forEach(s => { if (s.from && d >= s.from) u = s.url; });
+        return u;
+      };
+      schoolCalendarEvents = list.filter(ev => ev && ev.date && ev.title).map(ev => ({
+        id: 'school_' + ev.date + (ev.end ? '_' + ev.end : ''),
+        title: ev.title,
+        date: ev.date,
+        end: ev.end || null,
+        type: 'school',
+        _school: true,
+        schoolCat: ev.cat || '',
+        description: ev.en && ev.en !== ev.title ? ev.en : null,
+        url: ev.url || pdfOf(ev.date)
+      }));
+      renderSchedule();
+    } catch (err) {}
+  }
+
   function initSchedule() {
     loadSchedule();
     document.getElementById('schedule-prev').addEventListener('click', () => {
@@ -8967,6 +9001,7 @@ ${qaRows || '（暂无）'}
     syncAllRegisteredTournaments();
     renderSchedule();
     loadRemoteSchedule();
+    loadSchoolCalendar();
   }
 
   let _izScale = 1, _izX = 0, _izY = 0;

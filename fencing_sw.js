@@ -1,5 +1,5 @@
 // Service Worker for Cathy Fencing PWA
-const CACHE_NAME = 'cathy-fencing-v36';
+const CACHE_NAME = 'cathy-fencing-v37';
 const ASSETS = [
   './cathy_avatar.jpg',
   './manifest.json',
@@ -36,7 +36,7 @@ self.addEventListener('fetch', (e) => {
   }
 
   // 报名名单和版本号文件每次都从网络取，避免显示旧名单
-  if (url.pathname.includes('cathy_data/entry_counts.json') || url.pathname.includes('cathy_data/version.json')) {
+  if (url.pathname.includes('cathy_data/entry_counts.json') || url.pathname.includes('cathy_data/version.json') || url.pathname.includes('cathy_data/school_calendar.json')) {
     e.respondWith(
       fetch(e.request, { cache: 'no-store' }).catch(() => caches.match(e.request))
     );

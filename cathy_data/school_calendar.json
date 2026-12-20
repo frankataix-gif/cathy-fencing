@@ -1,0 +1,348 @@
+{
+ "school": "Meadowridge School (Maple Ridge, BC)",
+ "note": "由学校官网 Year At-A-Glance PDF 整理；cat: closed=学校关闭, break=假期, no_class=不上课, milestone=学期节点, info=校历信息",
+ "updated_at": "2026-12-20",
+ "sources": [
+  {
+   "year": "2026/2027",
+   "from": "2026-08-01",
+   "url": "https://resources.finalsite.net/images/v1787165759/meadowridge/meadowridge/r6xwbeoqnsvjaarfzrs9/2026-2027CalendarAt-A-Glance.pdf"
+  },
+  {
+   "year": "2027/2028",
+   "from": "2027-08-01",
+   "url": "https://resources.finalsite.net/images/v1797544638/meadowridge/v1mmevtyt59buofvy9hu/2027-2028CalendarAt-A-Glance.pdf"
+  }
+ ],
+ "events": [
+  {
+   "date": "2026-09-07",
+   "end": null,
+   "title": "劳动节 Labour Day · 学校关闭",
+   "cat": "closed",
+   "en": "Labour Day (School Closed)"
+  },
+  {
+   "date": "2026-09-08",
+   "end": null,
+   "title": "开学第一天（JK–G12）",
+   "cat": "milestone",
+   "en": "First Day of Classes for JK-Grade 12"
+  },
+  {
+   "date": "2026-09-30",
+   "end": null,
+   "title": "全国真相与和解日 · 学校关闭",
+   "cat": "closed",
+   "en": "National Day for Truth and Reconciliation (School Closed)"
+  },
+  {
+   "date": "2026-10-06",
+   "end": null,
+   "title": "家长-教师-学生面谈 · 不上课",
+   "cat": "no_class",
+   "en": "Parent-Teacher-Student Conferences (Classes Not in Session)"
+  },
+  {
+   "date": "2026-10-12",
+   "end": null,
+   "title": "感恩节 Thanksgiving · 学校关闭",
+   "cat": "closed",
+   "en": "Thanksgiving (School Closed)"
+  },
+  {
+   "date": "2026-10-23",
+   "end": null,
+   "title": "省 Pro-D 日 · 不上课",
+   "cat": "no_class",
+   "en": "Provincial Pro-D Day (Classes Not in Session)"
+  },
+  {
+   "date": "2026-11-09",
+   "end": "2026-11-13",
+   "title": "阅读周 Reading Break · 不上课",
+   "cat": "break",
+   "en": "Reading Break (Classes Not in Session)"
+  },
+  {
+   "date": "2026-11-16",
+   "end": null,
+   "title": "阅读周后复课",
+   "cat": "milestone",
+   "en": "First Day of Classes following Reading Break"
+  },
+  {
+   "date": "2026-12-18",
+   "end": null,
+   "title": "寒假前最后一天上课",
+   "cat": "milestone",
+   "en": "Last Day of Classes Before Winter Break"
+  },
+  {
+   "date": "2026-12-21",
+   "end": "2027-01-08",
+   "title": "寒假 Winter Break · 不上课",
+   "cat": "break",
+   "en": "Winter Break (Classes Not in Session)"
+  },
+  {
+   "date": "2027-01-11",
+   "end": null,
+   "title": "寒假后复课",
+   "cat": "milestone",
+   "en": "First Day of Classes Following Winter Break"
+  },
+  {
+   "date": "2027-01-28",
+   "end": "2027-01-29",
+   "title": "家长-教师-学生面谈 · 不上课",
+   "cat": "no_class",
+   "en": "Parent-Teacher-Student Conferences (Classes Not in Session)"
+  },
+  {
+   "date": "2027-02-12",
+   "end": null,
+   "title": "Pro-D 日 · 不上课",
+   "cat": "no_class",
+   "en": "Pro-D Day (Classes Not in Session)"
+  },
+  {
+   "date": "2027-02-15",
+   "end": null,
+   "title": "家庭日 Family Day · 学校关闭",
+   "cat": "closed",
+   "en": "Family Day (School Closed)"
+  },
+  {
+   "date": "2027-03-12",
+   "end": null,
+   "title": "春假前最后一天上课",
+   "cat": "milestone",
+   "en": "Last Day of Classes Before Spring Break"
+  },
+  {
+   "date": "2027-03-15",
+   "end": "2027-03-25",
+   "title": "春假 Spring Break · 不上课",
+   "cat": "break",
+   "en": "Spring Break (Classes Not in Session)"
+  },
+  {
+   "date": "2027-03-26",
+   "end": null,
+   "title": "耶稣受难日 Good Friday · 学校关闭",
+   "cat": "closed",
+   "en": "Good Friday (School Closed)"
+  },
+  {
+   "date": "2027-03-29",
+   "end": null,
+   "title": "复活节星期一 Easter Monday · 学校关闭",
+   "cat": "closed",
+   "en": "Easter Monday (School Closed)"
+  },
+  {
+   "date": "2027-03-30",
+   "end": null,
+   "title": "春假后复课",
+   "cat": "milestone",
+   "en": "First Day of Classes Following Spring Break"
+  },
+  {
+   "date": "2027-05-20",
+   "end": null,
+   "title": "学生主导面谈 Student Led Conferences · 不上课",
+   "cat": "no_class",
+   "en": "Student Led Conferences (Classes Not in Session)"
+  },
+  {
+   "date": "2027-05-21",
+   "end": null,
+   "title": "Pro-D 日 · 不上课",
+   "cat": "no_class",
+   "en": "Pro-D Day (Classes Not in Session)"
+  },
+  {
+   "date": "2027-05-24",
+   "end": null,
+   "title": "维多利亚日 Victoria Day · 学校关闭",
+   "cat": "closed",
+   "en": "Victoria Day (School Closed)"
+  },
+  {
+   "date": "2027-06-25",
+   "end": null,
+   "title": "最后一天上课（提前放学）",
+   "cat": "milestone",
+   "en": "Last Day of Classes (Early Release)"
+  },
+  {
+   "date": "2027-08-30",
+   "end": null,
+   "title": "教师开学日（教职员）",
+   "cat": "info",
+   "en": "First Day for Faculty"
+  },
+  {
+   "date": "2027-09-06",
+   "end": null,
+   "title": "劳动节 Labour Day · 学校关闭",
+   "cat": "closed",
+   "en": "Labour Day (School Closed)"
+  },
+  {
+   "date": "2027-09-07",
+   "end": null,
+   "title": "开学第一天",
+   "cat": "milestone",
+   "en": "First Day of Classes"
+  },
+  {
+   "date": "2027-09-30",
+   "end": null,
+   "title": "全国真相与和解日 · 学校关闭",
+   "cat": "closed",
+   "en": "National Day for Truth and Reconciliation (School Closed)"
+  },
+  {
+   "date": "2027-10-01",
+   "end": null,
+   "title": "学校关闭（不上课）",
+   "cat": "closed",
+   "en": "School Closed (No classes in session)"
+  },
+  {
+   "date": "2027-10-11",
+   "end": null,
+   "title": "感恩节 Thanksgiving · 学校关闭",
+   "cat": "closed",
+   "en": "Thanksgiving (School Closed)"
+  },
+  {
+   "date": "2027-10-22",
+   "end": null,
+   "title": "省 Pro-D 日 · 不上课",
+   "cat": "no_class",
+   "en": "Provincial Pro-D Day (Classes Not in Session)"
+  },
+  {
+   "date": "2027-11-08",
+   "end": "2027-11-12",
+   "title": "阅读周 Reading Break · 不上课",
+   "cat": "break",
+   "en": "Reading Break (Classes Not in Session)"
+  },
+  {
+   "date": "2027-11-15",
+   "end": null,
+   "title": "阅读周后复课",
+   "cat": "milestone",
+   "en": "First Day of Classes following Reading Break"
+  },
+  {
+   "date": "2027-11-25",
+   "end": "2027-11-26",
+   "title": "家长-教师-学生面谈 · 不上课",
+   "cat": "no_class",
+   "en": "Parent-Teacher-Student Conferences (Classes Not in Session)"
+  },
+  {
+   "date": "2027-12-17",
+   "end": null,
+   "title": "寒假前最后一天上课",
+   "cat": "milestone",
+   "en": "Last Day of Classes Before Winter Break"
+  },
+  {
+   "date": "2027-12-20",
+   "end": "2028-01-07",
+   "title": "寒假 Winter Break · 不上课",
+   "cat": "break",
+   "en": "Winter Break (Classes Not in Session) — 起止日期由 PDF 未列明，按 Dec 17 最后一天、Jan 10 复课推算"
+  },
+  {
+   "date": "2028-01-10",
+   "end": null,
+   "title": "寒假后复课",
+   "cat": "milestone",
+   "en": "First Day of Classes Following Winter Break"
+  },
+  {
+   "date": "2028-02-18",
+   "end": null,
+   "title": "Pro-D 日 · 不上课",
+   "cat": "no_class",
+   "en": "Pro-D Day (Classes Not in Session)"
+  },
+  {
+   "date": "2028-02-21",
+   "end": null,
+   "title": "家庭日 Family Day · 学校关闭",
+   "cat": "closed",
+   "en": "Family Day (School Closed)"
+  },
+  {
+   "date": "2028-03-17",
+   "end": null,
+   "title": "春假前最后一天上课",
+   "cat": "milestone",
+   "en": "Last Day of Classes Before Spring Break"
+  },
+  {
+   "date": "2028-03-20",
+   "end": "2028-03-31",
+   "title": "春假 Spring Break · 不上课",
+   "cat": "break",
+   "en": "Spring Break (Classes Not in Session)"
+  },
+  {
+   "date": "2028-04-03",
+   "end": null,
+   "title": "春假后复课",
+   "cat": "milestone",
+   "en": "First Day of Classes Following Spring Break"
+  },
+  {
+   "date": "2028-04-14",
+   "end": null,
+   "title": "耶稣受难日 Good Friday · 学校关闭",
+   "cat": "closed",
+   "en": "Good Friday (School Closed)"
+  },
+  {
+   "date": "2028-04-17",
+   "end": null,
+   "title": "复活节星期一 Easter Monday · 学校关闭",
+   "cat": "closed",
+   "en": "Easter Monday (School Closed)"
+  },
+  {
+   "date": "2028-05-18",
+   "end": null,
+   "title": "学生主导面谈 Student Led Conferences · 不上课",
+   "cat": "no_class",
+   "en": "Student Led Conferences (Classes Not in Session)"
+  },
+  {
+   "date": "2028-05-19",
+   "end": null,
+   "title": "Pro-D 日 · 不上课",
+   "cat": "no_class",
+   "en": "Pro-D Day (Classes Not in Session)"
+  },
+  {
+   "date": "2028-05-22",
+   "end": null,
+   "title": "维多利亚日 Victoria Day · 学校关闭",
+   "cat": "closed",
+   "en": "Victoria Day (School Closed)"
+  },
+  {
+   "date": "2028-06-28",
+   "end": null,
+   "title": "最后一天上课（提前放学）",
+   "cat": "milestone",
+   "en": "Last Day of Classes (Early Release)"
+  }
+ ]
+}
