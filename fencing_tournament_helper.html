@@ -260,10 +260,18 @@
       #rules-toggle { display: none; }
       #rules-panel .rules-close { display: none; }
     }
-    .daily-quote { background: linear-gradient(135deg, #f8fafc, #e2e8f0); border-left: 4px solid var(--cathy); padding: 12px 16px; border-radius: 8px; margin-bottom: 12px; font-size: 0.9rem; color: var(--text); }
-    .daily-quote .greeting { font-size: 0.75rem; color: var(--cathy); font-weight: 600; margin-bottom: 6px; }
-    .daily-quote .from { font-size: 0.75rem; color: var(--gray); margin-top: 6px; }
-    .daily-quote .surprise { font-size: 0.8rem; color: var(--primary); margin-top: 8px; padding-top: 8px; border-top: 1px dashed #cbd5e1; }
+    .daily-quote { background: linear-gradient(135deg, #f8fafc, #e2e8f0); border-left: 4px solid var(--cathy); padding: 6px 12px; border-radius: 8px; margin-bottom: 8px; font-size: 0.78rem; color: var(--text); display: flex; align-items: center; gap: 10px; flex-wrap: wrap; }
+    .daily-quote .greeting { font-size: 0.72rem; color: var(--cathy); font-weight: 600; margin-right: 4px; }
+    .daily-quote .from { display: none; }
+    .daily-quote .surprise { font-size: 0.74rem; color: var(--primary); padding-left: 10px; border-left: 1px dashed #cbd5e1; }
+    .rank-chip { display: inline-flex; align-items: center; gap: 4px; border: 1px solid #c7d2fe; background: #eef2ff; color: #3730a3; font-weight: 700; font-size: 0.74rem; padding: 3px 10px; border-radius: 999px; cursor: pointer; white-space: nowrap; margin-left: auto; }
+    .rank-chip .caret { font-size: 0.6rem; opacity: 0.7; }
+    #rank-panel { background: #f8faff; border: 1px solid #e0e7ff; border-radius: 8px; padding: 6px 10px; margin: -4px 0 8px; font-size: 0.76rem; display: flex; flex-wrap: wrap; gap: 6px 14px; align-items: center; }
+    #rank-panel .rk-item { display: inline-flex; align-items: center; gap: 4px; white-space: nowrap; }
+    #rank-panel .rk-group { font-weight: 700; color: #1e3a8a; }
+    #rank-panel .rk-pts { color: var(--gray); }
+    #rank-panel .rk-none { color: var(--gray); }
+    #rank-panel .rk-updated { color: var(--gray); font-size: 0.68rem; margin-left: auto; }
     .form-row { margin-bottom: 12px; }
     .form-row label { display: block; font-size: 0.85rem; color: var(--gray); margin-bottom: 4px; }
     .form-row input, .form-row textarea, .form-row select {
@@ -619,11 +627,13 @@
   <!-- 赛事 -->
   <div id="tab-tournaments" class="tab-content active">
     <div class="daily-quote" id="daily-quote">
-      <div class="greeting" id="daily-greeting" style="display:none;"></div>
-      <div id="daily-quote-text"></div>
-      <div class="from" id="daily-quote-from"></div>
-      <div class="surprise" id="daily-surprise"></div>
+      <span class="greeting" id="daily-greeting" style="display:none;"></span>
+      <span id="daily-quote-text"></span>
+      <span class="from" id="daily-quote-from"></span>
+      <span class="surprise" id="daily-surprise"></span>
+      <button class="rank-chip" id="rank-toggle" title="何云熙 全国排名">🏅 全国排名<span id="rank-summary"></span><span class="caret" id="rank-caret">▸</span></button>
     </div>
+    <div id="rank-panel" style="display:none;"></div>
 
     <div class="sub-tabs" style="display:flex; gap:8px; margin-bottom:12px; border-bottom:1px solid #e5e7eb; padding-bottom:8px;">
       <button class="btn active" data-subtab="tournaments" style="padding:4px 12px; font-size:0.8rem;">USA Fencing</button>
@@ -1168,7 +1178,7 @@
 <script>
 const DATA_UPDATED = '2026-12-20T14:22:34Z';
 // 客户端版本号：与 cathy_data/version.json 对应；只有我主动推送（代码或数据）时才变化
-const APP_VERSION = '2026-12-20T19:45:00Z';
+const APP_VERSION = '2026-12-20T20:10:00Z';
 const CATHY_SYNC_WORKER_URL = 'https://cathysync.frankataix.workers.dev/';
 const CATHY_VIDEO_WORKER_URL = 'https://cathyvideos.frankataix.workers.dev';
 // 家庭钥匙：打开「设置链接」(网址 #fk=...) 时存到本机；只存本机，不同步到 GitHub
@@ -1251,6 +1261,7 @@ document.addEventListener('visibilitychange', () => {
 const CATHY = {
   nameZh: '何云熙',
   nameEn: 'Cathy He',
+  memberId: '102111079',
   birth: '2014-03-13',
   home: 'Vancouver, BC',
   region: '4',
@@ -7944,6 +7955,64 @@ ${qaRows || '（暂无）'}
     document.getElementById('daily-surprise').textContent = s;
   }
 
+  // 顶部全国排名：Y12 / Y14（National Youth Points）与 Cadet / Junior（统一排名）
+  const RANK_GROUPS = [
+    { key: 'Y10', label: 'Y10', src: 'youth' },
+    { key: 'Y12', label: 'Y12', src: 'youth' },
+    { key: 'Y14', label: 'Y14', src: 'youth' },
+    { key: 'CADET', label: 'Cadet', src: 'unified' },
+    { key: 'JUNIOR', label: 'Junior', src: 'unified' }
+  ];
+  function cathyRankEntry(rankings, group) {
+    const src = (group.src === 'youth' ? rankings.youth : rankings.unified) || {};
+    const table = src[group.key] || {};
+    if (group.src === 'youth') {
+      if (table[CATHY.memberId]) return table[CATHY.memberId];
+      return Object.values(table).find(x => /^he,\s*(cathy|yunxi)/i.test(String(x && x.n || ''))) || null;
+    }
+    for (const k of ['he|yunxi', 'he|cathy']) if (table[k]) return table[k];
+    return null;
+  }
+  function renderCathyRank() {
+    const summaryEl = document.getElementById('rank-summary');
+    const panel = document.getElementById('rank-panel');
+    if (!summaryEl || !panel || typeof loadRankings !== 'function') return;
+    loadRankings().then(rankings => {
+      rankings = rankings || {};
+      const rows = RANK_GROUPS.map(g => ({ g, e: cathyRankEntry(rankings, g) }))
+        .filter(({ g, e }) => g.key !== 'Y10' || (e && e.r));
+      const top = rows.filter(({ g, e }) => e && e.r && g.src === 'youth').slice(0, 2)
+        .map(({ g, e }) => g.label + ' #' + e.r);
+      summaryEl.textContent = top.length ? ' ' + top.join(' · ') : '';
+      panel.innerHTML = rows.map(({ g, e }) => {
+        if (e && e.r) {
+          const pts = (e.p !== undefined && e.p !== null) ? ` <span class="rk-pts">${Number(e.p).toLocaleString()} 分</span>` : '';
+          return `<span class="rk-item"><span class="rk-group">${g.label} 女花</span> 第 ${escapeHtml(String(e.r))} 名${pts}</span>`;
+        }
+        return `<span class="rk-item"><span class="rk-group">${g.label} 女花</span> <span class="rk-none">未上榜</span></span>`;
+      }).join('') + (rankings.updated_at ? `<span class="rk-updated">更新：${timeAgo(rankings.updated_at)}</span>` : '');
+    }).catch(() => {});
+  }
+  function initCathyRankToggle() {
+    const chip = document.getElementById('rank-toggle');
+    const panel = document.getElementById('rank-panel');
+    if (!chip || !panel) return;
+    const apply = open => {
+      panel.style.display = open ? 'flex' : 'none';
+      const c = document.getElementById('rank-caret');
+      if (c) c.textContent = open ? '▾' : '▸';
+    };
+    let open = false;
+    try { open = localStorage.getItem('cathy_rank_open') === '1'; } catch(e) {}
+    apply(open);
+    chip.addEventListener('click', () => {
+      open = !open;
+      apply(open);
+      try { localStorage.setItem('cathy_rank_open', open ? '1' : '0'); } catch(e) {}
+    });
+    renderCathyRank();
+  }
+
   function initProfile() {
     // 我的：主页 ↔ 设置子页
     const mainView = document.getElementById('my-main-view');
@@ -9179,6 +9248,7 @@ ${qaRows || '（暂无）'}
   syncAllToGitHub(true).finally(() => loadUserDataFromGitHub().finally(() => loadMyRegistrations(true)));
   renderResults();
   renderDailyQuote();
+  initCathyRankToggle();
   restoreLastTab();
   renderMyRegSyncInfo();
 
