@@ -34,7 +34,7 @@ You are the dedicated fencing AI for Cathy He (何云熙), a 2014-born Y14 Foil 
 | 邮件推送 | `gmail_sync_script.gs`（Apps Script） | Gmail → cathysync `email` action |
 | 赛事数据 | `.github/workflows/update.yml` + `cathy_data/*.py` | 定时抓 USA Fencing，更新 TOURNAMENTS 数组 |
 
-顶部导航：`赛事 视频 日程 我的`（邮件 Tab 已于 2026-12-20 移除；`cathy_data/emails.md` / `email_rules.json` 与 worker 邮件接口保留未删）；赛事内子页：`USA Fencing / 成绩 / 历程 / 会员`（历程 = AI 生成的击剑生涯档案，存 user_data.bio，随 feed 推到教练页；worker action `bio`）。
+顶部导航：`赛事 视频 报名 我的`（邮件 Tab 已于 2026-12-20 移除；`cathy_data/emails.md` / `email_rules.json` 与 worker 邮件接口保留未删；「日程」Tab 于同日改名「报名」）；「报名」内子 Tab：`Waitlist / 已报名 / 日历 / 待办事项`（前两个由 `renderRegList` 实时列出 `reg_status` 为 `waitlist` / `registered` 的赛事，可直接改状态并同步日程与待办）；赛事内子页：`USA Fencing / 成绩 / 历程 / 会员`（历程 = AI 生成的击剑生涯档案，存 user_data.bio，随 feed 推到教练页；worker action `bio`）。
 
 ## 2. 功能总览
 
@@ -59,8 +59,9 @@ You are the dedicated fencing AI for Cathy He (何云熙), a 2014-born Y14 Foil 
 - **缩略图**：排队加载（同时 2 个）、截首帧缓存（教练页 localStorage `cth_<id>`），iPhone 需 `#t=0.1` 才显示首帧；失败显示深色格子不报错。MKV 不按扩展名拦截，实际播不了才提示。
 - **教练管理**（「👤 教练」页）：新建、复制链接、改名、🔄 换新链接（留言保留，旧链接立即 404）、撤销。教练名单和 token 只存 R2 `coach/registry.json`，**不写进公开仓库**。
 
-### 日程
-- 月历（多日事件同一水平线；月初补空格；今天高亮；点哪天就预填哪天）+ 事件列表（倒计时、已结束可折叠、正在进行置顶）。
+### 报名（原「日程」Tab）
+- 子 Tab：`Waitlist`（等位中赛事列表）/ `已报名`（已报名赛事列表）/ `日历` / `待办事项`；Waitlist、已报名列表显示倒计时、组别人数+级别、USA Fencing 页面/地图/直播链接，并可用下拉改报名状态（改动同步赛事卡片、日历事件和自动待办）；已结束赛事默认折叠。
+- 日历：月历（多日事件同一水平线；月初补空格；今天高亮；点哪天就预填哪天）+ 事件列表（倒计时、已结束可折叠、正在进行置顶）。
 - 类型：比赛 / 等位 / 训练营 / 俱乐部训练 / 体能 / 拉伸 / 其他；地点点开 Google 地图；多图多文件附件；编辑器内可删除。
 - 已报名 / 等位中赛事自动生成日程事件（id `t_<赛事id>`，`type` 随状态 `competition` / `waitlist`，带 `regStatus`），取消报名或改为关注时移除并写日程墓碑。
 

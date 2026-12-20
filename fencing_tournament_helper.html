@@ -548,7 +548,7 @@
     <div class="tabs-inner">
       <button class="tab active" data-tab="tournaments">赛事</button>
       <button class="tab" data-tab="videos">视频</button>
-      <button class="tab" data-tab="cathydata">日程</button>
+      <button class="tab" data-tab="cathydata">报名</button>
       <button class="tab" data-tab="profile">我的</button>
     </div>
   </div>
@@ -760,20 +760,32 @@
     </div></div>
   </div>
 
-  <!-- 日程 -->
+  <!-- 报名（Waitlist / 已报名 / 日历 / 待办事项） -->
   <div id="tab-cathydata" class="tab-content">
-    <div id="cathydata-sub-tabs" class="sub-tabs" style="display:flex; gap:8px; margin-bottom:12px; border-bottom:1px solid #e5e7eb; padding-bottom:8px;">
-      <button class="btn active" data-cathy-subtab="tasks" style="padding:4px 12px; font-size:0.8rem;">待办事项</button>
+    <div id="cathydata-sub-tabs" class="sub-tabs" style="display:flex; gap:8px; margin-bottom:12px; border-bottom:1px solid #e5e7eb; padding-bottom:8px; flex-wrap:wrap;">
+      <button class="btn active" data-cathy-subtab="waitlist" style="padding:4px 12px; font-size:0.8rem;">Waitlist</button>
+      <button class="btn secondary" data-cathy-subtab="registered" style="padding:4px 12px; font-size:0.8rem;">已报名</button>
       <button class="btn secondary" data-cathy-subtab="calendar" style="padding:4px 12px; font-size:0.8rem;">日历</button>
+      <button class="btn secondary" data-cathy-subtab="tasks" style="padding:4px 12px; font-size:0.8rem;">待办事项</button>
     </div>
 
-    <div id="cathydata-sub-tasks" class="cathydata-sub-content" style="display:block;">
+    <div id="cathydata-sub-waitlist" class="cathydata-sub-content" style="display:block;">
       <div class="card">
         <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:12px; flex-wrap:wrap; gap:8px;">
-          <h3 style="margin:0;">待办清单</h3>
-          <button class="btn" id="task-add-btn" onclick="openTaskEditor(null)">+ 待办</button>
+          <h3 style="margin:0;">Waitlist · 等位中</h3>
+          <span id="waitlist-count" style="font-size:0.8rem; color:#6b7280;"></span>
         </div>
-        <div id="task-list"></div>
+        <div id="waitlist-list"></div>
+      </div>
+    </div>
+
+    <div id="cathydata-sub-registered" class="cathydata-sub-content" style="display:none;">
+      <div class="card">
+        <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:12px; flex-wrap:wrap; gap:8px;">
+          <h3 style="margin:0;">已报名</h3>
+          <span id="registered-count" style="font-size:0.8rem; color:#6b7280;"></span>
+        </div>
+        <div id="registered-list"></div>
       </div>
     </div>
 
@@ -788,7 +800,7 @@
 
       <div id="schedule-calendar-card" class="card">
         <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:12px;">
-          <h2>Cathy 日程</h2>
+          <h2>Cathy 日历</h2>
         </div>
         <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:12px;">
           <button class="btn" id="schedule-prev">&lt;</button>
@@ -801,9 +813,19 @@
       <div class="card">
         <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:12px; flex-wrap:wrap; gap:8px;">
           <h3 style="margin:0;">事件列表</h3>
-          <button class="btn" id="schedule-add-btn" onclick="openScheduleEditor()">+ 日程</button>
+          <button class="btn" id="schedule-add-btn" onclick="openScheduleEditor()">+ 事件</button>
         </div>
         <div id="schedule-list"></div>
+      </div>
+    </div>
+
+    <div id="cathydata-sub-tasks" class="cathydata-sub-content" style="display:none;">
+      <div class="card">
+        <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:12px; flex-wrap:wrap; gap:8px;">
+          <h3 style="margin:0;">待办清单</h3>
+          <button class="btn" id="task-add-btn" onclick="openTaskEditor(null)">+ 待办</button>
+        </div>
+        <div id="task-list"></div>
       </div>
     </div>
   </div>
@@ -1056,7 +1078,7 @@
 <script>
 const DATA_UPDATED = '2026-12-20T04:00:53Z';
 // 客户端版本号：与 cathy_data/version.json 对应；只有我主动推送（代码或数据）时才变化
-const APP_VERSION = '2026-12-20T05:16:44Z';
+const APP_VERSION = '2026-12-20T05:38:33Z';
 const CATHY_SYNC_WORKER_URL = 'https://cathysync.frankataix.workers.dev/';
 const CATHY_VIDEO_WORKER_URL = 'https://cathyvideos.frankataix.workers.dev';
 // 家庭钥匙：打开「设置链接」(网址 #fk=...) 时存到本机；只存本机，不同步到 GitHub
@@ -5906,6 +5928,7 @@ function circuitLabel(c) {
         syncTournamentToSchedule(t, e.target.value);
         syncTournamentTask(t, e.target.value);
         renderSchedule();
+        renderRegLists();
         renderResults();
       });
       const vbtn = card.querySelector('.video-add-btn');
@@ -7059,7 +7082,7 @@ ${qaRows || '（暂无）'}
 
   let currentTab = 'tournaments';
   let currentFencingSubTab = 'tournaments';
-  let currentCathySubTab = 'tasks';
+  let currentCathySubTab = 'waitlist';
   let showCompletedTasks = getUIFromLocal('cathy_show_completed_tasks', 'false') === 'true';
   let showPastSchedule = getUIFromLocal('cathy_show_past_schedule', 'false') === 'true';
 
@@ -7085,9 +7108,10 @@ ${qaRows || '（暂无）'}
   }
 
   function setCathydataSubTab(tab) {
+    const subs = ['waitlist', 'registered', 'calendar', 'tasks'];
+    if (!subs.includes(tab)) tab = 'waitlist';
     currentCathySubTab = tab;
     saveUIToLocal('cathy_cathydata_subtab', tab);
-    const subs = ['calendar', 'tasks'];
     subs.forEach(s => {
       const el = document.getElementById('cathydata-sub-' + s);
       const btn = document.querySelector('#cathydata-sub-tabs button[data-cathy-subtab="' + s + '"]');
@@ -7098,6 +7122,7 @@ ${qaRows || '（暂无）'}
       }
     });
     if (tab === 'calendar') { renderSchedule(); }
+    if (tab === 'waitlist' || tab === 'registered') { renderRegList(tab); }
     if (tab === 'tasks' && typeof renderTasks === 'function') renderTasks();
   }
 
@@ -7165,7 +7190,8 @@ ${qaRows || '（暂无）'}
     currentTab = getUIFromLocal('cathy_active_tab', 'tournaments');
     if (!document.getElementById('tab-' + currentTab)) currentTab = 'tournaments';
     currentFencingSubTab = getUIFromLocal('cathy_fencing_subtab', 'tournaments');
-    currentCathySubTab = getUIFromLocal('cathy_cathydata_subtab', 'tasks');
+    currentCathySubTab = getUIFromLocal('cathy_cathydata_subtab', 'waitlist');
+    if (!['waitlist', 'registered', 'calendar', 'tasks'].includes(currentCathySubTab)) currentCathySubTab = 'waitlist';
     currentVideoTab = getUIFromLocal('cathy_video_subtab', 'private');
     currentVideoCat = getUIFromLocal('cathy_video_cat', 'bout');
     document.querySelectorAll('.tab').forEach(t => t.classList.remove('active'));
@@ -7922,6 +7948,89 @@ ${qaRows || '（暂无）'}
     });
   }
 
+  // ---------- 报名：Waitlist / 已报名 列表 ----------
+  let showPastReg = { waitlist: false, registered: false };
+
+  function renderRegTournamentItem(t) {
+    const isWait = t.reg_status === 'waitlist';
+    const borderClass = isWait ? 'schedule-color-waitlist' : 'schedule-color-competition';
+    const cd = scheduleCountdown({ date: t.start, end: t.end });
+    const ce = t.cathy_entries || {};
+    const classes = ce.classes || {};
+    const parts = [];
+    if (ce.y12wf > 0) parts.push(['Y12', ce.y12wf, 'Y12WF', 'y12wf']);
+    if (ce.y14wf > 0) parts.push(['Y14', ce.y14wf, 'Y14WF', 'y14wf']);
+    if (ce.cdtwf > 0) parts.push(['Cadet', ce.cdtwf, 'CDTWF', 'cdtwf']);
+    const entriesHtml = parts.map(([k, v, code, lower]) => {
+      const ci = eventClassInfo(classes[code]);
+      const chip = ci ? ` <span class="cls-chip cls-${ci.letter}">${escapeHtml(ci.text)}</span>` : '';
+      return `<span class="tag cathy-entries" data-id="${escapeHtml(t.id)}" data-code="${lower}" title="点开看 ${k} 女花参赛名单">${k} 女花 ${v} 人${chip}</span>`;
+    }).join(' ');
+    const loc = [t.city, t.state].filter(Boolean).join(', ');
+    const dateText = t.end && t.end !== t.start ? `${t.start} ~ ${t.end}` : (t.start || '');
+    const circuits = (t.circuits || []).map(circuitLabel).join('/');
+    let html = `<div class="schedule-list-item ${borderClass}">`;
+    html += `<div class="title" style="display:flex; align-items:center; justify-content:space-between; gap:8px; flex-wrap:wrap;"><span style="display:flex; align-items:center; gap:6px;">${scheduleTypeDot(isWait ? 'waitlist' : 'competition')} ${escapeHtml(t.name)}</span><span class="schedule-countdown ${cd.class}">${cd.text}</span></div>`;
+    html += `<div class="meta">${isWait ? '等位中' : '已报名'} · ${dateText}${circuits ? ' · ' + escapeHtml(circuits) : ''}${loc ? ' · ' + escapeHtml(loc) : ''}</div>`;
+    if (entriesHtml) html += `<div style="margin-top:6px; display:flex; gap:6px; flex-wrap:wrap;">${entriesHtml}</div>`;
+    html += `<div style="margin-top:8px; display:flex; gap:8px; flex-wrap:wrap; align-items:center;">`;
+    if (t.url) html += `<a href="${escapeHtml(t.url)}" target="_blank" rel="noopener" class="btn" style="padding:4px 10px; font-size:0.8rem; text-decoration:none;">USA Fencing 页面</a>`;
+    html += `<a href="${makeMapUrl(t)}" target="_blank" rel="noopener" class="btn secondary" style="padding:4px 10px; font-size:0.8rem; text-decoration:none;">地图</a>`;
+    if (t.live_url) html += `<a href="${escapeHtml(t.live_url)}" target="_blank" rel="noopener" class="btn secondary" style="padding:4px 10px; font-size:0.8rem; text-decoration:none;">直播/结果</a>`;
+    html += `<label style="font-size:0.8rem; display:inline-flex; align-items:center; gap:4px; margin-left:auto;">报名状态：<select class="reg-list-select" data-id="${escapeHtml(t.id)}" style="padding:3px 6px; border:1px solid #d1d5db; border-radius:6px;">
+      <option value="" ${t.reg_status === '' ? 'selected' : ''}>未报名</option>
+      <option value="registered" ${t.reg_status === 'registered' ? 'selected' : ''}>已报名</option>
+      <option value="waitlist" ${t.reg_status === 'waitlist' ? 'selected' : ''}>等位中</option>
+      <option value="watching" ${t.reg_status === 'watching' ? 'selected' : ''}>关注赛事</option>
+    </select></label>`;
+    html += `</div></div>`;
+    return html;
+  }
+
+  function renderRegList(status) {
+    const isWait = status === 'waitlist';
+    const listEl = document.getElementById(isWait ? 'waitlist-list' : 'registered-list');
+    const countEl = document.getElementById(isWait ? 'waitlist-count' : 'registered-count');
+    if (!listEl) return;
+    applyRegistrations();
+    const today = vancouverISO().slice(0, 10);
+    const all = TOURNAMENTS.filter(t => t.reg_status === status);
+    const active = all.filter(t => (t.end || t.start || '') >= today).sort((a, b) => (a.start || '').localeCompare(b.start || ''));
+    const past = all.filter(t => (t.end || t.start || '') < today).sort((a, b) => (b.start || '').localeCompare(a.start || ''));
+    if (countEl) countEl.textContent = `进行中 ${active.length} 场` + (past.length ? ` · 已结束 ${past.length} 场` : '');
+    if (!all.length) {
+      listEl.innerHTML = `<div class="empty-state">${isWait ? '目前没有 Waitlist 中的赛事<br>在赛事卡片把报名状态改成「等位中」即可加入' : '目前没有已报名的赛事<br>在赛事卡片把报名状态改成「已报名」即可加入'}</div>`;
+      return;
+    }
+    let html = active.length ? active.map(renderRegTournamentItem).join('') : `<div class="empty-state">${isWait ? '没有进行中的 Waitlist 赛事' : '没有进行中的已报名赛事'}</div>`;
+    if (past.length) {
+      html += `<div style="margin-top:12px;"><button class="btn secondary" id="reglist-past-toggle-${status}" style="padding:4px 12px; font-size:0.8rem;">${showPastReg[status] ? '隐藏' : '显示'}已结束 (${past.length})</button></div>`;
+      if (showPastReg[status]) html += '<div style="margin-top:8px;">' + past.map(renderRegTournamentItem).join('') + '</div>';
+    }
+    listEl.innerHTML = html;
+    listEl.querySelectorAll('.reg-list-select').forEach(sel => sel.addEventListener('change', () => {
+      const t = TOURNAMENTS.find(x => x.id === sel.dataset.id);
+      if (!t) return;
+      setReg(t.id, sel.value);
+      t.reg_status = sel.value;
+      syncTournamentToSchedule(t, sel.value);
+      syncTournamentTask(t, sel.value);
+      renderSchedule();
+      renderRegLists();
+      if (typeof renderResults === 'function') renderResults();
+    }));
+    const toggleBtn = document.getElementById('reglist-past-toggle-' + status);
+    if (toggleBtn) toggleBtn.addEventListener('click', () => {
+      showPastReg[status] = !showPastReg[status];
+      renderRegList(status);
+    });
+  }
+
+  function renderRegLists() {
+    renderRegList('waitlist');
+    renderRegList('registered');
+  }
+
   function renderSchedule() {
     renderScheduleCalendar();
     renderScheduleList();
@@ -8019,6 +8128,7 @@ ${qaRows || '（暂无）'}
       }
     });
     if (typeof renderTasks === 'function') renderTasks();
+    if (typeof renderRegLists === 'function') renderRegLists();
   }
 
   async function loadRemoteSchedule() {
