@@ -898,13 +898,14 @@
 
     <div id="cathydata-sub-tasks" class="cathydata-sub-content" style="display:none;">
       <div class="card">
-        <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:12px; flex-wrap:wrap; gap:8px;">
+        <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:6px; flex-wrap:wrap; gap:8px;">
           <h3 style="margin:0;">待办清单</h3>
           <div style="display:flex; gap:6px;">
-            <button class="btn secondary" id="schedule-add-tasks" onclick="openScheduleEditor()">+ 事件</button>
-            <button class="btn" id="task-add-btn" onclick="openTaskEditor(null)">+ 待办</button>
+            <button class="btn secondary" id="schedule-add-tasks" onclick="openScheduleEditor()" title="有日期/时间/地点，显示在「日历」里">+ 日历事件</button>
+            <button class="btn" id="task-add-btn" onclick="openTaskEditor(null)" title="可勾选的清单项，有截止日期、重要星标、分类">+ 待办</button>
           </div>
         </div>
+        <div style="font-size:0.75rem; color:#9ca3af; margin-bottom:10px;">日历事件 → 显示在「日历」页（比赛/训练/上课等）；待办 → 可勾选完成的清单项</div>
         <div id="task-list"></div>
       </div>
     </div>
@@ -1158,7 +1159,7 @@
 <script>
 const DATA_UPDATED = '2026-12-20T14:22:34Z';
 // 客户端版本号：与 cathy_data/version.json 对应；只有我主动推送（代码或数据）时才变化
-const APP_VERSION = '2026-12-20T17:11:30Z';
+const APP_VERSION = '2026-12-20T17:30:05Z';
 const CATHY_SYNC_WORKER_URL = 'https://cathysync.frankataix.workers.dev/';
 const CATHY_VIDEO_WORKER_URL = 'https://cathyvideos.frankataix.workers.dev';
 // 家庭钥匙：打开「设置链接」(网址 #fk=...) 时存到本机；只存本机，不同步到 GitHub
@@ -8250,6 +8251,7 @@ ${qaRows || '（暂无）'}
     saveSchedule();
     closeScheduleEditor();
     renderSchedule();
+    if (typeof showToast === 'function') showToast('已保存到「日历」');
   }
 
   function daysInMonth(y, m) { return new Date(y, m + 1, 0).getDate(); }
