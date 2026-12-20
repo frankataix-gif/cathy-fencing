@@ -1,0 +1,88 @@
+{
+  "12218": {
+    "CDTWF": {
+      "name": "Team.K",
+      "was_waitlist": true,
+      "last_pos": 1,
+      "last_at": "2026-12-20T08:11:42Z",
+      "last_seen": "2026-12-19",
+      "history": [
+        {
+          "d": "2026-12-19",
+          "p": 1
+        }
+      ]
+    },
+    "Y14WF": {
+      "name": "Team.K",
+      "was_waitlist": true,
+      "last_pos": 4,
+      "last_at": "2026-12-20T08:11:42Z",
+      "last_seen": "2026-12-19",
+      "history": [
+        {
+          "d": "2026-12-19",
+          "p": 4
+        }
+      ]
+    }
+  },
+  "12232": {
+    "CDTWF": {
+      "name": "Elite Cup RYC/RJCC",
+      "was_waitlist": true,
+      "last_pos": 7,
+      "last_at": "2026-12-20T08:11:42Z",
+      "last_seen": "2026-12-19",
+      "history": [
+        {
+          "d": "2026-12-19",
+          "p": 7
+        }
+      ]
+    }
+  },
+  "12234": {
+    "CDTWF": {
+      "name": "Capitol Clash SYC/RCC & Y8",
+      "was_waitlist": true,
+      "last_pos": 9,
+      "last_at": "2026-12-20T08:11:42Z",
+      "last_seen": "2026-12-19",
+      "history": [
+        {
+          "d": "2026-12-19",
+          "p": 9
+        }
+      ]
+    }
+  },
+  "12238": {
+    "CDTWF": {
+      "name": "Wildcat SYC/RCC",
+      "was_waitlist": true,
+      "last_pos": 9,
+      "last_at": "2026-12-20T08:11:42Z",
+      "last_seen": "2026-12-19",
+      "history": [
+        {
+          "d": "2026-12-19",
+          "p": 9
+        }
+      ]
+    },
+    "Y14WF": {
+      "name": "Wildcat SYC/RCC",
+      "was_waitlist": true,
+      "last_pos": 6,
+      "last_at": "2026-12-20T08:11:42Z",
+      "last_seen": "2026-12-19",
+      "history": [
+        {
+          "d": "2026-12-19",
+          "p": 6
+        }
+      ]
+    }
+  }
+}

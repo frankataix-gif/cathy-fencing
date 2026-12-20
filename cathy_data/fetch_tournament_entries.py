@@ -28,9 +28,84 @@ BASE = Path(__file__).parent.parent
 HTML = BASE / "fencing_tournament_helper.html"
 CACHE = BASE / "cathy_data" / "entry_counts.json"
 LINKS = BASE / "cathy_data" / "live_links.json"
+CLASS_CHANGES = BASE / "cathy_data" / "class_changes.json"
 
 TARGET_CODES = {"Y12WF", "Y14WF", "CDTWF"}
 REQUEST_DELAY = 0.25
+
+RATING_RE = re.compile(r"^[A-EU]\d{0,2}$")
+CLASS_LEVEL = {"A": 5, "B": 4, "C": 3, "D": 2, "E": 1}
+
+
+def class_rank(raw):
+    """A4 > A3 > A2 > A1 > B4 ... > E1；Not Rated / 空 = 0。"""
+    s = (raw or "").strip().upper()
+    if not s or "NOT RATED" in s:
+        return 0
+    m = re.fullmatch(r"([A-E])(\d?)", s)
+    if not m:
+        return 0
+    return CLASS_LEVEL[m.group(1)] * 10 + int(m.group(2) or 0)
+
+
+def decode_flag(txt):
+    """🇺🇸 这类国旗 emoji -> 'US'；不是国旗返回 ''。"""
+    t = (txt or "").strip()
+    if len(t) == 2 and all(0x1F1E6 <= ord(c) <= 0x1F1FF for c in t):
+        return "".join(chr(ord(c) - 0x1F1E6 + ord("A")) for c in t)
+    return ""
+
+
+def load_class_changes():
+    if CLASS_CHANGES.exists():
+        try:
+            data = json.loads(CLASS_CHANGES.read_text(encoding="utf-8"))
+            if isinstance(data, dict):
+                data.setdefault("changes", {})
+                return data
+        except Exception:
+            pass
+    return {"updated_at": "", "changes": {}}
+
+
+def save_class_changes(store):
+    store["updated_at"] = datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
+    CLASS_CHANGES.write_text(json.dumps(store, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+
+
+def record_class_changes(store, tid, name, url, old_entry, new_entry):
+    """对比前后两次抓取的组别级别（Possible A2 等），记录升级/变化历史。"""
+    old_classes = (old_entry or {}).get("classes") or {}
+    new_classes = (new_entry or {}).get("classes") or {}
+    now = datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
+    cur_t = store["changes"].get(tid) or {}
+    pending = {}
+    for code in sorted(TARGET_CODES):
+        oc = (old_classes.get(code) or "").strip()
+        nc = (new_classes.get(code) or "").strip()
+        if not oc or not nc or oc == nc:
+            continue
+        cur = cur_t.get(code) or {}
+        if cur.get("cur") == nc:
+            continue
+        hist = list(cur.get("hist") or [])
+        hist.append({"c": nc, "at": now})
+        pending[code] = {
+            "cur": nc,
+            "prev": oc,
+            "at": now,
+            "up": class_rank(nc) > class_rank(oc),
+            "hist": hist[-10:],
+        }
+    if not pending:
+        return False
+    rec_t = store["changes"].setdefault(tid, {})
+    if name:
+        rec_t["name"] = name
+    if url:
+        rec_t["url"] = url
+    rec_t.update(pending)
+    return True
 
 
 def extract_tournaments_from_html(html_path):
@@ -197,19 +272,32 @@ def parse_event_info(detail_html):
         if rating_nodes:
             rating = " ".join(rating_nodes[0].text_content().split())
             rating = re.sub(r"^Possible\s+", "", rating).strip()
-        info[code] = {"count": count, "event_id": event_id, "rating": rating}
+        # 名额：是否限制报名人数 + Open Spots（0 = 已满，只能等位）
+        cap = False
+        open_spots = None
+        for d in ev.xpath('.//div[contains(@class, "smaller")]'):
+            dtxt = " ".join(d.text_content().split())
+            m2 = re.fullmatch(r"(\d+)\s+Open Spots", dtxt)
+            if m2:
+                open_spots = int(m2.group(1))
+            if "registration cap" in dtxt.lower():
+                cap = True
+        if not cap and "registration cap" in " ".join(ev.text_content().split()).lower():
+            cap = True
+        info[code] = {"count": count, "event_id": event_id, "rating": rating, "cap": cap, "open": open_spots}
         found_any = True
     if not found_any:
-        return {code: {"count": 0, "event_id": None, "rating": ""} for code in TARGET_CODES}
+        return {code: {"count": 0, "event_id": None, "rating": "", "cap": False, "open": None} for code in TARGET_CODES}
     # ensure all target codes present
     for code in TARGET_CODES:
         if code not in info:
-            info[code] = {"count": 0, "event_id": None, "rating": ""}
+            info[code] = {"count": 0, "event_id": None, "rating": "", "cap": False, "open": None}
     return info
 
 
 def parse_entrant_names(entrants_table_html):
-    """Parse the entrants table HTML and return a list of {name, club, division, member_num, status}."""
+    """Parse the entrants table HTML and return a list of
+    {name, club, division, member_num, status, rating, country?}."""
     try:
         doc = lh.fromstring(entrants_table_html)
     except Exception:
@@ -223,6 +311,22 @@ def parse_entrant_names(entrants_table_html):
         name = " ".join(name_nodes[0].split())
         club = tr.get("data-club", "")
         division = tr.get("data-division", "")
+        rating = ""
+        country = ""
+        tds = tr.xpath("./td")
+        if tds:
+            td0 = tds[0]
+            # 姓名下面一行：<strong>A26</strong> <small>🇺🇸</small>
+            for s in td0.xpath(".//strong/text()"):
+                r = s.strip().upper()
+                if RATING_RE.match(r):
+                    rating = r
+                    break
+            for s in td0.xpath(".//small/text()"):
+                cc = decode_flag(s)
+                if cc:
+                    country = cc
+                    break
         member_num = ""
         status = ""
         # the small text in the third column: #123456\nApproved
@@ -239,13 +343,17 @@ def parse_entrant_names(entrants_table_html):
                     member_num = txt
                 break
         member_num = member_num.replace('#', '').strip()
-        names.append({
+        rec = {
             "name": name,
             "club": club,
             "division": division,
             "member_num": member_num,
             "status": status,
-        })
+            "rating": rating,
+        }
+        if country and country != "US":
+            rec["country"] = country
+        names.append(rec)
     return names
 
 
@@ -257,6 +365,19 @@ def fetch_entrant_names(base_url, event_id):
     if not data or not isinstance(data, dict):
         return []
     return parse_entrant_names(data.get("entrants_table", ""))
+
+
+def cache_is_current(cached):
+    """旧格式缓存（缺 deadlines / spots / 选手 rating）需要重新抓取补齐。"""
+    if not isinstance(cached, dict):
+        return False
+    if "deadlines" not in cached or "spots" not in cached:
+        return False
+    for arr in (cached.get("names") or {}).values():
+        for n in arr or []:
+            if isinstance(n, dict) and "rating" not in n:
+                return False
+    return True
 
 
 def process_tournament(t, cache, links, ttl_hours, force, fetch_names=True):
@@ -276,8 +397,7 @@ def process_tournament(t, cache, links, ttl_hours, force, fetch_names=True):
         if fetched_at:
             try:
                 ft = datetime.fromisoformat(fetched_at.replace("Z", "+00:00"))
-                # 缺 deadlines 的旧缓存也重新抓一次，补齐报名截止日
-                if now - ft < timedelta(hours=ttl_hours) and "deadlines" in cached:
+                if now - ft < timedelta(hours=ttl_hours) and cache_is_current(cached):
                     # Live link is cheap to refresh; if we already have it, keep it.
                     live_url = links.get(tid) if links else None
                     if cached.get("url") != url:
@@ -300,9 +420,11 @@ def process_tournament(t, cache, links, ttl_hours, force, fetch_names=True):
     counts = {}
     classes = {}
     names = {}
+    spots = {}
     for code in TARGET_CODES:
         counts[code] = info[code]["count"]
         classes[code] = info[code].get("rating", "")
+        spots[code] = {"cap": bool(info[code].get("cap")), "open": info[code].get("open")}
         # fetch names only if there are entrants and we have an event_id
         if fetch_names and info[code]["count"] > 0 and info[code]["event_id"]:
             names[code] = fetch_entrant_names(base_url, info[code]["event_id"])
@@ -314,9 +436,11 @@ def process_tournament(t, cache, links, ttl_hours, force, fetch_names=True):
     entry = {
         "fetched_at": now.isoformat().replace("+00:00", "Z"),
         "url": url,
+        "name": t.get("name") or "",
         "counts": counts,
         "classes": classes,
         "names": names,
+        "spots": spots,
         "total": total,
         "deadlines": deadlines,
     }
@@ -347,6 +471,8 @@ def main():
 
     cache = load_cache()
     links = load_links()
+    change_store = load_class_changes()
+    changes_dirty = False
     print(f"Tournaments with detail URLs: {len(rows)} | Cache: {len(cache)} | Live links: {len(links)}")
 
     updated = 0
@@ -377,6 +503,14 @@ def main():
                 if cache.get(tid) == entry and not args.force:
                     skipped += 1
                 else:
+                    old = cache.get(tid)
+                    if isinstance(old, dict) and old.get("classes") and entry.get("classes"):
+                        try:
+                            # 只有真的重新抓到数据（old 的 fetched_at 不同）才比较级别变化
+                            if record_class_changes(change_store, tid, entry.get("name") or "", entry.get("url") or "", old, entry):
+                                changes_dirty = True
+                        except Exception as e:
+                            print(f"WARN class change {tid}: {e}", flush=True)
                     cache[tid] = entry
                     updated += 1
             if (updated + errors + skipped + live_updated) % 50 == 0:
@@ -386,6 +520,9 @@ def main():
 
     save_cache(cache)
     save_links(links)
+    if changes_dirty:
+        save_class_changes(change_store)
+        print(f"Class changes saved to {CLASS_CHANGES}")
     print(f"Done. Entries updated: {updated}, errors: {errors}, skipped: {skipped}, live links updated: {live_updated}")
     print(f"Saved {len(cache)} entries to {CACHE} and {len(links)} live links to {LINKS}")
 

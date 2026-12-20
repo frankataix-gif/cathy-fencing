@@ -114,9 +114,55 @@ def load_tracker_links():
     return {}
 
 
+def load_class_changes():
+    path = BASE / "cathy_data" / "class_changes.json"
+    if path.exists():
+        try:
+            data = json.loads(path.read_text(encoding="utf-8"))
+            if isinstance(data, dict):
+                return data.get("changes") or {}
+        except Exception:
+            pass
+    return {}
+
+
+RATING_LEVEL = {"A": 5, "B": 4, "C": 3, "D": 2, "E": 1}
+
+
+def build_rating_summary(names):
+    """每个组别的选手 rating 分布：{'CDTWF': {'n': 63, 'd': {'A': 2, ...}, 'avg': 1.4}}"""
+    out = {}
+    if not isinstance(names, dict):
+        return out
+    for code, arr in names.items():
+        if not arr:
+            continue
+        if not any(isinstance(n, dict) and "rating" in n for n in arr):
+            continue  # 旧格式缓存（还没有 rating 字段），不生成误导性的分布
+        dist = {"A": 0, "B": 0, "C": 0, "D": 0, "E": 0, "U": 0}
+        lvl_sum = 0
+        for n in arr:
+            r = str((n or {}).get("rating") or "U").strip().upper()
+            letter = r[0] if r and r[0] in "ABCDE" else "U"
+            dist[letter] += 1
+            lvl_sum += RATING_LEVEL.get(letter, 0)
+        cnt = len(arr)
+        out[code.upper()] = {
+            "n": cnt,
+            "d": {k: v for k, v in dist.items() if v},
+            "avg": round(lvl_sum / cnt, 1) if cnt else 0,
+        }
+    return out
+
+
 def attach_cathy_entries(merged):
     counts = load_entry_counts()
     trackers = load_tracker_links()
+    class_changes = load_class_changes()
+    changes_by_url = {}
+    for _tid, rec in class_changes.items():
+        if isinstance(rec, dict) and rec.get("url"):
+            changes_by_url[rec["url"].rstrip("/")] = rec
     # id 用原始名字（含状态后缀）生成，后缀变化会变 id；按详情页 URL 兜底匹配最新的一条
     by_url = {}
     for k, v in counts.items():
@@ -140,6 +186,27 @@ def attach_cathy_entries(merged):
             }
             if data.get("classes"):
                 ce["classes"] = data["classes"]
+            rs = build_rating_summary(data.get("names"))
+            if rs:
+                ce["rating_summary"] = rs
+            if data.get("spots"):
+                ce["spots"] = data["spots"]
+            # 组别级别升级（如 C1 -> B1），来自 fetch_tournament_entries 的 class_changes.json
+            ch = class_changes.get(t["id"])
+            if not isinstance(ch, dict) and t.get("url"):
+                ch = changes_by_url.get(t["url"].rstrip("/"))
+            if isinstance(ch, dict):
+                ups = {}
+                for code in ("Y12WF", "Y14WF", "CDTWF"):
+                    c = ch.get(code)
+                    if isinstance(c, dict) and c.get("up") and c.get("cur"):
+                        ups[code] = {
+                            "prev": c.get("prev") or "",
+                            "cur": c.get("cur") or "",
+                            "at": c.get("at") or "",
+                        }
+                if ups:
+                    ce["upgrades"] = ups
             t["cathy_entries"] = ce
             tracker = trackers.get(t["id"])
             if tracker:

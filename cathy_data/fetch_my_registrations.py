@@ -29,6 +29,7 @@ BASE = Path(__file__).parent.parent
 HTML = BASE / "fencing_tournament_helper.html"
 OPEN_DATA = BASE / "cathy_data" / "open_data.json"
 OUT = BASE / "cathy_data" / "my_registrations.json"
+HISTORY = BASE / "cathy_data" / "waitlist_history.json"
 HOST = "https://member.usfencing.org"
 UA = (
     "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 "
@@ -293,6 +294,80 @@ def fmt_events(info):
     return ", ".join(parts)
 
 
+def load_waitlist_history():
+    if HISTORY.exists():
+        try:
+            data = json.loads(HISTORY.read_text(encoding="utf-8"))
+            if isinstance(data, dict):
+                return data
+        except Exception:
+            pass
+    return {}
+
+
+def update_waitlist_history(hist, results, prev, upcoming):
+    """记录每天等位排位，并给 my_registrations 的 events 补上：
+       position_prev / position_prev_at（上一次不同的排位）
+       position_history（最近 10 次快照）
+       promoted_at（waitlist -> registered 转正时间）"""
+    now = datetime.now(timezone.utc)
+    now_iso = now.strftime("%Y-%m-%dT%H:%M:%SZ")
+    today = now.astimezone(VANCOUVER_TZ).strftime("%Y-%m-%d")
+    prev_tourns = prev.get("tournaments") or {}
+
+    for tid, info in results.items():
+        prev_info = prev_tourns.get(tid) or {}
+        prev_by_code = {e.get("code"): e for e in (prev_info.get("events") or []) if isinstance(e, dict)}
+        t_hist = hist.setdefault(tid, {})
+        for ev in info.get("events") or []:
+            code = ev.get("code") or ""
+            pe = prev_by_code.get(code)
+            prev_status = pe.get("status") if pe else None
+            if prev_status and prev_status != ev.get("status"):
+                ev["prev_status"] = prev_status
+            rec = t_hist.setdefault(code, {}) if ev.get("status") == "waitlist" else t_hist.get(code)
+            if ev.get("status") == "waitlist":
+                rec = rec or {}
+                t_hist[code] = rec
+                rec["name"] = info.get("name") or rec.get("name") or ""
+                rec["was_waitlist"] = True
+                pos = ev.get("position")
+                if pos is not None:
+                    last_pos = rec.get("last_pos")
+                    if last_pos is not None and pos != last_pos:
+                        rec["prev_pos"] = last_pos
+                        rec["prev_at"] = rec.get("last_at") or ""
+                    rec["last_pos"] = pos
+                    rec["last_at"] = now_iso
+                    h = rec.get("history") or []
+                    if h and h[-1].get("d") == today:
+                        h[-1]["p"] = pos
+                    else:
+                        h.append({"d": today, "p": pos})
+                    rec["history"] = h[-30:]
+                rec["last_seen"] = today
+                if rec.get("prev_pos") is not None and rec.get("prev_pos") != pos:
+                    ev["position_prev"] = rec.get("prev_pos")
+                    ev["position_prev_at"] = rec.get("prev_at") or ""
+                ev["position_history"] = (rec.get("history") or [])[-10:]
+            else:
+                # 已转正：把历史里的 promoted_at 带回来，App 可显示「🎉 等位转正」
+                if isinstance(rec, dict) and rec.get("was_waitlist"):
+                    if not rec.get("promoted_at"):
+                        rec["promoted_at"] = now_iso
+                    ev["promoted_at"] = rec["promoted_at"]
+                    ev["promoted_from_pos"] = rec.get("last_pos")
+
+    for tid in list(hist.keys()):
+        if tid in results:
+            continue
+        info = hist.get(tid) or {}
+        last_seen = max([r.get("last_seen") or "" for r in info.values() if isinstance(r, dict)] or [""])
+        if tid not in upcoming or (last_seen and last_seen < (datetime.now(timezone.utc) - timedelta(days=30)).strftime("%Y-%m-%d")):
+            hist.pop(tid, None)
+    return hist
+
+
 def main():
     upcoming = extract_tournaments()
     if not upcoming:
@@ -357,6 +432,12 @@ def main():
         "tournaments": results,
         "tracking": candidates,
     }
+    try:
+        hist = load_waitlist_history()
+        hist = update_waitlist_history(hist, results, prev, upcoming)
+        HISTORY.write_text(json.dumps(hist, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+    except Exception as e:
+        log(f"WARN: waitlist history failed: {e}")
     OUT.write_text(json.dumps(out, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
     log(f"Wrote {OUT} ({len(results)} active tournaments)")
     return 0
