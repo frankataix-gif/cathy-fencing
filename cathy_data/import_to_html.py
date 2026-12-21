@@ -192,6 +192,7 @@ def attach_cathy_entries(merged):
                 "y12wf": data["counts"].get("Y12WF", 0),
                 "y14wf": data["counts"].get("Y14WF", 0),
                 "cdtwf": data["counts"].get("CDTWF", 0),
+                "jnrwf": data["counts"].get("JNRWF", 0),
                 "fetched_at": data.get("fetched_at", "")
             }
             if data.get("classes"):
@@ -207,7 +208,7 @@ def attach_cathy_entries(merged):
                 ch = changes_by_url.get(t["url"].rstrip("/"))
             if isinstance(ch, dict):
                 ups = {}
-                for code in ("Y12WF", "Y14WF", "CDTWF"):
+                for code in ("Y12WF", "Y14WF", "CDTWF", "JNRWF"):
                     c = ch.get(code)
                     if isinstance(c, dict) and c.get("up") and c.get("cur"):
                         ups[code] = {

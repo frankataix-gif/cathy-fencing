@@ -3,7 +3,7 @@
 """
 Fetch per-event entrant counts and names from USA Fencing tournament detail pages.
 Only events relevant to Cathy: Y12 Women Foil (Y12WF), Y14 Women Foil (Y14WF),
-Cadet Women Foil (CDTWF).
+Cadet Women Foil (CDTWF), Junior Women Foil (JNRWF).
 
 Reads TOURNAMENTS from fencing_tournament_helper.html, writes/updates entry_counts.json cache.
 """
@@ -30,7 +30,7 @@ CACHE = BASE / "cathy_data" / "entry_counts.json"
 LINKS = BASE / "cathy_data" / "live_links.json"
 CLASS_CHANGES = BASE / "cathy_data" / "class_changes.json"
 
-TARGET_CODES = {"Y12WF", "Y14WF", "CDTWF"}
+TARGET_CODES = {"Y12WF", "Y14WF", "CDTWF", "JNRWF"}
 REQUEST_DELAY = 0.25
 
 RATING_RE = re.compile(r"^[A-EU]\d{0,2}$")

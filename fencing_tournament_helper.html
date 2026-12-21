@@ -821,7 +821,7 @@
   <div id="tab-rules" class="tab-content">
     <div class="rule-section"><div class="rule-title">年龄分组（2026-27 赛季）/ Age Groups</div><div class="rule-body">
       Table A（2 月 NAC 及之前）：Y12 2014-2017，Y14 2012-2015，Cadet 2010-2013，Junior 2007-2013。<br>
-      Table B（2 月 NAC 之后）：Cadet 2011-2014，Junior 2008-2014。何云熙 2014 年生，年初主要打 Y12/Y14，2 月后可尝试 Cadet。
+      Table B（2 月 NAC 之后）：Cadet 2011-2014，Junior 2008-2014。何云熙 2014 年生，年初主要打 Y12/Y14，2 月后可尝试 Cadet / Junior。
     </div></div>
     <div class="rule-section"><div class="rule-title">赛事级别 / Circuits</div><div class="rule-body">
       <b>RYC</b>：Regional Youth Circuit，地区赛，适合新手。<br>
@@ -1206,7 +1206,7 @@
 <script>
 const DATA_UPDATED = '2026-12-20T23:23:09Z';
 // 客户端版本号：与 cathy_data/version.json 对应；只有我主动推送（代码或数据）时才变化
-const APP_VERSION = '2026-12-20T23:23:09Z';
+const APP_VERSION = '2026-12-20T23:45:00Z';
 const CATHY_SYNC_WORKER_URL = 'https://cathysync.frankataix.workers.dev/';
 const CATHY_VIDEO_WORKER_URL = 'https://cathyvideos.frankataix.workers.dev';
 // 家庭钥匙：打开「设置链接」(网址 #fk=...) 时存到本机；只存本机，不同步到 GitHub
@@ -6092,7 +6092,13 @@ function circuitLabel(c) {
   function initFilters() {
     const regs = ['全部','推荐Cathy','未报名'];
     const regions = ['全部','1','2','3','4','5','6'];
-    const ages = ['全部','Y12','Y14','CDT','JNR'];
+    const ages = [
+      { label: '全部', value: '全部' },
+      { label: 'Y12', value: 'Y12' },
+      { label: 'Y14', value: 'Y14' },
+      { label: 'Cadet 少年', value: 'CDT' },
+      { label: 'Junior 青年', value: 'JNR' }
+    ];
     const circuits = [
       { label: '全部', value: '全部' },
       { label: 'RYC 区域青年', value: 'RYC' },
@@ -6311,12 +6317,12 @@ function circuitLabel(c) {
   function upgradeTagsHTML(t) {
     const ce = t && t.cathy_entries;
     if (!ce || !ce.upgrades) return '';
-    const cnt = { Y12WF: ce.y12wf, Y14WF: ce.y14wf, CDTWF: ce.cdtwf };
+    const cnt = { Y12WF: ce.y12wf, Y14WF: ce.y14wf, CDTWF: ce.cdtwf, JNRWF: ce.jnrwf };
     const out = [];
-    ['Y12WF', 'Y14WF', 'CDTWF'].forEach(code => {
+    ['Y12WF', 'Y14WF', 'CDTWF', 'JNRWF'].forEach(code => {
       const u = ce.upgrades[code];
       if (!u || !(cnt[code] > 0)) return;
-      const kk = code === 'CDTWF' ? 'Cadet' : code === 'Y14WF' ? 'Y14' : 'Y12';
+      const kk = code === 'JNRWF' ? 'Junior' : code === 'CDTWF' ? 'Cadet' : code === 'Y14WF' ? 'Y14' : 'Y12';
       out.push(`<span class="tag tag-upgrade" title="USA Fencing 组别级别升级：${escapeHtml(u.prev)} → ${escapeHtml(u.cur)}（${escapeHtml(String(u.at || '').slice(0, 10))}）">${kk} 级别↑ ${escapeHtml(u.prev)}→${escapeHtml(u.cur)}</span>`);
     });
     return out.join(' ');
@@ -6330,6 +6336,7 @@ function circuitLabel(c) {
     if (ce.y12wf > 0) codes.push(['Y12WF', 'Y12']);
     if (ce.y14wf > 0) codes.push(['Y14WF', 'Y14']);
     if (ce.cdtwf > 0) codes.push(['CDTWF', 'Cadet']);
+    if (ce.jnrwf > 0) codes.push(['JNRWF', 'Junior']);
     const infos = codes.map(([c, k]) => Object.assign({ k }, ce.spots[c] || {})).filter(x => x.open !== null && x.open !== undefined);
     if (!infos.length) return '';
     const detail = infos.map(x => `${x.k} ${x.open}`).join(' · ');
@@ -6489,8 +6496,9 @@ function circuitLabel(c) {
         if (ce.y12wf > 0) parts.push({ k: 'Y12', v: ce.y12wf, code: 'y12wf' });
         if (ce.y14wf > 0) parts.push({ k: 'Y14', v: ce.y14wf, code: 'y14wf' });
         if (ce.cdtwf > 0) parts.push({ k: 'Cadet', v: ce.cdtwf, code: 'cdtwf' });
+        if (ce.jnrwf > 0) parts.push({ k: 'Junior', v: ce.jnrwf, code: 'jnrwf' });
         if (parts.length) {
-          const title = `Cathy 女花报名：Y12 ${ce.y12wf} 人 · Y14 ${ce.y14wf} 人 · Cadet ${ce.cdtwf} 人`;
+          const title = `Cathy 女花报名：Y12 ${ce.y12wf} 人 · Y14 ${ce.y14wf} 人 · Cadet ${ce.cdtwf} 人 · Junior ${ce.jnrwf || 0} 人`;
           const tracker = ce.tracker || {};
           const classes = ce.classes || {};
           cathyEntriesTag = parts.map(p => {
@@ -6775,7 +6783,7 @@ function circuitLabel(c) {
     if (!ce) return { rank: 0, count: 0 };
     const classes = ce.classes || {};
     let best = { rank: 0, count: 0 };
-    [['Y12WF', ce.y12wf], ['Y14WF', ce.y14wf], ['CDTWF', ce.cdtwf]].forEach(([code, cnt]) => {
+    [['Y12WF', ce.y12wf], ['Y14WF', ce.y14wf], ['CDTWF', ce.cdtwf], ['JNRWF', ce.jnrwf]].forEach(([code, cnt]) => {
       if (!(cnt > 0)) return;
       const ci = eventClassInfo(classes[code]);
       const rank = ci ? ci.rank : 0;
@@ -8739,6 +8747,7 @@ ${qaRows || '（暂无）'}
     if (ce.y12wf > 0) parts.push(['Y12', ce.y12wf, 'Y12WF', 'y12wf']);
     if (ce.y14wf > 0) parts.push(['Y14', ce.y14wf, 'Y14WF', 'y14wf']);
     if (ce.cdtwf > 0) parts.push(['Cadet', ce.cdtwf, 'CDTWF', 'cdtwf']);
+    if (ce.jnrwf > 0) parts.push(['Junior', ce.jnrwf, 'JNRWF', 'jnrwf']);
     const entriesHtml = parts.map(([k, v, code, lower]) => {
       const ci = eventClassInfo(classes[code]);
       const chip = ci ? ` <span class="cls-chip cls-${ci.letter}">${escapeHtml(ci.text)}</span>` : '';
@@ -8820,6 +8829,7 @@ ${qaRows || '（暂无）'}
     if (ce.y12wf > 0) entries.push(`Y12 女花 ${ce.y12wf} 人`);
     if (ce.y14wf > 0) entries.push(`Y14 女花 ${ce.y14wf} 人`);
     if (ce.cdtwf > 0) entries.push(`Cadet 女花 ${ce.cdtwf} 人`);
+    if (ce.jnrwf > 0) entries.push(`Junior 女花 ${ce.jnrwf} 人`);
     const entriesHtml = entries.map(e => `<span class="tag cathy-entries">${escapeHtml(e)}</span>`).join(' ');
     let html = `<div class="schedule-list-item schedule-color-competition">`;
     html += `<div class="title" style="display:flex; align-items:center; justify-content:space-between; gap:8px; flex-wrap:wrap;"><span>🤔 ${escapeHtml(t.name)}</span><span class="schedule-countdown ${cd.class}">${cd.text}</span></div>`;
