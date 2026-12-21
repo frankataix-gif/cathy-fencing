@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-21T05:14:44Z",
+  "updated_at": "2026-12-21T14:56:11Z",
   "source": "member.usfencing.org",
   "tournaments": {
     "12218": {
@@ -22,6 +22,10 @@
             {
               "d": "2026-12-20",
               "p": 1
+            },
+            {
+              "d": "2026-12-21",
+              "p": 1
             }
           ]
         },
@@ -39,11 +43,15 @@
             {
               "d": "2026-12-20",
               "p": 4
+            },
+            {
+              "d": "2026-12-21",
+              "p": 4
             }
           ]
         }
       ],
-      "fetched_at": "2026-12-21T05:14:08Z"
+      "fetched_at": "2026-12-21T14:55:25Z"
     },
     "12232": {
       "name": "Elite Cup RYC/RJCC",
@@ -65,11 +73,15 @@
             {
               "d": "2026-12-20",
               "p": 7
+            },
+            {
+              "d": "2026-12-21",
+              "p": 7
             }
           ]
         }
       ],
-      "fetched_at": "2026-12-21T05:14:19Z"
+      "fetched_at": "2026-12-21T14:55:38Z"
     },
     "12234": {
       "name": "Capitol Clash SYC/RCC & Y8",
@@ -91,11 +103,15 @@
             {
               "d": "2026-12-20",
               "p": 9
+            },
+            {
+              "d": "2026-12-21",
+              "p": 9
             }
           ]
         }
       ],
-      "fetched_at": "2026-12-21T05:14:32Z"
+      "fetched_at": "2026-12-21T14:55:51Z"
     },
     "12238": {
       "name": "Wildcat SYC/RCC",
@@ -117,6 +133,10 @@
             {
               "d": "2026-12-20",
               "p": 9
+            },
+            {
+              "d": "2026-12-21",
+              "p": 9
             }
           ]
         },
@@ -134,11 +154,45 @@
             {
               "d": "2026-12-20",
               "p": 6
+            },
+            {
+              "d": "2026-12-21",
+              "p": 6
             }
           ]
         }
       ],
-      "fetched_at": "2026-12-21T05:14:41Z"
+      "fetched_at": "2026-12-21T14:55:57Z"
+    },
+    "12303": {
+      "name": "Mary Rafanelli RYC/RJCC",
+      "start": "2027-03-12",
+      "end": "2027-03-14",
+      "status": "registered",
+      "events": [
+        {
+          "event_id": 78439,
+          "code": "CDTWF",
+          "status": "registered",
+          "position": null,
+          "label": "Approved"
+        },
+        {
+          "event_id": 78433,
+          "code": "JNRWF",
+          "status": "registered",
+          "position": null,
+          "label": "Approved"
+        },
+        {
+          "event_id": 78415,
+          "code": "Y14WF",
+          "status": "registered",
+          "position": null,
+          "label": "Approved"
+        }
+      ],
+      "fetched_at": "2026-12-21T14:56:09Z"
     },
     "13009": {
       "name": "March NAC",
@@ -161,7 +215,7 @@
           "label": "Approved"
         }
       ],
-      "fetched_at": "2026-12-21T05:14:44Z"
+      "fetched_at": "2026-12-21T14:56:11Z"
     }
   },
   "tracking": [
@@ -169,6 +223,7 @@
     "12232",
     "12234",
     "12238",
+    "12303",
     "13009"
   ]
 }
