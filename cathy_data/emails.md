@@ -20805,3 +20805,21 @@ Location: *Pasadena, CA, United States, Mar 12 - 14, 2027*
 Si
 
 ---
+
+## [其他] Jet Washing today - 21th Dec - along the South Promenade
+
+**发件人:** London Dock Estate Team <noreplies@1783507.brevosend.com>
+**日期:** 2026-12-21T07:20:45.000Z
+**摘要:** 
+**待办:** 无
+**GmailID:** 1a2977968de9c51a
+
+ 
+<https://bhidfah.r.bh.d.sendibt3.com/tr/cl/P9yEf3k5MJjkjzE15d0r9c20BN3G8Xn-3p30J2K4iefC8ndPE3MUwppgg5UYAmtZ2lNmGFmEKHkMF0KOgPSA1241zh-kGcik_dKoPcYjLPinh82f3YSuZKSSllVkBobl9WMoF3bjlPkxHn42v_bMo6jvUXWarv2yKZKGb8A2htt_uoKcuF0RuC--S5IybBFrKp-7rodzYZ_Rtr3oaKsEy9fHeGKHGCFd98DMfEL5rvIUpgFQtUucYsPYveZiBA9honKPIGfZekf98hMBxnJ6fm5GlQ> 
+
+Dear Ms Jingqi Wu,
+
+Jet washing will take place along the South Promenade from *8:00 am to 2:00 
+pm*. Safety barriers will be in place, and access will be restricted dur
+
+---
