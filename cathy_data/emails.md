@@ -20921,3 +20921,17 @@ You can pay online at my.t-mobile.com. <https://my.t-mobile.com> Please
 disrega
 
 ---
+
+## [其他] 🚨UGG SALE | NOW UP TO 40% OFF
+
+**发件人:** Browns Shoes <browns@info.brownsshoes.com>
+**日期:** 2026-12-21T15:04:56.000Z
+**摘要:** 
+**待办:** 无
+**GmailID:** 1a2992265371c798
+
+BOXING WEEK SALE STARTS NOW! EXTRA 25% OFF SALE    FASTEST
+DELIVERY. GET IT IN 48 HOURS. 
+( http://clicks.brownsshoes.com/ls/click?upn=u001.Mhp6JEW2xr9ulz-2FutIaHMWWnaYqMjHl-2Fa6sTRPXlW8MGCDZA3wFRKpbBSTuHk-2FtrI-2Fou-2FDcVdwzS6F1jcrNNRPjnXWru2Bz-2BzKBOqooZ8QM-3DeSa5_-2F-2FN5zRB8Vr4d3tj4Ql0btEeFKc18gmZ-2F0QE8f5ip-2F3PIc1IEHpMt6oFga0R3oV60tWECT9nDmVT9RKERP09IABM6IaSeh6VsGPAAoAlZwWw0vOnqL-2F-2FPlUlf2Or-2BG-2FfEKJp0NUUYkW3ddpzkouhwDgTWm1B6cGdCHODgbnaRpT6uMe2p8szsscuagcEctbYkcweyMuR7da7ERZm6V4XipJo
+
+---
