@@ -20935,3 +20935,18 @@ DELIVERY. GET IT IN 48 HOURS.
 ( http://clicks.brownsshoes.com/ls/click?upn=u001.Mhp6JEW2xr9ulz-2FutIaHMWWnaYqMjHl-2Fa6sTRPXlW8MGCDZA3wFRKpbBSTuHk-2FtrI-2Fou-2FDcVdwzS6F1jcrNNRPjnXWru2Bz-2BzKBOqooZ8QM-3DeSa5_-2F-2FN5zRB8Vr4d3tj4Ql0btEeFKc18gmZ-2F0QE8f5ip-2F3PIc1IEHpMt6oFga0R3oV60tWECT9nDmVT9RKERP09IABM6IaSeh6VsGPAAoAlZwWw0vOnqL-2F-2FPlUlf2Or-2BG-2FfEKJp0NUUYkW3ddpzkouhwDgTWm1B6cGdCHODgbnaRpT6uMe2p8szsscuagcEctbYkcweyMuR7da7ERZm6V4XipJo
 
 ---
+
+## [其他] There’s only 5 days left to win thousands of dollars of prizes📆
+
+**发件人:** TELUS Rewards <telus@email.telus.com>
+**日期:** 2026-12-21T16:28:46.000Z
+**摘要:** 
+**待办:** 无
+**GmailID:** 1a2996f2f0a55036
+
+It’s the final week of the TELUS Rewards Holiday Calendar so enter now.
+
+Trouble viewing this email? View in  https://t.info.telus.com/r/?id=tf0c7cb9,40d8a70f,2b25abc5&e=Y2lkPXRlbERNMjQxMDU3NCZiaWQ9MjUyNDc2NjAxJnAxPSU0MCUyRndJOWxPc1V2SSUyQllqNDlSRDQ3dnVnUkhOb0NCTFdVbnozRWdGamRiaSUyQlUlM0Q&s=mbvuHAGeu_p-pUan73bUXaC5uZ4PxsnHUTfbi9r3ax0 web browser . 	
+ https://t.info.telus.com/r/?id=tf0c7cb9,40d8a70f,2b25abc6&e=Y2lkPXRlbERNMjQxMDU3NCZiaWQ9MjUyNDc2NjAx&s=K8FSUrniBgrqGDrvjoo0npyHGl4h2iDTWby_FCcGU
+
+---
