@@ -421,6 +421,7 @@
     }
     #entrant-modal-body li:last-child { border-bottom: none; }
     #entrant-modal-body .ent-name { font-weight: 600; font-size: 0.95rem; }
+    #entrant-modal-body .ent-age { font-size: 0.7rem; color: #475569; background: #f1f5f9; border: 1px solid #e2e8f0; border-radius: 10px; padding: 1px 7px; white-space: nowrap; }
     #entrant-modal-body .ent-meta { font-size: 0.75rem; color: var(--gray); text-align: right; }
     #entrant-modal-body .ent-summary {
       font-size: 0.8rem; color: #374151; line-height: 1.7;
@@ -1228,7 +1229,7 @@
 <script>
 const DATA_UPDATED = '2026-12-21T05:16:09Z';
 // 客户端版本号：与 cathy_data/version.json 对应；只有我主动推送（代码或数据）时才变化
-const APP_VERSION = '2026-12-21T05:16:09Z';
+const APP_VERSION = '2026-12-21T05:24:37Z';
 const CATHY_SYNC_WORKER_URL = 'https://cathysync.frankataix.workers.dev/';
 const CATHY_VIDEO_WORKER_URL = 'https://cathyvideos.frankataix.workers.dev';
 // 家庭钥匙：打开「设置链接」(网址 #fk=...) 时存到本机；只存本机，不同步到 GitHub
@@ -9250,6 +9251,19 @@ ${qaRows || '（暂无）'}
     return rankingsPromise;
   }
 
+  // 选手出生年份（FencingTracker 个人页缓存，member# -> YYYY）
+  let birthYearsCache = null;
+  let birthYearsPromise = null;
+  function loadBirthYears() {
+    if (birthYearsCache) return Promise.resolve(birthYearsCache);
+    if (birthYearsPromise) return birthYearsPromise;
+    birthYearsPromise = fetch('./cathy_data/birth_years.json')
+      .then(r => r.ok ? r.json() : {})
+      .catch(() => ({}))
+      .then(data => { birthYearsCache = data || {}; return birthYearsCache; });
+    return birthYearsPromise;
+  }
+
   // FencingTracker 赛事选手实力（Strength / Rank）
   let trackerRatingsCache = null;
   let trackerRatingsPromise = null;
@@ -9285,6 +9299,28 @@ ${qaRows || '（暂无）'}
     const last = normNamePart(parts[0]);
     const first = normNamePart(parts[1]).split(' ')[0] || '';
     return last + '|' + first;
+  }
+
+  // 出生年份：优先 birth_years.json（FencingTracker 个人页），其次 USA Fencing 排名数据里的 'y'
+  function entrantBirthYear(n, mnum, nk, rankings, birthYears) {
+    const byMap = (birthYears && birthYears.years) || {};
+    let year = mnum && byMap[mnum] ? String(byMap[mnum]) : '';
+    if (!year && rankings) {
+      if (mnum) {
+        for (const tb of Object.values(rankings.youth || {})) {
+          const rec = tb && tb[mnum];
+          if (rec && rec.y) { year = String(rec.y); break; }
+        }
+      }
+      if (!year && nk) {
+        for (const tb of Object.values(rankings.unified || {})) {
+          const rec = tb && tb[nk];
+          if (rec && rec.y) { year = String(rec.y); break; }
+        }
+      }
+    }
+    const m = /\d{4}/.exec(String(year || ''));
+    return m ? m[0] : '';
   }
 
   // 名单排序：评级字母（A>B>…>U）→ 评级年份（A26>A25）→ 全国排名 → 姓名
@@ -9328,7 +9364,7 @@ ${qaRows || '（暂无）'}
     title.innerHTML = `${escapeHtml(label)} 女花报名名单${trackerUrl ? ' <a href="' + escapeHtml(trackerUrl) + '" target="_blank" class="tracker-modal-link" title="在 FencingTracker 打开">↗</a>' : ''}`;
     body.innerHTML = '<div class="empty">加载中…</div>';
 
-    Promise.all([loadEntryCounts(), loadRankings(), loadTrackerRatings()]).then(([data, rankings, trackerData]) => {
+    Promise.all([loadEntryCounts(), loadRankings(), loadTrackerRatings(), loadBirthYears()]).then(([data, rankings, trackerData, birthYears]) => {
       const rec = entryRecordFor(t, data, tid);
       const ce = (t && t.cathy_entries) || {};
       const clsInfo = eventClassInfo(rec.classes && rec.classes[codeUpper]);
@@ -9367,7 +9403,8 @@ ${qaRows || '（暂无）'}
         const c = (nk && cadetTable && cadetTable[nk]) || null;
         const j = (nk && juniorTable && juniorTable[nk]) || null;
         const ft = (mnum && trackerEv && trackerEv.by_member && trackerEv.by_member[mnum]) || null;
-        return { n, r, mnum, y, c, j, ft };
+        const by = entrantBirthYear(n, mnum, nk, rankings, birthYears);
+        return { n, r, mnum, y, c, j, ft, by };
       });
 
       const dist = { A: 0, B: 0, C: 0, D: 0, E: 0, U: 0 };
@@ -9407,6 +9444,10 @@ ${qaRows || '（暂无）'}
         return map[code] || ('🌐 ' + code);
       };
 
+      const refYear = (() => {
+        const d = t && t.start ? new Date(t.start) : new Date();
+        return isNaN(d.getTime()) ? new Date().getFullYear() : d.getFullYear();
+      })();
       const list = rows.map(x => {
         const n = x.n;
         const meta = [n.club, n.division].filter(Boolean).map(escapeHtml).join(' · ');
@@ -9424,6 +9465,7 @@ ${qaRows || '（暂无）'}
           <div class="ent-row-top">
             <span class="cls-chip cls-${x.r.letter}">${escapeHtml(x.r.text)}</span>
             <span class="ent-name">${escapeHtml(n.name)}</span>
+            ${x.by ? `<span class="ent-age" title="出生年份 ${escapeHtml(x.by)} · 按 ${refYear} 年估算约 ${refYear - Number(x.by)} 岁">${escapeHtml(x.by)} 年生 · ${refYear - Number(x.by)} 岁</span>` : ''}
             ${idBits.length ? `<small class="ent-id">${idBits.join(' · ')}</small>` : ''}
           </div>
           ${meta ? `<div class="ent-meta">${meta}</div>` : ''}

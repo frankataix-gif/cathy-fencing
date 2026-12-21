@@ -53,6 +53,10 @@ jobs:
         continue-on-error: true
         run: python cathy_data/fetch_tracker.py
 
+      - name: Fetch entrant birth years (FencingTracker profiles)
+        continue-on-error: true
+        run: python cathy_data/fetch_birth_years.py
+
       - name: Fetch FencingTimeLive links & schedule
         continue-on-error: true
         env:
