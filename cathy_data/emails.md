@@ -20774,3 +20774,34 @@ lululemon
 <https://deeplink.trip.com/forward/middlepages/?targetUrl=https%3A%2F%2Fhk.trip.com%2Findex%3Flocale%3Dzh_hk%26allianceid%3D324048%26edm_id%3DSGP-NOR-33981-1014219744-1797829955891.371%26ouid%3D583641.HK-20261221-edm-cxharbin.2026-12-21_8_0.20261221.zh_HK.%26sid%3D1520828%26trip_in_aid%3D1023%26trip_in_ouid%3D583641.HK-20261221-edm-cxharbin.2026-12-21_8_0.20261221.zh_HK.%26trip_in_sid%3D1121&bizData=eyJldmVudCI6ImNsaWNrIiwia2V5IjoiU0dQLU5PUi0zMzk4MS0x
 
 ---
+
+## [击剑] USA Fencing - Order #1083742 Complete
+
+**发件人:** USA Fencing <information@usafencing.org>
+**日期:** 2026-12-21T05:55:21.000Z
+**摘要:** 
+**待办:** 无
+**GmailID:** 1a2972b3e5a6ad2a
+
+ [image: USA Fencing] 
+Order Confirmation 
+Order Number: #1083742
+Order Date: December 20, 2026 9:54pm
+Balance Remaining: $0.00
+Payment Method: 
+Billing Address
+yunxi he
+Meadowridge school
+Maple Ridge, BC V4R 1N1 
+Item Description Qty Price 
+*RYC Admin Fee* 1 $3.00 
+*RJCC Registration Fee* 
+Competitor: *Cathy YUNXI he, #102111079*
+Tournament: *2026/27 Mary Rafanelli RYC/RJCC*
+Location: *Pasadena, CA, United States, Mar 12 - 14, 2027*
+1 $65.00 
+*Sanction Fee (RJCC)* 1 $9.00 
+*JNRWF Event Fee* 
+Si
+
+---
