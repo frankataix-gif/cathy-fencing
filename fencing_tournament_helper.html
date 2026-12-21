@@ -159,6 +159,17 @@
       margin-bottom: 12px;
     }
     .filter-row { margin-bottom: 12px; }
+    .filters.collapsed { padding-top: 10px; padding-bottom: 10px; }
+    .filter-collapse-head { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }
+    .filter-toggle-btn { display: inline-flex; align-items: center; gap: 6px; background: #eff6ff; color: var(--primary); border: 1px solid #bfdbfe; padding: 6px 12px; border-radius: 20px; font-size: 0.82rem; font-weight: 600; cursor: pointer; }
+    .filter-toggle-btn .caret { display: inline-block; transition: transform 0.15s; }
+    .filters:not(.collapsed) .filter-toggle-btn .caret { transform: rotate(180deg); }
+    .filter-summary { flex: 1; min-width: 0; font-size: 0.76rem; color: var(--gray); overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+    .filter-summary.has-active { color: #1d4ed8; font-weight: 600; }
+    .filter-reset-btn { background: #f1f5f9; color: #475569; border: 1px solid #e2e8f0; padding: 5px 10px; border-radius: 16px; font-size: 0.74rem; cursor: pointer; }
+    .filter-reset-btn[hidden] { display: none; }
+    .filter-body { margin-top: 12px; }
+    .filters.collapsed .filter-body { display: none; }
     .filter-label { font-size: 0.85rem; color: var(--gray); margin-bottom: 6px; display: block; }
     .filter-options { display: flex; flex-wrap: wrap; gap: 8px; }
     .filter-select { padding: 6px 10px; border: 1px solid #d1d5db; border-radius: 8px; font-size: 0.85rem; background: white; box-sizing: border-box; }
@@ -667,18 +678,25 @@
     <div id="sub-tab-tournaments" class="fencing-sub-content" style="display:block;">
     <div class="tournament-body" style="display:flex; gap:12px; flex-wrap:wrap; align-items:flex-start;">
       <div id="list-panel" style="flex:2; min-width:300px;">
-        <div class="filters">
-          <div class="filter-row" style="margin-bottom:14px;">
+        <div class="filters collapsed" id="tournament-filters">
+          <div class="filter-row" style="margin-bottom:10px;">
             <span class="filter-label">搜索 / Search</span>
             <input type="search" id="tournament-search" placeholder="输入赛事名称或关键词" style="width:100%; padding:8px 12px; border:1px solid #d1d5db; border-radius:8px; font-size:0.9rem; box-sizing:border-box;">
           </div>
-          <div class="filter-row"><span class="filter-label">赛事筛选 / Filter</span><div class="filter-options" id="reg-filters"></div></div>
-          <div class="filter-row"><span class="filter-label">比赛开始时间 / Start Time</span><div class="filter-options" id="time-filters"></div></div>
-          <div class="filter-row"><span class="filter-label">区域 / Region</span><div class="filter-options" id="region-filters"></div></div>
-          <div class="filter-row"><span class="filter-label">年龄组 / Age</span><div class="filter-options" id="age-filters"></div></div>
-          <div class="filter-row"><span class="filter-label">赛事级别 / Circuit</span><div class="filter-options" id="circuit-filters"></div></div>
-          <div class="filter-row"><span class="filter-label">距离 / Distance</span><div class="filter-options" id="distance-filters"></div></div>
-          <div class="filter-row"><span class="filter-label">排序 / Sort</span><div class="filter-options" id="sort-filters"></div></div>
+          <div class="filter-collapse-head">
+            <button type="button" class="filter-toggle-btn" id="filters-toggle" aria-expanded="false" aria-controls="filters-body"><span id="filters-toggle-label">⚙️ 筛选 / Filter</span><span class="caret">▾</span></button>
+            <span class="filter-summary" id="filters-summary">未设置筛选</span>
+            <button type="button" class="filter-reset-btn" id="filters-reset" hidden>重置</button>
+          </div>
+          <div class="filter-body" id="filters-body">
+            <div class="filter-row"><span class="filter-label">赛事筛选 / Filter</span><div class="filter-options" id="reg-filters"></div></div>
+            <div class="filter-row"><span class="filter-label">比赛开始时间 / Start Time</span><div class="filter-options" id="time-filters"></div></div>
+            <div class="filter-row"><span class="filter-label">区域 / Region</span><div class="filter-options" id="region-filters"></div></div>
+            <div class="filter-row"><span class="filter-label">年龄组 / Age</span><div class="filter-options" id="age-filters"></div></div>
+            <div class="filter-row"><span class="filter-label">赛事级别 / Circuit</span><div class="filter-options" id="circuit-filters"></div></div>
+            <div class="filter-row"><span class="filter-label">距离 / Distance</span><div class="filter-options" id="distance-filters"></div></div>
+            <div class="filter-row"><span class="filter-label">排序 / Sort</span><div class="filter-options" id="sort-filters"></div></div>
+          </div>
         </div>
 
         <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:4px; flex-wrap:wrap; gap:8px;">
@@ -1210,7 +1228,7 @@
 <script>
 const DATA_UPDATED = '2026-12-21T01:40:11Z';
 // 客户端版本号：与 cathy_data/version.json 对应；只有我主动推送（代码或数据）时才变化
-const APP_VERSION = '2026-12-21T01:55:47Z';
+const APP_VERSION = '2026-12-21T04:58:41Z';
 const CATHY_SYNC_WORKER_URL = 'https://cathysync.frankataix.workers.dev/';
 const CATHY_VIDEO_WORKER_URL = 'https://cathyvideos.frankataix.workers.dev';
 // 家庭钥匙：打开「设置链接」(网址 #fk=...) 时存到本机；只存本机，不同步到 GitHub
@@ -6036,6 +6054,71 @@ function circuitLabel(c) {
     });
   }
 
+  const FILTER_SUMMARY_GROUPS = [
+    ['reg-filters', '全部'],
+    ['time-filters', 'all'],
+    ['region-filters', '全部'],
+    ['age-filters', '全部'],
+    ['circuit-filters', '全部'],
+    ['distance-filters', 'Infinity'],
+    ['sort-filters', 'date']
+  ];
+
+  function updateFilterSummary() {
+    const summaryEl = document.getElementById('filters-summary');
+    const resetBtn = document.getElementById('filters-reset');
+    if (!summaryEl) return;
+    const parts = [];
+    FILTER_SUMMARY_GROUPS.forEach(([id, defaultValue]) => {
+      const box = document.getElementById(id);
+      if (!box) return;
+      const labels = Array.from(box.children)
+        .filter(c => c.classList.contains('active') && (c.dataset.value || '') !== defaultValue)
+        .map(c => c.textContent.trim());
+      if (labels.length) parts.push(labels.join(' / '));
+    });
+    const q = (activeFilters.search || '').trim();
+    if (q) parts.push('“' + q + '”');
+    if (parts.length) {
+      summaryEl.textContent = parts.join(' · ');
+      summaryEl.classList.add('has-active');
+      if (resetBtn) resetBtn.hidden = false;
+    } else {
+      summaryEl.textContent = '未设置筛选（显示全部）';
+      summaryEl.classList.remove('has-active');
+      if (resetBtn) resetBtn.hidden = true;
+    }
+  }
+
+  function resetTournamentFilters() {
+    activeFilters = { reg: [], region: [], age: [], circuit: [], distance: [], time: 'all', sort: 'date', search: '' };
+    FILTER_SUMMARY_GROUPS.forEach(([id]) => {
+      const box = document.getElementById(id);
+      if (!box) return;
+      Array.from(box.children).forEach((c, i) => c.classList.toggle('active', i === 0));
+    });
+    const s = document.getElementById('tournament-search');
+    if (s) s.value = '';
+    currentPage = 1;
+    renderResults();
+    updateMapMarkers();
+  }
+
+  function initFilterCollapse() {
+    const panel = document.getElementById('tournament-filters');
+    const toggle = document.getElementById('filters-toggle');
+    const label = document.getElementById('filters-toggle-label');
+    if (!panel || !toggle) return;
+    toggle.addEventListener('click', () => {
+      const collapsed = panel.classList.toggle('collapsed');
+      toggle.setAttribute('aria-expanded', collapsed ? 'false' : 'true');
+      if (label) label.textContent = collapsed ? '⚙️ 筛选 / Filter' : '收起筛选';
+    });
+    const reset = document.getElementById('filters-reset');
+    if (reset) reset.addEventListener('click', resetTournamentFilters);
+    updateFilterSummary();
+  }
+
   function initFilters() {
     const regs = ['全部','推荐Cathy','未报名'];
     const regions = ['全部','1','2','3','4','5','6'];
@@ -6422,6 +6505,7 @@ function circuitLabel(c) {
   function renderResults() {
     const regOrder = { 'registered': 0, 'waitlist': 1 };
     applyRegistrations();
+    updateFilterSummary();
     const list = TOURNAMENTS.filter(matches).sort((a,b) => {
       // 已截止的赛事一律排到最后
       const ca = effectiveStatus(a) === 'closed' ? 1 : 0;
@@ -9398,6 +9482,7 @@ ${qaRows || '（暂无）'}
   initServiceWorker();
   initBaseCity();
   initFilters();
+  initFilterCollapse();
   initTournamentView();
   initFencingSubTabs();
   initCathydataSubTabs();
