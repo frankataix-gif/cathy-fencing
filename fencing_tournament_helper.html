@@ -1210,7 +1210,7 @@
 <script>
 const DATA_UPDATED = '2026-12-21T01:40:11Z';
 // 客户端版本号：与 cathy_data/version.json 对应；只有我主动推送（代码或数据）时才变化
-const APP_VERSION = '2026-12-21T01:40:11Z';
+const APP_VERSION = '2026-12-21T01:55:47Z';
 const CATHY_SYNC_WORKER_URL = 'https://cathysync.frankataix.workers.dev/';
 const CATHY_VIDEO_WORKER_URL = 'https://cathyvideos.frankataix.workers.dev';
 // 家庭钥匙：打开「设置链接」(网址 #fk=...) 时存到本机；只存本机，不同步到 GitHub
@@ -6223,6 +6223,18 @@ function circuitLabel(c) {
     if (!t || !Array.isArray(t.reg_events)) return [];
     return t.reg_events.filter(e => e && e.status === status);
   }
+  // 同一赛事可能一组已报名、另一组还在等位：按项目状态判断，而不是只看赛事整体状态
+  function myRegHasStatus(t, status) {
+    if (!t) return false;
+    if (Array.isArray(t.reg_events) && t.reg_events.length) return t.reg_events.some(e => e && e.status === status);
+    return t.reg_status === status;
+  }
+  function myRegEventsSummary(t) {
+    if (!t || !Array.isArray(t.reg_events) || !t.reg_events.length) return '';
+    return t.reg_events.map(e => e.status === 'waitlist'
+      ? `${e.code || '项目'} 等位${e.position ? ' #' + e.position : ''}`
+      : `${e.code || '项目'} 已报名`).join(' · ');
+  }
   function myRegWaitlistPositions(t) {
     return myRegEventsOf(t, 'waitlist').filter(e => e.position !== null && e.position !== undefined);
   }
@@ -6239,7 +6251,7 @@ function circuitLabel(c) {
   }
   // Waitlist 排位变化（上一次 -> 现在）
   function waitlistPosTagsHTML(t) {
-    if (!t || t.reg_status !== 'waitlist') return '';
+    if (!t || !myRegHasStatus(t, 'waitlist')) return '';
     return myRegWaitlistPositions(t).map(e => {
       let delta = '';
       if (e.position_prev !== undefined && e.position_prev !== null && e.position_prev !== e.position) {
@@ -6475,7 +6487,8 @@ function circuitLabel(c) {
           cathyEntriesTag = `<span class="tag cathy-entries" title="暂无 Cathy 相关女花项目报名数据">Cathy 女花 -</span>`;
         }
       }
-      const regTag = t.reg_status === 'registered' ? `<span class="tag reg-registered" style="font-weight:700;" title="自动同步自 USA Fencing 账号">✅ 已报名</span>` : t.reg_status === 'waitlist' ? `<span class="tag reg-waitlist" style="font-weight:700;" title="${escapeHtml(myRegWaitlistDetail(t) || '自动同步自 USA Fencing 账号')}">${escapeHtml(myRegStatusSummary(t))}</span>` : '';
+      const regWaitDetail = myRegWaitlistDetail(t);
+      const regTag = t.reg_status === 'registered' ? `<span class="tag reg-registered" style="font-weight:700;" title="${escapeHtml('自动同步自 USA Fencing 账号' + (regWaitDetail ? ' · 等位：' + regWaitDetail : ''))}">✅ 已报名</span>` : t.reg_status === 'waitlist' ? `<span class="tag reg-waitlist" style="font-weight:700;" title="${escapeHtml(regWaitDetail || '自动同步自 USA Fencing 账号')}">${escapeHtml(myRegStatusSummary(t))}</span>` : '';
       const liveTag = t.live_url ? `<a href="${t.live_url}" target="_blank" class="tag live-results" title="打开 FencingTimeLive ${t.ftl_events ? '赛程/直播/结果' : '直播/结果'}（需登录）">直播/结果</a>` : '';
       const ftlTag = ftlScheduleTag(t);
       const endedTag = (t.end && t.end < vancouverISO().slice(0, 10)) ? `<span class="tag" style="background:#eef2f7;color:#64748b;">已结束</span>` : '';
@@ -6557,7 +6570,7 @@ function circuitLabel(c) {
             ${regTracked ? '' : `<button class="btn ${considered ? '' : 'secondary'} consider-btn" data-id="${escapeHtml(t.id)}" style="display:inline-block;" title="感兴趣、还在考虑要不要报名 → 归类到「报名 → 考虑」">${considered ? '✓ 已考虑' : '🤔 考虑'}</button>`}
           </div>
           <div style="margin-top:8px; font-size:0.8rem; color:var(--gray);">
-            报名状态由 USA Fencing 账号自动同步${t.reg_status === 'registered' ? '：已报名' : t.reg_status === 'waitlist' ? '：' + escapeHtml(myRegStatusSummary(t)) + (myRegWaitlistDetail(t) ? '（' + escapeHtml(myRegWaitlistDetail(t)) + '）' : '') : '：未报名'}
+            报名状态由 USA Fencing 账号自动同步${t.reg_status === 'registered' ? '：已报名' + (myRegWaitlistDetail(t) ? '（等位：' + escapeHtml(myRegWaitlistDetail(t)) + '）' : '') : t.reg_status === 'waitlist' ? '：' + escapeHtml(myRegStatusSummary(t)) + (myRegWaitlistDetail(t) ? '（' + escapeHtml(myRegWaitlistDetail(t)) + '）' : '') : '：未报名'}
           </div>
           ${ftlScheduleDetail(t)}
           <div style="margin-top:8px; display:flex; align-items:center; gap:6px; flex-wrap:wrap;">
@@ -8507,7 +8520,7 @@ ${qaRows || '（暂无）'}
     const monthEnd = new Date(y, m, days);
     let monthEvents = calendarEventsAll().map(e => {
       let evEnd = e.end || e.date;
-      if (e.type === 'competition' && e.id && e.id.startsWith('t_')) {
+      if (e.id && e.id.startsWith('t_')) {
         const tid = e.id.slice(2);
         const t = TOURNAMENTS.find(x => x.id === tid);
         if (t && t.end) evEnd = t.end;
@@ -8690,8 +8703,8 @@ ${qaRows || '（暂无）'}
   // ---------- 报名：Waitlist / 已报名 列表 ----------
   let showPastReg = { waitlist: false, registered: false };
 
-  function renderRegTournamentItem(t) {
-    const isWait = t.reg_status === 'waitlist';
+  function renderRegTournamentItem(t, viewStatus) {
+    const isWait = (viewStatus || t.reg_status) === 'waitlist';
     const borderClass = isWait ? 'schedule-color-waitlist' : 'schedule-color-competition';
     const cd = scheduleCountdown({ date: t.start, end: t.end });
     const ce = t.cathy_entries || {};
@@ -8709,10 +8722,16 @@ ${qaRows || '（暂无）'}
     let html = `<div class="schedule-list-item ${borderClass}">`;
     html += `<div class="title" style="display:flex; align-items:center; justify-content:space-between; gap:8px; flex-wrap:wrap;"><span style="display:flex; align-items:center; gap:6px;">${scheduleTypeDot(isWait ? 'waitlist' : 'competition')} ${escapeHtml(t.name)}</span><span class="schedule-countdown ${cd.class}">${cd.text}</span></div>`;
     html += `<div class="meta">${isWait ? '等位中' : '已报名'} · ${dateText}${circuits ? ' · ' + escapeHtml(circuits) : ''}${loc ? ' · ' + escapeHtml(loc) : ''}</div>`;
+    const evSummary = myRegEventsSummary(t);
+    if (evSummary && (isWait ? myRegEventsOf(t, 'registered').length : myRegEventsOf(t, 'waitlist').length)) {
+      html += `<div class="meta" style="margin-top:2px; color:#6b7280;">项目状态：${escapeHtml(evSummary)}</div>`;
+    }
     if (isWait) {
       const posHtml = waitlistPosTagsHTML(t);
       if (posHtml) html += `<div style="margin-top:6px; display:flex; gap:6px; flex-wrap:wrap;">${posHtml}${promotedTagsHTML(t)}</div>`;
     } else {
+      const posHtml = waitlistPosTagsHTML(t);
+      if (posHtml) html += `<div style="margin-top:6px; display:flex; gap:6px; flex-wrap:wrap;">${posHtml}</div>`;
       const promotedHtml = promotedTagsHTML(t);
       if (promotedHtml) html += `<div style="margin-top:6px; display:flex; gap:6px; flex-wrap:wrap;">${promotedHtml}</div>`;
     }
@@ -8734,7 +8753,7 @@ ${qaRows || '（暂无）'}
     if (!listEl) return;
     applyRegistrations();
     const today = vancouverISO().slice(0, 10);
-    const all = TOURNAMENTS.filter(t => t.reg_status === status);
+    const all = TOURNAMENTS.filter(t => myRegHasStatus(t, status));
     const active = all.filter(t => (t.end || t.start || '') >= today).sort((a, b) => (a.start || '').localeCompare(b.start || ''));
     const past = all.filter(t => (t.end || t.start || '') < today).sort((a, b) => (b.start || '').localeCompare(a.start || ''));
     if (countEl) countEl.textContent = `进行中 ${active.length} 场` + (past.length ? ` · 已结束 ${past.length} 场` : '');
@@ -8742,10 +8761,10 @@ ${qaRows || '（暂无）'}
       listEl.innerHTML = `<div class="empty-state">${isWait ? '目前没有 Waitlist 中的赛事<br>报名状态由 USA Fencing 账号自动同步' : '目前没有已报名的赛事<br>报名状态由 USA Fencing 账号自动同步'}</div>`;
       return;
     }
-    let html = active.length ? active.map(renderRegTournamentItem).join('') : `<div class="empty-state">${isWait ? '没有进行中的 Waitlist 赛事' : '没有进行中的已报名赛事'}</div>`;
+    let html = active.length ? active.map(t => renderRegTournamentItem(t, status)).join('') : `<div class="empty-state">${isWait ? '没有进行中的 Waitlist 赛事' : '没有进行中的已报名赛事'}</div>`;
     if (past.length) {
       html += `<div style="margin-top:12px;"><button class="btn secondary" id="reglist-past-toggle-${status}" style="padding:4px 12px; font-size:0.8rem;">${showPastReg[status] ? '隐藏' : '显示'}已结束 (${past.length})</button></div>`;
-      if (showPastReg[status]) html += '<div style="margin-top:8px;">' + past.map(renderRegTournamentItem).join('') + '</div>';
+      if (showPastReg[status]) html += '<div style="margin-top:8px;">' + past.map(t => renderRegTournamentItem(t, status)).join('') + '</div>';
     }
     listEl.innerHTML = html;
     listEl.querySelectorAll('.travel-plan-btn').forEach(btn => {
@@ -8836,24 +8855,29 @@ ${qaRows || '（暂无）'}
 
   function syncTournamentToSchedule(t, status) {
     const id = 't_' + t.id;
-    if (!isTrackedRegStatus(status)) {
+    const hasReg = myRegHasStatus(t, 'registered');
+    const hasWait = myRegHasStatus(t, 'waitlist');
+    if (!hasReg && !hasWait) {
       if (scheduleEvents.some(e => e.id === id)) markScheduleDeleted(id);
       scheduleEvents = scheduleEvents.filter(e => e.id !== id);
       saveSchedule();
       return;
     }
+    const primary = hasReg ? 'registered' : 'waitlist';
     const existing = scheduleEvents.find(e => e.id === id);
     const ev = existing || {};
     ev.id = id;
     if (!existing) ev.updatedAt = new Date().toISOString();
-    ev.title = status === 'waitlist' ? `${myRegStatusSummary(t)} · ${t.name}` : t.name;
+    ev.title = primary === 'waitlist' ? `${myRegStatusSummary(t)} · ${t.name}` : t.name;
     ev.date = t.start || vancouverISO().slice(0,10);
     ev.end = t.end || null;
-    ev.type = status === 'waitlist' ? 'waitlist' : 'competition';
-    ev.regStatus = status;
+    ev.type = primary === 'waitlist' ? 'waitlist' : 'competition';
+    ev.regStatus = primary;
     ev.url = t.url || null;
     ev.mapUrl = makeMapUrl(t);
-    ev.description = [t.city, t.state].filter(Boolean).join(', ');
+    const desc = [t.city, t.state].filter(Boolean).join(', ');
+    const wl = hasWait ? myRegWaitlistDetail(t) : '';
+    ev.description = [desc, wl ? `等位：${wl}` : ''].filter(Boolean).join(' · ');
     if (!existing) scheduleEvents.push(ev);
     scheduleEvents.sort((a,b) => new Date(a.date) - new Date(b.date));
     saveSchedule();
@@ -8879,14 +8903,14 @@ ${qaRows || '（暂无）'}
     // 不再已报名 / 不再等位：移除自动生成的日程
     scheduleEvents.filter(e => e && typeof e.id === 'string' && e.id.startsWith('t_')).forEach(e => {
       const t = byId[e.id.slice(2)];
-      if (t && !isTrackedRegStatus(t.reg_status)) {
+      if (!t || (!myRegHasStatus(t, 'registered') && !myRegHasStatus(t, 'waitlist'))) {
         markScheduleDeleted(e.id);
         scheduleEvents = scheduleEvents.filter(x => x !== e);
         saveSchedule();
       }
     });
     TOURNAMENTS.forEach(t => {
-      if (isTrackedRegStatus(t.reg_status)) {
+      if (myRegHasStatus(t, 'registered') || myRegHasStatus(t, 'waitlist')) {
         syncTournamentToSchedule(t, t.reg_status);
       }
     });
@@ -9152,10 +9176,11 @@ ${qaRows || '（暂无）'}
   // 选手个人 rating（如 A26 / C26 / U）
   function entrantRatingInfo(raw) {
     const s = String(raw || '').trim().toUpperCase();
-    if (!s) return { text: '?', letter: 'U', level: 0 };
+    if (!s) return { text: '?', letter: 'U', level: 0, year: 0 };
     const m = /^([A-EU])(\d{0,2})$/.exec(s);
-    if (!m) return { text: s, letter: 'U', level: 0 };
-    return { text: s, letter: m[1], level: m[1] === 'U' ? 0 : (EVENT_CLASS_LETTERS[m[1]] || 0) };
+    if (!m) return { text: s, letter: 'U', level: 0, year: 0 };
+    const isU = m[1] === 'U';
+    return { text: s, letter: m[1], level: isU ? 0 : (EVENT_CLASS_LETTERS[m[1]] || 0), year: (isU || !m[2]) ? 0 : parseInt(m[2], 10) };
   }
   function normNamePart(s) {
     let x = String(s || '').normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase();
@@ -9172,6 +9197,34 @@ ${qaRows || '（暂无）'}
     return last + '|' + first;
   }
 
+  // 名单排序：评级字母（A>B>…>U）→ 评级年份（A26>A25）→ 全国排名 → 姓名
+  function compareEntrantRows(a, b) {
+    if (b.r.level !== a.r.level) return b.r.level - a.r.level;
+    if ((b.r.year || 0) !== (a.r.year || 0)) return (b.r.year || 0) - (a.r.year || 0);
+    const rankNum = (rk) => { const m = /(\d+)/.exec(String(rk || '')); return m ? parseInt(m[1], 10) : 99999; };
+    const ra = a.y ? rankNum(a.y.r) : (a.c ? rankNum(a.c.r) : 99999);
+    const rb = b.y ? rankNum(b.y.r) : (b.c ? rankNum(b.c.r) : 99999);
+    if (ra !== rb) return ra - rb;
+    return String((a.n && a.n.name) || '').localeCompare(String((b.n && b.n.name) || ''));
+  }
+  // entry_counts 可能因赛事改名留下新旧两份：按 id 和详情页 URL 选最新一份（与 import_to_html.pick_freshest_entry 一致）
+  function entryRecordFor(t, data, tid) {
+    if (!data) return {};
+    const url = String((t && t.url) || '').replace(/\/+$/, '');
+    const hasNames = r => !!(r && r.names && Object.keys(r.names).some(k => (r.names[k] || []).length));
+    let best = (tid && data[tid]) || null;
+    if (url) {
+      Object.keys(data).forEach(k => {
+        const r = data[k];
+        if (!r || typeof r !== 'object' || String(r.url || '').replace(/\/+$/, '') !== url) return;
+        if (!best) { best = r; return; }
+        if (!hasNames(best) && hasNames(r)) { best = r; return; }
+        if (hasNames(best) === hasNames(r) && String(r.fetched_at || '') > String(best.fetched_at || '')) best = r;
+      });
+    }
+    return best || {};
+  }
+
   function openEntrantModal(tid, code, label) {
     const overlay = document.getElementById('entrant-modal-overlay');
     const body = document.getElementById('entrant-modal-body');
@@ -9186,7 +9239,7 @@ ${qaRows || '（暂无）'}
     body.innerHTML = '<div class="empty">加载中…</div>';
 
     Promise.all([loadEntryCounts(), loadRankings(), loadTrackerRatings()]).then(([data, rankings, trackerData]) => {
-      const rec = data[tid] || {};
+      const rec = entryRecordFor(t, data, tid);
       const ce = (t && t.cathy_entries) || {};
       const clsInfo = eventClassInfo(rec.classes && rec.classes[codeUpper]);
       if (clsInfo) {
@@ -9233,14 +9286,7 @@ ${qaRows || '（暂无）'}
       const count = rows.length;
       const avg = count ? lvlSum / count : 0;
 
-      const rankNum = (rk) => { const m = /(\d+)/.exec(String(rk || '')); return m ? parseInt(m[1], 10) : 99999; };
-      rows.sort((a, b) => {
-        if (b.r.level !== a.r.level) return b.r.level - a.r.level;
-        const ra = a.y ? rankNum(a.y.r) : (a.c ? rankNum(a.c.r) : 99999);
-        const rb = b.y ? rankNum(b.y.r) : (b.c ? rankNum(b.c.r) : 99999);
-        if (ra !== rb) return ra - rb;
-        return String(a.n.name || '').localeCompare(String(b.n.name || ''));
-      });
+      rows.sort(compareEntrantRows);
 
       const fmtPts = (p) => {
         const v = Number(p);
@@ -9261,7 +9307,7 @@ ${qaRows || '（暂无）'}
           <div>${headParts.join(' · ')}</div>
           <div style="margin-top:5px;">选手评级：${ratingChips || '—'}</div>
           <div style="margin-top:3px;">平均评级 <b>${avg.toFixed(1)}</b>（A=5 … U=0）· ${avgLabel}</div>
-          <div class="ent-hint">按评级（高→低）、再按全国排名排序 · 数据自动同步自 USA Fencing${rkUpdated}</div>
+          <div class="ent-hint">按评级（A26 > A25 > B26 …，高→低）、再按全国排名排序 · 数据自动同步自 USA Fencing${rkUpdated}</div>
         </div>`;
 
       const countryLabel = (c) => {
