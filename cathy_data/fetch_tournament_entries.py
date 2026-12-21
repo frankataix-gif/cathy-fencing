@@ -368,10 +368,13 @@ def fetch_entrant_names(base_url, event_id):
 
 
 def cache_is_current(cached):
-    """旧格式缓存（缺 deadlines / spots / 选手 rating）需要重新抓取补齐。"""
+    """旧格式缓存（缺 deadlines / spots / 选手 rating / 目标组别）需要重新抓取补齐。"""
     if not isinstance(cached, dict):
         return False
     if "deadlines" not in cached or "spots" not in cached:
+        return False
+    counts = cached.get("counts")
+    if not isinstance(counts, dict) or not TARGET_CODES.issubset(counts.keys()):
         return False
     for arr in (cached.get("names") or {}).values():
         for n in arr or []:
