@@ -120,6 +120,9 @@ You are the dedicated fencing AI for Cathy He (何云熙), a 2014-born Y14 Foil 
 10. **静态审查查不出线上故障**：审查代码前先 curl 三个活接口（read /file /feed），401/403 一眼可见。
 11. **在 Agent 终端里 `git push` 可能挂起**：本机 `GITHUB_TOKEN` 环境变量可能已过期（API 返回 401），`git` 会卡在凭据提示。有效 token 存在 Windows 凭据管理器 `git:https://github.com`（用户 frankataix-gif，`gho_` 开头 OAuth token，会过期）；可用 P/Invoke `CredRead` 读出再 `git push https://frankataix-gif:$token@github.com/frankataix-gif/cathy-fencing.git main`（别把 token 写进 remote URL / 输出）。若该 token 也 401，只能让用户重新授权或提供 PAT。
 
+12. **报名数据合并（import_to_html）必须按最新 fetched_at 选**：同一赛事改名/改 id 会在 `entry_counts.json` 留下新旧两份缓存，`attach_cathy_entries` 用 `pick_freshest_entry`（id 和 URL 各取一条取最新），否则会拿到旧缓存使 JNRWF 等新组别丢失；`merge()` 第二次合并已改为同 URL 一律合并（改名会出现重复卡片）。
+13. **四组（Y12 / Y14 / Cadet / Junior）显示逻辑**：`cathy_entries.events`（赛事详情页上捷抵存在的目标组别，0 人也算）➕ `cathy_entries.spots[CODE] = {cap, open}`（Open Spots 剩余名额）。卡片/筛选/日程将用 `CATHY_GROUPS` + `cathyGroupPresent` 判断是否显示该组（count>0 或 events 含该 code），每组标签后用 `spotChipHTML` 显示 `剩 N` / `已满`。`cache_is_current` 要求缓存含 `events` 字段，缺失会自动重抽。
+
 ## 5. 待做 / 已商定
 
 - **等用户 iPhone 实测**：App 内播放器录语音（iframe 麦克风）、两台手机红点 / 已读同步、教练页缩略图、返回键。

@@ -371,7 +371,7 @@ def cache_is_current(cached):
     """旧格式缓存（缺 deadlines / spots / 选手 rating / 目标组别）需要重新抓取补齐。"""
     if not isinstance(cached, dict):
         return False
-    if "deadlines" not in cached or "spots" not in cached:
+    if "deadlines" not in cached or "spots" not in cached or "events" not in cached:
         return False
     counts = cached.get("counts")
     if not isinstance(counts, dict) or not TARGET_CODES.issubset(counts.keys()):
@@ -444,6 +444,8 @@ def process_tournament(t, cache, links, ttl_hours, force, fetch_names=True):
         "classes": classes,
         "names": names,
         "spots": spots,
+        # 该赛事在 USA Fencing 详情页上实际存在的目标组别（count 为 0 也算存在）
+        "events": [code for code in TARGET_CODES if info[code].get("event_id")],
         "total": total,
         "deadlines": deadlines,
     }

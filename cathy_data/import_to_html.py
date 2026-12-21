@@ -165,6 +165,30 @@ def build_rating_summary(names):
     return out
 
 
+def pick_freshest_entry(counts, by_url, t):
+    """按 id 和详情页 URL 各取一条缓存，返回 fetched_at 最新的一条。
+
+    同一赛事在缓存里可能同时存在新旧两个 key（改名/改 id 后残留），
+    只按 id 查会拿到旧缓存，导致组别数据（如 JNRWF）缺失。
+    """
+    cands = []
+    rec = counts.get(t.get("id"))
+    if isinstance(rec, dict):
+        cands.append(rec)
+    url = (t.get("url") or "").rstrip("/")
+    if url:
+        rec2 = by_url.get(url)
+        if isinstance(rec2, dict):
+            cands.append(rec2)
+    if not cands:
+        return None
+
+    def score(r):
+        return (r.get("fetched_at") or "", len(r.get("counts") or {}))
+
+    return max(cands, key=score)
+
+
 def attach_cathy_entries(merged):
     counts = load_entry_counts()
     trackers = load_tracker_links()
@@ -181,9 +205,7 @@ def attach_cathy_entries(merged):
             if u not in by_url or (v.get("fetched_at") or "") > (by_url[u].get("fetched_at") or ""):
                 by_url[u] = v
     for t in merged:
-        data = counts.get(t["id"])
-        if (not data or not data.get("counts")) and t.get("url"):
-            data = by_url.get(t["url"].rstrip("/"))
+        data = pick_freshest_entry(counts, by_url, t)
         if not data or not data.get("counts"):
             t["cathy_entries"] = None
         else:
@@ -197,6 +219,8 @@ def attach_cathy_entries(merged):
             }
             if data.get("classes"):
                 ce["classes"] = data["classes"]
+            if data.get("events"):
+                ce["events"] = data["events"]
             rs = build_rating_summary(data.get("names"))
             if rs:
                 ce["rating_summary"] = rs
@@ -264,10 +288,10 @@ def attach_deadlines(merged):
             if u not in by_url or (v.get("fetched_at") or "") > (by_url[u].get("fetched_at") or ""):
                 by_url[u] = v
     for t in merged:
-        data = counts.get(t["id"])
-        if (not data or not data.get("deadlines")) and t.get("url"):
-            data = by_url.get(t["url"].rstrip("/"))
-        dl = (data or {}).get("deadlines") or {}
+        cands = [counts.get(t["id"]), by_url.get((t.get("url") or "").rstrip("/"))]
+        cands = [c for c in cands if isinstance(c, dict) and c.get("deadlines")]
+        data = max(cands, key=lambda c: c.get("fetched_at") or "") if cands else {}
+        dl = data.get("deadlines") or {}
         t["reg_open"] = dl.get("reg_open", "")
         t["entry_deadline"] = dl.get("entry_deadline", "")
         t["late_entry_deadline"] = dl.get("late_entry_deadline", "")
@@ -542,11 +566,13 @@ def merge(existing, imported):
         seen[key] = t
         by_id[t["id"]] = t
 
-    # 二次合并：按 名字+开始+州 兜底，把重复的城市记录合并
+    # 二次合并：同一详情页 URL 一律合并（赛事改名会留下新旧两条），
+    # 没有 URL 的再按 名字+开始+州 兜底。
     # 以没有 url（curated）/推荐/已有 cathy_entries 的记录为底
     groups = {}
     for e in seen.values():
-        fkey = (e.get("name"), e.get("start"), e.get("state"))
+        url = (e.get("url") or "").rstrip("/")
+        fkey = ("u", url) if url else ("n", e.get("name"), e.get("start"), e.get("state"))
         groups.setdefault(fkey, []).append(e)
 
     merged = []
@@ -576,8 +602,18 @@ def _merge_into(old, t):
         old["status"] = t["status"]
     if not old.get("url") and t.get("url"):
         old["url"] = t["url"]
+    if not old.get("recommended") and t.get("recommended"):
+        old["recommended"] = True
+        if t.get("recommend_reason"):
+            old["recommend_reason"] = t["recommend_reason"]
+    if t.get("notes") and "Data imported" not in (t.get("notes") or ""):
+        if not old.get("notes") or "Data imported" in (old.get("notes") or ""):
+            old["notes"] = t["notes"]
     if t.get("cathy_entries"):
-        old["cathy_entries"] = t["cathy_entries"]
+        prev = old.get("cathy_entries") or {}
+        cur = t["cathy_entries"]
+        if (cur.get("fetched_at") or "") >= (prev.get("fetched_at") or ""):
+            old["cathy_entries"] = cur
 
 
 
