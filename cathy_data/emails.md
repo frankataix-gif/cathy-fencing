@@ -20823,3 +20823,27 @@ Jet washing will take place along the South Promenade from *8:00 am to 2:00
 pm*. Safety barriers will be in place, and access will be restricted dur
 
 ---
+
+## [其他] 🎅 Christmas is Friday: Wrap up your list here.
+
+**发件人:** Michaels <michaels@emdeals.michaels.com>
+**日期:** 2026-12-21T08:24:14.000Z
+**摘要:** 
+**待办:** 无
+**GmailID:** 1a297b3a4fad148e
+
+
+
+
+
+
+
+
+
+
+https://view.emdeals.michaels.com/?qs=ACR7ImQiOjUwOTcsInQiOjE0OTU1LCJwIjoiVlciLCJzIjoxMH0ACgAAAAAHeFttejlQTa5TGzwv8XykrhBh6b5Sw9uLFwLlDH5GRz8nnjlOWOTDpiz3m_E-sotVQWTFBBmvcZDxHuyPuy56YnXfrLQdaeg0VNS8ujkysyr6NA-IqA 
+View in Browser 
+
+https://canada.michaels.com/?cm_mmc=EMAIL-_-Brand_Story-_-20261221_S3_Seasonal_LastMinuteChristmasNeeds_Story_FF_CAN-_-HEADER_LOGO&customerEmail=bmF0YWxpZXd1MTAwQGdtYWlsLmNvbQ==&emId=6f1605b8538a31c0d12bb6dccbf149601f2982644e4fad5bcc1644878f85501c
+
+---
