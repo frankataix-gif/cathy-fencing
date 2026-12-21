@@ -591,8 +591,10 @@ def merge(existing, imported):
 
 
 def _merge_into(old, t):
-    # update coords/status if new data looks more complete
-    if old.get("lat") == 0 and t["lat"]:
+    # refresh coordinates when city_coords gains a precise city lookup
+    if t.get("lat") and t.get("lng") and (
+        not old.get("lat") or (old.get("city") == t.get("city") and old.get("state") == t.get("state"))
+    ):
         old["lat"] = t["lat"]
         old["lng"] = t["lng"]
     # 来自最新 CSV 抓取的记录，状态以它为准（随后还会按截止日重算）

@@ -6,5 +6,1185 @@
   "Toronto, ON": [
     43.65,
     -79.38
+  ],
+  "Phoenix, AZ": [
+    33.448,
+    -112.074
+  ],
+  "Round Rock Sports Center Round Rock, TX": [
+    30.509,
+    -97.679
+  ],
+  "Fredericksburg Convention Center Fredericksburg, VA": [
+    38.314,
+    -77.477
+  ],
+  "Wheaton College Norton, MA": [
+    41.967,
+    -71.183
+  ],
+  "Pittsburgh, PA": [
+    40.441,
+    -80.003
+  ],
+  "Canlan Sports Liberyville Libertyville, IL": [
+    42.283,
+    -87.953
+  ],
+  "Salle Auriol Seattle Seattle, WA": [
+    47.58,
+    -122.327
+  ],
+  "ENFIELD, CT": [
+    41.977,
+    -72.592
+  ],
+  "Tinton Falls, NJ": [
+    40.289,
+    -74.093
+  ],
+  "Ridgewood, NJ": [
+    40.98,
+    -74.119
+  ],
+  "East Brunswick, NJ": [
+    40.428,
+    -74.416
+  ],
+  "Whitehouse Station, NJ": [
+    40.615,
+    -74.77
+  ],
+  "New York, NY": [
+    40.713,
+    -74.006
+  ],
+  "Flushing, NY": [
+    40.765,
+    -73.817
+  ],
+  "Santa Ana, CA": [
+    33.749,
+    -117.873
+  ],
+  "marietta, GA": [
+    33.953,
+    -84.55
+  ],
+  "West Chester, PA": [
+    39.961,
+    -75.608
+  ],
+  "Waldwick, NJ": [
+    41.011,
+    -74.118
+  ],
+  "Maplewood, NJ": [
+    40.731,
+    -74.273
+  ],
+  "Bellevue, WA": [
+    47.61,
+    -122.201
+  ],
+  "San Rafael, CA": [
+    37.974,
+    -122.531
+  ],
+  "Forest Hills, NY": [
+    40.716,
+    -73.85
+  ],
+  "South Barrington, IL": [
+    42.091,
+    -88.122
+  ],
+  "Hawthorne, NY": [
+    41.107,
+    -73.796
+  ],
+  "Dallas, TX": [
+    32.783,
+    -96.807
+  ],
+  "Jacksonville, FL": [
+    30.332,
+    -81.656
+  ],
+  "Carrollton, TX": [
+    32.954,
+    -96.89
+  ],
+  "Denver, CO": [
+    39.739,
+    -104.985
+  ],
+  "Tigard, OR": [
+    45.431,
+    -122.771
+  ],
+  "Kaysville, UT": [
+    41.035,
+    -111.939
+  ],
+  "University of Bridgeport - Wheeler Recreation Center Bridgeport, CT": [
+    41.179,
+    -73.189
+  ],
+  "Hartland, WI": [
+    43.105,
+    -88.342
+  ],
+  "Vancouver, WA": [
+    45.639,
+    -122.661
+  ],
+  "Troy, MI": [
+    42.606,
+    -83.15
+  ],
+  "El Paso, TX": [
+    31.759,
+    -106.487
+  ],
+  "Orlando, FL": [
+    28.538,
+    -81.379
+  ],
+  "Sterling, VA": [
+    39.006,
+    -77.429
+  ],
+  "Lake Forest, IL": [
+    42.259,
+    -87.841
+  ],
+  "Tampa, FL": [
+    27.948,
+    -82.458
+  ],
+  "centreville, VA": [
+    38.84,
+    -77.429
+  ],
+  "Minneapolis, MN": [
+    44.98,
+    -93.264
+  ],
+  "Monmouth Junction, NJ": [
+    40.379,
+    -74.547
+  ],
+  "Sarasota, FL": [
+    27.336,
+    -82.531
+  ],
+  "Davis, CA": [
+    38.545,
+    -121.741
+  ],
+  "POMONA, CA": [
+    34.055,
+    -117.752
+  ],
+  "Wyncote, PA": [
+    40.095,
+    -75.149
+  ],
+  "Freehold, NJ": [
+    40.26,
+    -74.274
+  ],
+  "Los Angeles, CA": [
+    34.052,
+    -118.244
+  ],
+  "San Jose, CA": [
+    37.339,
+    -121.895
+  ],
+  "Scotch Plains, NJ": [
+    40.655,
+    -74.39
+  ],
+  "Bound Brook, NJ": [
+    40.568,
+    -74.538
+  ],
+  "Bozeman, MT": [
+    45.68,
+    -111.039
+  ],
+  "Oklahoma City Convention Center Oklahoma City, OK": [
+    35.468,
+    -97.516
+  ],
+  "Ludlow, KY": [
+    39.093,
+    -84.547
+  ],
+  "Dublin, OH": [
+    40.099,
+    -83.114
+  ],
+  "Advance Fencing and Fitness Academy Garwood, NJ": [
+    40.652,
+    -74.323
+  ],
+  "Princeton, NJ": [
+    40.349,
+    -74.659
+  ],
+  "Iowa City, IA": [
+    41.661,
+    -91.53
+  ],
+  "Greensboro, NC": [
+    36.073,
+    -79.792
+  ],
+  "Durango, CO": [
+    37.275,
+    -107.88
+  ],
+  "Little Rock, AR": [
+    34.746,
+    -92.29
+  ],
+  "Columbus, IN": [
+    39.201,
+    -85.921
+  ],
+  "Tulsa, OK": [
+    36.154,
+    -95.993
+  ],
+  "Freeland, MI": [
+    43.525,
+    -84.123
+  ],
+  "Pensacola, FL": [
+    30.421,
+    -87.217
+  ],
+  "Hudson, OH": [
+    41.24,
+    -81.441
+  ],
+  "Rain City Fencing Center Bellevue, WA": [
+    47.61,
+    -122.201
+  ],
+  "San Diego Convention Center - Hall D&E San Diego, CA": [
+    32.716,
+    -117.165
+  ],
+  "Altamonte Springs, FL": [
+    28.661,
+    -81.366
+  ],
+  "Rosenberg, TX": [
+    29.557,
+    -95.809
+  ],
+  "Park Ridge, IL": [
+    42.011,
+    -87.841
+  ],
+  "Gaylord National Resort and Convention Center Oxon Hill, MD": [
+    38.803,
+    -76.99
+  ],
+  "Springfield, NJ": [
+    40.699,
+    -74.326
+  ],
+  "Noblesville, IN": [
+    40.046,
+    -86.009
+  ],
+  "Spring Hill, TN": [
+    35.751,
+    -86.93
+  ],
+  "Hackettstown, NJ": [
+    40.854,
+    -74.829
+  ],
+  "Seattle, WA": [
+    47.606,
+    -122.332
+  ],
+  "Garwood, NJ": [
+    40.652,
+    -74.323
+  ],
+  "Robbinsville, NJ": [
+    40.215,
+    -74.619
+  ],
+  "Spokane, WA": [
+    47.66,
+    -117.429
+  ],
+  "Washington, DC": [
+    38.895,
+    -77.036
+  ],
+  "Wilmington, NC": [
+    34.236,
+    -77.946
+  ],
+  "San Luis Obispo, CA": [
+    35.283,
+    -120.66
+  ],
+  "Athens, GA": [
+    33.961,
+    -83.378
+  ],
+  "Tucson, AZ": [
+    32.222,
+    -110.926
+  ],
+  "Newtown, CT": [
+    41.414,
+    -73.303
+  ],
+  "Rockville, MD": [
+    39.084,
+    -77.153
+  ],
+  "Oakland, CA": [
+    37.804,
+    -122.271
+  ],
+  "North Royalton, OH": [
+    41.314,
+    -81.725
+  ],
+  "Houston, TX": [
+    29.763,
+    -95.363
+  ],
+  "Havertown, PA": [
+    39.981,
+    -75.309
+  ],
+  "Princeton Meadows, NJ": [
+    40.332,
+    -74.564
+  ],
+  "DUVAL HALL (Greater Jacksonville Agricultural Fair and Expo Center) Jacksonville, FL": [
+    30.332,
+    -81.656
+  ],
+  "San Francisco, CA": [
+    37.775,
+    -122.419
+  ],
+  "Silver Spring, MD": [
+    38.991,
+    -77.026
+  ],
+  "Philadelphia, PA": [
+    39.952,
+    -75.164
+  ],
+  "Los Alamos, NM": [
+    35.888,
+    -106.307
+  ],
+  "San Antonio, TX": [
+    29.424,
+    -98.494
+  ],
+  "Canlan Sports - Libertyville Libertyville, IL": [
+    42.283,
+    -87.953
+  ],
+  "Vista Mall Lewisville, TX": [
+    33.046,
+    -96.994
+  ],
+  "New Haven, CT": [
+    41.308,
+    -72.928
+  ],
+  "Westlake Village, CA": [
+    34.146,
+    -118.806
+  ],
+  "Augusta, GA": [
+    33.471,
+    -81.975
+  ],
+  "Rhode Island Convention Center Providence, RI": [
+    41.824,
+    -71.413
+  ],
+  "Liberty Center Liberty Township, OH": [
+    41.443,
+    -84.009
+  ],
+  "The Fencing Center San Jose, CA": [
+    37.339,
+    -121.895
+  ],
+  "Detroit, MI": [
+    42.331,
+    -83.046
+  ],
+  "Texas City, TX": [
+    29.384,
+    -94.903
+  ],
+  "Lubbock, TX": [
+    33.578,
+    -101.855
+  ],
+  "Rochester, NY": [
+    43.155,
+    -77.616
+  ],
+  "Snow Hill, MD": [
+    38.177,
+    -75.393
+  ],
+  "Portland, ME": [
+    43.657,
+    -70.259
+  ],
+  "Overland Park, KS": [
+    38.982,
+    -94.671
+  ],
+  "USF Recreation and Wellness Center - East Gym Tampa, FL": [
+    27.948,
+    -82.458
+  ],
+  "ISSAQUAH, WA": [
+    47.53,
+    -122.033
+  ],
+  "Greater Richmond Convention Center Richmond, VA": [
+    37.554,
+    -77.46
+  ],
+  "Portland, OR": [
+    45.523,
+    -122.676
+  ],
+  "Beachwood, OH": [
+    41.465,
+    -81.509
+  ],
+  "Dublin, CA": [
+    37.702,
+    -121.936
+  ],
+  "Memphis, TN": [
+    35.15,
+    -90.049
+  ],
+  "Newtown, PA": [
+    40.229,
+    -74.937
+  ],
+  "College Park, MD": [
+    38.981,
+    -76.937
+  ],
+  "Atlanta, GA": [
+    33.749,
+    -84.388
+  ],
+  "Fairfax, VA": [
+    38.846,
+    -77.306
+  ],
+  "Elite Sportsplex Waterford, MI": [
+    42.693,
+    -83.412
+  ],
+  "Northwest Fencing Center Tigard, OR": [
+    45.431,
+    -122.771
+  ],
+  "Brooklyn, NY": [
+    40.65,
+    -73.95
+  ],
+  "Greater Philadelphia Expo Center - Hall B Phoenixville, PA": [
+    40.13,
+    -75.515
+  ],
+  "LA County Convention Center (Fairplex) Pomona, CA": [
+    34.055,
+    -117.752
+  ],
+  "Topsham, ME": [
+    43.928,
+    -69.976
+  ],
+  "Grand Rapids, MI": [
+    42.963,
+    -85.668
+  ],
+  "Tuscaloosa, AL": [
+    33.21,
+    -87.569
+  ],
+  "Worcester, MA": [
+    42.263,
+    -71.802
+  ],
+  "Rev. Robert T. Gibson Gymnasium El Paso, TX": [
+    31.759,
+    -106.487
+  ],
+  "Atlantic City Convention Center Atlantic City, NJ": [
+    39.364,
+    -74.423
+  ],
+  "MSA Sports Spot Grand Rapids, MI": [
+    42.963,
+    -85.668
+  ],
+  "Pasadena Convention Center Pasadena, CA": [
+    34.148,
+    -118.145
+  ],
+  "ROCHESTER, MN": [
+    44.022,
+    -92.47
+  ],
+  "University of Maryland Reckord Armory College Park, MD": [
+    38.981,
+    -76.937
+  ],
+  "Springfield, VA": [
+    38.789,
+    -77.187
+  ],
+  "Gainesville, GA": [
+    34.298,
+    -83.824
+  ],
+  "Jump Beyond Torrance, CA": [
+    33.836,
+    -118.341
+  ],
+  "Connecticut Convention Center Hartford, CT": [
+    41.764,
+    -72.685
+  ],
+  "Louisville, KY": [
+    38.254,
+    -85.759
+  ],
+  "Apex, NC": [
+    35.733,
+    -78.85
+  ],
+  "Harrah's Resort Atlantic City Atlantic City, NJ": [
+    39.364,
+    -74.423
+  ],
+  "Auburn, AL": [
+    32.61,
+    -85.481
+  ],
+  "South Burlington, VT": [
+    44.467,
+    -73.171
+  ],
+  "Libertyville, IL": [
+    42.283,
+    -87.953
+  ],
+  "Canlan Sports Libertyville Libertyville, IL": [
+    42.283,
+    -87.953
+  ],
+  "Ontario Convention Center Ontario, CA": [
+    34.063,
+    -117.651
+  ],
+  "Supreme Courts Basketball Academy Henderson, NV": [
+    36.04,
+    -114.982
+  ],
+  "Canlan Sports - Lake Barrington Lake Barrington, IL": [
+    42.213,
+    -88.153
+  ],
+  "Virginia Beach Convention Center Virginia Beach, VA": [
+    36.853,
+    -75.978
+  ],
+  "Denver Fencing Center Denver, CO": [
+    39.739,
+    -104.985
+  ],
+  "University of Houston - Campus Recreation and Wellness Center Houston, TX": [
+    29.763,
+    -95.363
+  ],
+  "Rocky River, OH": [
+    41.476,
+    -81.839
+  ],
+  "New York City, NY": [
+    40.714,
+    -74.006
+  ],
+  "Upper Arlington, OH": [
+    39.995,
+    -83.062
+  ],
+  "Anaheim Convention Center - Hall E Anaheim, CA": [
+    33.835,
+    -117.915
+  ],
+  "Chantilly, VA": [
+    38.894,
+    -77.431
+  ],
+  "Falls Church, VA": [
+    38.882,
+    -77.171
+  ],
+  "Ashland, MA": [
+    42.261,
+    -71.463
+  ],
+  "beachwood, OH": [
+    41.465,
+    -81.509
+  ],
+  "Fayetteville, NC": [
+    35.053,
+    -78.878
+  ],
+  "Bay City, MI": [
+    43.594,
+    -83.889
+  ],
+  "Towson, MD": [
+    39.401,
+    -76.602
+  ],
+  "Portalnd, OR": [
+    45.523,
+    -122.676
+  ],
+  "Lion Fencing Academy West Windsor, NJ": [
+    40.297,
+    -74.621
+  ],
+  "West Windsor, NJ": [
+    40.297,
+    -74.621
+  ],
+  "Wood Ridge, NJ": [
+    40.846,
+    -74.088
+  ],
+  "Portchester, NY": [
+    41.002,
+    -73.666
+  ],
+  "SLC, UT": [
+    40.761,
+    -111.891
+  ],
+  "St John, IN": [
+    41.45,
+    -87.47
+  ],
+  "South Roylaton, VT": [
+    43.822,
+    -72.52
+  ],
+  "Middlebury, VT": [
+    44.015,
+    -73.172
+  ],
+  "Rockland Community College, NY": [
+    41.115,
+    -74.15
+  ],
+  "Snow Hill, MI": [
+    42.86,
+    -85.3
+  ],
+  "West Windsor, NH": [
+    40.297,
+    -74.621
+  ],
+  "Ontario, CA": [
+    34.063,
+    -117.651
+  ],
+  "Fort Worth Convention Center Fort Worth, TX": [
+    32.725,
+    -97.321
+  ],
+  "Air Force Academy, CO": [
+    38.994,
+    -104.864
+  ],
+  "Burbank, CA": [
+    34.181,
+    -118.309
+  ],
+  "Nittany Valley Sports Centre State College, PA": [
+    40.793,
+    -77.86
+  ],
+  "West Lafayette, IN": [
+    40.426,
+    -86.908
+  ],
+  "Sacramento, CA": [
+    38.582,
+    -121.494
+  ],
+  "Lemoyne, PA": [
+    40.241,
+    -76.894
+  ],
+  "Lincoln, NE": [
+    40.8,
+    -96.667
+  ],
+  "Poughkeepsie, NY": [
+    41.7,
+    -73.921
+  ],
+  "Metairie, LA": [
+    29.984,
+    -90.153
+  ],
+  "MILLSBORO, DE": [
+    38.592,
+    -75.291
+  ],
+  "Port Jefferson Station, NY": [
+    40.925,
+    -73.047
+  ],
+  "Liontree Arena (RIMAC) @ UC San Diego La Jolla, CA": [
+    32.847,
+    -117.274
+  ],
+  "Myrtle Beach Sports Center Myrtle Beach, SC": [
+    33.689,
+    -78.887
+  ],
+  "PORTLAND, OR": [
+    45.523,
+    -122.676
+  ],
+  "Kenosha, WI": [
+    42.585,
+    -87.821
+  ],
+  "Miami, FL": [
+    25.774,
+    -80.194
+  ],
+  "Indiana, PA": [
+    40.621,
+    -79.153
+  ],
+  "Salt Lake City, UT": [
+    40.761,
+    -111.891
+  ],
+  "Las Vegas, NV": [
+    36.175,
+    -115.137
+  ],
+  "Richmond Convention Center Richmond, VA": [
+    37.554,
+    -77.46
+  ],
+  "Columbia, SC": [
+    34.001,
+    -81.035
+  ],
+  "Gibsonia, PA": [
+    40.63,
+    -79.969
+  ],
+  "Ryan Fieldhouse Evanston, IL": [
+    42.041,
+    -87.69
+  ],
+  "Oklahoma City, OK": [
+    35.468,
+    -97.516
+  ],
+  "Cheltenham, PA": [
+    40.061,
+    -75.094
+  ],
+  "Willimantic, CT": [
+    41.711,
+    -72.208
+  ],
+  "Traverse City, MI": [
+    44.763,
+    -85.621
+  ],
+  "Golisano Training Center at Nazareth University Rochester, NY": [
+    43.155,
+    -77.616
+  ],
+  "Norwalk, CT": [
+    41.118,
+    -73.408
+  ],
+  "Suwanee Sports Academy Suwanee, GA": [
+    34.051,
+    -84.071
+  ],
+  "Columbus, OH": [
+    39.961,
+    -82.999
+  ],
+  "Albuquerque, NM": [
+    35.084,
+    -106.651
+  ],
+  "Coplay, PA": [
+    40.67,
+    -75.495
+  ],
+  "Madison, WI": [
+    43.073,
+    -89.401
+  ],
+  "Orange County Convention Center Orlando, FL": [
+    28.538,
+    -81.379
+  ],
+  "Katy, TX": [
+    29.786,
+    -95.824
+  ],
+  "Burlington, VT": [
+    44.476,
+    -73.212
+  ],
+  "Piedmont, SC": [
+    34.702,
+    -82.465
+  ],
+  "MTSU Campus Recreation Murfreesboro, TN": [
+    35.846,
+    -86.39
+  ],
+  "Pleasanton, CA": [
+    37.662,
+    -121.875
+  ],
+  "Lakewood, OH": [
+    41.482,
+    -81.798
+  ],
+  "Media, PA": [
+    39.917,
+    -75.388
+  ],
+  "MOUNT SINAI, NY": [
+    40.947,
+    -73.03
+  ],
+  "Chesapeake, VA": [
+    36.819,
+    -76.275
+  ],
+  "Wallingford, CT": [
+    41.457,
+    -72.823
+  ],
+  "Pennington, NJ": [
+    40.328,
+    -74.791
+  ],
+  "Omaha, NE": [
+    41.256,
+    -95.94
+  ],
+  "Walnut, CA": [
+    34.02,
+    -117.865
+  ],
+  "Staten Island, NY": [
+    40.562,
+    -74.14
+  ],
+  "FARGO, ND": [
+    46.877,
+    -96.79
+  ],
+  "Santa Clara Convention Center Santa Clara, CA": [
+    37.354,
+    -121.955
+  ],
+  "The Edge Sports and Arts Academy Twinsburg, OH": [
+    41.313,
+    -81.44
+  ],
+  "willimantic, CT": [
+    41.711,
+    -72.208
+  ],
+  "West Des Moines, IA": [
+    41.601,
+    -93.609
+  ],
+  "CARLISLE, PA": [
+    40.201,
+    -77.189
+  ],
+  "Lambertville, NJ": [
+    40.366,
+    -74.943
+  ],
+  "Los Altos, CA": [
+    37.385,
+    -122.114
+  ],
+  "Sunnyvale, CA": [
+    37.369,
+    -122.036
+  ],
+  "Hopkins, MN": [
+    44.925,
+    -93.463
+  ],
+  "MSA Fieldhouse Grand Rapids, MI": [
+    42.963,
+    -85.668
+  ],
+  "Greenville, SC": [
+    34.853,
+    -82.394
+  ],
+  "Tarkanian Basketball Center Las Vegas, NV": [
+    36.175,
+    -115.137
+  ],
+  "Nashville, TN": [
+    36.166,
+    -86.784
+  ],
+  "Pleasant Grove, UT": [
+    40.364,
+    -111.739
+  ],
+  "JOHNS CREEK, GA": [
+    34.029,
+    -84.199
+  ],
+  "Honesdale, PA": [
+    41.577,
+    -75.259
+  ],
+  "VANCOUVER, WA": [
+    45.639,
+    -122.661
+  ],
+  "East Northport, NY": [
+    40.877,
+    -73.325
+  ],
+  "Henrico Sports and Events Center Glen Allen, VA": [
+    37.666,
+    -77.506
+  ],
+  "Floyd Little Athletic Center New Haven, CT": [
+    41.308,
+    -72.928
+  ],
+  "Knoxville, TN": [
+    35.961,
+    -83.921
+  ],
+  "Fitness by Hilton / Riverside Hilton Metairie, LA": [
+    29.984,
+    -90.153
+  ],
+  "Pasadena, CA": [
+    34.148,
+    -118.145
+  ],
+  "Torrance, CA": [
+    33.836,
+    -118.341
+  ],
+  "Conshohocken, PA": [
+    40.079,
+    -75.302
+  ],
+  "Greater Columbus Convention Center Columbus, OH": [
+    39.961,
+    -82.999
+  ],
+  "Meadowlands Expo Center Secaucus, NJ": [
+    40.79,
+    -74.057
+  ],
+  "York, PA": [
+    39.963,
+    -76.728
+  ],
+  "Collierville, TN": [
+    35.042,
+    -89.665
+  ],
+  "Gainesville, FL": [
+    29.652,
+    -82.325
+  ],
+  "Baird Center Milwaukee, WI": [
+    43.039,
+    -87.906
+  ],
+  "Kennesaw, GA": [
+    34.023,
+    -84.615
+  ],
+  "Granville, OH": [
+    40.068,
+    -82.52
+  ],
+  "Lenexa, KS": [
+    38.954,
+    -94.734
+  ],
+  "Bakersfield, CA": [
+    35.373,
+    -119.019
+  ],
+  "Richmond, VA": [
+    37.554,
+    -77.46
+  ],
+  "Shreveport, LA": [
+    32.525,
+    -93.75
+  ],
+  "Kyle, TX": [
+    29.989,
+    -97.877
+  ],
+  "Vestavia Hills, AL": [
+    33.449,
+    -86.788
+  ],
+  "Austin, TX": [
+    30.267,
+    -97.743
+  ],
+  "Canoga Park, CA": [
+    34.201,
+    -118.598
+  ],
+  "Orono, ME": [
+    44.883,
+    -68.672
+  ],
+  "Des Moines, IA": [
+    41.601,
+    -93.609
+  ],
+  "East Lansing, MI": [
+    42.737,
+    -84.484
+  ],
+  "Palm Springs Convention Center Palm Springs, CA": [
+    33.83,
+    -116.545
+  ],
+  "John T. Rhodes Myrtle Beach Sports Center Myrtle Beach, SC": [
+    33.689,
+    -78.887
+  ],
+  "NYA Sports & Fitness Newtown, CT": [
+    41.414,
+    -73.303
+  ],
+  "Canlan Sports Barrington Lake Barrington, IL": [
+    42.213,
+    -88.153
+  ],
+  "Coral Gables, FL": [
+    25.721,
+    -80.268
+  ],
+  "Amarillo, TX": [
+    35.222,
+    -101.831
+  ],
+  "SAN MARCOS, CA": [
+    33.143,
+    -117.166
+  ],
+  "Marlborough, MA": [
+    42.346,
+    -71.552
+  ],
+  "Colorado Springs, CO": [
+    38.834,
+    -104.821
+  ],
+  "Anaheim, CA": [
+    33.835,
+    -117.915
+  ],
+  "La Jolla, CA": [
+    32.847,
+    -117.274
+  ],
+  "John鈥檚 Creek, GA": [
+    34.029,
+    -84.198
+  ],
+  "La Plume, PW": [
+    41.558,
+    -75.753
+  ],
+  "Plainsboro, NJ": [
+    40.337,
+    -74.582
+  ],
+  "Royalton, VT": [
+    43.816,
+    -72.545
+  ],
+  "Harltand, WI": [
+    43.105,
+    -88.342
+  ],
+  "Moorestown, NJ": [
+    39.965,
+    -74.949
+  ],
+  "MIddlebury, VT": [
+    44.015,
+    -73.172
+  ],
+  "Wasatch, UT": [
+    40.507,
+    -111.414
+  ],
+  "Robbinsville, NH": [
+    40.216,
+    -74.586
   ]
 }
