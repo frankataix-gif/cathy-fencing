@@ -1228,7 +1228,7 @@
 <script>
 const DATA_UPDATED = '2026-12-21T01:40:11Z';
 // 客户端版本号：与 cathy_data/version.json 对应；只有我主动推送（代码或数据）时才变化
-const APP_VERSION = '2026-12-21T04:58:41Z';
+const APP_VERSION = '2026-12-21T05:01:26Z';
 const CATHY_SYNC_WORKER_URL = 'https://cathysync.frankataix.workers.dev/';
 const CATHY_VIDEO_WORKER_URL = 'https://cathyvideos.frankataix.workers.dev';
 // 家庭钥匙：打开「设置链接」(网址 #fk=...) 时存到本机；只存本机，不同步到 GitHub
@@ -6055,13 +6055,13 @@ function circuitLabel(c) {
   }
 
   const FILTER_SUMMARY_GROUPS = [
-    ['reg-filters', '全部'],
-    ['time-filters', 'all'],
-    ['region-filters', '全部'],
-    ['age-filters', '全部'],
-    ['circuit-filters', '全部'],
-    ['distance-filters', 'Infinity'],
-    ['sort-filters', 'date']
+    ['reg-filters', '全部', '报名'],
+    ['time-filters', 'all', '时间'],
+    ['region-filters', '全部', '区域'],
+    ['age-filters', '全部', '年龄'],
+    ['circuit-filters', '全部', '级别'],
+    ['distance-filters', 'Infinity', '距离'],
+    ['sort-filters', 'date', '排序']
   ];
 
   function updateFilterSummary() {
@@ -6069,16 +6069,16 @@ function circuitLabel(c) {
     const resetBtn = document.getElementById('filters-reset');
     if (!summaryEl) return;
     const parts = [];
-    FILTER_SUMMARY_GROUPS.forEach(([id, defaultValue]) => {
+    FILTER_SUMMARY_GROUPS.forEach(([id, defaultValue, prefix]) => {
       const box = document.getElementById(id);
       if (!box) return;
       const labels = Array.from(box.children)
         .filter(c => c.classList.contains('active') && (c.dataset.value || '') !== defaultValue)
         .map(c => c.textContent.trim());
-      if (labels.length) parts.push(labels.join(' / '));
+      if (labels.length) parts.push(prefix + ' ' + labels.join(' / '));
     });
     const q = (activeFilters.search || '').trim();
-    if (q) parts.push('“' + q + '”');
+    if (q) parts.push('搜索 “' + q + '”');
     if (parts.length) {
       summaryEl.textContent = parts.join(' · ');
       summaryEl.classList.add('has-active');
