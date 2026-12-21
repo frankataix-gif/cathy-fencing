@@ -1229,7 +1229,7 @@
 <script>
 const DATA_UPDATED = '2026-12-21T08:33:37Z';
 // 客户端版本号：与 cathy_data/version.json 对应；只有我主动推送（代码或数据）时才变化
-const APP_VERSION = '2026-12-21T08:33:37Z';
+const APP_VERSION = '2026-12-21T08:48:02Z';
 const CATHY_SYNC_WORKER_URL = 'https://cathysync.frankataix.workers.dev/';
 const CATHY_VIDEO_WORKER_URL = 'https://cathyvideos.frankataix.workers.dev';
 // 家庭钥匙：打开「设置链接」(网址 #fk=...) 时存到本机；只存本机，不同步到 GitHub
@@ -6331,6 +6331,40 @@ function circuitLabel(c) {
     return `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(query)}`;
   }
 
+  function chatGptPromptForTournament(t) {
+    const lines = [];
+    lines.push(`请帮我看看这场击剑比赛：${t.name}`);
+    const dateText = t.end && t.end !== t.start ? `${t.start} ~ ${t.end}` : (t.start || '');
+    if (dateText) lines.push(`日期：${dateText}`);
+    const loc = [t.city, t.state].filter(Boolean).join(', ');
+    if (loc) lines.push(`地点：${loc}`);
+    const level = [
+      (t.circuits || []).join('/'),
+      (t.age_groups || []).join('/'),
+      (t.weapons || []).join('/')
+    ].filter(Boolean).join(' · ');
+    if (level) lines.push(`赛事信息：${level}`);
+    if (t.region) lines.push(`Region ${t.region}`);
+    if (t.entry_deadline) lines.push(`报名截止：${t.entry_deadline}`);
+    const ce = t.cathy_entries || {};
+    const groupParts = [];
+    [['y12wf', 'Y12WF'], ['y14wf', 'Y14WF'], ['cdtwf', 'CDTWF'], ['jnrwf', 'JNRWF']].forEach(([key, code]) => {
+      if (ce[key]) {
+        const cls = (ce.classes || {})[code];
+        groupParts.push(`${code} ${ce[key]} 人${cls ? '（' + cls + '）' : ''}`);
+      }
+    });
+    if (groupParts.length) lines.push(`女花各组报名：${groupParts.join('；')}`);
+    if (t.url) lines.push(`USA Fencing 赛事链接：${t.url}`);
+    lines.push('背景：Cathy，2014 年生，女花，现居温哥华（USA Fencing Region 4），打 Y14 / Cadet。');
+    lines.push('请帮我总结这个赛事的关键信息（级别、组别、日程、费用、报名注意事项），并结合 Cathy 的情况给建议。');
+    return lines.join('\n');
+  }
+
+  function chatGptUrlForTournament(t) {
+    return 'https://chatgpt.com/?q=' + encodeURIComponent(chatGptPromptForTournament(t));
+  }
+
   function renderPagination(total, totalPages) {
     const p = document.getElementById('pagination');
     if (!p) return;
@@ -6725,6 +6759,7 @@ function circuitLabel(c) {
           <div style="display:flex; gap:8px; flex-wrap:wrap;">
             ${t.url ? `<a href="${escapeHtml(t.url)}" target="_blank" class="btn" style="display:inline-block;">USA Fencing 赛事页</a>` : ''}
             <a href="${tournamentMapUrl}" target="_blank" class="btn" style="display:inline-block;">地图</a>
+            <a href="${chatGptUrlForTournament(t)}" target="_blank" rel="noopener" class="btn secondary" style="display:inline-block;">💬 问 ChatGPT</a>
             <button class="btn secondary travel-plan-btn" data-id="${escapeHtml(t.id)}" style="display:inline-block;">🧳 旅行方案</button>
             ${regTracked ? '' : `<button class="btn ${considered ? '' : 'secondary'} consider-btn" data-id="${escapeHtml(t.id)}" style="display:inline-block;" title="感兴趣、还在考虑要不要报名 → 归类到「报名 → 考虑」">${considered ? '✓ 已考虑' : '🤔 考虑'}</button>`}
           </div>
@@ -8917,6 +8952,7 @@ ${qaRows || '（暂无）'}
     if (t.url) html += `<a href="${escapeHtml(t.url)}" target="_blank" rel="noopener" class="btn" style="padding:4px 10px; font-size:0.8rem; text-decoration:none;">USA Fencing 页面</a>`;
     html += `<a href="${makeMapUrl(t)}" target="_blank" rel="noopener" class="btn secondary" style="padding:4px 10px; font-size:0.8rem; text-decoration:none;">地图</a>`;
     html += `<button class="btn secondary travel-plan-btn" data-id="${escapeHtml(t.id)}" style="padding:4px 10px; font-size:0.8rem;">🧳 旅行方案</button>`;
+    html += `<a href="${chatGptUrlForTournament(t)}" target="_blank" rel="noopener" class="btn secondary" style="padding:4px 10px; font-size:0.8rem; text-decoration:none;">💬 问 ChatGPT</a>`;
     if (t.live_url) html += `<a href="${escapeHtml(t.live_url)}" target="_blank" rel="noopener" class="btn secondary" style="padding:4px 10px; font-size:0.8rem; text-decoration:none;">直播/结果</a>`;
     html += `<span style="font-size:0.75rem; color:#9ca3af; margin-left:auto;">状态自动同步</span>`;
     html += `</div></div>`;
@@ -8985,6 +9021,7 @@ ${qaRows || '（暂无）'}
     if (t.url) html += `<a href="${escapeHtml(t.url)}" target="_blank" rel="noopener" class="btn" style="padding:4px 10px; font-size:0.8rem; text-decoration:none;">USA Fencing 页面</a>`;
     html += `<a href="${makeMapUrl(t)}" target="_blank" rel="noopener" class="btn secondary" style="padding:4px 10px; font-size:0.8rem; text-decoration:none;">地图</a>`;
     html += `<button class="btn secondary travel-plan-btn" data-id="${escapeHtml(t.id)}" style="padding:4px 10px; font-size:0.8rem;">🧳 旅行方案</button>`;
+    html += `<a href="${chatGptUrlForTournament(t)}" target="_blank" rel="noopener" class="btn secondary" style="padding:4px 10px; font-size:0.8rem; text-decoration:none;">💬 问 ChatGPT</a>`;
     html += `<button class="btn secondary consider-remove-btn" data-id="${escapeHtml(t.id)}" style="padding:4px 10px; font-size:0.8rem;">取消考虑</button>`;
     html += `</div></div>`;
     return html;
