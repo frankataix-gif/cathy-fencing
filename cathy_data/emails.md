@@ -21246,3 +21246,24 @@ Natalie, target dry hair and skin.
 ͏ ‌     ­ ͏ ‌     ­ ͏ ‌     ­ ͏ ‌     ­ ͏ ‌     ­ ͏ ‌     ­ ͏ ‌     ­ ͏ 
 
 ---
+
+## [其他] We’d love to hear from you!
+
+**发件人:** Sephora Opinions <opinions@beauty.sephora.com>
+**日期:** 2026-12-22T19:33:00.000Z
+**摘要:** 
+**待办:** 无
+**GmailID:** 1a29f3e2e223a9b5
+
+ SEPHORA 
+Earn 100 Beauty Insider reward points for your time.  View this email in 
+your browser 
+<https://beauty.sephora.com/H/2/v61000001a29f3e287b8b79006e96c66058/2eacb4a4-5096-4209-a6df-0861647bb94b/HTML> 
+[image: SEPHORA LOGO] 
+<https://beauty.sephora.com/T/v61000001a29f3e287b8b79006e96c66058/2eacb4a4509642090000021ef3a0bcc2/2eacb4a4-5096-4209-a6df-0861647bb94b?__dU__=v0G4RBKTXg2Gvf-dtDhFgyx2PTfuJRsWdK> 
+Hi Natalie,
+
+From time to time, Sephora looks for opinions from our valuable clients. 
+
+
+---
