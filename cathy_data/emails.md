@@ -21166,3 +21166,23 @@ wetside facilities in the Club
    - *Main swimming pool:* Tiling works are
 
 ---
+
+## [其他] Team Master is open now!
+
+**发件人:** London Dock Estate Team <noreplies@1783507.brevosend.com>
+**日期:** 2026-12-22T16:02:37.000Z
+**摘要:** 
+**待办:** 无
+**GmailID:** 1a29e7d8dbecaf20
+
+ 
+<https://bhidfah.r.af.d.sendibt2.com/tr/cl/qeiwV6UKXpjRguwWu9vBQgW5-ru1zyFl3qBTSKEUaFP_o4OuFfBZFbBU3J6HX75AiCsplMuyzU-Q822RPTIgy65MrKn2Qe9kc_7af89lTCKzCb0XdaErDEJ3ogOaUCGBmakRNwCZlSngG6wl03GMdUnlS795Lgw9s_NW8PFjsxgxtqpekV3TmCTbW4Pc93_hItgRh8UNqO5IPDzoOnIB5ibcIfttIzAL8zW8JsId_hLxZbNfOtDiOM_VLRQkHh9nQGmOacrk6TgkzvY2qpAb> 
+
+Dear Ms Jingqi Wu,
+
+We are delighted to welcome Team Master, the barbershop, which has 
+officially opened its doors in Gauging Square, London Dock!
+
+Residents are warmly invit
+
+---
