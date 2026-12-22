@@ -37,5 +37,10 @@ jobs:
           git config user.email "actions@github.com"
           git add cathy_data/my_registrations.json cathy_data/waitlist_history.json
           git diff --cached --quiet || git commit -m "auto: refresh Cathy registrations"
-          git pull --rebase origin main || true
-          git push
+          # 仓库同时有别的自动化在 push（Sync Cathy data），失败时重试 rebase + push
+          for i in 1 2 3 4 5; do
+            if git pull --rebase origin main && git push; then exit 0; fi
+            git rebase --abort 2>/dev/null || true
+            sleep 6
+          done
+          exit 1
