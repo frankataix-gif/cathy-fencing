@@ -4,8 +4,8 @@
       "name": "Team.K",
       "was_waitlist": true,
       "last_pos": 1,
-      "last_at": "2026-12-22T06:33:21Z",
-      "last_seen": "2026-12-21",
+      "last_at": "2026-12-22T15:47:30Z",
+      "last_seen": "2026-12-22",
       "history": [
         {
           "d": "2026-12-19",
@@ -17,6 +17,10 @@
         },
         {
           "d": "2026-12-21",
+          "p": 1
+        },
+        {
+          "d": "2026-12-22",
           "p": 1
         }
       ]
@@ -25,8 +29,8 @@
       "name": "Team.K",
       "was_waitlist": true,
       "last_pos": 4,
-      "last_at": "2026-12-22T06:33:21Z",
-      "last_seen": "2026-12-21",
+      "last_at": "2026-12-22T15:47:30Z",
+      "last_seen": "2026-12-22",
       "history": [
         {
           "d": "2026-12-19",
@@ -38,6 +42,10 @@
         },
         {
           "d": "2026-12-21",
+          "p": 4
+        },
+        {
+          "d": "2026-12-22",
           "p": 4
         }
       ]
@@ -48,8 +56,8 @@
       "name": "Elite Cup RYC/RJCC",
       "was_waitlist": true,
       "last_pos": 7,
-      "last_at": "2026-12-22T06:33:21Z",
-      "last_seen": "2026-12-21",
+      "last_at": "2026-12-22T15:47:30Z",
+      "last_seen": "2026-12-22",
       "history": [
         {
           "d": "2026-12-19",
@@ -61,6 +69,10 @@
         },
         {
           "d": "2026-12-21",
+          "p": 7
+        },
+        {
+          "d": "2026-12-22",
           "p": 7
         }
       ]
@@ -71,8 +83,8 @@
       "name": "Capitol Clash SYC/RCC & Y8",
       "was_waitlist": true,
       "last_pos": 9,
-      "last_at": "2026-12-22T06:33:21Z",
-      "last_seen": "2026-12-21",
+      "last_at": "2026-12-22T15:47:30Z",
+      "last_seen": "2026-12-22",
       "history": [
         {
           "d": "2026-12-19",
@@ -85,6 +97,10 @@
         {
           "d": "2026-12-21",
           "p": 9
+        },
+        {
+          "d": "2026-12-22",
+          "p": 9
         }
       ]
     }
@@ -94,8 +110,8 @@
       "name": "Wildcat SYC/RCC",
       "was_waitlist": true,
       "last_pos": 6,
-      "last_at": "2026-12-22T06:33:21Z",
-      "last_seen": "2026-12-21",
+      "last_at": "2026-12-22T15:47:30Z",
+      "last_seen": "2026-12-22",
       "history": [
         {
           "d": "2026-12-19",
@@ -108,6 +124,10 @@
         {
           "d": "2026-12-21",
           "p": 6
+        },
+        {
+          "d": "2026-12-22",
+          "p": 6
         }
       ],
       "prev_pos": 7,
@@ -117,8 +137,8 @@
       "name": "Wildcat SYC/RCC",
       "was_waitlist": true,
       "last_pos": 4,
-      "last_at": "2026-12-22T06:33:21Z",
-      "last_seen": "2026-12-21",
+      "last_at": "2026-12-22T15:47:30Z",
+      "last_seen": "2026-12-22",
       "history": [
         {
           "d": "2026-12-19",
@@ -131,6 +151,10 @@
         {
           "d": "2026-12-21",
           "p": 4
+        },
+        {
+          "d": "2026-12-22",
+          "p": 4
         }
       ],
       "prev_pos": 5,
@@ -138,5 +162,17 @@
     }
   },
   "13009": {},
-  "12303": {}
+  "12303": {},
+  "12273": {
+    "CDTWF": {
+      "name": "8th Annual Precision Invitational RYC and RJCC",
+      "was_waitlist": true,
+      "last_seen": "2026-12-22"
+    },
+    "JNRWF": {
+      "name": "8th Annual Precision Invitational RYC and RJCC",
+      "was_waitlist": true,
+      "last_seen": "2026-12-22"
+    }
+  }
 }
