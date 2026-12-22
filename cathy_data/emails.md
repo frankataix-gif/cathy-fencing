@@ -21186,3 +21186,27 @@ officially opened its doors in Gauging Square, London Dock!
 Residents are warmly invit
 
 ---
+
+## [其他] Need balloons? Party supplies? We've got you covered 🎈
+
+**发件人:** Michaels <michaels@emdeals.michaels.com>
+**日期:** 2026-12-22T16:04:03.000Z
+**摘要:** 
+**待办:** 无
+**GmailID:** 1a29e7eef0f69084
+
+
+
+
+
+
+
+
+
+
+https://view.emdeals.michaels.com/?qs=ACR7ImQiOjUwOTgsInQiOjE0OTU1LCJwIjoiVlciLCJzIjoxMH0ACgAAAAAHg2iGI5Oxdns8YtNkHACI7eOWVFTdaIa3R361baRqjUHcgQ-WGGnyPqsIGtxsrOYgoJMtxpPOC7Y5RfSRVnPd7p42HfUPn6-k3HbVN4ZiNiLdlzSj0g 
+View in Browser 
+
+https://canada.michaels.com/?cm_mmc=EMAIL-_-Other_Promo/Value-_-20261222_S5_PartyBalloon_OtherPromo_TARG_CAN-_-HEADER_LOGO&customerEmail=bmF0YWxpZXd1MTAwQGdtYWlsLmNvbQ==&emId=6f1605b8538a31c0d12bb6dccbf149601f2982644e4fad5bcc1644878f85501c&cm_mmca
+
+---
