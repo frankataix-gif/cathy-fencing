@@ -21054,3 +21054,26 @@ Open the access door – Turn off the fan coil unit before opening the door.
 Lift the filter – Carefully slide the filter upwa
 
 ---
+
+## [其他] 🎁 Gifts for them, top deals for you — yay! ✨
+
+**发件人:** Michaels <michaels@emdeals.michaels.com>
+**日期:** 2026-12-22T08:29:15.000Z
+**摘要:** 
+**待办:** 无
+**GmailID:** 1a29cdee722b55f8
+
+
+
+
+
+
+
+
+
+https://view.emdeals.michaels.com/?qs=ACR7ImQiOjUwOTgsInQiOjE0OTU1LCJwIjoiVlciLCJzIjoxMH0ACgAAAAAHgEc0_IOglmH7CS3VnpwbazzMoxSlx7UW2n_RJx0JMjEXyaLFMLY1X-RWuAyAzXTvV_vN7MTrWL2gBlBtedVCl9D87WDAi_sW1hGUPDVyiOBHpaCCYA 
+View in Browser 
+
+https://canada.michaels.com/?cm_mmc=EMAIL-_-DCE-_-CAN_DCE_Template2-_-HEADER_LOGO&customerEmail=bmF0YWxpZXd1MTAwQGdtYWlsLmNvbQ==&emId=6f1605b8538a31c0d12bb6dccbf149601f2982644e4fad5bcc1644878f85501c&cm_mmca2=&mi_u=6d287df482534f5b467cd7b0820e8aecbc7
+
+---
