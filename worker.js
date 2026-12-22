@@ -270,12 +270,51 @@ export default {
       return json(result);
     }
 
+    if (body.action === 'refresh_regs') {
+      // 手动刷新 Cathy 的 USA Fencing 报名状态：只 dispatch refresh-registrations.yml，不动赛事数据
+      const result = await triggerRegistrationRefresh(env, { check: !!body.check });
+      return json(result, result.ok ? 200 : 502);
+    }
+
     return json({ error: 'unknown action' }, 400);
     } catch (e) {
       return json({ error: e.message || 'internal error' }, 500);
     }
   }
 };
+
+async function triggerRegistrationRefresh(env, opts) {
+  const repo = env.GITHUB_REPO || 'frankataix-gif/cathy-fencing';
+  const branch = env.GITHUB_BRANCH || 'main';
+  const api = `https://api.github.com/repos/${repo}/actions/workflows/refresh-registrations.yml`;
+  const headers = {
+    'Authorization': `Bearer ${env.GITHUB_TOKEN}`,
+    'User-Agent': 'cathy-worker',
+    'Accept': 'application/vnd.github+json',
+    'Content-Type': 'application/json'
+  };
+  const runsRes = await fetch(`${api}/runs?per_page=1`, { headers });
+  if (!runsRes.ok) return { ok: false, error: `GitHub ${runsRes.status}` };
+  const runsData = await runsRes.json();
+  const latest = (runsData.workflow_runs || [])[0] || null;
+  const runInfo = latest ? {
+    status: latest.status,
+    conclusion: latest.conclusion,
+    created_at: latest.created_at,
+    updated_at: latest.updated_at,
+    html_url: latest.html_url
+  } : null;
+  if (opts && opts.check) return { ok: true, run: runInfo };
+  if (latest && (latest.status === 'queued' || latest.status === 'in_progress')) return { ok: true, running: true, run: runInfo };
+  // 30 秒冷却：防止连点 / 滥用刷 workflow 次数
+  if (latest && latest.created_at && Date.now() - Date.parse(latest.created_at) < 30000) return { ok: true, running: true, run: runInfo };
+  const disp = await fetch(`${api}/dispatches`, { method: 'POST', headers, body: JSON.stringify({ ref: branch }) });
+  if (disp.status !== 204) {
+    const text = await disp.text();
+    return { ok: false, error: `GitHub ${disp.status}: ${text.slice(0, 200)}` };
+  }
+  return { ok: true, dispatched: true };
+}
 
 async function readGitHubFile(env, path) {
   const token = env.GITHUB_TOKEN;

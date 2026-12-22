@@ -1,0 +1,41 @@
+name: Refresh Cathy Registrations
+
+on:
+  workflow_dispatch:       # 由 cathysync worker 的 refresh_regs 动作触发（App 「🔄 刷新我的报名」按钮）
+
+permissions:
+  contents: write
+
+concurrency:
+  group: refresh-registrations
+  cancel-in-progress: false
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: Install dependencies
+        run: |
+          python -m pip install --upgrade pip
+          pip install requests json5 beautifulsoup4
+
+      - name: Fetch Cathy registrations (waitlist / registered)
+        run: python cathy_data/fetch_my_registrations.py
+
+      - name: Commit and push
+        run: |
+          git config user.name "GitHub Actions"
+          git config user.email "actions@github.com"
+          git add cathy_data/my_registrations.json cathy_data/waitlist_history.json
+          git diff --cached --quiet || git commit -m "auto: refresh Cathy registrations"
+          git pull --rebase origin main || true
+          git push
