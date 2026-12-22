@@ -221,6 +221,8 @@ def attach_cathy_entries(merged):
                 ce["classes"] = data["classes"]
             if data.get("events"):
                 ce["events"] = data["events"]
+            if isinstance(data.get("wf_events"), list):
+                ce["wf_events"] = data["wf_events"]
             rs = build_rating_summary(data.get("names"))
             if rs:
                 ce["rating_summary"] = rs

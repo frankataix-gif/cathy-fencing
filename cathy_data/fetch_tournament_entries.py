@@ -31,6 +31,8 @@ LINKS = BASE / "cathy_data" / "live_links.json"
 CLASS_CHANGES = BASE / "cathy_data" / "class_changes.json"
 
 TARGET_CODES = {"Y12WF", "Y14WF", "CDTWF", "JNRWF"}
+# 女子花剑里 Cathy 可能报名的组别（Y14 / Cadet / Junior / Division I、IA、II、III）
+WF_ELIGIBLE_CODES = {"Y14WF", "CDTWF", "JNRWF", "DV1WF", "DV2WF", "DV3WF", "D1AWF"}
 REQUEST_DELAY = 0.25
 
 RATING_RE = re.compile(r"^[A-EU]\d{0,2}$")
@@ -236,13 +238,14 @@ def fetch(url, is_json=False):
 
 
 def parse_event_info(detail_html):
-    """Parse a detail page and return {code: {count, event_id}} for target events."""
+    """Parse a detail page and return ({code: {count, event_id}} for target events, wf_events)."""
     try:
         doc = lh.fromstring(detail_html)
     except Exception:
         return None
     events = doc.xpath('//div[contains(@class, "contested-event")]')
     info = {}
+    wf_events = set()
     found_any = False
     for ev in events:
         name_nodes = ev.xpath('.//span[@class="name"]/text()')
@@ -254,6 +257,8 @@ def parse_event_info(detail_html):
         if not m:
             continue
         code = m.group(1)
+        if code in WF_ELIGIBLE_CODES:
+            wf_events.add(code)
         if code not in TARGET_CODES:
             continue
         try:
@@ -286,13 +291,14 @@ def parse_event_info(detail_html):
             cap = True
         info[code] = {"count": count, "event_id": event_id, "rating": rating, "cap": cap, "open": open_spots}
         found_any = True
+    wf_list = sorted(wf_events)
     if not found_any:
-        return {code: {"count": 0, "event_id": None, "rating": "", "cap": False, "open": None} for code in TARGET_CODES}
+        return ({code: {"count": 0, "event_id": None, "rating": "", "cap": False, "open": None} for code in TARGET_CODES}, wf_list)
     # ensure all target codes present
     for code in TARGET_CODES:
         if code not in info:
             info[code] = {"count": 0, "event_id": None, "rating": "", "cap": False, "open": None}
-    return info
+    return info, wf_list
 
 
 def parse_entrant_names(entrants_table_html):
@@ -371,7 +377,7 @@ def cache_is_current(cached):
     """旧格式缓存（缺 deadlines / spots / 选手 rating / 目标组别）需要重新抓取补齐。"""
     if not isinstance(cached, dict):
         return False
-    if "deadlines" not in cached or "spots" not in cached or "events" not in cached:
+    if "deadlines" not in cached or "spots" not in cached or "events" not in cached or "wf_events" not in cached:
         return False
     counts = cached.get("counts")
     if not isinstance(counts, dict) or not TARGET_CODES.issubset(counts.keys()):
@@ -412,7 +418,11 @@ def process_tournament(t, cache, links, ttl_hours, force, fetch_names=True):
     detail_html = fetch(url)
     if detail_html is None:
         return tid, None, None
-    info = parse_event_info(detail_html)
+    parsed = parse_event_info(detail_html)
+    if parsed is None:
+        info, wf_events = None, []
+    else:
+        info, wf_events = parsed
     live_url = parse_live_url(detail_html)
     deadlines = parse_deadlines(detail_html)
 
@@ -446,6 +456,8 @@ def process_tournament(t, cache, links, ttl_hours, force, fetch_names=True):
         "spots": spots,
         # 该赛事在 USA Fencing 详情页上实际存在的目标组别（count 为 0 也算存在）
         "events": [code for code in TARGET_CODES if info[code].get("event_id")],
+        # 页面上实际存在的女子花剑可报组别（Y14/Cadet/Junior/Division I,IA,II,III）
+        "wf_events": wf_events,
         "total": total,
         "deadlines": deadlines,
     }
