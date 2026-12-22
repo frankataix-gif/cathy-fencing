@@ -21031,3 +21031,26 @@ lululemon
  &#847; &#847;&#847; &#847;&#847; &#847; &#847; &#847;&#847; &#847;&#847; &#847; &#847; &#847;&#847; &#847;&#847; &#847; &#847; &#847;&#847; &#847;&#847; &#847; &#847; &#847;&#847; &#847;&#847; &#847; &#847; &#847;&#847; &#847;&#847; &#847; &#847; &#847;&#847; &#847;&#847; &#847; &#847; &#847;&#847; &#847;&#847; &#847; &#847; &#847;&#847; &#847;&#847; &#847; &#847; &#847;&#847; &#847;&#847; &#847; &#847; &#847;&#847; &#847;&#847; &#847; &#847; &#847;&#847; &#847;&#847; &#847; &#847; &
 
 ---
+
+## [生活旅行] Important Notice – Fan Coil Unit Inspection for Potential Water Leakage
+
+**发件人:** "Smith & Farrow Rental Resident Care" <residentcare@boffo.ca>
+**日期:** 2026-12-22T01:00:00.000Z
+**摘要:** 
+**待办:** 无
+**GmailID:** 1a29b43883316b37
+
+Dear Residents,
+
+
+We have recently identified a potential water leakage issue within the fan coil system. As a preventative measure, we kindly ask all residents to inspect fan coil units for any signs of water accumulation or leakage.
+
+
+Please follow the step-by-step picture guide below:
+
+
+Locate the fan coil unit – Identify the white access panel in your suite.
+Open the access door – Turn off the fan coil unit before opening the door.
+Lift the filter – Carefully slide the filter upwa
+
+---
