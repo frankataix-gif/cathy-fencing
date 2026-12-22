@@ -21228,3 +21228,21 @@ Natalie, target dry hair and skin.
 <https://app.sephora.com/T/v61000001a29eb5cd13a383e7369ff04b84/29c5ab17ad8840e50000021ef3a0bcc2/29c5ab17-ad88-4
 
 ---
+
+## [其他] Clock’s ticking: 40% off two orders
+
+**发件人:** DoorDash <no-reply@doordash.com>
+**日期:** 2026-12-22T17:45:20.000Z
+**摘要:** 
+**待办:** 无
+**GmailID:** 1a29edb9a2c84d16
+
+ DoorDash Email These savings won’t last. 
+͏ ‌     ­ ͏ ‌     ­ ͏ ‌     ­ ͏ ‌     ­ ͏ ‌     ­ ͏ ‌     ­ ͏ ‌     ­ ͏ ‌   
+  ­ ͏ ‌     ­ ͏ ‌     ­ ͏ ‌     ­ ͏ ‌     ­ ͏ ‌     ­ ͏ ‌     ­ ͏ ‌     ­ ͏ 
+‌     ­ ͏ ‌     ­ ͏ ‌     ­ ͏ ‌     ­ ͏ ‌     ­ ͏ ‌     ­ ͏ ‌     ­ ͏ ‌     
+­ ͏ ‌     ­ ͏ ‌     ­ ͏ ‌     ­ ͏ ‌     ­ ͏ ‌     ­ ͏ ‌     ­ ͏ ‌     ­ ͏ ‌ 
+    ­ ͏ ‌     ­ ͏ ‌     ­ ͏ ‌     ­ ͏ ‌     ­ ͏ ‌     ­ ͏ ‌     ­ ͏ ‌     ­ 
+͏ ‌     ­ ͏ ‌     ­ ͏ ‌     ­ ͏ ‌     ­ ͏ ‌     ­ ͏ ‌     ­ ͏ ‌     ­ ͏ 
+
+---
