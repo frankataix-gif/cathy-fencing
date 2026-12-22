@@ -21090,3 +21090,23 @@ https://canada.michaels.com/?cm_mmc=EMAIL-_-DCE-_-CAN_DCE_Template2-_-HEADER_LOG
 
 
 ---
+
+## [其他] Jet Washing along the South Promenade - 22.12.26
+
+**发件人:** London Dock Estate Team <noreplies@1783507.brevosend.com>
+**日期:** 2026-12-22T09:34:32.000Z
+**摘要:** 
+**待办:** 无
+**GmailID:** 1a29d1a409645e69
+
+ 
+<https://bhidfah.r.bh.d.sendibt3.com/tr/cl/i8RmLFCHntdnEOFddiBTyzlhEgm7eE_FSB9EmDaepVKRYj8JAkUUzplHCp1XpRa4XC0eEC69pWR1Jz1xp7vITKhVYO8S1xGOzbUbBWAgUSCEahMRyqj2WbrHznSUeQ5ABQyGq5p2PJqX2AHjFtP_AWgmxQGV0YEeu6Zaao9grmLgqS_TE2yHPIaTS0ucGBQy28J200sstLtGfOTglBr6Xvol2N2r1hKudYn_s5ZkPEokQ57p9lvvR_XHsKyixmoILjtCDiupMbwqJ4zUdCG-> 
+
+Dear Ms Jingqi Wu,
+
+Please be informed that jet washing will take place along the South 
+Promenade from *9:30 am to 2:00 pm*.
+
+Safety barriers will be in place, and access wil
+
+---
