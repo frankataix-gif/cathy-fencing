@@ -21133,3 +21133,16 @@ Safety barriers will be in place, and access wil
 &#847; &zwnj;   &#8199; &#65279; &#847; &zwnj;   &#8199; &#65279; &#847; &zwnj;   &#8199; &#65279; &#847; &zwnj;   &#8199; &#65279; &#847; &zwnj;   &#8199; &#65279; &#847; &zwnj;   &#8199; &#65279; &#847; &zwnj;   &#8199; &#65279; &#847; &zwnj;   &#8199; &#65279; &#847; &zwnj;   &#8199; &#65279;&#847; &zwnj;   &#8199; &#65279;&#847; &zwnj;   &#8199; &#65279;&#847; &zwnj;   &#8199; &#65279;&#847; &zwnj;   &#8199; &#65279;&#847; &zwnj;   &#8199; &#65279;&#847; &zwnj;   
 
 ---
+
+## [其他] 🎁 SOMETHING SPECIAL FOR EVERYONE
+
+**发件人:** Browns Shoes <browns@info.brownsshoes.com>
+**日期:** 2026-12-22T14:06:38.000Z
+**摘要:** 
+**待办:** 无
+**GmailID:** 1a29e135c7c21e3d
+
++ SOREL Up to 40% off    FASTEST DELIVERY. GET IT IN 48 HOURS. 
+( http://clicks.brownsshoes.com/ls/click?upn=u001.Mhp6JEW2xr9ulz-2FutIaHMWWnaYqMjHl-2Fa6sTRPXlW8MGCDZA3wFRKpbBSTuHk-2FtrI-2Fou-2FDcVdwzS6F1jcrNNRA0MpK-2B7sBhzRDyljLm7dzQ-3Dh5JE_-2F-2FN5zRB8Vr4d3tj4Ql0btEeFKc18gmZ-2F0QE8f5ip-2F3PIc1IEHpMt6oFga0R3oV60tWECT9nDmVT9RKERP09IAJuprE88C9WdMp-2FRuicSPhrjvUE6u1nBs6YLzai3gnPI7yUvZ53U0cpmQxwKCFAev9B0ZQqQ27eGl65osMl1Z168cK6W1T0FOOIyjV-2FDHjm3HiFQPBuom-2Bm-2FdFY6oH3SR3hbf-2FGgyCiApZxvTw8qpYEW11w9
+
+---
