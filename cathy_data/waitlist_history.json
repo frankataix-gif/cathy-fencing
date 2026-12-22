@@ -4,7 +4,7 @@
       "name": "Team.K",
       "was_waitlist": true,
       "last_pos": 1,
-      "last_at": "2026-12-21T22:58:07Z",
+      "last_at": "2026-12-22T06:33:21Z",
       "last_seen": "2026-12-21",
       "history": [
         {
@@ -25,7 +25,7 @@
       "name": "Team.K",
       "was_waitlist": true,
       "last_pos": 4,
-      "last_at": "2026-12-21T22:58:07Z",
+      "last_at": "2026-12-22T06:33:21Z",
       "last_seen": "2026-12-21",
       "history": [
         {
@@ -48,7 +48,7 @@
       "name": "Elite Cup RYC/RJCC",
       "was_waitlist": true,
       "last_pos": 7,
-      "last_at": "2026-12-21T22:58:07Z",
+      "last_at": "2026-12-22T06:33:21Z",
       "last_seen": "2026-12-21",
       "history": [
         {
@@ -71,7 +71,7 @@
       "name": "Capitol Clash SYC/RCC & Y8",
       "was_waitlist": true,
       "last_pos": 9,
-      "last_at": "2026-12-21T22:58:07Z",
+      "last_at": "2026-12-22T06:33:21Z",
       "last_seen": "2026-12-21",
       "history": [
         {
@@ -93,8 +93,8 @@
     "CDTWF": {
       "name": "Wildcat SYC/RCC",
       "was_waitlist": true,
-      "last_pos": 7,
-      "last_at": "2026-12-21T22:58:07Z",
+      "last_pos": 6,
+      "last_at": "2026-12-22T06:33:21Z",
       "last_seen": "2026-12-21",
       "history": [
         {
@@ -107,17 +107,17 @@
         },
         {
           "d": "2026-12-21",
-          "p": 7
+          "p": 6
         }
       ],
-      "prev_pos": 9,
-      "prev_at": "2026-12-21T14:56:11Z"
+      "prev_pos": 7,
+      "prev_at": "2026-12-21T22:58:07Z"
     },
     "Y14WF": {
       "name": "Wildcat SYC/RCC",
       "was_waitlist": true,
-      "last_pos": 5,
-      "last_at": "2026-12-21T22:58:07Z",
+      "last_pos": 4,
+      "last_at": "2026-12-22T06:33:21Z",
       "last_seen": "2026-12-21",
       "history": [
         {
@@ -130,11 +130,11 @@
         },
         {
           "d": "2026-12-21",
-          "p": 5
+          "p": 4
         }
       ],
-      "prev_pos": 6,
-      "prev_at": "2026-12-21T14:56:11Z"
+      "prev_pos": 5,
+      "prev_at": "2026-12-21T22:58:07Z"
     }
   },
   "13009": {},

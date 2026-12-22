@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-21T22:59:36Z",
+ "updated_at": "2026-12-22T06:35:25Z",
  "tournaments": {
   "friday-night-fencing-tournamen-2026-12-11-noblesville-in": {
    "ftl_id": "5A310998CA474D5ABD5C26D31FE55BF6",
@@ -7,7 +7,7 @@
    "name": "December Friday Night Fencing",
    "score": 0.9,
    "events": {},
-   "fetched_at": "2026-12-21T05:15:14Z"
+   "fetched_at": "2026-12-22T06:34:22Z"
   },
   "winter-friendlies-2026-with-ho-2026-12-12-houston-tx": {
    "ftl_id": "EBC4C37A0E7B4D0E9E6E50C0F30ADE4F",
@@ -15,7 +15,7 @@
    "name": "Winter Friendlies 2026 with Houston Sword Sports",
    "score": 1.0,
    "events": {},
-   "fetched_at": "2026-12-21T05:15:18Z"
+   "fetched_at": "2026-12-22T06:34:27Z"
   },
   "salisbury-fencing-mixed-open-e-2026-12-12-snow-hill-md": {
    "ftl_id": "1C6CD5CE4A534295A8CA4CD7B6AA6D60",
@@ -23,7 +23,7 @@
    "name": "Salisbury Fencing Mixed Open Epee",
    "score": 1.0,
    "events": {},
-   "fetched_at": "2026-12-21T05:15:19Z"
+   "fetched_at": "2026-12-22T06:34:28Z"
   },
   "rcfc-veteran-epee--2-tournamen-2026-12-12-bellevue-wa": {
    "ftl_id": "F1139F179277425D9CC37D9CFE2D2189",
@@ -31,7 +31,7 @@
    "name": "RCFC Veteran Epee #2",
    "score": 1.0,
    "events": {},
-   "fetched_at": "2026-12-21T05:15:20Z"
+   "fetched_at": "2026-12-22T06:34:29Z"
   },
   "sas-saber--2-tournament-begins-2026-12-12-seattle-wa": {
    "ftl_id": "775C8189011D4580995E98879EC4D49C",
@@ -39,7 +39,7 @@
    "name": "SAS Saber #2 (Y10, Y12, Y14, Junior, Senior)",
    "score": 0.9,
    "events": {},
-   "fetched_at": "2026-12-21T05:15:21Z"
+   "fetched_at": "2026-12-22T06:34:30Z"
   },
   "z1-tournament-of-champions--ha-2026-12-12-nya-sports-&-fitness-newtown-ct": {
    "ftl_id": "DBBEE58B709A4CDA827F05B623C0EE35",
@@ -110,7 +110,7 @@
    "name": "Texas Fencing Academy Cup 3",
    "score": 1.0,
    "events": {},
-   "fetched_at": "2026-12-21T05:15:22Z"
+   "fetched_at": "2026-12-22T06:34:32Z"
   },
   "nyfa-youth-cup--2-tournament-b-2026-12-13-brooklyn-ny": {
    "ftl_id": "63B3B01D1D554CC7A6A97810628D39E9",
@@ -118,7 +118,7 @@
    "name": "NYFA Youth Cup #2",
    "score": 1.0,
    "events": {},
-   "fetched_at": "2026-12-21T05:15:24Z"
+   "fetched_at": "2026-12-22T06:34:34Z"
   },
   "nwfc-one-touch-tournament-tour-2026-12-13-tigard-or": {
    "ftl_id": "497C04270BBC4D86AD612D66C506FF8B",
@@ -126,7 +126,7 @@
    "name": "NWFC One Touch Tournament (Open Epee - Round Robin)",
    "score": 0.9,
    "events": {},
-   "fetched_at": "2026-12-21T05:15:26Z"
+   "fetched_at": "2026-12-22T06:34:37Z"
   },
   "y12-mixed-epee--senior-mixed-e-2026-12-13-moorestown-nj": {
    "ftl_id": "D91C85BA17544DF1BAFBBB446F9D0506",
@@ -134,7 +134,7 @@
    "name": "Y12 Mixed Epee, Senior Mixed Epee",
    "score": 1.0,
    "events": {},
-   "fetched_at": "2026-12-21T05:15:27Z"
+   "fetched_at": "2026-12-22T06:34:38Z"
   },
   "austin-challenge-syc-and-rcc-l-2026-12-18-round-rock-sports-center-round-rock-tx": {
    "ftl_id": "6F426A586C4C402494B30C6831C4DE92",
@@ -179,7 +179,7 @@
      "url": "https://www.fencingtimelive.com/events/view/0E32CABF4B5041DCACFEB8B823812606"
     }
    },
-   "fetched_at": "2026-12-21T05:15:31Z"
+   "fetched_at": "2026-12-22T06:34:43Z"
   },
   "fairfax-challenge-roc--rjcc--r-2026-12-18-fredericksburg-convention-center-fredericksburg-va": {
    "ftl_id": "6D95BE53B9714C539551F0570830A573",
@@ -242,7 +242,7 @@
      "url": "https://www.fencingtimelive.com/events/view/278866DCBBD641A79D155B04D6F15F69"
     }
    },
-   "fetched_at": "2026-12-21T05:15:32Z"
+   "fetched_at": "2026-12-22T06:34:45Z"
   },
   "gfa---friday-night-fights--epe-2026-12-18-greensboro-nc": {
    "ftl_id": "7DF142503E444755892A71FA8AA3BDEF",
@@ -250,7 +250,7 @@
    "name": "GFA - Friday Night Fights (Epee)",
    "score": 1.0,
    "events": {},
-   "fetched_at": "2026-12-21T05:15:33Z"
+   "fetched_at": "2026-12-22T06:34:45Z"
   },
   "salle-auriol-rjcc-2026": {
    "ftl_id": "6C686FAA48BB4DD9B05BD66C470F801E",
@@ -277,7 +277,7 @@
      "url": "https://www.fencingtimelive.com/events/view/E450324885C049CC9D11D93512A4973A"
     }
    },
-   "fetched_at": "2026-12-21T05:15:33Z"
+   "fetched_at": "2026-12-22T06:34:46Z"
   },
   "3rd-annual-gfa-win-a-blade-tou-2026-12-19-tucson-az": {
    "ftl_id": "FE83A47338304E55853D23839BFAB726",
@@ -285,7 +285,7 @@
    "name": "3rd Annual GFA Win a Blade",
    "score": 1.0,
    "events": {},
-   "fetched_at": "2026-12-21T05:15:34Z"
+   "fetched_at": "2026-12-22T06:34:47Z"
   },
   "ofc-youth-cup---december-2026--2026-12-19-dublin-oh": {
    "ftl_id": "B4458CDDF99A406FBB1B2ACF583E4A56",
@@ -293,7 +293,7 @@
    "name": "OFC Youth Cup - December 2026",
    "score": 1.0,
    "events": {},
-   "fetched_at": "2026-12-21T05:15:37Z"
+   "fetched_at": "2026-12-22T06:34:50Z"
   },
   "santa-slay-2026-tournament-beg-2026-12-19-enfield-ct": {
    "ftl_id": "2E2EA9A41C12450EA2A189352042EE54",
@@ -301,7 +301,7 @@
    "name": "EFC's Santa Slay 2026",
    "score": 0.9,
    "events": {},
-   "fetched_at": "2026-12-21T05:15:37Z"
+   "fetched_at": "2026-12-22T06:34:51Z"
   },
   "masters-fc-end-of-year-2026-to-2026-12-19-coral-gables-fl": {
    "ftl_id": "4B34A9AC26DA4FCCA31CDA6F3D49AF3F",
@@ -309,7 +309,7 @@
    "name": "MASTERS FC End of Year 2026 Tournament",
    "score": 0.9,
    "events": {},
-   "fetched_at": "2026-12-21T05:15:38Z"
+   "fetched_at": "2026-12-22T06:34:52Z"
   },
   "escrimeur-sabre-cup-2026-2027--2026-12-20-east-brunswick-nj": {
    "ftl_id": "394918F98E4B4622903760905DFD98CE",
@@ -317,7 +317,7 @@
    "name": "Escrimeur Sabre Cup 2026-2027 (4)",
    "score": 1.0,
    "events": {},
-   "fetched_at": "2026-12-21T05:15:39Z"
+   "fetched_at": "2026-12-22T06:34:53Z"
   },
   "manchen-sunday-foil-open-regis-2026-12-20-whitehouse-station-nj": {
    "ftl_id": "7BF0CF29116F4D4C98974CFF99662492",
@@ -325,7 +325,7 @@
    "name": "Manchen Sunday Foil Open",
    "score": 0.9,
    "events": {},
-   "fetched_at": "2026-12-21T05:15:41Z"
+   "fetched_at": "2026-12-22T06:34:55Z"
   },
   "premier-winter-tournament-tour-2026-12-20-marietta-ga": {
    "ftl_id": "632F463FC00A40B7BE58601095001130",
@@ -333,7 +333,7 @@
    "name": "Premier Winter Epee DII and DIII",
    "score": 0.9,
    "events": {},
-   "fetched_at": "2026-12-21T05:15:41Z"
+   "fetched_at": "2026-12-22T06:34:55Z"
   },
   "metropolitan-senior-foil-winte-2026-12-20-flushing-ny": {
    "ftl_id": "4FBE78D50C22440E9444E272D27CBA97",
@@ -341,7 +341,7 @@
    "name": "Metropolitan Senior Foil Winter Open",
    "score": 1.0,
    "events": {},
-   "fetched_at": "2026-12-21T05:15:42Z"
+   "fetched_at": "2026-12-22T06:34:57Z"
   },
   "manchen-sunday-foil-open-tourn-2026-12-20-whitehouse-station-nj": {
    "ftl_id": "7BF0CF29116F4D4C98974CFF99662492",
@@ -431,7 +431,7 @@
    "name": "NJFA - Div. 3 and Y8-Y14 Epee",
    "score": 1.0,
    "events": {},
-   "fetched_at": "2026-12-21T05:15:11Z"
+   "fetched_at": "2026-12-22T06:34:18Z"
   },
   "njfa---div--3-and-y8-y14-saber-2026-12-09-maplewood-nj": {
    "ftl_id": "879AEEC8CA754E308C3A456E6CDFC645",
@@ -439,7 +439,7 @@
    "name": "NJFA - Div. 3 and Y8-Y14 Saber",
    "score": 1.0,
    "events": {},
-   "fetched_at": "2026-12-21T05:15:12Z"
+   "fetched_at": "2026-12-22T06:34:19Z"
   },
   "finals-week-foil-frenzy-tourna-2026-12-09-east-lansing-mi": {
    "ftl_id": "46F5D7CFC667430C9B78A8A531656072",
@@ -447,7 +447,7 @@
    "name": "Finals Week Foil Frenzy",
    "score": 1.0,
    "events": {},
-   "fetched_at": "2026-12-21T05:15:12Z"
+   "fetched_at": "2026-12-22T06:34:20Z"
   }
  }
 }
