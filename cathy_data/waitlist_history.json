@@ -4,7 +4,7 @@
       "name": "Team.K",
       "was_waitlist": true,
       "last_pos": 1,
-      "last_at": "2026-12-22T15:47:30Z",
+      "last_at": "2026-12-22T19:51:28Z",
       "last_seen": "2026-12-22",
       "history": [
         {
@@ -29,7 +29,7 @@
       "name": "Team.K",
       "was_waitlist": true,
       "last_pos": 4,
-      "last_at": "2026-12-22T15:47:30Z",
+      "last_at": "2026-12-22T19:51:28Z",
       "last_seen": "2026-12-22",
       "history": [
         {
@@ -56,7 +56,7 @@
       "name": "Elite Cup RYC/RJCC",
       "was_waitlist": true,
       "last_pos": 7,
-      "last_at": "2026-12-22T15:47:30Z",
+      "last_at": "2026-12-22T19:51:28Z",
       "last_seen": "2026-12-22",
       "history": [
         {
@@ -83,7 +83,7 @@
       "name": "Capitol Clash SYC/RCC & Y8",
       "was_waitlist": true,
       "last_pos": 9,
-      "last_at": "2026-12-22T15:47:30Z",
+      "last_at": "2026-12-22T19:51:28Z",
       "last_seen": "2026-12-22",
       "history": [
         {
@@ -109,9 +109,9 @@
     "CDTWF": {
       "name": "Wildcat SYC/RCC",
       "was_waitlist": true,
-      "last_pos": 6,
-      "last_at": "2026-12-22T15:47:30Z",
-      "last_seen": "2026-12-22",
+      "last_pos": 7,
+      "last_at": "2026-12-21T22:58:07Z",
+      "last_seen": "2026-12-21",
       "history": [
         {
           "d": "2026-12-19",
@@ -123,22 +123,19 @@
         },
         {
           "d": "2026-12-21",
-          "p": 6
-        },
-        {
-          "d": "2026-12-22",
-          "p": 6
+          "p": 7
         }
       ],
-      "prev_pos": 7,
-      "prev_at": "2026-12-21T22:58:07Z"
+      "prev_pos": 9,
+      "prev_at": "2026-12-21T14:56:11Z",
+      "promoted_at": "2026-12-22T19:51:28Z"
     },
     "Y14WF": {
       "name": "Wildcat SYC/RCC",
       "was_waitlist": true,
-      "last_pos": 4,
-      "last_at": "2026-12-22T15:47:30Z",
-      "last_seen": "2026-12-22",
+      "last_pos": 5,
+      "last_at": "2026-12-21T22:58:07Z",
+      "last_seen": "2026-12-21",
       "history": [
         {
           "d": "2026-12-19",
@@ -150,15 +147,12 @@
         },
         {
           "d": "2026-12-21",
-          "p": 4
-        },
-        {
-          "d": "2026-12-22",
-          "p": 4
+          "p": 5
         }
       ],
-      "prev_pos": 5,
-      "prev_at": "2026-12-21T22:58:07Z"
+      "prev_pos": 6,
+      "prev_at": "2026-12-21T14:56:11Z",
+      "promoted_at": "2026-12-22T19:51:28Z"
     }
   },
   "13009": {},
