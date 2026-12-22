@@ -21323,3 +21323,17 @@ Indigo Here's to more points, more perks, and more rewards. ͏ ͏ ͏ ͏ ͏ ͏ ͏
 &#847; &zwnj;   &#8199; &#65279; &#847; &zwnj;   &#8199; &#65279; &#847; &zwnj;   &#8199; &#65279; &#847; &zwnj;   &#8199; &#65279; &#847; &zwnj;   &#8199; &#65279; &#847; &zwnj;   &#8199; &#65279; &#847; &zwnj;   &#8199; &#65279; &#847; &zwnj;   &#8199; &#65279; &#847; &zwnj;   &#8199; &#65279;&#847; &zwnj;   &#8199; &#65279;&#847; &zwnj;   &#8199; &#65279;&#847; &zwnj;   &#8199; &#65279;&#847; &zwnj;   &#8199; &#65279;&#847; &zwnj;   &#8199; &#65279;&#847; &zwnj;   
 
 ---
+
+## [其他] Your receipt from Aritzia
+
+**发件人:** yourpurchase@aritzia.com
+**日期:** 2026-12-22T23:45:12.000Z
+**摘要:** 
+**待办:** 无
+**GmailID:** 1a2a0250e001cb10
+
+ Aritzia 
+[image: ARITZIA] 
+<https://u55566172.ct.sendgrid.net/ls/click?upn=u001.tmwMwPnuPNS-2BA5jEwO-2BDCJiwsR3k530ZCEUdZDkAnGNqlEZU-2F9LCGuDmCFXVL5GOAGwMMO2yMBLKYyBnHNLZfZFCWJVCZeMBH2-2B1uwIsilRAGOw911q1XWy8IUacdz2-2B648vV2urFdsktWJCODR-2F5k7GonNxs4GZlHhheoCNlwScYncDPul05FleK6YJClgsibli_-2F-2FN5zRB8Vr4d3tj4Ql0btEeFKc18gmZ-2F0QE8f5ip-2F3PxV1xznP4JzHZpiMXIH9nOIGMRFqYWqZw2ewsT2-2Fayo8nn9VU0PuuK4PUDCOLEHHRjgFTmHZvcxqbVUAd5YyFY-2FpQ-2BvCNOhgQBhfJx-2FNvA40yntsi3wf8gP4GhMMOpXTBAYgktbsuH5vbNPVa1u-2BJc
+
+---
