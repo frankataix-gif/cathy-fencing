@@ -48665,7 +48665,7 @@
   },
   "designated-senior-fie-grand-pr-2027-03-12-budapest-": {
     "fetched_at": "2026-12-22T15:45:48.783942Z",
-    "url": "https://member.usfencing.org/details/tournaments/12731",
+    "url": "https://member.usfencing.org/details/tournaments/12737",
     "name": "Designated Senior FIE Grand Prix - Indiv, Men’s Epee",
     "counts": {
       "Y14WF": 0,
@@ -102127,6 +102127,96 @@
         "open": null
       },
       "CDTWF": {
+        "cap": false,
+        "open": null
+      }
+    },
+    "events": [],
+    "wf_events": [],
+    "total": 0,
+    "deadlines": {}
+  },
+  "holiday-open-registration-peri-2026-12-29-phoenix-az": {
+    "fetched_at": "2026-12-22T21:23:00.946343Z",
+    "url": "https://member.usfencing.org/details/tournaments/14022",
+    "name": "Holiday",
+    "counts": {
+      "Y14WF": 0,
+      "Y12WF": 0,
+      "CDTWF": 0,
+      "JNRWF": 0
+    },
+    "classes": {
+      "Y14WF": "",
+      "Y12WF": "",
+      "CDTWF": "",
+      "JNRWF": ""
+    },
+    "names": {
+      "Y14WF": [],
+      "Y12WF": [],
+      "CDTWF": [],
+      "JNRWF": []
+    },
+    "spots": {
+      "Y14WF": {
+        "cap": false,
+        "open": null
+      },
+      "Y12WF": {
+        "cap": false,
+        "open": null
+      },
+      "CDTWF": {
+        "cap": false,
+        "open": null
+      },
+      "JNRWF": {
+        "cap": false,
+        "open": null
+      }
+    },
+    "events": [],
+    "wf_events": [],
+    "total": 0,
+    "deadlines": {}
+  },
+  "njfa---div--3-and-y8-y14-epee--2026-12-29-maplewood-nj": {
+    "fetched_at": "2026-12-22T21:23:00.946311Z",
+    "url": "https://member.usfencing.org/details/tournaments/13065",
+    "name": "NJFA - Div. 3 and Y8-Y14 Epee",
+    "counts": {
+      "Y14WF": 0,
+      "Y12WF": 0,
+      "CDTWF": 0,
+      "JNRWF": 0
+    },
+    "classes": {
+      "Y14WF": "",
+      "Y12WF": "",
+      "CDTWF": "",
+      "JNRWF": ""
+    },
+    "names": {
+      "Y14WF": [],
+      "Y12WF": [],
+      "CDTWF": [],
+      "JNRWF": []
+    },
+    "spots": {
+      "Y14WF": {
+        "cap": false,
+        "open": null
+      },
+      "Y12WF": {
+        "cap": false,
+        "open": null
+      },
+      "CDTWF": {
+        "cap": false,
+        "open": null
+      },
+      "JNRWF": {
         "cap": false,
         "open": null
       }
