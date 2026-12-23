@@ -154,3 +154,5 @@ You are the dedicated fencing AI for Cathy He (何云熙), a 2014-born Y14 Foil 
 3. **自测 + 自动修 bug**：完成后立即回测（渲染、交互、同步），发现 bug 主动修并告知；不回测不推送。
 4. **成熟 App 标准**：复用现有设计系统；列表 / 筛选 / 详情 / 编辑 / 删除 / 空状态 / 加载 / 错误按成熟 App 惯例；同义字段同名。
 5. **数据先行**：`cathy_data/*.md` 是单一数据源；没数据时如实说明。
+
+## 璧涗簨鍗＄墖缁熶竴娓叉煋锛?026-12-23锛?- 鎵€鏈夐〉闈㈢殑璧涗簨鍗＄墖缁熶竴鐢?fencing_tournament_helper.html 鐨?buildTournamentCardElement(t, opts) 鐢熸垚锛屾爣绛鹃泦鍚堢敱 tournamentCardTagsHTML(t, effStatus) 鎻愪緵锛堝惈 Region銆佹埅姝㈡棩銆佸悕棰濄€佺骇鍒€佺粍鍒?chip銆佺洿鎾€佽棰戠瓑锛屼笌 USA 棣栭〉瀹屽叏涓€鑷达級銆?- 浣跨敤鏂癸細USA 棣栭〉 renderResults锛堝惈 Region 绛涢€夎鍥撅級銆佹姤鍚嶉〉 renderRegList锛圵aitlist / 宸叉姤鍚嶏級銆乺enderConsiderList銆佹棩鍘嗕簨浠?renderScheduleEventItem锛坕d 浠?t_ 寮€澶寸殑璧涗簨浜嬩欢浼氳嚜鍔ㄩ檮鍔?tournamentCardTagsHTML 鏍囩锛夈€?- 缁勫埆/绛変綅鏍囩缁熶竴甯?.cathy-entries + data-id + data-code锛岀敱 document.body 涓婄殑鍏ㄥ眬 click 浜嬩欢璋冪敤 openEntrantModal(tid, code, label) 寮瑰嚭鍙傝禌鍚嶅崟锛涙柊澧炲睍绀轰綅鏃跺彧瑕佸鐢?tournamentCardTagsHTML 鍗冲彲鑾峰緱鐐瑰嚮寮圭獥鑳藉姏銆備笉瑕佸湪 renderRegList / renderConsiderList 閲屽彟鍐欎竴濂楀崱鐗?HTML銆?
