@@ -21702,3 +21702,28 @@ Order: 8M9YF3VVB7
 
 
 ---
+
+## [其他] Tesla Shop Order #8M9YF3VVB7 is Confirmed
+
+**发件人:** Tesla <onlineorders@tesla.com>
+**日期:** 2026-12-23T22:02:18.000Z
+**摘要:** 
+**待办:** 无
+**GmailID:** 1a2a4ed48c3a3399
+
+Order: 8M9YF3VVB7
+Thank you for shopping with Tesla. We will send a shipping confirmation when your order ships.
+Model Y All-Weather Interior Liners
+Model Y
+SKU: 2048569-00-A
+Quantity:: 1
+Shipping Address: 1028 Nicola Ave , Port Coquitlam, BC V3B 0S6 
+
+
+Subtotal: $345.00
+Discounts: Total Shipping: $0.00
+Total Tax: $41.40
+Order Total: $386.40
+
+
+---
