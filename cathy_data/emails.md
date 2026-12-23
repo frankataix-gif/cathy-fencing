@@ -21685,3 +21685,20 @@ lululemon
 &#847; &zwnj;   &#8199; &#65279; &#847; &zwnj;   &#8199; &#65279; &#847; &zwnj;   &#8199; &#65279; &#847; &zwnj;   &#8199; &#65279; &#847; &zwnj;   &#8199; &#65279; &#847; &zwnj;   &#8199; &#65279; &#847; &zwnj;   &#8199; &#65279; &#847; &zwnj;   &#8199; &#65279; &#847; &zwnj;   &#8199; &#65279;&#847; &zwnj;   &#8199; &#65279;&#847; &zwnj;   &#8199; &#65279;&#847; &zwnj;   &#8199; &#65279;&#847; &zwnj;   &#8199; &#65279;&#847; &zwnj;   &#8199; &#65279;&#847; &zwnj;   
 
 ---
+
+## [其他] Tesla Shop order #8M9YF3VVB7 invoice
+
+**发件人:** Tesla <onlineorders@tesla.com>
+**日期:** 2026-12-23T22:02:19.000Z
+**摘要:** 
+**待办:** 无
+**GmailID:** 1a2a4ed4c45c991e
+
+
+Your Tesla Shop Order Invoice: 8M9YF3VVB7
+
+An invoice for your recent Tesla Shop order is attached to this email.
+Order: 8M9YF3VVB7
+
+
+---
