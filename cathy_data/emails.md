@@ -21642,3 +21642,23 @@ lululemon
 [image: Do
 
 ---
+
+## [其他] 这是您与 Marine Drive Medical Clinic 的病人同意书副本
+
+**发件人:** Marine Drive Medical Clinic <no-reply@cortico.health>
+**日期:** 2026-12-23T20:06:26.000Z
+**摘要:** 
+**待办:** 无
+**GmailID:** 1a2a483238cdaab2
+
+
+        
+    <p style='text-align: center; background-color: #fcf2cc; padding: 5px; font-size: 13px;'>
+    您收到此电邮，是因为您的医护人员使用 Cortico 向您提供相关医疗信息。如欲停止接收此类电邮，请<a href='https://mdmedicalclinic.cortico.ca/unsubscribe/AQ1VSNf9spVVUa-Jg8yS4LfYhhNpDUyQVBVmn3uAHURVVV3rxX6eTiNpUcs=/IeveVGT2yQurPeVN/'>管理您的偏好设置</a>。
+    </p>
+    
+
+        <p>此为您为成为 Marine Drive Medical Clinic 病人所同意的病人同意书副本。无需进一步操作。请注意：此同意书并不代表您已被分配至 Marine Drive Medical Clinic 的医护人员。</p>
+        <p>在Marine Drive Medical Clinic，您无需
+
+---
