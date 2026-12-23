@@ -21354,3 +21354,27 @@ Check out before it's too late
 <https://trk.bc.aloyoga.com/uni/ss/c/u001.difxxnH3rjFaRLm-GsiSetThqzvLTLT2hrS7gqwzH2Ye2Nuv2tVuD_aifQ-6ACrl4AHEJWS85Ws0ad625RO9wa2YmHP1HKbwzLi5tPd8QYt0nubcMvyBgSlQEB3gdLttuHAUoA1Oe0CubrxyKROOZlzSTAQhXzl
 
 ---
+
+## [其他] 2 more days to save on 1,000s of creative gifts! 😲 Shop The Big Gift Sale
+
+**发件人:** Michaels <michaels@emdeals.michaels.com>
+**日期:** 2026-12-23T08:27:50.000Z
+**摘要:** 
+**待办:** 无
+**GmailID:** 1a2a203e577bb3aa
+
+
+
+
+
+
+
+
+
+
+https://view.emdeals.michaels.com/?qs=ACR7ImQiOjUwOTksInQiOjE0OTU1LCJwIjoiVlciLCJzIjoxMH0ACgAAAAAHhyJW0Uwx1zsxEftcN5Ngq8T-8PUTeGvSaYmm7zMGil5rpD9dldmFXTjuWTAVsxFQOcRYOwpd8mIIqSfz_U-ITK1GTg3Zv3y76he7EFKu-q_P5DfIuA 
+View in Browser 
+
+https://canada.michaels.com/?cm_mmc=EMAIL-_-Circular/EOW/Promo-_-20261223_S5_EOW_BigGiftSale_WKND_FF_CAN-_-HEADER_LOGO&customerEmail=bmF0YWxpZXd1MTAwQGdtYWlsLmNvbQ==&emId=6f1605b8538a31c0d12bb6dccbf149601f2982644e4fad5bcc1644878f85501c&cm_mmca2=22
+
+---
