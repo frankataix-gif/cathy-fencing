@@ -1,7 +1,10 @@
 name: Refresh Cathy Registrations
 
 on:
-  workflow_dispatch:       # 由 cathysync worker 的 refresh_regs 动作触发（App 「🔄 刷新我的报名」按钮）
+  workflow_dispatch:       # 手动在 Actions 页触发
+  push:
+    paths:
+      - cathy_data/files/reg_refresh_request.json   # App「🔄 刷新我的报名」按钮经 cathysync save 写入的标记文件
 
 permissions:
   contents: write
