@@ -21419,3 +21419,16 @@ https://www.MyKidsSpending.com/disableautofund?groupid=WUJI056&uid=ca2d3c12-b19e
 If your web br
 
 ---
+
+## [其他] 🚨Your favourite brands are on sale
+
+**发件人:** Browns Shoes <browns@info.brownsshoes.com>
+**日期:** 2026-12-23T14:08:47.000Z
+**摘要:** 
+**待办:** 无
+**GmailID:** 1a2a33bb675a8afa
+
+Get them before they’re gone! 🛍️   BUY NOW, PICK UP IN 2 HOURS 
+( http://clicks.brownsshoes.com/ls/click?upn=u001.Mhp6JEW2xr9ulz-2FutIaHMWWnaYqMjHl-2Fa6sTRPXlW8MGCDZA3wFRKpbBSTuHk-2FtrI-2Fou-2FDcVdwzS6F1jcrNNRFvE2PKx6yBfD5gbg-2F5FROw-3D75og_-2F-2FN5zRB8Vr4d3tj4Ql0btEeFKc18gmZ-2F0QE8f5ip-2F3PIc1IEHpMt6oFga0R3oV60tWECT9nDmVT9RKERP09IAC8WLCk8R2agYJtYa8bBJBw1vSe9o6gFc-2B-2FR-2FnjXkW9hz0EOlLD3iINcFu-2BSx8yd2kEFn696irL188Y1Eo56Vxdd5BB5O5GttbP2JLEBwX7mN6UWQ1xKDhqB-2Fxowocmy-2BgNAjhGqMoB00JuO9q5O4FL6n
+
+---
