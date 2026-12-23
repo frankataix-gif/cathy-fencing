@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-22T00:09:08Z",
+  "updated_at": "2026-12-23T11:22:31Z",
   "changes": {
     "miles-chamley-watson-cup-ryc-r-2027-02-05-rhode-island-convention-center-providence-ri": {
       "name": "Miles Chamley-Watson Cup RYC/RJCC/ROC",
@@ -29,6 +29,34 @@
           {
             "c": "A2",
             "at": "2026-12-22T00:08:15Z"
+          }
+        ]
+      }
+    },
+    "american-challenge-syc-rjcc-op-2027-03-19-connecticut-convention-center-hartford-ct": {
+      "name": "American Challenge SYC/RJCC",
+      "url": "https://member.usfencing.org/details/tournaments/12271",
+      "CDTWF": {
+        "cur": "A2",
+        "prev": "B2",
+        "at": "2026-12-23T11:22:17Z",
+        "up": true,
+        "hist": [
+          {
+            "c": "A2",
+            "at": "2026-12-23T11:22:17Z"
+          }
+        ]
+      },
+      "Y14WF": {
+        "cur": "B2",
+        "prev": "C2",
+        "at": "2026-12-23T11:22:17Z",
+        "up": true,
+        "hist": [
+          {
+            "c": "B2",
+            "at": "2026-12-23T11:22:17Z"
           }
         ]
       }

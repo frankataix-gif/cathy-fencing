@@ -4,8 +4,8 @@
       "name": "Team.K",
       "was_waitlist": true,
       "last_pos": 1,
-      "last_at": "2026-12-23T02:21:51Z",
-      "last_seen": "2026-12-22",
+      "last_at": "2026-12-23T11:23:32Z",
+      "last_seen": "2026-12-23",
       "history": [
         {
           "d": "2026-12-19",
@@ -21,6 +21,10 @@
         },
         {
           "d": "2026-12-22",
+          "p": 1
+        },
+        {
+          "d": "2026-12-23",
           "p": 1
         }
       ]
@@ -29,8 +33,8 @@
       "name": "Team.K",
       "was_waitlist": true,
       "last_pos": 4,
-      "last_at": "2026-12-23T02:21:51Z",
-      "last_seen": "2026-12-22",
+      "last_at": "2026-12-23T11:23:32Z",
+      "last_seen": "2026-12-23",
       "history": [
         {
           "d": "2026-12-19",
@@ -46,6 +50,10 @@
         },
         {
           "d": "2026-12-22",
+          "p": 4
+        },
+        {
+          "d": "2026-12-23",
           "p": 4
         }
       ]
@@ -56,8 +64,8 @@
       "name": "Elite Cup RYC/RJCC",
       "was_waitlist": true,
       "last_pos": 7,
-      "last_at": "2026-12-23T02:21:51Z",
-      "last_seen": "2026-12-22",
+      "last_at": "2026-12-23T11:23:32Z",
+      "last_seen": "2026-12-23",
       "history": [
         {
           "d": "2026-12-19",
@@ -73,6 +81,10 @@
         },
         {
           "d": "2026-12-22",
+          "p": 7
+        },
+        {
+          "d": "2026-12-23",
           "p": 7
         }
       ]
@@ -83,8 +95,8 @@
       "name": "Capitol Clash SYC/RCC & Y8",
       "was_waitlist": true,
       "last_pos": 9,
-      "last_at": "2026-12-23T02:21:51Z",
-      "last_seen": "2026-12-22",
+      "last_at": "2026-12-23T11:23:32Z",
+      "last_seen": "2026-12-23",
       "history": [
         {
           "d": "2026-12-19",
@@ -100,6 +112,10 @@
         },
         {
           "d": "2026-12-22",
+          "p": 9
+        },
+        {
+          "d": "2026-12-23",
           "p": 9
         }
       ]
@@ -161,12 +177,12 @@
     "CDTWF": {
       "name": "8th Annual Precision Invitational RYC and RJCC",
       "was_waitlist": true,
-      "last_seen": "2026-12-22"
+      "last_seen": "2026-12-23"
     },
     "JNRWF": {
       "name": "8th Annual Precision Invitational RYC and RJCC",
       "was_waitlist": true,
-      "last_seen": "2026-12-22"
+      "last_seen": "2026-12-23"
     }
   }
 }
