@@ -21727,3 +21727,17 @@ Order Total: $386.40
 
 
 ---
+
+## [其他] Cozy Gifts, Just in Time 🎁❄️ UGG up to 40% off
+
+**发件人:** Browns Shoes <browns@info.brownsshoes.com>
+**日期:** 2026-12-23T23:08:20.000Z
+**摘要:** 
+**待办:** 无
+**GmailID:** 1a2a529adcdb91e2
+
+Last chance is getting close—order your gifts and pick up in
+store before it’s too late! ⏰   BUY NOW, PICK UP IN 2 HOURS 
+( http://clicks.brownsshoes.com/ls/click?upn=u001.Mhp6JEW2xr9ulz-2FutIaHMWWnaYqMjHl-2Fa6sTRPXlW8MGCDZA3wFRKpbBSTuHk-2FtrI-2Fou-2FDcVdwzS6F1jcrNNRCop-2BtRm4hmbyO5CbKGSmEw-3DvqGt_-2F-2FN5zRB8Vr4d3tj4Ql0btEeFKc18gmZ-2F0QE8f5ip-2F3PIc1IEHpMt6oFga0R3oV60tWECT9nDmVT9RKERP09IAImC-2B2v87L4aHxEd9x0nNRdUnpsCKeMVSG48-2F-2B-2BrPqINXeE-2BW6dRlTDMe7rFa-2B7o6IbSsuL-2BVqxDCBM7r7wqsxY3oR6me
+
+---
