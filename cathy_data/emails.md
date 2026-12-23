@@ -21487,3 +21487,18 @@ online at
 my.t-mobile.com. <https://my.t-mobile.com> Please disregard if
 
 ---
+
+## [其他] Tenant's Further Formal Complaint - Apartment 1, Two Lancer Square London, W8 4AX
+
+**发件人:** Glencoe Property <management@glencoe.london>
+**日期:** 2026-12-23T15:10:09.000Z
+**摘要:** 
+**待办:** 无
+**GmailID:** 1a2a3746851db34e
+
+Dear landlord,
+Hope this email finds you well.
+We would like to bring to your attention the tenant's latest formal complaint regarding the ongoing access restrictions imposed by JAR, the building management.
+The tenant claims that her access fobs have been blocked from both the Spa facilities and the entire Basement level from the building management, including refuse disposal, bicycle storage, parking-related areas and communal passages. She is particularly unhappy that, despite raising the 
+
+---
