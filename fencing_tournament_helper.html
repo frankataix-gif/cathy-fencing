@@ -205,7 +205,8 @@
       background: #eff6ff; color: var(--primary);
     }
     .tag.cathy { background: #e2e8f0; color: #0f172a; font-weight: 600; }
-    .tag.cathy-entries { background: #fdf2f8; color: #be185d; font-weight: 600; }
+    .tag.cathy-entries { background: #fdf2f8; color: #be185d; font-weight: 600; cursor: pointer; }
+    .tag.cathy-entries:hover { filter: brightness(0.95); text-decoration: underline; }
     .spot-chip { display: inline-block; margin-left: 4px; padding: 0 4px; border-radius: 4px; font-size: 0.66rem; font-weight: 700; line-height: 1.35; vertical-align: 1px; }
     .spot-chip.spot-ok { background: #dcfce7; color: #166534; }
     .spot-chip.spot-low { background: #ffedd5; color: #c2410c; }
@@ -1232,7 +1233,7 @@
 <script>
 const DATA_UPDATED = '2026-12-23T02:09:30Z';
 // 客户端版本号：与 cathy_data/version.json 对应；只有我主动推送（代码或数据）时才变化
-const APP_VERSION = '2026-12-23T02:09:30Z';
+const APP_VERSION = '2026-12-23T06:54:39Z';
 const CATHY_SYNC_WORKER_URL = 'https://cathysync.frankataix.workers.dev/';
 const CATHY_VIDEO_WORKER_URL = 'https://cathyvideos.frankataix.workers.dev';
 // 家庭钥匙：打开「设置链接」(网址 #fk=...) 时存到本机；只存本机，不同步到 GitHub
@@ -6508,7 +6509,7 @@ function circuitLabel(c) {
           ? ` <span style="color:#15803d;font-weight:700;">↑${dif}</span>`
           : ` <span style="color:#b91c1c;font-weight:700;">↓${-dif}</span>`;
       }
-      return `<span class="tag reg-waitlist" title="${escapeHtml('等位第 ' + e.position + ' 位 · 前面 ' + (e.position - 1) + ' 人 · 排位自动同步自 USA Fencing')}">${escapeHtml((e.code || '') + ' 前面 ' + (e.position - 1) + ' 人')}${delta}</span>`;
+      return `<span class="tag reg-waitlist cathy-entries" data-id="${escapeHtml(t.id)}" data-code="${escapeHtml(String(e.code || '').toLowerCase())}" title="${escapeHtml('等位第 ' + e.position + ' 位 · 前面 ' + (e.position - 1) + ' 人 · 排位自动同步自 USA Fencing · 点击查看该组别报名名单')}">${escapeHtml((e.code || '') + ' 前面 ' + (e.position - 1) + ' 人')}${delta}</span>`;
     }).join('');
   }
   // 等位转正（waitlist -> registered）
@@ -6715,6 +6716,163 @@ function circuitLabel(c) {
     </div>`;
   }
 
+  // 赛事卡片（USA 首页与 报名/考虑/日历 共用同一套赛事信息）
+  function tournamentCardTagsHTML(t, effStatus) {
+    const ce = t.cathy_entries;
+    const diff = DIFFICULTY_LABELS[t.difficulty] || DIFFICULTY_LABELS.intermediate;
+    const cathyTag = t.cathy_recommended ? `<span class="tag cathy" title="${escapeHtml(t.recommend_reason || '')}">推荐Cathy · ${escapeHtml(t.recommend_reason || '')}</span>` : '';
+    let cathyEntriesTag = '';
+    if (ce && ce.total !== null && ce.total !== undefined) {
+      const parts = CATHY_GROUPS.filter(([lower, k, upper]) => cathyGroupPresent(ce, lower, upper))
+        .map(([lower, k, upper]) => ({ k, v: ce[lower] || 0, code: lower, upper }));
+      if (parts.length) {
+        const title = `Cathy 女花报名：Y12 ${ce.y12wf || 0} 人 · Y14 ${ce.y14wf || 0} 人 · Cadet ${ce.cdtwf || 0} 人 · Junior ${ce.jnrwf || 0} 人`;
+        const tracker = ce.tracker || {};
+        const classes = ce.classes || {};
+        cathyEntriesTag = parts.map(p => {
+          const trackerUrl = tracker[p.code];
+          const clsInfo = eventClassInfo(classes[p.upper]);
+          const clsChip = clsInfo ? `<span class="cls-chip cls-${clsInfo.letter}">${escapeHtml(clsInfo.text)}</span>` : '';
+          const clsTitle = clsInfo ? `\n级别 ${clsInfo.text}（按目前报名选手的评级和人数预估）` : '';
+          const rs = ce.rating_summary && ce.rating_summary[p.upper];
+          let rsTitle = '';
+          if (rs && rs.d) {
+            const bits = ['A', 'B', 'C', 'D', 'E', 'U'].filter(k => rs.d[k]).map(k => k + '×' + rs.d[k]).join(' ');
+            rsTitle = `\n评级分布：${bits} · 平均 ${rs.avg}（A=5 … U=0）`;
+          }
+          const sp = ce.spots && ce.spots[p.upper];
+          const spTitle = (sp && sp.open !== null && sp.open !== undefined) ? `\n剩余名额：${sp.open}${sp.open <= 0 ? '（已满，只能等位）' : ''}` : '';
+          const countTag = `<span class="tag cathy-entries" data-id="${t.id}" data-code="${p.code}" title="点击查看 ${p.k} 女花报名名单\n${title}${clsTitle}${rsTitle}${spTitle}">${p.k} 女花 ${p.v} 人${clsChip}${spotChipHTML(ce, p.upper)}</span>`;
+          const trackerTag = trackerUrl ? `<a href="${trackerUrl}" target="_blank" class="tag tracker-link" title="在 FencingTracker 打开 ${p.k} 女花">↗</a>` : '';
+          return countTag + trackerTag;
+        }).join('');
+      } else if (ce.total === 0) {
+        cathyEntriesTag = `<span class="tag cathy-entries" title="暂无 Cathy 相关女花项目报名数据">Cathy 女花 -</span>`;
+      }
+    }
+    const liveTag = t.live_url ? `<a href="${t.live_url}" target="_blank" class="tag live-results" title="打开 FencingTimeLive ${t.ftl_events ? '赛程/直播/结果' : '直播/结果'}（需登录）">直播/结果</a>` : '';
+    const ftlTag = ftlScheduleTag(t);
+    const endedTag = (t.end && t.end < vancouverISO().slice(0, 10)) ? `<span class="tag" style="background:#eef2f7;color:#64748b;">已结束</span>` : '';
+    const deadlineTag = (() => {
+      if (!(t.entry_deadline || t.late_entry_deadline) || !(effStatus === 'open' || effStatus === 'late')) return '';
+      const isLate = effStatus === 'late';
+      const dl = isLate ? (t.late_entry_deadline || t.entry_deadline) : (t.entry_deadline || t.late_entry_deadline);
+      const days = daysUntilDate(dl);
+      let suffix = '';
+      if (days !== null) suffix = days <= 0 ? '（今天截止）' : `（还剩 ${days} 天）`;
+      const urgent = days !== null && days <= 3;
+      const style = urgent ? 'background:#fee2e2;color:#b91c1c;' : 'background:#eff6ff;color:#1d4ed8;';
+      return `<span class="tag" style="${style}" title="USA Fencing 页面报名截止日（太平洋时间）">${isLate ? 'Late 截止' : '报名截止'} ${escapeHtml(dl)}${suffix}</span>`;
+    })();
+    return [
+      waitlistPosTagsHTML(t),
+      promotedTagsHTML(t),
+      endedTag,
+      cathyTag,
+      deadlineTag,
+      spotsTagsHTML(t, effStatus),
+      upgradeTagsHTML(t),
+      cathyEntriesTag,
+      liveTag,
+      ftlTag,
+      `<span class="tag ${diff.class || ''}">${diff.text}</span>`,
+      `<span class="tag">Region ${escapeHtml(t.region || '')}</span>`,
+      `<span class="tag">${(t.circuits || []).map(circuitLabel).join(', ')}</span>`,
+      `<span class="tag">${(t.age_groups || []).join(', ')}</span>`,
+      `<span class="tag">${SIZE_LABELS[t.size] || t.size || ''}</span>`
+    ].filter(Boolean).join('\n          ');
+  }
+
+  function buildTournamentCardElement(t, opts) {
+    opts = opts || {};
+    const card = document.createElement('div');
+    card.className = 'card';
+    card.dataset.tid = t.id;
+    const effStatus = effectiveStatus(t);
+    const st = STATUS_LABELS[effStatus] || STATUS_LABELS.not_yet_open;
+    const cd = scheduleCountdown({ date: t.start, end: t.end });
+    let travelText = '';
+    if (t.distance_km !== undefined && t.distance_km !== null) {
+      if (t.distance_km <= 500) {
+        const hours = Math.max(0.5, Math.round(t.distance_km / 50) / 2);
+        const hText = hours === Math.floor(hours) ? hours + '小时' : hours.toFixed(1) + '小时';
+        travelText = `开车约 ${hText}`;
+      } else {
+        const hours = Math.max(1, Math.round(t.distance_km / 800));
+        travelText = `飞机约 ${hours} 小时`;
+      }
+    }
+    const tournamentMapUrl = makeMapUrl(t);
+    const closedStyle = effStatus === 'closed' ? 'opacity:0.65;' : '';
+    const regTracked = t.reg_status === 'registered' || t.reg_status === 'waitlist';
+    const considered = !regTracked && isConsidered(t.id);
+    const badge = (bg, text) => `<span style="display:inline-flex; align-items:center; gap:4px; background:${bg}; color:#fff; font-weight:800; font-size:0.95rem; padding:4px 12px; border-radius:999px; white-space:nowrap;">${text}</span>`;
+    const viewStatus = opts.viewStatus;
+    const shownRegistered = viewStatus ? viewStatus === 'registered' : t.reg_status === 'registered';
+    const shownWaitlist = viewStatus ? viewStatus === 'waitlist' : t.reg_status === 'waitlist';
+    let decisionBadge = '';
+    if (shownRegistered) decisionBadge = badge('#16a34a', '✅ 已报名');
+    else if (shownWaitlist) decisionBadge = badge('#d97706', '⏳ 等位中');
+    else if (considered) decisionBadge = badge('#f59e0b', '🤔 考虑中');
+    const decisionAccent = shownRegistered ? '#16a34a' : ((shownWaitlist || considered) ? '#f59e0b' : '');
+    if (decisionAccent) card.style.boxShadow = 'inset 5px 0 0 ' + decisionAccent;
+    const metaLine = `<div style="display:flex; justify-content:space-between; align-items:flex-start; gap:12px; flex-wrap:wrap; color:var(--gray); font-size:0.8rem; margin-top:6px;">
+          <div>${formatDate(t.start, t.end)} · ${escapeHtml(t.city || '')}, ${escapeHtml(t.state || '')}</div>
+          <div style="white-space:nowrap;">~${t.distance_km}km${travelText ? ' · ' + travelText : ''}</div>
+        </div>`;
+    const cdHtml = opts.showCountdown ? `<span class="schedule-countdown ${cd.class}">${cd.text}</span>` : '';
+    card.innerHTML = `
+        <div class="card-header" style="align-items:center; gap:10px;">
+          <div style="display:flex; align-items:center; gap:10px; flex-wrap:wrap; min-width:0;">
+            ${decisionBadge}
+            <div class="card-title" style="${closedStyle}">${escapeHtml(t.name)}</div>
+          </div>
+          <div style="display:flex; align-items:center; gap:8px; flex-wrap:wrap;">${cdHtml}<span class="status ${st.class}">${st.text}</span></div>
+        </div>
+        ${metaLine}
+        <div class="tags" style="margin-top:10px;">
+          ${tournamentCardTagsHTML(t, effStatus)}
+        </div>
+        <div class="details" style="${closedStyle}">
+          <div style="display:flex; gap:8px; flex-wrap:wrap;">
+            ${t.url ? `<a href="${escapeHtml(t.url)}" target="_blank" class="btn" style="display:inline-block;">USA Fencing 赛事页</a>` : ''}
+            <a href="${tournamentMapUrl}" target="_blank" class="btn" style="display:inline-block;">地图</a>
+            <a href="${chatGptUrlForTournament(t)}" target="_blank" rel="noopener" class="btn secondary" style="display:inline-block;">💬 问 ChatGPT</a>
+            <button class="btn secondary travel-plan-btn" data-id="${escapeHtml(t.id)}" style="display:inline-block;">🧳 旅行方案</button>
+            ${regTracked ? '' : `<button class="btn ${considered ? '' : 'secondary'} consider-btn" data-id="${escapeHtml(t.id)}" style="display:inline-block;" title="感兴趣、还在考虑要不要报名 → 归类到「报名 → 考虑」">${considered ? '✓ 已考虑' : '🤔 考虑'}</button>`}
+            ${opts.considerList ? `<button class="btn secondary consider-remove-btn" data-id="${escapeHtml(t.id)}" style="display:inline-block;">取消考虑</button>` : ''}
+          </div>
+          <div style="margin-top:8px; font-size:0.8rem; color:var(--gray);">
+            报名状态由 USA Fencing 账号自动同步${t.reg_status === 'registered' ? '：已报名' + (myRegWaitlistDetail(t) ? '（等位：' + escapeHtml(myRegWaitlistDetail(t)) + '）' : '') : t.reg_status === 'waitlist' ? '：' + escapeHtml(myRegStatusSummary(t)) + (myRegWaitlistDetail(t) ? '（' + escapeHtml(myRegWaitlistDetail(t)) + '）' : '') : '：未报名'}
+          </div>
+          ${ftlScheduleDetail(t)}
+          <div style="margin-top:8px; display:flex; align-items:center; gap:6px; flex-wrap:wrap;">
+            <span style="font-size:0.85rem;">📹 视频：</span>
+            ${videos.filter(v => v.tournamentId === t.id).map(v => `<a href="${escapeHtml(v.url)}" target="_blank" class="tag" title="${escapeHtml(v.name)}${v.type === 'youtube' ? ' · YouTube' : ''}">${v.type === 'youtube' ? '▶' : '🎬'} ${escapeHtml(v.name.length > 20 ? v.name.slice(0, 20) + '…' : v.name)}</a>`).join('')}
+            <button class="btn secondary video-add-btn" data-id="${t.id}" style="font-size:0.8rem; padding:3px 10px;">+上传</button>
+          </div>
+        </div>
+      `;
+    card.addEventListener('click', () => card.classList.toggle('expanded'));
+    const vbtn = card.querySelector('.video-add-btn');
+    if (vbtn) vbtn.addEventListener('click', (e) => { e.stopPropagation(); pickAndUploadVideo(t.id, vbtn); });
+    const tbtn = card.querySelector('.travel-plan-btn');
+    if (tbtn) tbtn.addEventListener('click', (e) => { e.stopPropagation(); openTravelPlan(t.id); });
+    const conbtn = card.querySelector('.consider-btn');
+    if (conbtn) conbtn.addEventListener('click', (e) => {
+      e.stopPropagation();
+      setConsidered(t.id, !isConsidered(t.id));
+      if (typeof opts.refresh === 'function') opts.refresh(); else renderResults();
+    });
+    const rmbtn = card.querySelector('.consider-remove-btn');
+    if (rmbtn) rmbtn.addEventListener('click', (e) => {
+      e.stopPropagation();
+      setConsidered(t.id, false);
+      if (typeof opts.refresh === 'function') opts.refresh(); else renderConsiderList();
+    });
+    return { card, accent: decisionAccent };
+  }
+
   function renderResults() {
     const regOrder = { 'registered': 0, 'waitlist': 1 };
     applyRegistrations();
@@ -6748,148 +6906,7 @@ function circuitLabel(c) {
     if (!list.length) { c.innerHTML = '<div class="empty-state">没有符合条件的赛事<br>No matches</div>'; renderPagination(0, 1); return; }
 
     pageList.forEach(t => {
-      const card = document.createElement('div');
-      card.className = 'card';
-      const effStatus = effectiveStatus(t);
-      const st = STATUS_LABELS[effStatus] || STATUS_LABELS.not_yet_open;
-      const diff = DIFFICULTY_LABELS[t.difficulty] || DIFFICULTY_LABELS.intermediate;
-      const cathyTag = t.cathy_recommended ? `<span class="tag cathy" title="${t.recommend_reason}">推荐Cathy · ${t.recommend_reason}</span>` : '';
-      const ce = t.cathy_entries;
-      let cathyEntriesTag = '';
-      if (ce && ce.total !== null && ce.total !== undefined) {
-        const parts = CATHY_GROUPS.filter(([lower, k, upper]) => cathyGroupPresent(ce, lower, upper))
-          .map(([lower, k, upper]) => ({ k, v: ce[lower] || 0, code: lower, upper }));
-        if (parts.length) {
-          const title = `Cathy 女花报名：Y12 ${ce.y12wf || 0} 人 · Y14 ${ce.y14wf || 0} 人 · Cadet ${ce.cdtwf || 0} 人 · Junior ${ce.jnrwf || 0} 人`;
-          const tracker = ce.tracker || {};
-          const classes = ce.classes || {};
-          cathyEntriesTag = parts.map(p => {
-            const trackerUrl = tracker[p.code];
-            const clsInfo = eventClassInfo(classes[p.upper]);
-            const clsChip = clsInfo ? `<span class="cls-chip cls-${clsInfo.letter}">${escapeHtml(clsInfo.text)}</span>` : '';
-            const clsTitle = clsInfo ? `\n级别 ${clsInfo.text}（按目前报名选手的评级和人数预估）` : '';
-            const rs = ce.rating_summary && ce.rating_summary[p.upper];
-            let rsTitle = '';
-            if (rs && rs.d) {
-              const bits = ['A', 'B', 'C', 'D', 'E', 'U'].filter(k => rs.d[k]).map(k => k + '×' + rs.d[k]).join(' ');
-              rsTitle = `\n评级分布：${bits} · 平均 ${rs.avg}（A=5 … U=0）`;
-            }
-            const sp = ce.spots && ce.spots[p.upper];
-            const spTitle = (sp && sp.open !== null && sp.open !== undefined) ? `\n剩余名额：${sp.open}${sp.open <= 0 ? '（已满，只能等位）' : ''}` : '';
-            const countTag = `<span class="tag cathy-entries" data-id="${t.id}" data-code="${p.code}" title="点击查看 ${p.k} 女花报名名单\n${title}${clsTitle}${rsTitle}${spTitle}">${p.k} 女花 ${p.v} 人${clsChip}${spotChipHTML(ce, p.upper)}</span>`;
-            const trackerTag = trackerUrl ? `<a href="${trackerUrl}" target="_blank" class="tag tracker-link" title="在 FencingTracker 打开 ${p.k} 女花">↗</a>` : '';
-            return countTag + trackerTag;
-          }).join('');
-        } else if (ce.total === 0) {
-          cathyEntriesTag = `<span class="tag cathy-entries" title="暂无 Cathy 相关女花项目报名数据">Cathy 女花 -</span>`;
-        }
-      }
-      const regWaitDetail = myRegWaitlistDetail(t);
-      const regTag = t.reg_status === 'registered' ? `<span class="tag reg-registered" style="font-weight:700;" title="${escapeHtml('自动同步自 USA Fencing 账号' + (regWaitDetail ? ' · 等位：' + regWaitDetail : ''))}">✅ 已报名</span>` : t.reg_status === 'waitlist' ? `<span class="tag reg-waitlist" style="font-weight:700;" title="${escapeHtml(regWaitDetail || '自动同步自 USA Fencing 账号')}">${escapeHtml(myRegStatusSummary(t))}</span>` : '';
-      const liveTag = t.live_url ? `<a href="${t.live_url}" target="_blank" class="tag live-results" title="打开 FencingTimeLive ${t.ftl_events ? '赛程/直播/结果' : '直播/结果'}（需登录）">直播/结果</a>` : '';
-      const ftlTag = ftlScheduleTag(t);
-      const endedTag = (t.end && t.end < vancouverISO().slice(0, 10)) ? `<span class="tag" style="background:#eef2f7;color:#64748b;">已结束</span>` : '';
-      let travelText = '';
-      if (t.distance_km !== undefined && t.distance_km !== null) {
-        if (t.distance_km <= 500) {
-          const hours = Math.max(0.5, Math.round(t.distance_km / 50) / 2);
-          const hText = hours === Math.floor(hours) ? hours + '小时' : hours.toFixed(1) + '小时';
-          travelText = `开车约 ${hText}`;
-        } else {
-          const hours = Math.max(1, Math.round(t.distance_km / 800));
-          travelText = `飞机约 ${hours} 小时`;
-        }
-      }
-      const tournamentMapUrl = makeMapUrl(t);
-      const deadlineTag = (() => {
-        if (!(t.entry_deadline || t.late_entry_deadline) || !(effStatus === 'open' || effStatus === 'late')) return '';
-        const isLate = effStatus === 'late';
-        const dl = isLate ? (t.late_entry_deadline || t.entry_deadline) : (t.entry_deadline || t.late_entry_deadline);
-        const days = daysUntilDate(dl);
-        let suffix = '';
-        if (days !== null) suffix = days <= 0 ? '（今天截止）' : `（还剩 ${days} 天）`;
-        const urgent = days !== null && days <= 3;
-        const style = urgent ? 'background:#fee2e2;color:#b91c1c;' : 'background:#eff6ff;color:#1d4ed8;';
-        return `<span class="tag" style="${style}" title="USA Fencing 页面报名截止日（太平洋时间）">${isLate ? 'Late 截止' : '报名截止'} ${escapeHtml(dl)}${suffix}</span>`;
-      })();
-      const spotsTag = spotsTagsHTML(t, effStatus);
-      const upgradeTag = upgradeTagsHTML(t);
-      const waitPosTag = waitlistPosTagsHTML(t);
-      const promotedTag = promotedTagsHTML(t);
-      const closedStyle = effStatus === 'closed' ? 'opacity:0.65;' : '';
-      const regTracked = t.reg_status === 'registered' || t.reg_status === 'waitlist';
-      const considered = !regTracked && isConsidered(t.id);
-      const decisionBadge = t.reg_status === 'registered'
-        ? '<span style="display:inline-flex; align-items:center; gap:4px; background:#16a34a; color:#fff; font-weight:800; font-size:0.95rem; padding:4px 12px; border-radius:999px; white-space:nowrap;">✅ 已报名</span>'
-        : t.reg_status === 'waitlist'
-          ? '<span style="display:inline-flex; align-items:center; gap:4px; background:#d97706; color:#fff; font-weight:800; font-size:0.95rem; padding:4px 12px; border-radius:999px; white-space:nowrap;">⏳ 等位中</span>'
-          : considered
-            ? '<span style="display:inline-flex; align-items:center; gap:4px; background:#f59e0b; color:#fff; font-weight:800; font-size:0.95rem; padding:4px 12px; border-radius:999px; white-space:nowrap;">🤔 考虑中</span>'
-            : '';
-      const decisionAccent = t.reg_status === 'registered' ? '#16a34a' : (regTracked || considered ? '#f59e0b' : '');
-      if (decisionAccent) card.style.boxShadow = 'inset 5px 0 0 ' + decisionAccent;
-      const metaLine = `<div style="display:flex; justify-content:space-between; align-items:flex-start; gap:12px; flex-wrap:wrap; color:var(--gray); font-size:0.8rem; margin-top:6px;">
-          <div>${formatDate(t.start, t.end)} · ${t.city}, ${t.state}</div>
-          <div style="white-space:nowrap;">~${t.distance_km}km${travelText ? ' · ' + travelText : ''}</div>
-        </div>`;
-
-      card.innerHTML = `
-        <div class="card-header" style="align-items:center; gap:10px;">
-          <div style="display:flex; align-items:center; gap:10px; flex-wrap:wrap; min-width:0;">
-            ${decisionBadge}
-            <div class="card-title" style="${closedStyle}">${escapeHtml(t.name)}</div>
-          </div>
-          <span class="status ${st.class}">${st.text}</span>
-        </div>
-        ${metaLine}
-        <div class="tags" style="margin-top:10px;">
-          ${waitPosTag}
-          ${promotedTag}
-          ${endedTag}
-          ${cathyTag}
-          ${deadlineTag}
-          ${spotsTag}
-          ${upgradeTag}
-          ${cathyEntriesTag}
-          ${liveTag}
-          ${ftlTag}
-          <span class="tag ${diff.class || ''}">${diff.text}</span>
-          <span class="tag">Region ${t.region}</span>
-          <span class="tag">${(t.circuits || []).map(circuitLabel).join(', ')}</span>
-          <span class="tag">${(t.age_groups || []).join(', ')}</span>
-          <span class="tag">${SIZE_LABELS[t.size] || t.size || ''}</span>
-        </div>
-        <div class="details" style="${closedStyle}">
-          <div style="display:flex; gap:8px; flex-wrap:wrap;">
-            ${t.url ? `<a href="${escapeHtml(t.url)}" target="_blank" class="btn" style="display:inline-block;">USA Fencing 赛事页</a>` : ''}
-            <a href="${tournamentMapUrl}" target="_blank" class="btn" style="display:inline-block;">地图</a>
-            <a href="${chatGptUrlForTournament(t)}" target="_blank" rel="noopener" class="btn secondary" style="display:inline-block;">💬 问 ChatGPT</a>
-            <button class="btn secondary travel-plan-btn" data-id="${escapeHtml(t.id)}" style="display:inline-block;">🧳 旅行方案</button>
-            ${regTracked ? '' : `<button class="btn ${considered ? '' : 'secondary'} consider-btn" data-id="${escapeHtml(t.id)}" style="display:inline-block;" title="感兴趣、还在考虑要不要报名 → 归类到「报名 → 考虑」">${considered ? '✓ 已考虑' : '🤔 考虑'}</button>`}
-          </div>
-          <div style="margin-top:8px; font-size:0.8rem; color:var(--gray);">
-            报名状态由 USA Fencing 账号自动同步${t.reg_status === 'registered' ? '：已报名' + (myRegWaitlistDetail(t) ? '（等位：' + escapeHtml(myRegWaitlistDetail(t)) + '）' : '') : t.reg_status === 'waitlist' ? '：' + escapeHtml(myRegStatusSummary(t)) + (myRegWaitlistDetail(t) ? '（' + escapeHtml(myRegWaitlistDetail(t)) + '）' : '') : '：未报名'}
-          </div>
-          ${ftlScheduleDetail(t)}
-          <div style="margin-top:8px; display:flex; align-items:center; gap:6px; flex-wrap:wrap;">
-            <span style="font-size:0.85rem;">📹 视频：</span>
-            ${videos.filter(v => v.tournamentId === t.id).map(v => `<a href="${escapeHtml(v.url)}" target="_blank" class="tag" title="${escapeHtml(v.name)}${v.type === 'youtube' ? ' · YouTube' : ''}">${v.type === 'youtube' ? '▶' : '🎬'} ${escapeHtml(v.name.length > 20 ? v.name.slice(0, 20) + '…' : v.name)}</a>`).join('')}
-            <button class="btn secondary video-add-btn" data-id="${t.id}" style="font-size:0.8rem; padding:3px 10px;">+上传</button>
-          </div>
-        </div>
-      `;
-      card.addEventListener('click', () => card.classList.toggle('expanded'));
-      const vbtn = card.querySelector('.video-add-btn');
-      if (vbtn) vbtn.addEventListener('click', (e) => { e.stopPropagation(); pickAndUploadVideo(t.id, vbtn); });
-      const tbtn = card.querySelector('.travel-plan-btn');
-      if (tbtn) tbtn.addEventListener('click', (e) => { e.stopPropagation(); openTravelPlan(t.id); });
-      const conbtn = card.querySelector('.consider-btn');
-      if (conbtn) conbtn.addEventListener('click', (e) => {
-        e.stopPropagation();
-        setConsidered(t.id, !isConsidered(t.id));
-        renderResults();
-      });
-      c.appendChild(card);
+      c.appendChild(buildTournamentCardElement(t).card);
     });
     renderPagination(list.length, totalPages);
     if (map && mapViewActive()) updateMapMarkers();
@@ -8951,6 +8968,10 @@ ${qaRows || '（暂无）'}
       if (e.mapUrl) html += `<a href="${escapeHtml(e.mapUrl)}" target="_blank" class="btn" style="padding:4px 10px; font-size:0.8rem; text-decoration:none;">地图</a>`;
       html += '</div>';
     }
+    if (typeof e.id === 'string' && e.id.startsWith('t_')) {
+      const trn = TOURNAMENTS.find(x => x.id === e.id.slice(2));
+      if (trn) html += `<div class="tags" style="margin-top:8px;">${tournamentCardTagsHTML(trn, effectiveStatus(trn))}</div>`;
+    }
     html += '</div>';
     return html;
   }
@@ -9019,50 +9040,6 @@ ${qaRows || '（暂无）'}
   // ---------- 报名：Waitlist / 已报名 列表 ----------
   let showPastReg = { waitlist: false, registered: false };
 
-  function renderRegTournamentItem(t, viewStatus) {
-    const isWait = (viewStatus || t.reg_status) === 'waitlist';
-    const borderClass = isWait ? 'schedule-color-waitlist' : 'schedule-color-competition';
-    const cd = scheduleCountdown({ date: t.start, end: t.end });
-    const ce = t.cathy_entries || {};
-    const classes = ce.classes || {};
-    const parts = CATHY_GROUPS.filter(([lower, k, upper]) => cathyGroupPresent(ce, lower, upper))
-      .map(([lower, k, upper]) => [k, ce[lower] || 0, upper, lower]);
-    const entriesHtml = parts.map(([k, v, code, lower]) => {
-      const ci = eventClassInfo(classes[code]);
-      const chip = ci ? ` <span class="cls-chip cls-${ci.letter}">${escapeHtml(ci.text)}</span>` : '';
-      return `<span class="tag cathy-entries" data-id="${escapeHtml(t.id)}" data-code="${lower}" title="点开看 ${k} 女花参赛名单">${k} 女花 ${v} 人${chip}${spotChipHTML(ce, code)}</span>`;
-    }).join(' ');
-    const loc = [t.city, t.state].filter(Boolean).join(', ');
-    const dateText = t.end && t.end !== t.start ? `${t.start} ~ ${t.end}` : (t.start || '');
-    const circuits = (t.circuits || []).map(circuitLabel).join('/');
-    let html = `<div class="schedule-list-item ${borderClass}">`;
-    html += `<div class="title" style="display:flex; align-items:center; justify-content:space-between; gap:8px; flex-wrap:wrap;"><span style="display:flex; align-items:center; gap:6px;">${scheduleTypeDot(isWait ? 'waitlist' : 'competition')} ${escapeHtml(t.name)}</span><span class="schedule-countdown ${cd.class}">${cd.text}</span></div>`;
-    html += `<div class="meta">${isWait ? '等位中' : '已报名'} · ${dateText}${circuits ? ' · ' + escapeHtml(circuits) : ''}${loc ? ' · ' + escapeHtml(loc) : ''}</div>`;
-    const evSummary = myRegEventsSummary(t);
-    if (evSummary && (isWait ? myRegEventsOf(t, 'registered').length : myRegEventsOf(t, 'waitlist').length)) {
-      html += `<div class="meta" style="margin-top:2px; color:#6b7280;">项目状态：${escapeHtml(evSummary)}</div>`;
-    }
-    if (isWait) {
-      const posHtml = waitlistPosTagsHTML(t);
-      if (posHtml) html += `<div style="margin-top:6px; display:flex; gap:6px; flex-wrap:wrap;">${posHtml}${promotedTagsHTML(t)}</div>`;
-    } else {
-      const posHtml = waitlistPosTagsHTML(t);
-      if (posHtml) html += `<div style="margin-top:6px; display:flex; gap:6px; flex-wrap:wrap;">${posHtml}</div>`;
-      const promotedHtml = promotedTagsHTML(t);
-      if (promotedHtml) html += `<div style="margin-top:6px; display:flex; gap:6px; flex-wrap:wrap;">${promotedHtml}</div>`;
-    }
-    if (entriesHtml) html += `<div style="margin-top:6px; display:flex; gap:6px; flex-wrap:wrap;">${entriesHtml}${upgradeTagsHTML(t)}${spotsTagsHTML(t, effectiveStatus(t))}</div>`;
-    html += `<div style="margin-top:8px; display:flex; gap:8px; flex-wrap:wrap; align-items:center;">`;
-    if (t.url) html += `<a href="${escapeHtml(t.url)}" target="_blank" rel="noopener" class="btn" style="padding:4px 10px; font-size:0.8rem; text-decoration:none;">USA Fencing 页面</a>`;
-    html += `<a href="${makeMapUrl(t)}" target="_blank" rel="noopener" class="btn secondary" style="padding:4px 10px; font-size:0.8rem; text-decoration:none;">地图</a>`;
-    html += `<button class="btn secondary travel-plan-btn" data-id="${escapeHtml(t.id)}" style="padding:4px 10px; font-size:0.8rem;">🧳 旅行方案</button>`;
-    html += `<a href="${chatGptUrlForTournament(t)}" target="_blank" rel="noopener" class="btn secondary" style="padding:4px 10px; font-size:0.8rem; text-decoration:none;">💬 问 ChatGPT</a>`;
-    if (t.live_url) html += `<a href="${escapeHtml(t.live_url)}" target="_blank" rel="noopener" class="btn secondary" style="padding:4px 10px; font-size:0.8rem; text-decoration:none;">直播/结果</a>`;
-    html += `<span style="font-size:0.75rem; color:#9ca3af; margin-left:auto;">状态自动同步</span>`;
-    html += `</div></div>`;
-    return html;
-  }
-
   function renderRegList(status) {
     const isWait = status === 'waitlist';
     const listEl = document.getElementById(isWait ? 'waitlist-list' : 'registered-list');
@@ -9074,61 +9051,50 @@ ${qaRows || '（暂无）'}
     const active = all.filter(t => (t.end || t.start || '') >= today).sort((a, b) => (a.start || '').localeCompare(b.start || ''));
     const past = all.filter(t => (t.end || t.start || '') < today).sort((a, b) => (b.start || '').localeCompare(a.start || ''));
     if (countEl) countEl.textContent = `进行中 ${active.length} 场` + (past.length ? ` · 已结束 ${past.length} 场` : '');
+    listEl.innerHTML = '';
     if (!all.length) {
-      listEl.innerHTML = `<div class="empty-state">${isWait ? '目前没有 Waitlist 中的赛事<br>报名状态由 USA Fencing 账号自动同步' : '目前没有已报名的赛事<br>报名状态由 USA Fencing 账号自动同步'}</div>`;
+      listEl.innerHTML = `<div class="empty-state">${isWait ? '目前没有在 Waitlist 中的赛事<br>报名状态由 USA Fencing 账号自动同步' : '目前没有已报名的赛事<br>报名状态由 USA Fencing 账号自动同步'}</div>`;
       return;
     }
-    let html = active.length ? active.map(t => renderRegTournamentItem(t, status)).join('') : `<div class="empty-state">${isWait ? '没有进行中的 Waitlist 赛事' : '没有进行中的已报名赛事'}</div>`;
-    if (past.length) {
-      html += `<div style="margin-top:12px;"><button class="btn secondary" id="reglist-past-toggle-${status}" style="padding:4px 12px; font-size:0.8rem;">${showPastReg[status] ? '隐藏' : '显示'}已结束 (${past.length})</button></div>`;
-      if (showPastReg[status]) html += '<div style="margin-top:8px;">' + past.map(t => renderRegTournamentItem(t, status)).join('') + '</div>';
+    const makeCard = (t) => buildTournamentCardElement(t, {
+      viewStatus: status,
+      showCountdown: true,
+      refresh: () => renderRegLists()
+    }).card;
+    if (active.length) active.forEach(t => listEl.appendChild(makeCard(t)));
+    else {
+      const d = document.createElement('div');
+      d.className = 'empty-state';
+      d.textContent = isWait ? '没有进行中的 Waitlist 赛事' : '没有进行中的已报名赛事';
+      listEl.appendChild(d);
     }
-    listEl.innerHTML = html;
-    listEl.querySelectorAll('.travel-plan-btn').forEach(btn => {
-      btn.addEventListener('click', () => openTravelPlan(btn.dataset.id));
-    });
-    const toggleBtn = document.getElementById('reglist-past-toggle-' + status);
-    if (toggleBtn) toggleBtn.addEventListener('click', () => {
-      showPastReg[status] = !showPastReg[status];
-      renderRegList(status);
-    });
+    if (past.length) {
+      const wrap = document.createElement('div');
+      wrap.style.marginTop = '12px';
+      const toggleBtn = document.createElement('button');
+      toggleBtn.className = 'btn secondary';
+      toggleBtn.id = 'reglist-past-toggle-' + status;
+      toggleBtn.style.cssText = 'padding:4px 12px; font-size:0.8rem;';
+      toggleBtn.textContent = (showPastReg[status] ? '隐藏' : '显示') + `已结束 (${past.length})`;
+      toggleBtn.addEventListener('click', () => {
+        showPastReg[status] = !showPastReg[status];
+        renderRegList(status);
+      });
+      wrap.appendChild(toggleBtn);
+      listEl.appendChild(wrap);
+      if (showPastReg[status]) {
+        const pastWrap = document.createElement('div');
+        pastWrap.style.marginTop = '8px';
+        past.forEach(t => pastWrap.appendChild(makeCard(t)));
+        listEl.appendChild(pastWrap);
+      }
+    }
   }
 
   // 报名 → 考虑：感兴趣、还在考虑要不要报名的赛事
   function considerTournaments() {
     applyRegistrations();
     return TOURNAMENTS.filter(t => isConsidered(t.id) && !isTrackedRegStatus(t.reg_status));
-  }
-
-  function renderConsiderTournamentItem(t) {
-    const cd = scheduleCountdown({ date: t.start, end: t.end });
-    const loc = [t.city, t.state].filter(Boolean).join(', ');
-    const dateText = t.end && t.end !== t.start ? `${t.start} ~ ${t.end}` : (t.start || '');
-    const circuits = (t.circuits || []).map(circuitLabel).join('/');
-    const effStatus = effectiveStatus(t);
-    const dl = effStatus === 'late' ? (t.late_entry_deadline || t.entry_deadline) : (t.entry_deadline || t.late_entry_deadline);
-    const deadlineTag = (dl && (effStatus === 'open' || effStatus === 'late'))
-      ? `<span class="tag" style="background:#eff6ff;color:#1d4ed8;" title="USA Fencing 报名截止日（太平洋时间）">${effStatus === 'late' ? 'Late 截止' : '报名截止'} ${escapeHtml(dl)}</span>`
-      : '';
-    const ce = t.cathy_entries || {};
-    const classes = ce.classes || {};
-    const entriesHtml = CATHY_GROUPS.filter(([lower, k, upper]) => cathyGroupPresent(ce, lower, upper)).map(([lower, k, upper]) => {
-      const ci = eventClassInfo(classes[upper]);
-      const chip = ci ? ` <span class="cls-chip cls-${ci.letter}">${escapeHtml(ci.text)}</span>` : '';
-      return `<span class="tag cathy-entries" data-id="${escapeHtml(t.id)}" data-code="${lower}" title="点开看 ${k} 女花参赛名单">${k} 女花 ${ce[lower] || 0} 人${chip}${spotChipHTML(ce, upper)}</span>`;
-    }).join(' ');
-    let html = `<div class="schedule-list-item schedule-color-competition">`;
-    html += `<div class="title" style="display:flex; align-items:center; justify-content:space-between; gap:8px; flex-wrap:wrap;"><span>🤔 ${escapeHtml(t.name)}</span><span class="schedule-countdown ${cd.class}">${cd.text}</span></div>`;
-    html += `<div class="meta">${dateText}${circuits ? ' · ' + escapeHtml(circuits) : ''}${loc ? ' · ' + escapeHtml(loc) : ''}</div>`;
-    if (deadlineTag || entriesHtml) html += `<div style="margin-top:6px; display:flex; gap:6px; flex-wrap:wrap;">${deadlineTag}${entriesHtml}</div>`;
-    html += `<div style="margin-top:8px; display:flex; gap:8px; flex-wrap:wrap; align-items:center;">`;
-    if (t.url) html += `<a href="${escapeHtml(t.url)}" target="_blank" rel="noopener" class="btn" style="padding:4px 10px; font-size:0.8rem; text-decoration:none;">USA Fencing 页面</a>`;
-    html += `<a href="${makeMapUrl(t)}" target="_blank" rel="noopener" class="btn secondary" style="padding:4px 10px; font-size:0.8rem; text-decoration:none;">地图</a>`;
-    html += `<button class="btn secondary travel-plan-btn" data-id="${escapeHtml(t.id)}" style="padding:4px 10px; font-size:0.8rem;">🧳 旅行方案</button>`;
-    html += `<a href="${chatGptUrlForTournament(t)}" target="_blank" rel="noopener" class="btn secondary" style="padding:4px 10px; font-size:0.8rem; text-decoration:none;">💬 问 ChatGPT</a>`;
-    html += `<button class="btn secondary consider-remove-btn" data-id="${escapeHtml(t.id)}" style="padding:4px 10px; font-size:0.8rem;">取消考虑</button>`;
-    html += `</div></div>`;
-    return html;
   }
 
   function renderConsiderList() {
@@ -9140,21 +9106,30 @@ ${qaRows || '（暂无）'}
     const active = all.filter(t => (t.end || t.start || '') >= today).sort((a, b) => (a.start || '').localeCompare(b.start || ''));
     const past = all.filter(t => (t.end || t.start || '') < today).sort((a, b) => (b.start || '').localeCompare(a.start || ''));
     if (countEl) countEl.textContent = `考虑中 ${active.length} 场` + (past.length ? ` · 已结束 ${past.length} 场` : '');
+    listEl.innerHTML = '';
     if (!all.length) {
       listEl.innerHTML = `<div class="empty-state">还没有在考虑的赛事<br>去「USA」页点「🤔 考虑」把感兴趣的比赛归类到这里</div>`;
       return;
     }
-    let html = active.length ? active.map(renderConsiderTournamentItem).join('') : `<div class="empty-state">没有进行中的考虑中赛事</div>`;
-    if (past.length) {
-      html += `<div class="schedule-group-head ended">已结束 <span class="cnt">${past.length} 场</span></div>` + past.map(renderConsiderTournamentItem).join('');
+    const makeCard = (t) => buildTournamentCardElement(t, {
+      considerList: true,
+      showCountdown: true,
+      refresh: () => { renderConsiderList(); if (typeof renderResults === 'function') renderResults(); }
+    }).card;
+    if (active.length) active.forEach(t => listEl.appendChild(makeCard(t)));
+    else {
+      const d = document.createElement('div');
+      d.className = 'empty-state';
+      d.textContent = '没有进行中的考虑中赛事';
+      listEl.appendChild(d);
     }
-    listEl.innerHTML = html;
-    listEl.querySelectorAll('.travel-plan-btn').forEach(btn => {
-      btn.addEventListener('click', () => openTravelPlan(btn.dataset.id));
-    });
-    listEl.querySelectorAll('.consider-remove-btn').forEach(btn => {
-      btn.addEventListener('click', () => { setConsidered(btn.dataset.id, false); renderConsiderList(); });
-    });
+    if (past.length) {
+      const head = document.createElement('div');
+      head.className = 'schedule-group-head ended';
+      head.innerHTML = `已结束 <span class="cnt">${past.length} 场</span>`;
+      listEl.appendChild(head);
+      past.forEach(t => listEl.appendChild(makeCard(t)));
+    }
   }
 
   function renderRegLists() {
