@@ -21502,3 +21502,31 @@ We would like to bring to your attention the tenant's latest formal complaint re
 The tenant claims that her access fobs have been blocked from both the Spa facilities and the entire Basement level from the building management, including refuse disposal, bicycle storage, parking-related areas and communal passages. She is particularly unhappy that, despite raising the 
 
 ---
+
+## [其他] Re: Tenant's Further Formal Complaint - Apartment 1, Two Lancer Square London, W8 4AX
+
+**发件人:** natalie <nataliewu100@gmail.com>
+**日期:** 2026-12-23T15:12:20.000Z
+**摘要:** 
+**待办:** 无
+**方向:** 发出
+**GmailID:** 1a2a3746851db34e
+
+--- Option 1 — "Redirect to Frank" ---
+
+Hi,
+
+Thanks for bringing this to our attention. Please loop in Frank (frankataix@gmail.com) directly on this matter so he can review the tenant's claims and discuss the next steps with you.
+
+In the meantime, please do not agree to any rent reductions or compensation claims while we investigate the building management's restrictions with JAR.
+
+Best,
+Natalie
+
+--- Option 2 — "Escalate with JAR" ---
+
+Hi,
+
+We do not agree to any rent reduction, r
+
+---
