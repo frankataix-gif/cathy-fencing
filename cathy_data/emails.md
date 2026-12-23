@@ -21530,3 +21530,27 @@ Hi,
 We do not agree to any rent reduction, r
 
 ---
+
+## [其他] Re: Tenant's Further Formal Complaint - Apartment 1, Two Lancer Square London, W8 4AX
+
+**发件人:** natalie <nataliewu100@gmail.com>
+**日期:** 2026-12-23T15:21:50.000Z
+**摘要:** 
+**待办:** 无
+**方向:** 发出
+**GmailID:** 1a2a3746851db34e
+
+hi
+找个时间和Ellen一起开个电话会议
+讨论一下
+
+我之前的whatsapp被block，临时打不开了。
+我需要你们从新加我 +1 (236) 512-3583
+谢谢
+在 2026年12月23日 -0700 08:10，Glencoe Property <management@glencoe.london>，写道：
+> Dear landlord,
+> Hope this email finds you well.
+> We would like to bring to your attention the tenant's latest formal complaint regarding the ongoing access restrictions imposed by JAR, the building management.
+> The tenant claims that her access fobs have been blocked from both the Spa facilities and the entire Basement le
+
+---
