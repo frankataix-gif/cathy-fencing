@@ -22071,3 +22071,17 @@ don't forget to shut the door!
 Locker Location: Enter through the door to the right
 
 ---
+
+## [其他] Boxing Day DEAL: EXTRA 40% OFF!🚨
+
+**发件人:** Browns Shoes <browns@info.brownsshoes.com>
+**日期:** 2026-12-24T21:01:14.000Z
+**摘要:** 
+**待办:** 无
+**GmailID:** 1a2a9dbab70da4f5
+
+Discover your next pair with 4,000+ styles on sale   FASTEST
+DELIVERY. GET IT IN 48 HOURS. 
+( http://clicks.brownsshoes.com/ls/click?upn=u001.Mhp6JEW2xr9ulz-2FutIaHMWWnaYqMjHl-2Fa6sTRPXlW8MGCDZA3wFRKpbBSTuHk-2FtrI-2Fou-2FDcVdwzS6F1jcrNNRIngshdxppTv8Qg1HsM2Wu0-3DwjGU_-2F-2FN5zRB8Vr4d3tj4Ql0btEeFKc18gmZ-2F0QE8f5ip-2F3PIc1IEHpMt6oFga0R3oV60tWECT9nDmVT9RKERP09IADc1P6tFz4o83pLD6-2FMFwkeamw8dUPMRaxbUf8-2FmeMyl8n0eO1IBlF7R6rae3XmqneyJEzqQw5ONLt8VfWUOXL7Ln-2FjXrGN5vPIeTY-2BfhZ7NnmTz-2FMl7qc33MO1ZhqKJY
+
+---
