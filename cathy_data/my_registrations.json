@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-24T06:34:48Z",
+  "updated_at": "2026-12-24T08:42:17Z",
   "source": "member.usfencing.org",
   "tournaments": {
     "12218": {
@@ -34,6 +34,10 @@
             {
               "d": "2026-12-23",
               "p": 1
+            },
+            {
+              "d": "2026-12-24",
+              "p": 1
             }
           ]
         },
@@ -63,11 +67,15 @@
             {
               "d": "2026-12-23",
               "p": 4
+            },
+            {
+              "d": "2026-12-24",
+              "p": 4
             }
           ]
         }
       ],
-      "fetched_at": "2026-12-24T06:33:59Z"
+      "fetched_at": "2026-12-24T08:41:30Z"
     },
     "12232": {
       "name": "Elite Cup RYC/RJCC",
@@ -103,11 +111,15 @@
             {
               "d": "2026-12-23",
               "p": 1
+            },
+            {
+              "d": "2026-12-24",
+              "p": 1
             }
           ]
         }
       ],
-      "fetched_at": "2026-12-24T06:34:11Z"
+      "fetched_at": "2026-12-24T08:41:40Z"
     },
     "12234": {
       "name": "Capitol Clash SYC/RCC & Y8",
@@ -143,11 +155,15 @@
             {
               "d": "2026-12-23",
               "p": 8
+            },
+            {
+              "d": "2026-12-24",
+              "p": 8
             }
           ]
         }
       ],
-      "fetched_at": "2026-12-24T06:34:25Z"
+      "fetched_at": "2026-12-24T08:41:51Z"
     },
     "12238": {
       "name": "Wildcat SYC/RCC",
@@ -174,7 +190,7 @@
           "promoted_from_pos": 5
         }
       ],
-      "fetched_at": "2026-12-24T06:34:31Z"
+      "fetched_at": "2026-12-24T08:41:57Z"
     },
     "12273": {
       "name": "8th Annual Precision Invitational RYC and RJCC",
@@ -199,7 +215,7 @@
           "position_history": []
         }
       ],
-      "fetched_at": "2026-12-24T06:34:37Z"
+      "fetched_at": "2026-12-24T08:42:04Z"
     },
     "12303": {
       "name": "Mary Rafanelli RYC/RJCC",
@@ -229,7 +245,7 @@
           "label": "Approved"
         }
       ],
-      "fetched_at": "2026-12-24T06:34:46Z"
+      "fetched_at": "2026-12-24T08:42:15Z"
     }
   },
   "tracking": [
