@@ -21924,3 +21924,25 @@ NOW, PICK UP IN 2 HOURS
 ( http://clicks.brownsshoes.com/ls/click?upn=u001.Mhp6JEW2xr9ulz-2FutIaHMWWnaYqMjHl-2Fa6sTRPXlW8MGCDZA3wFRKpbBSTuHk-2FtrI-2Fou-2FDcVdwzS6F1jcrNNRINCgKzywWtDbK3kV98fPfc-3DC3Y0_-2F-2FN5zRB8Vr4d3tj4Ql0btEeFKc18gmZ-2F0QE8f5ip-2F3PIc1IEHpMt6oFga0R3oV60tWECT9nDmVT9RKERP09IAG6ECYSD0ShwRBS2ZUDKSVEzTkVnItPwoeFMUEIB5cLWkK9gm9ga0dEhpEQ3d6sDERUhL44pThuLudT4lulVrMmlmOSfR-2FjtkcrmrQptTJPI2HoZjYk61MaDFQQPbDB3s-2FtDb0svYdA
 
 ---
+
+## [Cathy&David] School account funded - Yunxi He
+
+**发件人:** MyKidsSpending with SAGE at Meadowridge School <AccountSetup@mykidsspending.com>
+**日期:** 2026-12-24T13:05:24.000Z
+**摘要:** 
+**待办:** 无
+**GmailID:** 1a2a8280419ecac1
+
+JingQi Wu
+Your account Funding Card at BMO mother card has been debited in the amount of 101.75 to fund the account of Yunxi He
+This includes a deposit in the amount of 100.00 and a service charge of 1.75
+Transaction reference: WK5659530
+The transaction will appear on your bank statement as MyKidsSpending.com 
+
+You may view the account at any time at
+https://www.MyKidsSpending.com/logon
+
+Should you wish to contact us, please send an e-mail to Support@MyKidsSpending.com
+You may also cal
+
+---
