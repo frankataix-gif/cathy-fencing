@@ -22043,3 +22043,31 @@ https://canada.michaels.com/?cm_mmc=EMAIL-_-Brand_Story-_-20261224_S5_CrossCateg
 &#847; &zwnj;   &#8199; &#65279; &#847; &zwnj;   &#8199; &#65279; &#847; &zwnj;   &#8199; &#65279; &#847; &zwnj;   &#8199; &#65279; &#847; &zwnj;   &#8199; &#65279; &#847; &zwnj;   &#8199; &#65279; &#847; &zwnj;   &#8199; &#65279; &#847; &zwnj;   &#8199; &#65279; &#847; &zwnj;   &#8199; &#65279;&#847; &zwnj;   &#8199; &#65279;&#847; &zwnj;   &#8199; &#65279;&#847; &zwnj;   &#8199; &#65279;&#847; &zwnj;   &#8199; &#65279;&#847; &zwnj;   &#8199; &#65279;&#847; &zwnj;   
 
 ---
+
+## [其他] You've got a package.
+
+**发件人:** Luxer One <support@luxerone.com>
+**日期:** 2026-12-24T20:28:07.000Z
+**摘要:** 
+**待办:** 无
+**GmailID:** 1a2a9bd55a168ffb
+
+ 
+
+   - View Profile <https://app.luxerone.com/account/edit> 
+   - FAQs <http://luxerone.com/residents/faqs> 
+
+ENTER ACCESS CODE 
+710786 OR SCAN QR CODE 
+[image: QR Code Image] 
+
+Dear Natalie,
+
+Great news! Your package is here! You can now go to the Luxer One system in 
+your building, enter the access code *710786* and your package will be 
+there, safe and sound and waiting for you. After you take your package, 
+don't forget to shut the door!
+
+Locker Location: Enter through the door to the right
+
+---
