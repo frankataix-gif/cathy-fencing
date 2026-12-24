@@ -21741,3 +21741,16 @@ store before it’s too late! ⏰   BUY NOW, PICK UP IN 2 HOURS
 ( http://clicks.brownsshoes.com/ls/click?upn=u001.Mhp6JEW2xr9ulz-2FutIaHMWWnaYqMjHl-2Fa6sTRPXlW8MGCDZA3wFRKpbBSTuHk-2FtrI-2Fou-2FDcVdwzS6F1jcrNNRCop-2BtRm4hmbyO5CbKGSmEw-3DvqGt_-2F-2FN5zRB8Vr4d3tj4Ql0btEeFKc18gmZ-2F0QE8f5ip-2F3PIc1IEHpMt6oFga0R3oV60tWECT9nDmVT9RKERP09IAImC-2B2v87L4aHxEd9x0nNRdUnpsCKeMVSG48-2F-2B-2BrPqINXeE-2BW6dRlTDMe7rFa-2B7o6IbSsuL-2BVqxDCBM7r7wqsxY3oR6me
 
 ---
+
+## [生活旅行] 雙12最後召集🔥10AM酒店無門檻減HK$400
+
+**发件人:** "Trip.com" <Trip.com@newsletter.trip.com>
+**日期:** 2026-12-24T01:23:04.000Z
+**摘要:** 
+**待办:** 无
+**GmailID:** 1a2a5a505be3a133
+
+8AM HK$1 搭高鐵、精選酒店低至4折，埋單再賺高達1,500 Trip Coins👉
+<https://deeplink.trip.com/forward/middlepages/?targetUrl=https%3A%2F%2Fhk.trip.com%2Findex%3Flocale%3Dzh_hk%26allianceid%3D324048%26edm_id%3DSGP-NOR-33981-101428061-1798075215059.322%26ouid%3D586021.HK-20261224-edm-1212SuperSale.2026-12-24_8_0.20261224.zh_HK.%26sid%3D1520828%26trip_in_aid%3D1023%26trip_in_ouid%3D586021.HK-20261224-edm-1212SuperSale.2026-12-24_8_0.20261224.zh_HK.%26trip_in_sid%3D1121&bizData=eyJldmVudCI6ImNsaWNrIiwia2V5IjoiU0dQLU5PU
+
+---
