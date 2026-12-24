@@ -21816,3 +21816,207 @@ Powered by Locale
 <https://bhidfah.r.bh.d.sendibt3.com/tr/cl/WyQug
 
 ---
+
+## [其他] All Dyson vacuums and air treatment on sale.
+
+**发件人:** "BestBuy.ca" <newsletter@e.bestbuy.ca>
+**日期:** 2026-12-24T11:03:16.000Z
+**摘要:** 
+**待办:** 无
+**GmailID:** 1a2a7b8c387e05de
+
+
+ 
+ 
+
+ 
+ 
+
+
+
+ 
+ 
+&#847; &zwnj;   &#8199; &#65279; &#847; &zwnj;   &#8199; &#65279; &#847; &zwnj;   &#8199; &#65279; &#847; &zwnj;   &#8199; &#65279; &#847; &zwnj;   &#8199; &#65279; &#847; &zwnj;   &#8199; &#65279; &#847; &zwnj;   &#8199; &#65279; &#847; &zwnj;   &#8199; &#65279; &#847; &zwnj;   &#8199; &#65279;&#847; &zwnj;   &#8199; &#65279;&#847; &zwnj;   &#8199; &#65279;&#847; &zwnj;   &#8199; &#65279;&#847; &zwnj;   &#8199; &#65279;&#847; &zwnj;   &#8199; &#65279;&#847; &zwnj;   
+
+---
+
+## [其他] Season’s Greetings - Celebrating the Year Behind Us and the Year Ahead
+
+**发件人:** Glencoe Property <management@glencoe.london>
+**日期:** 2026-12-24T12:19:56.000Z
+**摘要:** 
+**待办:** 无
+**GmailID:** 1a2a7fe7a0b6b4d5
+
+Dear Client,
+As another year draws to a close, the festive spirit is in the air, and 2027 awaits with fresh hopes and new opportunities.
+Looking back on the past year, we would like to express our heartfelt gratitude for your trust, understanding and continued support. From the day-to-day details of property management to navigating an ever-changing market together, your confidence in us inspires us to keep improving.
+As we step into the new year, we look forward to continuing our journey tog
+
+---
+
+## [其他] Summary of failures for Google Apps Script: 未命名项目
+
+**发件人:** noreply-apps-scripts-notifications@google.com
+**日期:** 2026-12-24T12:24:54.000Z
+**摘要:** 
+**待办:** 无
+**GmailID:** 1a2a802f114f44ce
+
+Your script, 未命名项目, has recently failed to finish successfully. A  
+summary of the failure(s) is shown below. To configure the triggers for  
+this script, or change your setting for receiving future failure  
+notifications, click here.
+
+
+Start Function Error Message Trigger End
+
+12/24/26 2:24:18 PM CAT syncCathyEmails We're sorry, a server error  
+occurred. Please wait a bit and try again. time-based 12/24/26 2:24:54 PM  
+CAT
+
+
+Sincerely,
+Google Apps Script
+
+Need help? Visit the 
+
+---
+
+## [Cathy&David] SAGE Dining Account Statement Yunxi He
+
+**发件人:** MyKidsSpending with SAGE at Meadowridge School <AccountSetup@mykidsspending.com>
+**日期:** 2026-12-24T13:06:40.000Z
+**摘要:** 
+**待办:** 无
+**GmailID:** 1a2a8292ff708643
+
+
+
+
+Dear JingQi Wu, 
+
+Welcome to MyKidsSpending with SAGE Dining at Meadowridge School. 
+
+Attached is your dining account statement for Yunxi He. 
+
+  Your current balance is $122.25. 
+  At this time, autofunding is currently on for this account. 
+
+To view and manage your account, please click on the following link: Home Page 
+
+Questions about purchased items may be directed to the Cafeteria Manager by email at sage@meadowridge.bc.ca. 
+
+For questions about MyKidsSpending, please se
+
+---
+
+## [其他] 🔥 NEW TO SALE: The North Face up to 30% off
+
+**发件人:** Browns Shoes <browns@info.brownsshoes.com>
+**日期:** 2026-12-24T13:06:06.000Z
+**摘要:** 
+**待办:** 无
+**GmailID:** 1a2a828aace6538c
+
+⏰ Last Chance! Order by 12 PM (EST) for In-Store Pickup!   BUY
+NOW, PICK UP IN 2 HOURS 
+( http://clicks.brownsshoes.com/ls/click?upn=u001.Mhp6JEW2xr9ulz-2FutIaHMWWnaYqMjHl-2Fa6sTRPXlW8MGCDZA3wFRKpbBSTuHk-2FtrI-2Fou-2FDcVdwzS6F1jcrNNRINCgKzywWtDbK3kV98fPfc-3DC3Y0_-2F-2FN5zRB8Vr4d3tj4Ql0btEeFKc18gmZ-2F0QE8f5ip-2F3PIc1IEHpMt6oFga0R3oV60tWECT9nDmVT9RKERP09IAG6ECYSD0ShwRBS2ZUDKSVEzTkVnItPwoeFMUEIB5cLWkK9gm9ga0dEhpEQ3d6sDERUhL44pThuLudT4lulVrMmlmOSfR-2FjtkcrmrQptTJPI2HoZjYk61MaDFQQPbDB3s-2FtDb0svYdA
+
+---
+
+## [Cathy&David] School account funded - Yunxi He
+
+**发件人:** MyKidsSpending with SAGE at Meadowridge School <AccountSetup@mykidsspending.com>
+**日期:** 2026-12-24T13:05:24.000Z
+**摘要:** 
+**待办:** 无
+**GmailID:** 1a2a8280419ecac1
+
+JingQi Wu
+Your account Funding Card at BMO mother card has been debited in the amount of 101.75 to fund the account of Yunxi He
+This includes a deposit in the amount of 100.00 and a service charge of 1.75
+Transaction reference: WK5659530
+The transaction will appear on your bank statement as MyKidsSpending.com 
+
+You may view the account at any time at
+https://www.MyKidsSpending.com/logon
+
+Should you wish to contact us, please send an e-mail to Support@MyKidsSpending.com
+You may also cal
+
+---
+
+## [其他] Everyone wants a Gift Card
+
+**发件人:** Aritzia <aritzia@em.aritzia.com>
+**日期:** 2026-12-24T15:09:16.000Z
+**摘要:** 
+**待办:** 无
+**GmailID:** 1a2a89bbdfb653d4
+
++ Up to 50% off. Something for you.
+
+͏‌  ͏‌  ͏‌  ͏‌  ͏‌  ͏‌  ͏‌  ͏‌
+͏‌  ͏‌  ͏‌  ͏‌  ͏‌  ͏‌  ͏‌  ͏‌
+͏‌  ͏‌  ͏‌  ͏‌  ͏‌  ͏‌  ͏‌  ͏‌
+͏‌  ͏‌  ͏‌  ͏‌  ͏‌  ͏‌  ͏‌  ͏‌
+͏‌  ͏‌  ͏‌  ͏‌  ͏‌  ͏‌  ͏‌  ͏‌
+͏‌  ͏‌  ͏‌  ͏‌  ͏‌  ͏‌  ͏‌  ͏‌
+͏‌  ͏‌  ͏‌  ͏‌  ͏‌  ͏‌  ͏‌  ͏‌
+͏‌  ͏‌  ͏‌  ͏‌  ͏‌  ͏‌  ͏‌  ͏‌
+͏‌  ͏‌  ͏‌  ͏‌  ͏‌  ͏‌  ͏‌  ͏‌
+͏‌  ͏‌  ͏‌  ͏‌  ͏‌  ͏‌  ͏‌  ͏‌
+͏‌  ͏‌  ͏‌  ͏‌  ͏‌  ͏‌  ͏‌  ͏‌
+͏‌  ͏‌  ͏‌  ͏‌  ͏‌  ͏‌  ͏‌  ͏‌
+͏‌  ͏‌  ͏‌  ͏‌  ͏‌  ͏‌  ͏‌  ͏‌
+͏‌  ͏‌  ͏‌  ͏‌  ͏‌  ͏‌  ͏‌  ͏‌
+͏‌  ͏‌  ͏‌  ͏
+
+---
+
+## [其他] 🎅 Bring the family together for creative holiday fun! 🎨
+
+**发件人:** Michaels <michaels@emdeals.michaels.com>
+**日期:** 2026-12-24T16:27:12.000Z
+**摘要:** 
+**待办:** 无
+**GmailID:** 1a2a8e0db00b0f0d
+
+
+
+
+
+
+
+
+
+
+https://view.emdeals.michaels.com/?qs=ACR7ImQiOjUxMDAsInQiOjE0OTU1LCJwIjoiVlciLCJzIjoxMH0ACgAAAAAHkk-hj0Cw1dGscMZSqf_lSp-lblvmGfBQALRUGYMNFwcTNjfuoAg0FXYCurtN79UW3xeZ4eCS8TVej_zemLxgLyTlQrAid1tVsmyOzt5h--803nAniQ 
+View in Browser 
+
+https://canada.michaels.com/?cm_mmc=EMAIL-_-Brand_Story-_-20261224_S5_CrossCategory_TraditionsBeforeChristmas_Story_FF_CAN-_-HEADER_LOGO&customerEmail=bmF0YWxpZXd1MTAwQGdtYWlsLmNvbQ==&emId=6f1605b8538a31c0d12bb6dccbf149601f2982644e4fad5bcc1644878f
+
+---
+
+## [其他] 把握最後優惠機會
+
+**发件人:** Spotify <no-reply@spotify.com>
+**日期:** 2026-12-24T16:50:28.000Z
+**摘要:** 
+**待办:** 无
+**GmailID:** 1a2a8f6140a99d76
+
+升級 Spotify Premium。 https://www.spotify.com/purchase/offer/id/?id=411fae73-a00f-4e09-a420-8cd83601b439
+隨時暢聽不間斷
+
+
+下載最愛的藝人作品、專輯和播放清單，自由隨身帶著走。入手 3 個月 Premium 只要 CA$0，之後每月 CA$13.99。可隨時取消。須遵守相關條款。
+
+
+入手 Premium ( https://www.spotify.com/purchase/offer/id/?id=411fae73-a00f-4e09-a420-8cd83601b439 )
+
+
+僅適用 Individual 方案，限定 Premium 新使用者。優惠截止時間為 2026年12月31日。之後每月 CA$13.99。可隨時取消。<a href="https://www.spotify.com/ca-en/legal/paid-subscription-terms/">須遵守相關《條款及細則》。</a>按一下按鈕，即可登入 Spotify 帳戶並選擇使用優惠。請勿將這封
+
+---
