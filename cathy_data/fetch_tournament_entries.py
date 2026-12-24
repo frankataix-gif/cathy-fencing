@@ -8,6 +8,7 @@ Cadet Women Foil (CDTWF), Junior Women Foil (JNRWF).
 Reads TOURNAMENTS from fencing_tournament_helper.html, writes/updates entry_counts.json cache.
 """
 import argparse
+import html as html_lib
 import json
 import re
 import sys
@@ -200,6 +201,350 @@ def parse_deadlines(detail_html):
     return out
 
 
+# ===== 退款政策解析 =====
+# 从 USA Fencing 详情页内嵌的 `var tourneyCart = {...}` JSON 的 description /
+# entry_fee_description / registration_welcome_text 等字段里提取退款政策：
+# 能否退、截止日期、退款比率 + 原文摘要。
+REFUND_SOURCE_FIELDS = (
+    "entry_fee_description", "description", "registration_welcome_text",
+    "updates", "eligibility_description", "officials_description",
+    "transportation_description", "quick_links",
+)
+
+
+def parse_tourney_json(detail_html):
+    """提取详情页内嵌的 tourneyCart.tournament 对象（失败返回 None）。"""
+    if not detail_html:
+        return None
+    m = re.search(r"var\s+tourneyCart\s*=\s*", detail_html)
+    if not m:
+        return None
+    try:
+        obj, _ = json.JSONDecoder().raw_decode(detail_html, m.end())
+        t = obj.get("tournament") if isinstance(obj, dict) else None
+        return t if isinstance(t, dict) else None
+    except Exception:
+        return None
+
+
+def _refund_strip_md(text):
+    if not text:
+        return ""
+    s = str(text)
+    s = s.replace("\\r\\n", "\n").replace("\\n", "\n").replace("\\/", "/")
+    s = re.sub(r"<br\s*/?>", "\n", s, flags=re.I)
+    s = re.sub(r"</(p|div|li|h\d|tr|ul|ol)>", "\n", s, flags=re.I)
+    s = re.sub(r"<(li|p|h\d)[^>]*>", "\n", s, flags=re.I)
+    s = re.sub(r"<[^>]+>", "", s)
+    s = html_lib.unescape(s)
+    s = re.sub(r"(\*\*|__|\*|`|~~)", "", s)
+    s = re.sub(r"^\s*#+\s*", "", s, flags=re.M)
+    return s.replace("\r\n", "\n").replace("\r", "\n")
+
+
+def _refund_to_lines(text):
+    out = []
+    for raw in _refund_strip_md(text).split("\n"):
+        l = re.sub(r"\s+", " ", raw).strip()
+        l = re.sub(r"^[-*•]\s*", "", l).strip()
+        if l:
+            out.append(l)
+    return out
+
+
+def _refund_is_heading(line):
+    s = (line or "").strip()
+    if not s or len(s) > 90:
+        return False
+    if re.search(r"refund|withdraw|cancel", s, re.I) and (
+        len(s) <= 45 or re.search(r"policy|deadline|rules?|info", s, re.I)
+    ):
+        return True
+    return False
+
+
+def _refund_section_from_lines(lines):
+    starts = [i for i, l in enumerate(lines)
+              if _refund_is_heading(l) and re.search(r"refund|withdraw|cancel", l, re.I)]
+    fallback = False
+    if not starts:
+        # 没有明确标题时，只在有真正退款政策语句的行里找（排除 “non-refundable $10 fee” 这类费用说明）
+        policy_re = re.compile(
+            r"refund\s+(?:policy|request|deadline)|refunds?\s+(?:will|can|may)\s+be|will be refunded|"
+            r"are refundable|no refunds?|non[- ]?refundable|"
+            r"withdraw.{0,40}refund|refund.{0,40}withdraw", re.I)
+        cand = []
+        for i, l in enumerate(lines):
+            if not re.search(r"refund", l, re.I) or not policy_re.search(l):
+                continue
+            if re.search(r"\$\s*\d", l) and not re.search(r"event|entry", l, re.I):
+                continue  # 例如 "There is a non-refundable $10 Registration Fee"
+            cand.append(i)
+        if not cand:
+            return []
+        starts = [cand[0]]
+        fallback = True
+    i = starts[0]
+    sec = [lines[i]]
+    for j in range(i + 1, min(len(lines), i + 12)):
+        l = lines[j]
+        if len(sec) >= 7:
+            break
+        if _refund_looks_like_heading(l):
+            break
+        sec.append(l)
+    sec = [x for x in sec if re.search(r"[A-Za-z0-9\u4e00-\u9fff]", x)]
+    return sec
+
+
+def _refund_looks_like_heading(line):
+    s = (line or "").strip()
+    if not s or len(s) > 60:
+        return False
+    if re.search(r"[.!?]", s):
+        return False
+    if re.fullmatch(
+        r"(?i)(tournament information|no-show policy|liability waiver|registration(?: info(?:rmation)?)?|"
+        r"pricing|schedule|hotel|parking|waiver|contact(?: info(?:rmation)?)?|eligibility|deadlines?|"
+        r"entry fees?|uniform|awards|directions|venue|referee|maapp|misc|about|welcome|sponsors?|"
+        r"important reminder|policy|rules|waitlist(?: information)?)\s*:?", s):
+        return True
+    if s.isupper() and len(s.split()) <= 6 and not re.search(r"refund|withdraw", s, re.I):
+        return True
+    return False
+
+
+def _refund_section_from_text(text):
+    s = _refund_strip_md(text)
+    # 标题可能和正文在同一行（如 "... FEE SCHEDULE ... REFUND POLICY To ensure ..."）
+    s = re.sub(
+        r"(?<![A-Za-z])(REFUND POLIC(?:Y|IES)|Refund Policy|REFUND DEADLINE|Refund Deadline|"
+        r"Withdrawal/Refund Deadline|Withdraw(?:al)? Policy|Cancellation Policy)\s*:?",
+        r"\n\1\n", s)
+    return _refund_section_from_lines(_refund_to_lines(s))
+
+
+def _refund_iter_dates(text, ref_year, start_date=""):
+    """Yield (position, 'YYYY-MM-DD', matched_text)."""
+    pat_full = re.compile(
+        r"\b(January|February|March|April|May|June|July|August|September|October|November|December|"
+        r"Sept|Jan|Feb|Mar|Apr|May|Jun|Jul|Aug|Sep|Oct|Nov|Dec)\.?\s+(\d{1,2})(?:st|nd|rd|th)?"
+        r"(?:\s*,?\s*(\d{4}))?\b", re.I)
+    short = {"jan": 1, "feb": 2, "mar": 3, "apr": 4, "may": 5, "jun": 6,
+             "jul": 7, "aug": 8, "sep": 9, "oct": 10, "nov": 11, "dec": 12}
+    full = {"january": 1, "february": 2, "march": 3, "april": 4, "may": 5, "june": 6,
+            "july": 7, "august": 8, "september": 9, "october": 10, "november": 11, "december": 12}
+    start_ymd = str(start_date)[:10] if start_date else ""
+    start_limit = ""
+    if start_ymd and len(start_ymd) == 10:
+        try:
+            start_limit = (datetime.strptime(start_ymd, "%Y-%m-%d") + timedelta(days=60)).strftime("%Y-%m-%d")
+        except Exception:
+            start_limit = ""
+    seen = set()
+    for m in pat_full.finditer(text):
+        mon = full.get(m.group(1).lower()) or short.get(m.group(1).lower()[:3])
+        day = int(m.group(2))
+        if m.group(3):
+            year = int(m.group(3))
+        else:
+            year = ref_year
+            # 没写年份且算出来远晚于比赛（>60 天）→ 应该是前一年（如 1 月比赛写 "December 16"）
+            if start_limit and f"{year:04d}-{mon or 1:02d}-{day:02d}" > start_limit:
+                year -= 1
+        if not mon or not (1 <= day <= 31):
+            continue
+        try:
+            dt = datetime(year, mon, day)
+        except ValueError:
+            continue
+        key = (m.start(), dt.strftime("%Y-%m-%d"))
+        if key in seen:
+            continue
+        seen.add(key)
+        yield m.start(), dt.strftime("%Y-%m-%d"), m.group(0).strip()
+    for m in re.finditer(r"\b(\d{1,2})/(\d{1,2})/(\d{2,4})\b", text):
+        mo, d, y = int(m.group(1)), int(m.group(2)), int(m.group(3))
+        if y < 100:
+            y += 2000
+        try:
+            dt = datetime(y, mo, d)
+        except ValueError:
+            continue
+        yield m.start(), dt.strftime("%Y-%m-%d"), m.group(0).strip()
+    for m in re.finditer(r"\b(\d{4})-(\d{2})-(\d{2})\b", text):
+        try:
+            dt = datetime(int(m.group(1)), int(m.group(2)), int(m.group(3)))
+        except ValueError:
+            continue
+        yield m.start(), dt.strftime("%Y-%m-%d"), m.group(0).strip()
+
+
+def parse_refund_policy(tourney, start_date=""):
+    """从 tourneyCart.tournament 字段解析退款政策。
+
+    返回 {"found": False} 或
+    {"found": True, "can": "yes|partial|no|unknown", "rate": "...", "deadline": "YYYY-MM-DD",
+     "deadline_text": "原文截止句", "lines": [原文摘要...], "src": "字段名"}
+    """
+    if not isinstance(tourney, dict):
+        return {"found": False}
+    ref_year = int(start_date[:4]) if str(start_date)[:4].isdigit() else datetime.now(timezone.utc).year
+    best = None
+    for key in REFUND_SOURCE_FIELDS:
+        v = tourney.get(key)
+        if not isinstance(v, str) or not v.strip():
+            continue
+        sec = _refund_section_from_text(v)
+        if not sec:
+            continue
+        if not re.search(r"refund", " ".join(sec), re.I):
+            continue
+        best = {"src": key, "lines": sec}
+        break
+    if not best:
+        return {"found": False}
+    sec = best["lines"]
+    joined = " ".join(sec)
+
+    # ---------- 截止日期 ----------
+    deadline = ""
+    deadline_hint = ""
+    _dl_kw = re.compile(r"received|must be|on or before|no later than|up to|until|before|deadline|\bby\b", re.I)
+    _dl_strong = re.compile(r"received|must be|must be submitted|on or before|refund deadline", re.I)
+    _starting_kw = re.compile(r"\b(starting|beginning|from)\b", re.I)
+
+    def _is_starting_only(line):
+        return bool(_starting_kw.search(line)) and not re.search(
+            r"\bafter\b|\bby\b|received|before|until|deadline", line, re.I)
+
+    def _dl_score(line):
+        score = 0
+        if re.search(r"refund|withdraw", line, re.I):
+            score += 2
+        if _dl_strong.search(line):
+            score += 4
+        elif _dl_kw.search(line):
+            score += 1
+        if re.search(r"no\s+refunds?\b[^.]{0,40}\bafter\b", line, re.I):
+            score += 2
+        if _starting_kw.search(line) and not re.search(r"\bby\b|received", line, re.I):
+            score -= 1
+        return score
+
+    scored = []
+    for l in sec:
+        for sent in re.split(r"(?<=[.!?])\s+", l):
+            ds = list(_refund_iter_dates(sent, ref_year, start_date))
+            if ds:
+                scored.append((_dl_score(sent), ds, sent))
+    scored = [x for x in scored if x[0] > 0]
+    if scored:
+        best_score = max(s for (s, ds, l) in scored)
+        best_lines = [(ds, l) for (s, ds, l) in scored if s == best_score]
+        picked = None
+        for ds, l in best_lines:
+            for (_p, d, _t) in ds:
+                if _is_starting_only(l):
+                    d = (datetime.strptime(d, "%Y-%m-%d") - timedelta(days=1)).strftime("%Y-%m-%d")
+                if picked is None or d < picked[0]:
+                    picked = (d, l)
+        if picked:
+            deadline, deadline_hint = picked
+    else:
+        m = re.search(r"(?:at least\s+|less than\s+|within\s+)?(\d{1,3})\s*[- ]?hours?\s*(?:in advance|prior|before)", joined, re.I)
+        unit = "hours"
+        if not m:
+            m = re.search(r"(?:at least\s+|less than\s+|within\s+)?(\d{1,3})\s*[- ]?days?\s*(?:in advance|prior|before)", joined, re.I)
+            unit = "days"
+        if m and start_date:
+            try:
+                sd = datetime.strptime(str(start_date)[:10], "%Y-%m-%d")
+                delta = timedelta(hours=int(m.group(1))) if unit == "hours" else timedelta(days=int(m.group(1)))
+                deadline = (sd - delta).strftime("%Y-%m-%d")
+                deadline_hint = m.group(0)
+            except Exception:
+                pass
+
+    # ---------- 能否退 / 退款比率 ----------
+    pct_m = re.search(r"(\d{1,3}(?:\.\d+)?)\s*%\s*(?:of\s+(?:the\s+)?)?(event\s+fees?|entry\s+fees?)", joined, re.I)
+    pct_any = re.search(r"(\d{1,3})\s*%", joined)
+    pct_word = re.search(
+        r"\b(twenty|thirty|forty|fifty|sixty|seventy|eighty|ninety|one\s+hundred|hundred)"
+        r"\s*(?:\(\s*(\d{1,3})\s*\))?\s*(?:percent|%)", joined, re.I)
+    word_num = {"twenty": 20, "thirty": 30, "forty": 40, "fifty": 50, "sixty": 60,
+                "seventy": 70, "eighty": 80, "ninety": 90, "hundred": 100}
+    pct_value = ""
+    if pct_m or pct_any:
+        pct_value = (pct_m or pct_any).group(1)
+    elif pct_word:
+        pct_value = pct_word.group(2) or str(word_num.get(re.sub(r"\s+", " ", pct_word.group(1).lower()), 0) or "")
+    neg = re.search(r"non[- ]?refundable|not\s+(?:be\s+)?refund(?:ed|able)|no\s+refunds?\b|no\s+refund\b|"
+                    r"will not be refunded|no portion of entry fees will be refunded", joined, re.I)
+    pos_event_fee = re.search(r"event\s+(?:fees?|entry\s+fees?)\s+(?:will\s+be|is|are|may\s+be|can\s+be)\s+(?:be\s+)?refund|"
+                              r"only\s+event\s+fees\s+(?:is|are)\s+refundable|"
+                              r"refund\s+of\s+(?:the\s+)?event\s+fees?|"
+                              r"event\s+fee\s+(?:will\s+be|is)\s+refunded|"
+                              r"event\s+entry\s+fees\s+will\s+be\b|"
+                              r"only\s+receive\s+a\s+refund", joined, re.I)
+    reg_nonrefundable = re.search(r"registration[^.]{0,80}(?:non[- ]?refundable|not (?:be )?refunded)|"
+                                  r"registration\s+fees?,?\s+sanction\s+(?:fees?,?\s+)?(?:and\s+)?administration\s+fees?\s+are\s+non|"
+                                  r"(?:registration|administration|sanction)[^.]{0,50}(?:fees?)?[^.]{0,50}(?:non[- ]?refundable|not (?:be )?refunded)", joined, re.I)
+    _pos_re = re.compile(r"refunds?\s+(?:will|can|may)\s+be\s+(?:issued|granted|processed|provided)|"
+                         r"refund\s+(?:requests?|will be|is available)|"
+                         r"will\s+be\s+refunded|are\s+refundable|will\s+issue\s+(?:a\s+)?refund|"
+                         r"for a refund", re.I)
+
+    def _positive_generic(text):
+        for m in _pos_re.finditer(text):
+            before = text[max(0, m.start() - 30):m.start()]
+            if re.search(r"\b(no|not|never|without)\s+(?:\w+\s+){0,2}$", before, re.I):
+                continue
+            return True
+        return False
+
+    positive_generic = _positive_generic(joined)
+    cond_late = re.search(r"no\s+refunds?[^.]{0,80}(?:less than|within)\s+\d+\s*(?:hours?|days?)", joined, re.I) or \
+                re.search(r"no\s+refunds?[^.]{0,60}(?:occurring|received|requests?)\s+(?:less than|within|after)\s+[^.]{0,40}", joined, re.I) or \
+                re.search(r"no\s+refunds?[^.]{0,40}\bafter\b", joined, re.I)
+
+    if pct_value:
+        rate = f"退 {pct_value}% 赛事费" if (pct_m or pct_word) else f"退还 {pct_value}%"
+        try:
+            can = "yes" if float(pct_value) >= 100 else "partial"
+        except Exception:
+            can = "partial"
+    elif pos_event_fee or (reg_nonrefundable and positive_generic):
+        can = "partial"
+        rate = "仅退赛事费（注册/管理/制裁费不退）"
+    elif neg and not positive_generic and not cond_late:
+        can = "no"
+        rate = "不可退"
+    elif positive_generic or cond_late:
+        can = "yes"
+        rate = "可退"
+    elif neg:
+        can = "partial"
+        rate = "可退（详见原文）"
+    else:
+        can = "unknown"
+        rate = ""
+    if can == "no":
+        deadline = ""
+        deadline_hint = ""
+
+    lines_out = [re.sub(r"\s+", " ", x)[:260] for x in sec][:6]
+    return {
+        "found": True,
+        "can": can,
+        "rate": rate,
+        "deadline": deadline,
+        "deadline_text": (deadline_hint or "")[:180],
+        "lines": lines_out,
+        "src": best["src"],
+    }
+
+
 def parse_live_url(html):
     try:
         doc = lh.fromstring(html)
@@ -374,10 +719,11 @@ def fetch_entrant_names(base_url, event_id):
 
 
 def cache_is_current(cached):
-    """旧格式缓存（缺 deadlines / spots / 选手 rating / 目标组别）需要重新抓取补齐。"""
+    """旧格式缓存（缺 deadlines / spots / 选手 rating / 目标组别 / refund）需要重新抓取补齐。"""
     if not isinstance(cached, dict):
         return False
-    if "deadlines" not in cached or "spots" not in cached or "events" not in cached or "wf_events" not in cached:
+    if "deadlines" not in cached or "spots" not in cached or "events" not in cached \
+            or "wf_events" not in cached or "refund" not in cached:
         return False
     counts = cached.get("counts")
     if not isinstance(counts, dict) or not TARGET_CODES.issubset(counts.keys()):
@@ -395,9 +741,7 @@ def process_tournament(t, cache, links, ttl_hours, force, fetch_names=True):
     status = t.get("status", "")
     if not url or not tid:
         return None
-    # Skip tournaments that are not yet open; they won't have entries or live links yet.
-    if status == "not_yet_open":
-        return tid, None, None
+    # 未开放报名的赛事也要抓（取退款政策等详情页信息）；只是不会产生选手名单。
 
     cached = cache.get(tid)
     now = datetime.now(timezone.utc)
@@ -425,6 +769,7 @@ def process_tournament(t, cache, links, ttl_hours, force, fetch_names=True):
         info, wf_events = parsed
     live_url = parse_live_url(detail_html)
     deadlines = parse_deadlines(detail_html)
+    refund = parse_refund_policy(parse_tourney_json(detail_html), t.get("start") or "")
 
     if info is None:
         return tid, None, live_url
@@ -460,6 +805,7 @@ def process_tournament(t, cache, links, ttl_hours, force, fetch_names=True):
         "wf_events": wf_events,
         "total": total,
         "deadlines": deadlines,
+        "refund": refund,
     }
     return tid, entry, live_url
 
@@ -478,10 +824,9 @@ def main():
         return
 
     tournaments = extract_tournaments_from_html(HTML)
-    # Skip not_yet_open tournaments and already-started ones (报名已截止):
-    # they have no useful entrant/deadline data to refresh.
+    # 只跳过已经开赛的赛事；未开放报名的赛事也要抓退款政策（详情页里有）。
     today = datetime.now(timezone.utc).strftime("%Y-%m-%d")
-    rows = [t for t in tournaments if t.get("url") and t.get("status") != "not_yet_open"
+    rows = [t for t in tournaments if t.get("url")
             and (t.get("start") or "9999-12-31") > today]
     if args.limit:
         rows = rows[:args.limit]

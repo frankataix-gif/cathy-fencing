@@ -299,6 +299,23 @@ def attach_deadlines(merged):
         t["late_entry_deadline"] = dl.get("late_entry_deadline", "")
 
 
+def attach_refund(merged):
+    """把 USA Fencing 详情页解析出的退款政策（entry_counts.json 里的 refund 字段）写到赛事对象。"""
+    counts = load_entry_counts()
+    by_url = {}
+    for v in counts.values():
+        if isinstance(v, dict) and v.get("url") and isinstance(v.get("refund"), dict):
+            u = v["url"].rstrip("/")
+            if u not in by_url or (v.get("fetched_at") or "") > (by_url[u].get("fetched_at") or ""):
+                by_url[u] = v
+    for t in merged:
+        cands = [counts.get(t["id"]), by_url.get((t.get("url") or "").rstrip("/"))]
+        cands = [c for c in cands if isinstance(c, dict) and isinstance(c.get("refund"), dict)]
+        data = max(cands, key=lambda c: c.get("fetched_at") or "") if cands else None
+        if data and data.get("refund"):
+            t["refund"] = data["refund"]
+
+
 def effective_status(t, today):
     """按今天的日期（温哥华）判定报名状态：截止日过了就不能再显示可报名。"""
     start = t.get("start") or ""
@@ -538,7 +555,7 @@ def quote(val):
 def obj_to_str(obj):
     fields = ["id", "name", "start", "end", "city", "state", "region", "lat", "lng",
               "circuits", "age_groups", "weapons", "size", "difficulty", "recommended", "status", "notes", "url", "live_url", "cathy_entries", "ftl_events"]
-    extra = ["reg_open", "entry_deadline", "late_entry_deadline"]
+    extra = ["reg_open", "entry_deadline", "late_entry_deadline", "refund"]
     parts = [f"{k}:{quote(obj[k])}" for k in fields if k in obj]
     parts += [f"{k}:{quote(obj[k])}" for k in extra if obj.get(k)]
     return "  { " + ", ".join(parts) + " }"
@@ -687,6 +704,7 @@ def main():
     attach_live_url(merged)
     attach_fencingtime(merged)
     attach_deadlines(merged)
+    attach_refund(merged)
     today = datetime.now(ZoneInfo("America/Vancouver")).strftime("%Y-%m-%d")
     for t in merged:
         t["status"] = effective_status(t, today)
