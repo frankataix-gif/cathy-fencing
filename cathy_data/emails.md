@@ -21839,3 +21839,18 @@ Powered by Locale
 &#847; &zwnj;   &#8199; &#65279; &#847; &zwnj;   &#8199; &#65279; &#847; &zwnj;   &#8199; &#65279; &#847; &zwnj;   &#8199; &#65279; &#847; &zwnj;   &#8199; &#65279; &#847; &zwnj;   &#8199; &#65279; &#847; &zwnj;   &#8199; &#65279; &#847; &zwnj;   &#8199; &#65279; &#847; &zwnj;   &#8199; &#65279;&#847; &zwnj;   &#8199; &#65279;&#847; &zwnj;   &#8199; &#65279;&#847; &zwnj;   &#8199; &#65279;&#847; &zwnj;   &#8199; &#65279;&#847; &zwnj;   &#8199; &#65279;&#847; &zwnj;   
 
 ---
+
+## [其他] Season’s Greetings - Celebrating the Year Behind Us and the Year Ahead
+
+**发件人:** Glencoe Property <management@glencoe.london>
+**日期:** 2026-12-24T12:19:56.000Z
+**摘要:** 
+**待办:** 无
+**GmailID:** 1a2a7fe7a0b6b4d5
+
+Dear Client,
+As another year draws to a close, the festive spirit is in the air, and 2027 awaits with fresh hopes and new opportunities.
+Looking back on the past year, we would like to express our heartfelt gratitude for your trust, understanding and continued support. From the day-to-day details of property management to navigating an ever-changing market together, your confidence in us inspires us to keep improving.
+As we step into the new year, we look forward to continuing our journey tog
+
+---
