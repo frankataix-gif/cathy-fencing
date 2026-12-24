@@ -21998,3 +21998,25 @@ View in Browser
 https://canada.michaels.com/?cm_mmc=EMAIL-_-Brand_Story-_-20261224_S5_CrossCategory_TraditionsBeforeChristmas_Story_FF_CAN-_-HEADER_LOGO&customerEmail=bmF0YWxpZXd1MTAwQGdtYWlsLmNvbQ==&emId=6f1605b8538a31c0d12bb6dccbf149601f2982644e4fad5bcc1644878f
 
 ---
+
+## [其他] 把握最後優惠機會
+
+**发件人:** Spotify <no-reply@spotify.com>
+**日期:** 2026-12-24T16:50:28.000Z
+**摘要:** 
+**待办:** 无
+**GmailID:** 1a2a8f6140a99d76
+
+升級 Spotify Premium。 https://www.spotify.com/purchase/offer/id/?id=411fae73-a00f-4e09-a420-8cd83601b439
+隨時暢聽不間斷
+
+
+下載最愛的藝人作品、專輯和播放清單，自由隨身帶著走。入手 3 個月 Premium 只要 CA$0，之後每月 CA$13.99。可隨時取消。須遵守相關條款。
+
+
+入手 Premium ( https://www.spotify.com/purchase/offer/id/?id=411fae73-a00f-4e09-a420-8cd83601b439 )
+
+
+僅適用 Individual 方案，限定 Premium 新使用者。優惠截止時間為 2026年12月31日。之後每月 CA$13.99。可隨時取消。<a href="https://www.spotify.com/ca-en/legal/paid-subscription-terms/">須遵守相關《條款及細則》。</a>按一下按鈕，即可登入 Spotify 帳戶並選擇使用優惠。請勿將這封
+
+---
