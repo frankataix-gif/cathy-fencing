@@ -4,7 +4,7 @@
       "name": "Team.K",
       "was_waitlist": true,
       "last_pos": 1,
-      "last_at": "2026-12-24T00:11:20Z",
+      "last_at": "2026-12-24T06:34:48Z",
       "last_seen": "2026-12-23",
       "history": [
         {
@@ -33,7 +33,7 @@
       "name": "Team.K",
       "was_waitlist": true,
       "last_pos": 4,
-      "last_at": "2026-12-24T00:11:20Z",
+      "last_at": "2026-12-24T06:34:48Z",
       "last_seen": "2026-12-23",
       "history": [
         {
@@ -63,8 +63,8 @@
     "CDTWF": {
       "name": "Elite Cup RYC/RJCC",
       "was_waitlist": true,
-      "last_pos": 7,
-      "last_at": "2026-12-24T00:11:20Z",
+      "last_pos": 1,
+      "last_at": "2026-12-24T06:34:48Z",
       "last_seen": "2026-12-23",
       "history": [
         {
@@ -85,9 +85,11 @@
         },
         {
           "d": "2026-12-23",
-          "p": 7
+          "p": 1
         }
-      ]
+      ],
+      "prev_pos": 7,
+      "prev_at": "2026-12-24T00:11:20Z"
     }
   },
   "12234": {
@@ -95,7 +97,7 @@
       "name": "Capitol Clash SYC/RCC & Y8",
       "was_waitlist": true,
       "last_pos": 8,
-      "last_at": "2026-12-24T00:11:20Z",
+      "last_at": "2026-12-24T06:34:48Z",
       "last_seen": "2026-12-23",
       "history": [
         {
