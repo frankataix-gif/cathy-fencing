@@ -21910,3 +21910,17 @@ Questions about purchased items may be directed to the Cafeteria Manager by emai
 For questions about MyKidsSpending, please se
 
 ---
+
+## [其他] 🔥 NEW TO SALE: The North Face up to 30% off
+
+**发件人:** Browns Shoes <browns@info.brownsshoes.com>
+**日期:** 2026-12-24T13:06:06.000Z
+**摘要:** 
+**待办:** 无
+**GmailID:** 1a2a828aace6538c
+
+⏰ Last Chance! Order by 12 PM (EST) for In-Store Pickup!   BUY
+NOW, PICK UP IN 2 HOURS 
+( http://clicks.brownsshoes.com/ls/click?upn=u001.Mhp6JEW2xr9ulz-2FutIaHMWWnaYqMjHl-2Fa6sTRPXlW8MGCDZA3wFRKpbBSTuHk-2FtrI-2Fou-2FDcVdwzS6F1jcrNNRINCgKzywWtDbK3kV98fPfc-3DC3Y0_-2F-2FN5zRB8Vr4d3tj4Ql0btEeFKc18gmZ-2F0QE8f5ip-2F3PIc1IEHpMt6oFga0R3oV60tWECT9nDmVT9RKERP09IAG6ECYSD0ShwRBS2ZUDKSVEzTkVnItPwoeFMUEIB5cLWkK9gm9ga0dEhpEQ3d6sDERUhL44pThuLudT4lulVrMmlmOSfR-2FjtkcrmrQptTJPI2HoZjYk61MaDFQQPbDB3s-2FtDb0svYdA
+
+---
