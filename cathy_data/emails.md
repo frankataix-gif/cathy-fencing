@@ -21771,3 +21771,26 @@ These look way better on you than sitting in your cart
 <https://trk.bc.aloyoga.com/uni/ss/c/u001.difxxnH3rjFaRLm-GsiSetThqzvLTLT2hrS7gqwzH2Ye2Nuv2tVuD_aifQ-6ACrl4AHEJWS85Ws0ad625RO9wa2YmHP1HKbwzLi5tPd8QYt0nubcMvyBgSlQEB3gdLttuHAUoA1
 
 ---
+
+## [其他] It’s not too late! Get the gifts they’ll love.
+
+**发件人:** Michaels <michaels@emdeals.michaels.com>
+**日期:** 2026-12-24T08:29:50.000Z
+**摘要:** 
+**待办:** 无
+**GmailID:** 1a2a72bf6d65f77d
+
+
+
+
+
+
+
+
+
+https://view.emdeals.michaels.com/?qs=ACR7ImQiOjUxMDAsInQiOjE0OTU1LCJwIjoiVlciLCJzIjoxMH0ACgAAAAAHj1HKZTUksvG2r3WqzUy-Xa8u5LYgdDbAwX8gDEtFTGjFdjQ2g6EkE3zIpJYIWlGsJ6P557Xl5pLUxUSMDn-QUVkQHAdL20gIyeLgcmDsKOw1gDW2TQ 
+View in Browser 
+
+https://canada.michaels.com/?cm_mmc=EMAIL-_-DCE-_-CAN_DCE_Template3-_-HEADER_LOGO&customerEmail=bmF0YWxpZXd1MTAwQGdtYWlsLmNvbQ==&emId=6f1605b8538a31c0d12bb6dccbf149601f2982644e4fad5bcc1644878f85501c&cm_mmca2=&mi_u=6d287df482534f5b467cd7b0820e8aecbc7
+
+---
