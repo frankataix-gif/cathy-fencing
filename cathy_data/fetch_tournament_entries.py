@@ -534,7 +534,7 @@ def parse_refund_policy(tourney, start_date=""):
         deadline_hint = ""
 
     lines_out = [re.sub(r"\s+", " ", x)[:260] for x in sec][:6]
-    return {
+    result = {
         "found": True,
         "can": can,
         "rate": rate,
@@ -543,6 +543,136 @@ def parse_refund_policy(tourney, start_date=""):
         "lines": lines_out,
         "src": best["src"],
     }
+    result["summary_zh"] = build_refund_summary_zh(result, full_text=" ".join(sec))
+    return result
+
+
+def build_refund_summary_zh(r, full_text=None):
+    """把英文退款政策原文提炼成 2~5 条中文摘要要点（供 App 卡片详情展示）。"""
+    if not r or not r.get("found"):
+        return []
+    lines = (r.get("lines") or []) if not full_text else [full_text]
+    text = re.sub(r"\s+", " ", " ".join(lines))
+    tl = text.lower()
+    can = r.get("can") or "unknown"
+    rate = r.get("rate") or ""
+    has_deadline = bool(r.get("deadline"))
+    out = []
+
+    def add(s):
+        s = (s or "").strip()
+        if s and s not in out:
+            out.append(s)
+
+    emails = []
+    for m in re.finditer(r"[A-Za-z0-9._%+-]+@[A-Za-z0-9.-]+\.[A-Za-z]{2,}", text):
+        e = m.group(0).rstrip(".,;")
+        if e.lower() not in [x.lower() for x in emails]:
+            emails.append(e)
+    email_txt = "、".join(emails[:2])
+
+    has_form = bool(re.search(r"forms\.gle|docs\.google\.com/forms|online form|filling out|fill out", tl))
+    has_written = bool(re.search(r"in writing|written", tl))
+    withdraw_form = bool(re.search(r"withdraw here|withdrawal form|withdraw form|form submitted|submit[^.]{0,40}withdraw|withdraw[^.]{0,40}form", tl))
+    email_mentioned = bool(re.search(r"by email|send (?:us )?an email|sending email|send email|email the organizer|email us\b|via email", tl))
+    contact_organizer = bool(re.search(r"contact(?:ing)?\s+(?:the\s+)?organizer|organizer is contacted|contact us\b", tl))
+    has_discretion = "discretion" in tl
+    no_exc = bool(re.search(r"no exceptions?\b|no exception\b", tl))
+    any_reason = "any reason" in tl
+    no_refunds_after = bool(re.search(r"no refunds? (?:will be (?:issued|given|granted|provided|processed) )?(?:after|starting|beginning)", tl))
+    mentions_no_show = bool(re.search(r"no[- ]?shows?", tl))
+    during_tournament = "during the tournament" in tl
+    event_time_change = bool(re.search(r"refunds?[^.]{0,60}(?:event time|time change|changes? in event times?)|(?:event time|time change)[^.]{0,60}refund", tl))
+    transferable = bool(re.search(r"transferable|may (?:be )?(?:credited|transferred)|credit (?:toward|towards|to|for)|account credit", tl))
+    after_tournament = bool(re.search(r"after the tournament (?:has occurred|is complete|has ended|ends)", tl))
+    orig_card = "original credit card" in tl
+    national_office = bool(re.search(r"usa fencing national office", tl))
+    fine_m = re.search(r"fine of\s*\$\s*(\d+)|subject to a fine of\s*\$\s*(\d+)", text, re.I)
+    paid_online = bool(re.search(r"pre-?paid online|paid online", tl))
+    adv_hours = re.search(r"at least\s+(\d{1,3})\s*[- ]?hours?\s+(?:in advance|prior|before)", tl)
+    less_hours = re.search(r"less than\s+(\d{1,3})\s*[- ]?hours?", tl)
+    injury = bool(re.search(r"injury|illness", tl))
+    no_cash = "no cash refund" in tl
+    late_no_refund = bool(re.search(r"if you register during the late|late (?:registration|period)[^.]{0,80}(?:no refund|non[- ]?refundable|not refund)", tl))
+    deadline_suffix = "（须在截止日前提交）" if has_deadline else ""
+
+    # ---------- 申请方式 / 结论 ----------
+    if can == "no" and transferable and emails:
+        add(f"不可退款；无法参赛可联系主办方（{email_txt}）询问能否转至本赛季其他同系列赛事")
+    elif can == "no" and transferable:
+        add("不可退款；无法参赛可联系主办方询问能否转至本赛季其他同系列赛事")
+    elif has_discretion and emails:
+        add(f"需直接联系主办方（{email_txt}），是否退款由主办方酌情决定")
+    elif has_discretion:
+        add("需直接联系主办方，是否退款由主办方酌情决定")
+    elif emails and has_form:
+        add(f"发邮件至 {email_txt}，或填写在线表格申请{deadline_suffix}")
+    elif emails and has_written:
+        add(f"需书面申请：发邮件至 {email_txt}{deadline_suffix}")
+    elif emails:
+        add(f"发邮件至 {email_txt} 申请{deadline_suffix}")
+    elif has_form:
+        add(f"需填写在线表格申请{deadline_suffix}")
+    elif withdraw_form:
+        add(f"需通过官网 WITHDRAW 表单提交退赛{deadline_suffix}")
+    elif has_written:
+        add(f"需书面提交退款申请{deadline_suffix}")
+    elif email_mentioned:
+        add(f"需发邮件申请{deadline_suffix}")
+    elif contact_organizer:
+        add(f"需联系主办方申请{deadline_suffix}")
+
+    # ---------- 退款条件 ----------
+    if adv_hours:
+        n = adv_hours.group(1)
+        add(f"开赛前至少 {n} 小时退赛才可退" + ("（需线上已付款）" if paid_online else ""))
+    if less_hours:
+        n = less_hours.group(1)
+        if can == "yes":
+            add(f"开赛前 {n} 小时以上退赛可退；开赛前 {n} 小时内不退")
+        else:
+            add(f"开赛前 {n} 小时内退赛不退")
+    if can == "no" and re.search(r"\bexcept\b", tl):
+        if no_cash:
+            add("不可退款（仅主办方取消/变更或法律要求除外；自愿退赛不退现金）")
+        else:
+            add("不可退款（仅主办方取消/变更或法律要求除外）")
+    elif can == "no" and no_cash:
+        add("不可退款（自愿取消/退赛不退现金）")
+    if can == "yes" and "100%" in rate:
+        add("注册费不退、无例外")
+
+    # ---------- 限制要点 ----------
+    reg_nonref = bool(re.search(
+        r"registration[^.]{0,70}(?:non[- ]?refundable|not\s+(?:be\s+)?refund)|"
+        r"(?:registration|admin(?:istration)?)[^.]{0,50}fees?[^.]{0,40}non[- ]?refundable|"
+        r"registration[^.]{0,50}fees?[^.]{0,40}will not be refunded", tl))
+    if has_deadline and (any_reason or no_exc):
+        add("截止后不退，无任何理由例外" + ("（伤病等也同）" if injury and "injury" in tl else ""))
+    elif has_deadline and no_refunds_after:
+        add("截止后不退")
+    elif no_exc and reg_nonref:
+        add("注册费不退、无例外")
+    elif no_exc:
+        add("无例外" + ("（伤病等也同）" if injury else ""))
+    if mentions_no_show:
+        add("未到场（no-show）不退")
+    if during_tournament:
+        add("比赛期间退赛不退")
+    if event_time_change:
+        add("比赛时间调整不退款")
+    if late_no_refund:
+        add("Late 报名后不可退")
+    if after_tournament:
+        add("赛事结束后不退")
+    if fine_m:
+        amt = fine_m.group(1) or fine_m.group(2)
+        add(f"未提前退赛且未到场将被罚 ${amt}/项")
+    if orig_card:
+        add("退款退回原付款信用卡")
+    if national_office:
+        add("退款由 USA Fencing 全国办公室处理")
+    return out[:5]
 
 
 def parse_live_url(html):

@@ -160,8 +160,8 @@ You are the dedicated fencing AI for Cathy He (何云熙), a 2014-born Y14 Foil 
 
 ## 赛事退款政策（2026-12-24）
 - 数据来源：USA Fencing 详情页内嵌 `var tourneyCart = {...}` JSON 的 `entry_fee_description` / `description` / `registration_welcome_text` 等字段（`cathy_data/fetch_tournament_entries.py` 的 `parse_tourney_json` + `parse_refund_policy`）。
-- `entry_counts.json` 每条 cache 保存 `refund: {found, can(yes|partial|no), rate, deadline(YYYY-MM-DD), deadline_text, lines[最多6条原文], src}`；`cache_is_current` 要求有 `refund` 字段，旧缓存自动重抓。
+- `entry_counts.json` 每条 cache 保存 `refund: {found, can(yes|partial|no), rate, deadline(YYYY-MM-DD), deadline_text, lines[最多6条英文原文], summary_zh[中文摘要要点], src}`；`summary_zh` 由 `build_refund_summary_zh` 从英文原文提炼（能否退、申请方式、截止/逾期、no-show/时间调整等要点）；`cache_is_current` 要求有 `refund` 字段，旧缓存自动重抓。
 - workflow 的 `fetch_tournament_entries.py` 现在也会抓 `not_yet_open` 的未来赛事（为了退款政策）；只跳过已开赛的。
 - `cathy_data/import_to_html.py` 的 `attach_refund(merged)` 把 `refund` 写入 TOURNAMENTS（`obj_to_str` 的 extra 字段）。
-- 前端 `tournamentCardTagsHTML` 里 `refundTagHTML(t)` 显示「💸 退款：…」标签；`buildTournamentCardElement` 展开详情里 `refundDetailHTML(t)` 显示能否退/退款比率、截止日期、原文摘要。无政策时显示「官网未注明」。
-- PWA：`fencing_sw.js` 缓存版本 `cathy-fencing-v49`；HTML 注册 `./fencing_sw.js?version=v34`。
+- 前端 `tournamentCardTagsHTML` 里 `refundTagHTML(t)` 显示「💸 退款：…」标签；`buildTournamentCardElement` 展开详情里 `refundDetailHTML(t)` 显示能否退/退款比率、截止日期、中文摘要要点（`summary_zh`，最多 5 条）；tooltip 用 `refundTagTitle` 显示同样的中文要点。无政策时显示「官网未注明」。`attach_refund` 写进 HTML 前会去掉 `lines`（英文原文只保留在 `entry_counts.json` cache）。
+- PWA：`fencing_sw.js` 缓存版本 `cathy-fencing-v50`；HTML 注册 `./fencing_sw.js?version=v35`。

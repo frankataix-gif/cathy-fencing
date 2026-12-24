@@ -301,6 +301,10 @@ def attach_deadlines(merged):
 
 def attach_refund(merged):
     """把 USA Fencing 详情页解析出的退款政策（entry_counts.json 里的 refund 字段）写到赛事对象。"""
+    try:
+        from fetch_tournament_entries import build_refund_summary_zh
+    except Exception:
+        build_refund_summary_zh = None
     counts = load_entry_counts()
     by_url = {}
     for v in counts.values():
@@ -313,7 +317,14 @@ def attach_refund(merged):
         cands = [c for c in cands if isinstance(c, dict) and isinstance(c.get("refund"), dict)]
         data = max(cands, key=lambda c: c.get("fetched_at") or "") if cands else None
         if data and data.get("refund"):
-            t["refund"] = data["refund"]
+            refund = dict(data["refund"])
+            if refund.get("found") and not refund.get("summary_zh") and build_refund_summary_zh:
+                try:
+                    refund["summary_zh"] = build_refund_summary_zh(refund)
+                except Exception:
+                    pass
+            refund.pop("lines", None)
+            t["refund"] = refund
 
 
 def effective_status(t, today):
