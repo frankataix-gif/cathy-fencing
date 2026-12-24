@@ -21337,3 +21337,482 @@ Indigo Here's to more points, more perks, and more rewards. ͏ ͏ ͏ ͏ ͏ ͏ ͏
 <https://u55566172.ct.sendgrid.net/ls/click?upn=u001.tmwMwPnuPNS-2BA5jEwO-2BDCJiwsR3k530ZCEUdZDkAnGNqlEZU-2F9LCGuDmCFXVL5GOAGwMMO2yMBLKYyBnHNLZfZFCWJVCZeMBH2-2B1uwIsilRAGOw911q1XWy8IUacdz2-2B648vV2urFdsktWJCODR-2F5k7GonNxs4GZlHhheoCNlwScYncDPul05FleK6YJClgsibli_-2F-2FN5zRB8Vr4d3tj4Ql0btEeFKc18gmZ-2F0QE8f5ip-2F3PxV1xznP4JzHZpiMXIH9nOIGMRFqYWqZw2ewsT2-2Fayo8nn9VU0PuuK4PUDCOLEHHRjgFTmHZvcxqbVUAd5YyFY-2FpQ-2BvCNOhgQBhfJx-2FNvA40yntsi3wf8gP4GhMMOpXTBAYgktbsuH5vbNPVa1u-2BJc
 
 ---
+
+## [其他] RE: your cart—it's chic
+
+**发件人:** ALO <notification@bc.aloyoga.com>
+**日期:** 2026-12-23T07:21:17.000Z
+**摘要:** 
+**待办:** 无
+**GmailID:** 1a2a1c69ec1b710d
+
+ ALO 
+Check out before it's too late 
+ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌  ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌  ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌  ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌  ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌  ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌  ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌  ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌  ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌   
+
+[image: ALO] 
+<https://trk.bc.aloyoga.com/uni/ss/c/u001.difxxnH3rjFaRLm-GsiSetThqzvLTLT2hrS7gqwzH2Ye2Nuv2tVuD_aifQ-6ACrl4AHEJWS85Ws0ad625RO9wa2YmHP1HKbwzLi5tPd8QYt0nubcMvyBgSlQEB3gdLttuHAUoA1Oe0CubrxyKROOZlzSTAQhXzl
+
+---
+
+## [其他] 2 more days to save on 1,000s of creative gifts! 😲 Shop The Big Gift Sale
+
+**发件人:** Michaels <michaels@emdeals.michaels.com>
+**日期:** 2026-12-23T08:27:50.000Z
+**摘要:** 
+**待办:** 无
+**GmailID:** 1a2a203e577bb3aa
+
+
+
+
+
+
+
+
+
+
+https://view.emdeals.michaels.com/?qs=ACR7ImQiOjUwOTksInQiOjE0OTU1LCJwIjoiVlciLCJzIjoxMH0ACgAAAAAHhyJW0Uwx1zsxEftcN5Ngq8T-8PUTeGvSaYmm7zMGil5rpD9dldmFXTjuWTAVsxFQOcRYOwpd8mIIqSfz_U-ITK1GTg3Zv3y76he7EFKu-q_P5DfIuA 
+View in Browser 
+
+https://canada.michaels.com/?cm_mmc=EMAIL-_-Circular/EOW/Promo-_-20261223_S5_EOW_BigGiftSale_WKND_FF_CAN-_-HEADER_LOGO&customerEmail=bmF0YWxpZXd1MTAwQGdtYWlsLmNvbQ==&emId=6f1605b8538a31c0d12bb6dccbf149601f2982644e4fad5bcc1644878f85501c&cm_mmca2=22
+
+---
+
+## [其他] Boxing Day Sneak Peek: Up to 60% off Door Crashers.
+
+**发件人:** "BestBuy.ca" <newsletter@e.bestbuy.ca>
+**日期:** 2026-12-23T10:26:18.000Z
+**摘要:** 
+**待办:** 无
+**GmailID:** 1a2a27007a803d96
+
+
+ 
+ 
+
+ 
+ 
+
+
+
+ 
+ 
+&#847; &zwnj;   &#8199; &#65279; &#847; &zwnj;   &#8199; &#65279; &#847; &zwnj;   &#8199; &#65279; &#847; &zwnj;   &#8199; &#65279; &#847; &zwnj;   &#8199; &#65279; &#847; &zwnj;   &#8199; &#65279; &#847; &zwnj;   &#8199; &#65279; &#847; &zwnj;   &#8199; &#65279; &#847; &zwnj;   &#8199; &#65279;&#847; &zwnj;   &#8199; &#65279;&#847; &zwnj;   &#8199; &#65279;&#847; &zwnj;   &#8199; &#65279;&#847; &zwnj;   &#8199; &#65279;&#847; &zwnj;   &#8199; &#65279;&#847; &zwnj;   
+
+---
+
+## [Cathy&David] School account funding - Yunxi He
+
+**发件人:** MyKidsSpending with SAGE at Meadowridge School <AccountSetup@mykidsspending.com>
+**日期:** 2026-12-23T13:18:10.000Z
+**摘要:** 
+**待办:** 无
+**GmailID:** 1a2a30d5744ff74b
+
+JingQi Wu
+This is a reminder that your account Funding Card at BMO mother card with account number ending in 9433 will be debited within the next day or two in the amount of 100.00 to fund the account of Yunxi He
+There will be an additional service charge of 1.75
+
+If you wish to cancel automatic funding, please click the following link, and then click the "Confirm" button.
+https://www.MyKidsSpending.com/disableautofund?groupid=WUJI056&uid=ca2d3c12-b19e-11f1-8b3c-125919141f5f
+If your web br
+
+---
+
+## [其他] 🚨Your favourite brands are on sale
+
+**发件人:** Browns Shoes <browns@info.brownsshoes.com>
+**日期:** 2026-12-23T14:08:47.000Z
+**摘要:** 
+**待办:** 无
+**GmailID:** 1a2a33bb675a8afa
+
+Get them before they’re gone! 🛍️   BUY NOW, PICK UP IN 2 HOURS 
+( http://clicks.brownsshoes.com/ls/click?upn=u001.Mhp6JEW2xr9ulz-2FutIaHMWWnaYqMjHl-2Fa6sTRPXlW8MGCDZA3wFRKpbBSTuHk-2FtrI-2Fou-2FDcVdwzS6F1jcrNNRFvE2PKx6yBfD5gbg-2F5FROw-3D75og_-2F-2FN5zRB8Vr4d3tj4Ql0btEeFKc18gmZ-2F0QE8f5ip-2F3PIc1IEHpMt6oFga0R3oV60tWECT9nDmVT9RKERP09IAC8WLCk8R2agYJtYa8bBJBw1vSe9o6gFc-2B-2FR-2FnjXkW9hz0EOlLD3iINcFu-2BSx8yd2kEFn696irL188Y1Eo56Vxdd5BB5O5GttbP2JLEBwX7mN6UWQ1xKDhqB-2Fxowocmy-2BgNAjhGqMoB00JuO9q5O4FL6n
+
+---
+
+## [其他] EXPIRES TOMORROW: FREE $5 Bonus Reward! 😲 ➡️
+
+**发件人:** Michaels Rewards <michaels@emdeals.michaels.com>
+**日期:** 2026-12-23T14:22:14.000Z
+**摘要:** 
+**待办:** 无
+**GmailID:** 1a2a348227afae44
+
+
+
+
+
+
+ 
+
+
+
+
+
+
+
+
+
+
+https://view.emdeals.michaels.com/?qs=ACR7ImQiOjUwOTksInQiOjE0OTU1LCJwIjoiVlciLCJzIjoxMH0ACgAAAAAHiaHbNhl4sCLHAkUL0BpewRnvltyHrtHpSi7ZKH0HOF1fwR0Tn1onrAXx3-rfjbUriB9wtLtbZrA7wEtLxbI2VdJffICp0mBS4U3kKWGDoIzSCNWuvg 
+View in Browser 
+
+https://canada.michaels.com/?cm_mmc=EMAIL-_-Trigger-_-LOY_CAN_VoucherGiftEarned_T3-_-HEADER_LOGO&customerEmail=bmF0YWxpZXd1MTAwQGdtYWlsLmNvbQ==&emId=6f1605b8538a31c0d12bb6dccbf149601f2982644e4fad5bcc1644878f85501c&cm_mmca2=&mi_u= 
+
+
+---
+
+## [其他] Your T-Mobile account needs to be refilled.
+
+**发件人:** T-Mobile USA <donotreply@notifications.t-mobile.com>
+**日期:** 2026-12-23T14:57:48.000Z
+**摘要:** 
+**待办:** 无
+**GmailID:** 1a2a3688e01c7d10
+
+ Make a payment to continue service 
+Make a payment to continue service 
+Make a payment to continue service 
+[image: T-Mobile] <https://www.t-mobile.com/> 
+[image: T-Mobile] <https://www.t-mobile.com/> 
+ACCOUNT NUMBER: 180944337 
+Refill your T-Mobile account by 12/22/2026 
+Hi , 
+Your monthly plan is about to renew. You must make payment by *12/22/2026* 
+to refill your T-Mobile account to continue uninterrupted service—pay 
+online at 
+my.t-mobile.com. <https://my.t-mobile.com> Please disregard if
+
+---
+
+## [其他] Tenant's Further Formal Complaint - Apartment 1, Two Lancer Square London, W8 4AX
+
+**发件人:** Glencoe Property <management@glencoe.london>
+**日期:** 2026-12-23T15:10:09.000Z
+**摘要:** 
+**待办:** 无
+**GmailID:** 1a2a3746851db34e
+
+Dear landlord,
+Hope this email finds you well.
+We would like to bring to your attention the tenant's latest formal complaint regarding the ongoing access restrictions imposed by JAR, the building management.
+The tenant claims that her access fobs have been blocked from both the Spa facilities and the entire Basement level from the building management, including refuse disposal, bicycle storage, parking-related areas and communal passages. She is particularly unhappy that, despite raising the 
+
+---
+
+## [其他] Re: Tenant's Further Formal Complaint - Apartment 1, Two Lancer Square London, W8 4AX
+
+**发件人:** natalie <nataliewu100@gmail.com>
+**日期:** 2026-12-23T15:12:20.000Z
+**摘要:** 
+**待办:** 无
+**方向:** 发出
+**GmailID:** 1a2a3746851db34e
+
+--- Option 1 — "Redirect to Frank" ---
+
+Hi,
+
+Thanks for bringing this to our attention. Please loop in Frank (frankataix@gmail.com) directly on this matter so he can review the tenant's claims and discuss the next steps with you.
+
+In the meantime, please do not agree to any rent reductions or compensation claims while we investigate the building management's restrictions with JAR.
+
+Best,
+Natalie
+
+--- Option 2 — "Escalate with JAR" ---
+
+Hi,
+
+We do not agree to any rent reduction, r
+
+---
+
+## [其他] Re: Tenant's Further Formal Complaint - Apartment 1, Two Lancer Square London, W8 4AX
+
+**发件人:** natalie <nataliewu100@gmail.com>
+**日期:** 2026-12-23T15:21:50.000Z
+**摘要:** 
+**待办:** 无
+**方向:** 发出
+**GmailID:** 1a2a3746851db34e
+
+hi
+找个时间和Ellen一起开个电话会议
+讨论一下
+
+我之前的whatsapp被block，临时打不开了。
+我需要你们从新加我 +1 (236) 512-3583
+谢谢
+在 2026年12月23日 -0700 08:10，Glencoe Property <management@glencoe.london>，写道：
+> Dear landlord,
+> Hope this email finds you well.
+> We would like to bring to your attention the tenant's latest formal complaint regarding the ongoing access restrictions imposed by JAR, the building management.
+> The tenant claims that her access fobs have been blocked from both the Spa facilities and the entire Basement le
+
+---
+
+## [其他] Boxing Week Sale starts now
+
+**发件人:** Aritzia <aritzia@em.aritzia.com>
+**日期:** 2026-12-23T15:10:41.000Z
+**摘要:** 
+**待办:** 无
+**GmailID:** 1a2a376dcdd5ce6b
+
+Up to 50% off. Better click.
+
+͏‌  ͏‌  ͏‌  ͏‌  ͏‌  ͏‌  ͏‌  ͏‌
+͏‌  ͏‌  ͏‌  ͏‌  ͏‌  ͏‌  ͏‌  ͏‌
+͏‌  ͏‌  ͏‌  ͏‌  ͏‌  ͏‌  ͏‌  ͏‌
+͏‌  ͏‌  ͏‌  ͏‌  ͏‌  ͏‌  ͏‌  ͏‌
+͏‌  ͏‌  ͏‌  ͏‌  ͏‌  ͏‌  ͏‌  ͏‌
+͏‌  ͏‌  ͏‌  ͏‌  ͏‌  ͏‌  ͏‌  ͏‌
+͏‌  ͏‌  ͏‌  ͏‌  ͏‌  ͏‌  ͏‌  ͏‌
+͏‌  ͏‌  ͏‌  ͏‌  ͏‌  ͏‌  ͏‌  ͏‌
+͏‌  ͏‌  ͏‌  ͏‌  ͏‌  ͏‌  ͏‌  ͏‌
+͏‌  ͏‌  ͏‌  ͏‌  ͏‌  ͏‌  ͏‌  ͏‌
+͏‌  ͏‌  ͏‌  ͏‌  ͏‌  ͏‌  ͏‌  ͏‌
+͏‌  ͏‌  ͏‌  ͏‌  ͏‌  ͏‌  ͏‌  ͏‌
+͏‌  ͏‌  ͏‌  ͏‌  ͏‌  ͏‌  ͏‌  ͏‌
+͏‌  ͏‌  ͏‌  ͏‌  ͏‌  ͏‌  ͏‌  ͏‌
+͏‌  ͏‌  ͏‌  ͏‌  ͏‌  
+
+---
+
+## [Cathy&David] SAGE Dining Account Statement Yunxi He
+
+**发件人:** MyKidsSpending with SAGE at Meadowridge School <AccountSetup@mykidsspending.com>
+**日期:** 2026-12-23T17:00:32.000Z
+**摘要:** 
+**待办:** 无
+**GmailID:** 1a2a3d8ef7ecaf03
+
+
+
+
+Dear JingQi Wu, 
+
+Welcome to MyKidsSpending with SAGE Dining at Meadowridge School. 
+
+Attached is your dining account statement for Yunxi He. 
+
+  Your current balance is $22.25. 
+  At this time, autofunding is currently on for this account. 
+
+To view and manage your account, please click on the following link: Home Page 
+
+Questions about purchased items may be directed to the Cafeteria Manager by email at sage@meadowridge.bc.ca. 
+
+For questions about MyKidsSpending, please sen
+
+---
+
+## [其他] Pick up your gift in just two hours
+
+**发件人:** lululemon <hello@e.lululemon.com>
+**日期:** 2026-12-23T17:50:30.000Z
+**摘要:** 
+**待办:** 无
+**GmailID:** 1a2a406b2cd125d1
+
+lululemon
+ &#847; &#847;&#847; &#847;&#847; &#847; &#847; &#847;&#847; &#847;&#847; &#847; &#847; &#847;&#847; &#847;&#847; &#847; &#847; &#847;&#847; &#847;&#847; &#847; &#847; &#847;&#847; &#847;&#847; &#847; &#847; &#847;&#847; &#847;&#847; &#847; &#847; &#847;&#847; &#847;&#847; &#847; &#847; &#847;&#847; &#847;&#847; &#847; &#847; &#847;&#847; &#847;&#847; &#847; &#847; &#847;&#847; &#847;&#847; &#847; &#847; &#847;&#847; &#847;&#847; &#847; &#847; &#847;&#847; &#847;&#847; &#847; &#847; &
+
+---
+
+## [其他] We’re feeling spontaneous — you in?
+
+**发件人:** DoorDash <no-reply@doordash.com>
+**日期:** 2026-12-23T20:14:08.000Z
+**摘要:** 
+**待办:** 无
+**GmailID:** 1a2a48a320379711
+
+ DoorDash Email A little change never tasted so good 
+͏ ‌     ­ ͏ ‌     ­ ͏ ‌     ­ ͏ ‌     ­ ͏ ‌     ­ ͏ ‌     ­ ͏ ‌     ­ ͏ ‌   
+  ­ ͏ ‌     ­ ͏ ‌     ­ ͏ ‌     ­ ͏ ‌     ­ ͏ ‌     ­ ͏ ‌     ­ ͏ ‌     ­ ͏ 
+‌     ­ ͏ ‌     ­ ͏ ‌     ­ ͏ ‌     ­ ͏ ‌     ­ ͏ ‌     ­ ͏ ‌     ­ ͏ ‌     
+­ ͏ ‌     ­ ͏ ‌     ­ ͏ ‌     ­ ͏ ‌     ­ ͏ ‌     ­ ͏ ‌     ­ ͏ ‌     ­ ͏ ‌ 
+    ­ ͏ ‌     ­ ͏ ‌     ­ ͏ ‌     ­ ͏ ‌     ­ ͏ ‌     ­ ͏ ‌     ­ ͏ ‌     ­ 
+͏ ‌     ­ ͏ ‌     ­ ͏ ‌     ­ ͏ ‌     ­ ͏ ‌     ­ 
+[image: Do
+
+---
+
+## [其他] 这是您与 Marine Drive Medical Clinic 的病人同意书副本
+
+**发件人:** Marine Drive Medical Clinic <no-reply@cortico.health>
+**日期:** 2026-12-23T20:06:26.000Z
+**摘要:** 
+**待办:** 无
+**GmailID:** 1a2a483238cdaab2
+
+
+        
+    <p style='text-align: center; background-color: #fcf2cc; padding: 5px; font-size: 13px;'>
+    您收到此电邮，是因为您的医护人员使用 Cortico 向您提供相关医疗信息。如欲停止接收此类电邮，请<a href='https://mdmedicalclinic.cortico.ca/unsubscribe/AQ1VSNf9spVVUa-Jg8yS4LfYhhNpDUyQVBVmn3uAHURVVV3rxX6eTiNpUcs=/IeveVGT2yQurPeVN/'>管理您的偏好设置</a>。
+    </p>
+    
+
+        <p>此为您为成为 Marine Drive Medical Clinic 病人所同意的病人同意书副本。无需进一步操作。请注意：此同意书并不代表您已被分配至 Marine Drive Medical Clinic 的医护人员。</p>
+        <p>在Marine Drive Medical Clinic，您无需
+
+---
+
+## [其他] Boxing Day Preview: Hurry in store to get a $50 gift card for $25.
+
+**发件人:** "BestBuy.ca" <newsletter@e.bestbuy.ca>
+**日期:** 2026-12-23T21:23:04.000Z
+**摘要:** 
+**待办:** 无
+**GmailID:** 1a2a4c94de8dc551
+
+
+ 
+ 
+
+ 
+ 
+
+
+
+ 
+ 
+&#847; &zwnj;   &#8199; &#65279; &#847; &zwnj;   &#8199; &#65279; &#847; &zwnj;   &#8199; &#65279; &#847; &zwnj;   &#8199; &#65279; &#847; &zwnj;   &#8199; &#65279; &#847; &zwnj;   &#8199; &#65279; &#847; &zwnj;   &#8199; &#65279; &#847; &zwnj;   &#8199; &#65279; &#847; &zwnj;   &#8199; &#65279;&#847; &zwnj;   &#8199; &#65279;&#847; &zwnj;   &#8199; &#65279;&#847; &zwnj;   &#8199; &#65279;&#847; &zwnj;   &#8199; &#65279;&#847; &zwnj;   &#8199; &#65279;&#847; &zwnj;   
+
+---
+
+## [其他] Tesla Shop order #8M9YF3VVB7 invoice
+
+**发件人:** Tesla <onlineorders@tesla.com>
+**日期:** 2026-12-23T22:02:19.000Z
+**摘要:** 
+**待办:** 无
+**GmailID:** 1a2a4ed4c45c991e
+
+
+Your Tesla Shop Order Invoice: 8M9YF3VVB7
+
+An invoice for your recent Tesla Shop order is attached to this email.
+Order: 8M9YF3VVB7
+
+
+---
+
+## [其他] Tesla Shop Order #8M9YF3VVB7 is Confirmed
+
+**发件人:** Tesla <onlineorders@tesla.com>
+**日期:** 2026-12-23T22:02:18.000Z
+**摘要:** 
+**待办:** 无
+**GmailID:** 1a2a4ed48c3a3399
+
+Order: 8M9YF3VVB7
+Thank you for shopping with Tesla. We will send a shipping confirmation when your order ships.
+Model Y All-Weather Interior Liners
+Model Y
+SKU: 2048569-00-A
+Quantity:: 1
+Shipping Address: 1028 Nicola Ave , Port Coquitlam, BC V3B 0S6 
+
+
+Subtotal: $345.00
+Discounts: Total Shipping: $0.00
+Total Tax: $41.40
+Order Total: $386.40
+
+
+---
+
+## [其他] Cozy Gifts, Just in Time 🎁❄️ UGG up to 40% off
+
+**发件人:** Browns Shoes <browns@info.brownsshoes.com>
+**日期:** 2026-12-23T23:08:20.000Z
+**摘要:** 
+**待办:** 无
+**GmailID:** 1a2a529adcdb91e2
+
+Last chance is getting close—order your gifts and pick up in
+store before it’s too late! ⏰   BUY NOW, PICK UP IN 2 HOURS 
+( http://clicks.brownsshoes.com/ls/click?upn=u001.Mhp6JEW2xr9ulz-2FutIaHMWWnaYqMjHl-2Fa6sTRPXlW8MGCDZA3wFRKpbBSTuHk-2FtrI-2Fou-2FDcVdwzS6F1jcrNNRCop-2BtRm4hmbyO5CbKGSmEw-3DvqGt_-2F-2FN5zRB8Vr4d3tj4Ql0btEeFKc18gmZ-2F0QE8f5ip-2F3PIc1IEHpMt6oFga0R3oV60tWECT9nDmVT9RKERP09IAImC-2B2v87L4aHxEd9x0nNRdUnpsCKeMVSG48-2F-2B-2BrPqINXeE-2BW6dRlTDMe7rFa-2B7o6IbSsuL-2BVqxDCBM7r7wqsxY3oR6me
+
+---
+
+## [生活旅行] 雙12最後召集🔥10AM酒店無門檻減HK$400
+
+**发件人:** "Trip.com" <Trip.com@newsletter.trip.com>
+**日期:** 2026-12-24T01:23:04.000Z
+**摘要:** 
+**待办:** 无
+**GmailID:** 1a2a5a505be3a133
+
+8AM HK$1 搭高鐵、精選酒店低至4折，埋單再賺高達1,500 Trip Coins👉
+<https://deeplink.trip.com/forward/middlepages/?targetUrl=https%3A%2F%2Fhk.trip.com%2Findex%3Flocale%3Dzh_hk%26allianceid%3D324048%26edm_id%3DSGP-NOR-33981-101428061-1798075215059.322%26ouid%3D586021.HK-20261224-edm-1212SuperSale.2026-12-24_8_0.20261224.zh_HK.%26sid%3D1520828%26trip_in_aid%3D1023%26trip_in_ouid%3D586021.HK-20261224-edm-1212SuperSale.2026-12-24_8_0.20261224.zh_HK.%26trip_in_sid%3D1121&bizData=eyJldmVudCI6ImNsaWNrIiwia2V5IjoiU0dQLU5PU
+
+---
+
+## [其他] It's now or never
+
+**发件人:** ALO <notification@bc.aloyoga.com>
+**日期:** 2026-12-24T07:18:28.000Z
+**摘要:** 
+**待办:** 无
+**GmailID:** 1a2a6ea682d38928
+
+ ALO 
+These look way better on you than sitting in your cart 
+ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌  ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌  ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌  ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌  ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌  ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌  ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌  ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌  ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌   
+
+[image: ALO] 
+<https://trk.bc.aloyoga.com/uni/ss/c/u001.difxxnH3rjFaRLm-GsiSetThqzvLTLT2hrS7gqwzH2Ye2Nuv2tVuD_aifQ-6ACrl4AHEJWS85Ws0ad625RO9wa2YmHP1HKbwzLi5tPd8QYt0nubcMvyBgSlQEB3gdLttuHAUoA1
+
+---
+
+## [其他] It’s not too late! Get the gifts they’ll love.
+
+**发件人:** Michaels <michaels@emdeals.michaels.com>
+**日期:** 2026-12-24T08:29:50.000Z
+**摘要:** 
+**待办:** 无
+**GmailID:** 1a2a72bf6d65f77d
+
+
+
+
+
+
+
+
+
+https://view.emdeals.michaels.com/?qs=ACR7ImQiOjUxMDAsInQiOjE0OTU1LCJwIjoiVlciLCJzIjoxMH0ACgAAAAAHj1HKZTUksvG2r3WqzUy-Xa8u5LYgdDbAwX8gDEtFTGjFdjQ2g6EkE3zIpJYIWlGsJ6P557Xl5pLUxUSMDn-QUVkQHAdL20gIyeLgcmDsKOw1gDW2TQ 
+View in Browser 
+
+https://canada.michaels.com/?cm_mmc=EMAIL-_-DCE-_-CAN_DCE_Template3-_-HEADER_LOGO&customerEmail=bmF0YWxpZXd1MTAwQGdtYWlsLmNvbQ==&emId=6f1605b8538a31c0d12bb6dccbf149601f2982644e4fad5bcc1644878f85501c&cm_mmca2=&mi_u=6d287df482534f5b467cd7b0820e8aecbc7
+
+---
+
+## [其他] Resident Newsletter - LH - 24/12/26
+
+**发件人:** London Dock Estate Team <noreplies@1783507.brevosend.com>
+**日期:** 2026-12-24T09:14:29.000Z
+**摘要:** 
+**待办:** 无
+**GmailID:** 1a2a754a1d5d7853
+
+ 
+<https://bhidfah.r.bh.d.sendibt3.com/tr/cl/CI5OxsiY2pmUebBCJE5jE1zoiHdBIFfgkICtK0Lh0s1BsBZcrraXVBtGfda8ubRJjOO_D4-JBCnaTp4u24N2SdRCAd7gck0Iq3yEXZJkLQ-dH0sUvPGRqXgITnCDSYFz_pQpkJu-P4mkWIIJGNAfv65tEy9IOkV63oHJb1G97roRIabi1TDjpIEfpXXBadabSIZyCOeZHIohytxtw7OleEw--JNX4mrKUTo9Vv5mhf7v-qLPFJjmFnoLND3yBI1rqV5sq8HTPzmcfpgo7msVZA_bvg> 
+
+Dear Ms Jingqi Wu,
+
+Please find our newsletter attached.
+
+Kind Regards,
+*London Dock Management Team*
+Powered by Locale 
+<https://bhidfah.r.bh.d.sendibt3.com/tr/cl/WyQug
+
+---
