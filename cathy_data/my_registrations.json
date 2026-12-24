@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-24T08:42:17Z",
+  "updated_at": "2026-12-24T09:56:54Z",
   "source": "member.usfencing.org",
   "tournaments": {
     "12218": {
@@ -75,95 +75,7 @@
           ]
         }
       ],
-      "fetched_at": "2026-12-24T08:41:30Z"
-    },
-    "12232": {
-      "name": "Elite Cup RYC/RJCC",
-      "start": "2027-01-16",
-      "end": "2027-01-17",
-      "status": "waitlist",
-      "events": [
-        {
-          "event_id": 76457,
-          "code": "CDTWF",
-          "status": "waitlist",
-          "position": 1,
-          "label": "Waitlisted (#1)",
-          "position_prev": 7,
-          "position_prev_at": "2026-12-24T00:11:20Z",
-          "position_history": [
-            {
-              "d": "2026-12-19",
-              "p": 7
-            },
-            {
-              "d": "2026-12-20",
-              "p": 7
-            },
-            {
-              "d": "2026-12-21",
-              "p": 7
-            },
-            {
-              "d": "2026-12-22",
-              "p": 7
-            },
-            {
-              "d": "2026-12-23",
-              "p": 1
-            },
-            {
-              "d": "2026-12-24",
-              "p": 1
-            }
-          ]
-        }
-      ],
-      "fetched_at": "2026-12-24T08:41:40Z"
-    },
-    "12234": {
-      "name": "Capitol Clash SYC/RCC & Y8",
-      "start": "2027-01-16",
-      "end": "2027-01-18",
-      "status": "waitlist",
-      "events": [
-        {
-          "event_id": 76523,
-          "code": "CDTWF",
-          "status": "waitlist",
-          "position": 8,
-          "label": "Waitlisted (#8)",
-          "position_prev": 9,
-          "position_prev_at": "2026-12-23T11:23:32Z",
-          "position_history": [
-            {
-              "d": "2026-12-19",
-              "p": 9
-            },
-            {
-              "d": "2026-12-20",
-              "p": 9
-            },
-            {
-              "d": "2026-12-21",
-              "p": 9
-            },
-            {
-              "d": "2026-12-22",
-              "p": 9
-            },
-            {
-              "d": "2026-12-23",
-              "p": 8
-            },
-            {
-              "d": "2026-12-24",
-              "p": 8
-            }
-          ]
-        }
-      ],
-      "fetched_at": "2026-12-24T08:41:51Z"
+      "fetched_at": "2026-12-24T09:55:52Z"
     },
     "12238": {
       "name": "Wildcat SYC/RCC",
@@ -190,7 +102,7 @@
           "promoted_from_pos": 5
         }
       ],
-      "fetched_at": "2026-12-24T08:41:57Z"
+      "fetched_at": "2026-12-24T09:56:34Z"
     },
     "12273": {
       "name": "8th Annual Precision Invitational RYC and RJCC",
@@ -215,7 +127,7 @@
           "position_history": []
         }
       ],
-      "fetched_at": "2026-12-24T08:42:04Z"
+      "fetched_at": "2026-12-24T09:56:41Z"
     },
     "12303": {
       "name": "Mary Rafanelli RYC/RJCC",
@@ -245,7 +157,7 @@
           "label": "Approved"
         }
       ],
-      "fetched_at": "2026-12-24T08:42:15Z"
+      "fetched_at": "2026-12-24T09:56:52Z"
     }
   },
   "tracking": [
