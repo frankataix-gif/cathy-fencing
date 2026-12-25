@@ -22346,3 +22346,41 @@ Didn't create an account? <a href="https://www.duolingo.com/remove/SJCgHeHpP0E9K
 Remove Email Link: https://www.duolingo.com/remove/EBqbDBsNqsP573VN_1663888067/dust
 
 ---
+
+## [其他] Your receipt from Apple / Votre reçu d’Apple
+
+**发件人:** Apple <no_reply@email.apple.com>
+**日期:** 2026-12-25T23:11:14.000Z
+**摘要:** 
+**待办:** 无
+**GmailID:** 1a2af790b9caf3b0
+
+Receipt
+ -----------------------------------------------------------
+
+December 25, 2026
+
+Order ID: MLV5JGYX4Z
+Document: 814239024921
+Apple Account: nataliewu100@gmail.com
+
+Crave
+Crave Premium (Monthly)
+Renews January 25, 2027
+$10.99
+Billing and Payment
+Natalie Wu
+708 farrow street
+Coquitlam BC V3J 0P2
+Canada
+Subtotal
+$10.99
+GST/HST
+$0.55
+PST/QST
+$0.77
+Mastercard •••• 4218
+$12.31
+You can view your receipts in App Store settings › Purchase History, or turn on renewal rece
+
+---
