@@ -22310,3 +22310,21 @@ Want the long version?
 Get all the juicy details about learning on Duolingo. <a href="https://www.duolingo.com/efficacy?utm_medium=email&utm_source=welcome" target="_blank" style="color:#1cb0f6;">Read our blo
 
 ---
+
+## [其他] Verify your email
+
+**发件人:** Duolingo <hello@duolingo.com>
+**日期:** 2026-12-25T21:16:43.000Z
+**摘要:** 
+**待办:** 无
+**GmailID:** 1a2af102fe930f00
+
+Thanks for helping us keep your account secure! Click the button below to finish verifying your email address.
+
+Verify Email Link: https://www.duolingo.com/verify/EBqbDBsNqsP573VN_1663888067?userId=252616775
+
+Didn't create an account? <a href="https://www.duolingo.com/remove/SJCgHeHpP0E9Khjf_1798233387/Nataliewu100@gmail.com" style="color: #27A8E7; font-weight: bold;">Click here</a> to remove this email address.
+
+Remove Email Link: https://www.duolingo.com/remove/EBqbDBsNqsP573VN_1663888067/dust
+
+---
