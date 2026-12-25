@@ -22109,3 +22109,27 @@ DELIVERY. GET IT IN 48 HOURS.
 &#847; &zwnj;   &#8199; &#65279; &#847; &zwnj;   &#8199; &#65279; &#847; &zwnj;   &#8199; &#65279; &#847; &zwnj;   &#8199; &#65279; &#847; &zwnj;   &#8199; &#65279; &#847; &zwnj;   &#8199; &#65279; &#847; &zwnj;   &#8199; &#65279; &#847; &zwnj;   &#8199; &#65279; &#847; &zwnj;   &#8199; &#65279;&#847; &zwnj;   &#8199; &#65279;&#847; &zwnj;   &#8199; &#65279;&#847; &zwnj;   &#8199; &#65279;&#847; &zwnj;   &#8199; &#65279;&#847; &zwnj;   &#8199; &#65279;&#847; &zwnj; 
 
 ---
+
+## [其他] 🎄 ❤️ Merry Christmas from our family to yours. ❤️ 🎄
+
+**发件人:** Michaels <michaels@emdeals.michaels.com>
+**日期:** 2026-12-25T08:22:37.000Z
+**摘要:** 
+**待办:** 无
+**GmailID:** 1a2ac4b86559f91f
+
+
+
+
+
+
+
+
+
+
+https://view.emdeals.michaels.com/?qs=ACR7ImQiOjUxMDEsInQiOjE0OTU1LCJwIjoiVlciLCJzIjoxMH0ACgAAAAAHlLBhCcl5J9ZW3CimKi5Fjlp_G2Iy03OdC1D3oVFi9JKa0WOil6KsVgL3ismmsLc0vAB-qy1VuJ117AeYGu1ar-wcy1dqUMEgzXz8MRol2o2s0YvmhQ 
+View in Browser 
+
+https://canada.michaels.com/?cm_mmc=EMAIL-_-Brand_Story-_-20261225_S3_MerryChristmas2026_Story_FF_CAN-_-HEADER_LOGO&customerEmail=bmF0YWxpZXd1MTAwQGdtYWlsLmNvbQ==&emId=6f1605b8538a31c0d12bb6dccbf149601f2982644e4fad5bcc1644878f85501c&cm_mmca2=31354
+
+---
