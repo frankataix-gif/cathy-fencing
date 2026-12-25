@@ -22384,3 +22384,17 @@ $12.31
 You can view your receipts in App Store settings › Purchase History, or turn on renewal rece
 
 ---
+
+## [其他] 🥊 BOXING WEEK: ARTICA, UGG, Hunter & Sorel
+
+**发件人:** Browns Shoes <browns@info.brownsshoes.com>
+**日期:** 2026-12-25T23:07:31.000Z
+**摘要:** 
+**待办:** 无
+**GmailID:** 1a2af75a3d3d05ab
+
+The deals are here - shop boots, sneakers and more!   FASTEST
+DELIVERY. GET IT IN 48 HOURS. 
+( http://clicks.brownsshoes.com/ls/click?upn=u001.Mhp6JEW2xr9ulz-2FutIaHMWWnaYqMjHl-2Fa6sTRPXlW8MGCDZA3wFRKpbBSTuHk-2FtrI-2Fou-2FDcVdwzS6F1jcrNNRM1ZzNK7Ir3a2F4uEewcajQ-3DJOb6_-2F-2FN5zRB8Vr4d3tj4Ql0btEeFKc18gmZ-2F0QE8f5ip-2F3PIc1IEHpMt6oFga0R3oV60tWECT9nDmVT9RKERP09IALHAY2EkcSlsDz-2BU0w8hxs3pJJv229waDCrIbvChWuRX-2Bo5WMqMf3TURYO0dG3yGgcVSwmsaykcspDWdCj58Frgq10zJ8-2BaUEXMEfdb1WJ4nxhBjZnkK72-2FUij6WYUwYS8
+
+---
