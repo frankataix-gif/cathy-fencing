@@ -22284,3 +22284,29 @@ To avoid being
 &#847; &zwnj;   &#8199; &#65279; &#847; &zwnj;   &#8199; &#65279; &#847; &zwnj;   &#8199; &#65279; &#847; &zwnj;   &#8199; &#65279; &#847; &zwnj;   &#8199; &#65279; &#847; &zwnj;   &#8199; &#65279; &#847; &zwnj;   &#8199; &#65279; &#847; &zwnj;   &#8199; &#65279; &#847; &zwnj;   &#8199; &#65279;&#847; &zwnj;   &#8199; &#65279;&#847; &zwnj;   &#8199; &#65279;&#847; &zwnj;   &#8199; &#65279;&#847; &zwnj;   &#8199; &#65279;&#847; &zwnj;   &#8199; &#65279;&#847; &zwnj;   
 
 ---
+
+## [其他] 💚👋 Welcome to Duolingo! Ready to learn?
+
+**发件人:** Duolingo <hello@duolingo.com>
+**日期:** 2026-12-25T21:17:20.000Z
+**摘要:** 
+**待办:** 无
+**GmailID:** 1a2af10c251b9ccb
+
+A guaranteed path to learning Spanish more effectively.
+
+Hi None, I’m Duo!
+Just one lesson a day is all it takes to learn Spanish!
+
+Get to a 7 day streak
+Do a lesson a day to build a learning habit!
+
+Learn on your own time
+Learn as much as university students, in half the time!*
+
+LEARN NOW
+
+Want the long version?
+Get all the juicy details about learning on Duolingo. <a href="https://www.duolingo.com/efficacy?utm_medium=email&utm_source=welcome" target="_blank" style="color:#1cb0f6;">Read our blo
+
+---
