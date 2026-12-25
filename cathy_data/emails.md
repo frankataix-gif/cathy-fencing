@@ -22230,3 +22230,34 @@ lululemon
  &#847; &#847;&#847; &#847;&#847; &#847; &#847; &#847;&#847; &#847;&#847; &#847; &#847; &#847;&#847; &#847;&#847; &#847; &#847; &#847;&#847; &#847;&#847; &#847; &#847; &#847;&#847; &#847;&#847; &#847; &#847; &#847;&#847; &#847;&#847; &#847; &#847; &#847;&#847; &#847;&#847; &#847; &#847; &#847;&#847; &#847;&#847; &#847; &#847; &#847;&#847; &#847;&#847; &#847; &#847; &#847;&#847; &#847;&#847; &#847; &#847; &#847;&#847; &#847;&#847; &#847; &#847; &#847;&#847; &#847;&#847; &#847; &#847; &
 
 ---
+
+## [其他] Your Subscription is Confirmed
+
+**发件人:** Apple <no_reply@email.apple.com>
+**日期:** 2026-12-25T17:39:12.000Z
+**摘要:** 
+**待办:** 无
+**GmailID:** 1a2ae490c9d70c8c
+
+Apple Subscription Confirmed
+-----------------------------------------------------------
+
+Dear Natalie,
+
+You've accepted the following offer:
+
+Crave
+Subscription: Crave Premium
+App: Crave - https://apps.apple.com/ca/app/id942568279
+Content Provider: Bell Media Inc.
+Date Accepted: Dec 25, 2026
+Subscription Offer: $10.99 for 1 month, starting Dec 25, 2026
+
+Renewal Price: $21.99/month, starting Jan 25, 2027
+
+
+Your subscription automatically renews until cancelled.
+
+To avoid being
+
+---
