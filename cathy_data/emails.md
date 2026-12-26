@@ -22679,3 +22679,17 @@ Take a look at your stats.
 <https://www.duolingo.com/?email=25dde289ca921c864243161665854e37f908df62Ik5hdGFsaWV3dTEwMEBnbWFpbC5jb20i&email_type=weekly_progress&target=logo&utm_content=logo&utm_source=comeback&utm_medium=email&utm_campa
 
 ---
+
+## [其他] 🔥Boxing Week’s best deals are here
+
+**发件人:** Browns Shoes <browns@info.brownsshoes.com>
+**日期:** 2026-12-26T23:07:58.000Z
+**摘要:** 
+**待办:** 无
+**GmailID:** 1a2b49c6df754a3c
+
+UGG, Pajar, Artica all on SALE!   FASTEST DELIVERY. GET IT IN 48
+HOURS. 
+( http://clicks.brownsshoes.com/ls/click?upn=u001.Mhp6JEW2xr9ulz-2FutIaHMWWnaYqMjHl-2Fa6sTRPXlW8MGCDZA3wFRKpbBSTuHk-2FtrI-2Fou-2FDcVdwzS6F1jcrNNROR-2F2LkLL1R-2BcjcdsEW9e0M-3DR6mV_-2F-2FN5zRB8Vr4d3tj4Ql0btEeFKc18gmZ-2F0QE8f5ip-2F3PIc1IEHpMt6oFga0R3oV60tWECT9nDmVT9RKERP09IABJBIY6rESIcPHqox-2FtLB4T7lT-2BmNoGiVs-2B896cQNf0FeF0a36UjMnNy5-2FEEJ-2B9-2BbNRP4AaEVdqli7pFRxOXPL-2FHS9UXxWRVLJn9p-2BgCE5rO-2FdrODzdtdjt4Bj4ICQmaCCjKK9fy
+
+---
