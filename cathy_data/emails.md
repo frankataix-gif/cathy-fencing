@@ -22462,3 +22462,17 @@ https://canada.michaels.com/?cm_mmc=EMAIL-_-Brand_Story-_-20261226_S3_BoxingWeek
 &#847; &zwnj;   &#8199; &#65279; &#847; &zwnj;   &#8199; &#65279; &#847; &zwnj;   &#8199; &#65279; &#847; &zwnj;   &#8199; &#65279; &#847; &zwnj;   &#8199; &#65279; &#847; &zwnj;   &#8199; &#65279; &#847; &zwnj;   &#8199; &#65279; &#847; &zwnj;   &#8199; &#65279; &#847; &zwnj;   &#8199; &#65279;&#847; &zwnj;   &#8199; &#65279;&#847; &zwnj;   &#8199; &#65279;&#847; &zwnj;   &#8199; &#65279;&#847; &zwnj;   &#8199; &#65279;&#847; &zwnj;   &#8199; &#65279;&#847; &zwnj;   
 
 ---
+
+## [其他] Natalie, BOXING DAY IS HERE | ON CLOUDTILT UP TO 30% OFF
+
+**发件人:** Browns Shoes <browns@info.brownsshoes.com>
+**日期:** 2026-12-26T12:08:02.000Z
+**摘要:** 
+**待办:** 无
+**GmailID:** 1a2b2403b67c25db
+
+Hurry! Extra 40% off ends tomorrow!   FASTEST DELIVERY. GET IT
+IN 48 HOURS. 
+( http://clicks.brownsshoes.com/ls/click?upn=u001.Mhp6JEW2xr9ulz-2FutIaHMWWnaYqMjHl-2Fa6sTRPXlW8MGCDZA3wFRKpbBSTuHk-2FtrI-2Fou-2FDcVdwzS6F1jcrNNRGxDBn1ZNLF8fbFw12AzeOg-3DUWpR_-2F-2FN5zRB8Vr4d3tj4Ql0btEeFKc18gmZ-2F0QE8f5ip-2F3PIc1IEHpMt6oFga0R3oV60tWECT9nDmVT9RKERP09IABBtItM8J0UUNJF9Eic6R2PPQxBggDlo4fpD15RN7yyA4MSc25YCG3sD6zrUSw3oUQS1NuKaR3gH86rgPS5Z4o55eADiJqStGRgSuI-2BDq7QlIBzUOQMQzQLY9YBaGaSwEqcdqvTR3JBhpWVpbHf1fqJO
+
+---
