@@ -22415,3 +22415,27 @@ Check out before it's too late
 <https://trk.bc.aloyoga.com/uni/ss/c/u001.difxxnH3rjFaRLm-GsiSetThqzvLTLT2hrS7gqwzH2Ye2Nuv2tVuD_aifQ-6ACrl4AHEJWS85Ws0ad625RO9wa2YmHP1HKbwzLi5tPd8QYt0nubcMvyBgSlQEB3gdLttuHAUoA1Oe0CubrxyKROOZlzSTAQhXzl
 
 ---
+
+## [其他] 🤑 Up to 50% off: Our Boxing Week Sale is on!
+
+**发件人:** Michaels <michaels@emdeals.michaels.com>
+**日期:** 2026-12-26T08:24:29.000Z
+**摘要:** 
+**待办:** 无
+**GmailID:** 1a2b173adf516427
+
+
+
+
+
+
+
+
+
+
+https://view.emdeals.michaels.com/?qs=ACR7ImQiOjUxMDIsInQiOjE0OTU1LCJwIjoiVlciLCJzIjoxMH0ACgAAAAAHmQDqRKm5ZhiXSfoc8PaoXPzHxUATowjFBV07iP95sx0o27wc9J2a-eJdXXoH2DEp_qr0a59L9dWTFHZQJ50bBABoqgMpQvDwwYYGVPcqXpPWHb7lGg 
+View in Browser 
+
+https://canada.michaels.com/?cm_mmc=EMAIL-_-Brand_Story-_-20261226_S3_BoxingWeek26_AllStatements_Story_FF_CAN-_-HEADER_LOGO&customerEmail=bmF0YWxpZXd1MTAwQGdtYWlsLmNvbQ==&emId=6f1605b8538a31c0d12bb6dccbf149601f2982644e4fad5bcc1644878f85501c&cm_mmc
+
+---
