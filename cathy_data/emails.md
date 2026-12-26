@@ -22588,3 +22588,27 @@ Shop Boxing Week Sale styles before they’re gone.
 As we make room for new styles, a few pieces are ready to retire. But we’d much rather see them in your jewelry box than in the melting pot. Get them for 40% off, with no minimum
 
 ---
+
+## [其他] 🛒 Score BIG savings on creative supplies during our Boxing Week Sale.
+
+**发件人:** Michaels <michaels@emdeals.michaels.com>
+**日期:** 2026-12-26T16:32:07.000Z
+**摘要:** 
+**待办:** 无
+**GmailID:** 1a2b332289a93544
+
+
+
+
+
+
+
+
+
+
+https://view.emdeals.michaels.com/?qs=ACR7ImQiOjUxMDIsInQiOjE0OTU1LCJwIjoiVlciLCJzIjoxMH0ACgAAAAAHm7uustI1ZkwlVSfsrucAD-qftjsGGRdTl0nLyEQUc-tstJag59zjNmKhL5ruIJUdBwKaldlaNgWeiwE5jXc6FaDgTXC-ZXu94kUbgZc2m6_xrLnF 
+View in Browser 
+
+https://canada.michaels.com/?cm_mmc=EMAIL-_-Circular/EOW/Promo-_-20261226_S5_Promo_BoxingWeek_WKND_FF_CAN-_-HEADER_LOGO&customerEmail=bmF0YWxpZXd1MTAwQGdtYWlsLmNvbQ==&emId=6f1605b8538a31c0d12bb6dccbf149601f2982644e4fad5bcc1644878f85501c&cm_mmca2=953
+
+---
