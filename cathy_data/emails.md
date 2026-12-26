@@ -22508,3 +22508,21 @@ View in Browser
 <https://click.em.michaelscustomframing.com/?qs=ABt7ImQiOjUxMDIsInQiOjE0OTU1LCJzIjoxMH0ACgAAAAAHmuisTxlHV0X4IZKfwsSUJrSyQP4YXkUdgl2XSH5yW7ojAcnm10Uh9XLRAs0v-bOkW-f71
 
 ---
+
+## [其他] Save an extra 20% on most sale items—ends 1/3.
+
+**发件人:** Sephora Sale <shop@beauty.sephora.com>
+**日期:** 2026-12-26T14:15:32.000Z
+**摘要:** 
+**待办:** 无
+**GmailID:** 1a2b2b504d6c2b0a
+
+ Sephora 
+
+Plus get FREE shipping on eligible orders—no minimum. 
+‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌  ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌  ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌  ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌  ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌  ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌  ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌  ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌  ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌  ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌  
+
+[image: SEPHORA] 
+<https://app.sephora.com/T/v61000001a2b2b4f28bb6df15969125cd18/ce68dc22ba8041530000021ef3a0b
+
+---
