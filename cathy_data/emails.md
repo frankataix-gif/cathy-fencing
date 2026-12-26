@@ -22566,3 +22566,25 @@ Shop Boxing Week Sale styles before they’re gone.
 ͏‌  ͏‌  ͏‌  ͏‌  ͏‌  ͏‌  ͏‌  ͏‌
 
 ---
+
+## [其他] 40% Off Before We Melt Refresh
+
+**发件人:** Mejuri <contact@mejuri.com>
+**日期:** 2026-12-26T16:09:26.000Z
+**摘要:** 
+**待办:** 无
+**GmailID:** 1a2b31d3d6574206
+
+[Shop Online.](https://mejuri.com/collections/before-we-melt)
+
+[Shop Online.](https://mejuri.com/collections/before-we-melt)
+
+[Shop In Store.](https://mejuri.com/stores/hub)
+
+[Shop In Store.](https://mejuri.com/stores/hub)
+
+[Mejuri. Before We Melt. Shop 40% Off.](https://mejuri.com/collections/before-we-melt)
+
+As we make room for new styles, a few pieces are ready to retire. But we’d much rather see them in your jewelry box than in the melting pot. Get them for 40% off, with no minimum
+
+---
