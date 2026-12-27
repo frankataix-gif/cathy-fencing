@@ -41063,7 +41063,7 @@
   },
   "designated-efc-cadet-event---i-2027-01-16-bratislava-": {
     "fetched_at": "2026-12-27T13:00:23.462782Z",
-    "url": "https://member.usfencing.org/details/tournaments/12651",
+    "url": "https://member.usfencing.org/details/tournaments/12652",
     "name": "Designated EFC Cadet Event - Indiv & Team, Men’s Epee",
     "counts": {
       "Y14WF": 0,
@@ -47700,7 +47700,7 @@
   },
   "non-designated-efc-cadet-event-2027-01-23-krakow-": {
     "fetched_at": "2026-12-27T13:00:37.882268Z",
-    "url": "https://member.usfencing.org/details/tournaments/12755",
+    "url": "https://member.usfencing.org/details/tournaments/12769",
     "name": "Non-Designated EFC Cadet Event - Indiv, Men’s Epee",
     "counts": {
       "Y14WF": 0,
@@ -53730,7 +53730,7 @@
   },
   "designated-fie-senior-world-cu-2027-03-25-astana-": {
     "fetched_at": "2026-12-27T13:01:46.185699Z",
-    "url": "https://member.usfencing.org/details/tournaments/12712",
+    "url": "https://member.usfencing.org/details/tournaments/12713",
     "name": "Designated FIE Senior World Cup - Indiv & Team, Men’s Epee",
     "counts": {
       "Y14WF": 0,
@@ -126706,6 +126706,54 @@
         "open": null
       },
       "Y12WF": {
+        "cap": false,
+        "open": null
+      }
+    },
+    "events": [],
+    "wf_events": [],
+    "total": 0,
+    "deadlines": {},
+    "refund": {
+      "found": false
+    }
+  },
+  "efc-s-the--ben--ides-of-march--2027-03-13-enfield-ct": {
+    "fetched_at": "2026-12-27T18:47:46.851728Z",
+    "url": "https://member.usfencing.org/details/tournaments/14147",
+    "name": "EFC's The (Ben) Ides of March 2026",
+    "counts": {
+      "JNRWF": 0,
+      "CDTWF": 0,
+      "Y12WF": 0,
+      "Y14WF": 0
+    },
+    "classes": {
+      "JNRWF": "",
+      "CDTWF": "",
+      "Y12WF": "",
+      "Y14WF": ""
+    },
+    "names": {
+      "JNRWF": [],
+      "CDTWF": [],
+      "Y12WF": [],
+      "Y14WF": []
+    },
+    "spots": {
+      "JNRWF": {
+        "cap": false,
+        "open": null
+      },
+      "CDTWF": {
+        "cap": false,
+        "open": null
+      },
+      "Y12WF": {
+        "cap": false,
+        "open": null
+      },
+      "Y14WF": {
         "cap": false,
         "open": null
       }
