@@ -47716,7 +47716,7 @@
   },
   "non-designated-efc-cadet-event-2027-01-23-krakow-": {
     "fetched_at": "2026-12-26T23:32:48.476829Z",
-    "url": "https://member.usfencing.org/details/tournaments/12755",
+    "url": "https://member.usfencing.org/details/tournaments/12769",
     "name": "Non-Designated EFC Cadet Event - Indiv, Men’s Epee",
     "counts": {
       "Y14WF": 0,
@@ -126528,6 +126528,102 @@
         "open": null
       },
       "CDTWF": {
+        "cap": false,
+        "open": null
+      },
+      "Y12WF": {
+        "cap": false,
+        "open": null
+      },
+      "JNRWF": {
+        "cap": false,
+        "open": null
+      }
+    },
+    "events": [],
+    "wf_events": [],
+    "total": 0,
+    "deadlines": {},
+    "refund": {
+      "found": false
+    }
+  },
+  "birmingham-fencing-new-year-ki-2027-01-30-hoover-al": {
+    "fetched_at": "2026-12-27T05:28:52.296001Z",
+    "url": "https://member.usfencing.org/details/tournaments/14146",
+    "name": "Birmingham Fencing New Year Kickoff",
+    "counts": {
+      "CDTWF": 0,
+      "Y14WF": 0,
+      "Y12WF": 0,
+      "JNRWF": 0
+    },
+    "classes": {
+      "CDTWF": "",
+      "Y14WF": "",
+      "Y12WF": "",
+      "JNRWF": ""
+    },
+    "names": {
+      "CDTWF": [],
+      "Y14WF": [],
+      "Y12WF": [],
+      "JNRWF": []
+    },
+    "spots": {
+      "CDTWF": {
+        "cap": false,
+        "open": null
+      },
+      "Y14WF": {
+        "cap": false,
+        "open": null
+      },
+      "Y12WF": {
+        "cap": false,
+        "open": null
+      },
+      "JNRWF": {
+        "cap": false,
+        "open": null
+      }
+    },
+    "events": [],
+    "wf_events": [],
+    "total": 0,
+    "deadlines": {},
+    "refund": {
+      "found": false
+    }
+  },
+  "utah-southern-idaho-epee-leagu-2027-02-20-kaysville-ut": {
+    "fetched_at": "2026-12-27T05:28:52.316243Z",
+    "url": "https://member.usfencing.org/details/tournaments/14145",
+    "name": "Utah/Southern Idaho Epee League #6",
+    "counts": {
+      "CDTWF": 0,
+      "Y14WF": 0,
+      "Y12WF": 0,
+      "JNRWF": 0
+    },
+    "classes": {
+      "CDTWF": "",
+      "Y14WF": "",
+      "Y12WF": "",
+      "JNRWF": ""
+    },
+    "names": {
+      "CDTWF": [],
+      "Y14WF": [],
+      "Y12WF": [],
+      "JNRWF": []
+    },
+    "spots": {
+      "CDTWF": {
+        "cap": false,
+        "open": null
+      },
+      "Y14WF": {
         "cap": false,
         "open": null
       },
