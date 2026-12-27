@@ -22734,3 +22734,27 @@ So are all your favourite styles.
 ͏‌  ͏‌  ͏‌  ͏‌ 
 
 ---
+
+## [其他] 🛒 Boxing Week Sale: Up to 50% off creative faves!
+
+**发件人:** Michaels <michaels@emdeals.michaels.com>
+**日期:** 2026-12-27T08:24:56.000Z
+**摘要:** 
+**待办:** 无
+**GmailID:** 1a2b69a6a8da91b3
+
+
+
+
+
+
+
+
+
+
+https://view.emdeals.michaels.com/?qs=ACR7ImQiOjUxMDMsInQiOjE0OTU1LCJwIjoiVlciLCJzIjoxMH0ACgAAAAAHnj_ARXpumPqs2J1KWozvYZRPFysnaesdnkELid243pkjs_s69_PXs4Z6kylTCnsdu2m_cMtXI-jbc41dBEJc51DmbIfQn3yN8uSmprMkXMVJVvdG 
+View in Browser 
+
+https://canada.michaels.com/?cm_mmc=EMAIL-_-Brand_Story-_-20261227_S4_BoxingWeek26_TopOffers_Story_FF_CAN-_-HEADER_LOGO&customerEmail=bmF0YWxpZXd1MTAwQGdtYWlsLmNvbQ==&emId=6f1605b8538a31c0d12bb6dccbf149601f2982644e4fad5bcc1644878f85501c&cm_mmca2=953
+
+---
