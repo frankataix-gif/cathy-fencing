@@ -22693,3 +22693,16 @@ HOURS.
 ( http://clicks.brownsshoes.com/ls/click?upn=u001.Mhp6JEW2xr9ulz-2FutIaHMWWnaYqMjHl-2Fa6sTRPXlW8MGCDZA3wFRKpbBSTuHk-2FtrI-2Fou-2FDcVdwzS6F1jcrNNROR-2F2LkLL1R-2BcjcdsEW9e0M-3DR6mV_-2F-2FN5zRB8Vr4d3tj4Ql0btEeFKc18gmZ-2F0QE8f5ip-2F3PIc1IEHpMt6oFga0R3oV60tWECT9nDmVT9RKERP09IABJBIY6rESIcPHqox-2FtLB4T7lT-2BmNoGiVs-2B896cQNf0FeF0a36UjMnNy5-2FEEJ-2B9-2BbNRP4AaEVdqli7pFRxOXPL-2FHS9UXxWRVLJn9p-2BgCE5rO-2FdrODzdtdjt4Bj4ICQmaCCjKK9fy
 
 ---
+
+## [生活旅行] 27日會員日！賺額外5%回贈🎁
+
+**发件人:** "Trip.com" <Trip.com@newsletter.trip.com>
+**日期:** 2026-12-27T00:34:45.000Z
+**摘要:** 
+**待办:** 无
+**GmailID:** 1a2b4ebdc238dcc7
+
+今日訂酒店、機票、高鐵賺額外5% Trip Coins，溫泉酒店5折起👉
+<https://deeplink.trip.com/forward/middlepages/?targetUrl=https%3A%2F%2Fhk.trip.com%2Findex%3Flocale%3Dzh_hk%26allianceid%3D324048%26edm_id%3DSGP-NOR-33981-1015697247-1798331685402.798%26ouid%3D586035.HK-20261227-edm-memberday.2026-12-27_8_0.20261227.zh_HK.%26sid%3D1520828%26trip_in_aid%3D1023%26trip_in_ouid%3D586035.HK-20261227-edm-memberday.2026-12-27_8_0.20261227.zh_HK.%26trip_in_sid%3D1121&bizData=eyJldmVudCI6ImNsaWNrIiwia2V5IjoiU0dQLU5PUi0zMzk4MS0xMDE1N
+
+---
