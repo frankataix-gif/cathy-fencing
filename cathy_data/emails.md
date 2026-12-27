@@ -22863,3 +22863,27 @@ They’re must-haves for a reason.
 ͏‌  ͏‌  ͏‌  ͏‌  
 
 ---
+
+## [其他] Need balloons? Party supplies? We've got you covered 🎈
+
+**发件人:** Michaels <michaels@emdeals.michaels.com>
+**日期:** 2026-12-27T16:03:03.000Z
+**摘要:** 
+**待办:** 无
+**GmailID:** 1a2b83dccc20dd0d
+
+
+
+
+
+
+
+
+
+
+https://view.emdeals.michaels.com/?qs=ACR7ImQiOjUxMDMsInQiOjE0OTU1LCJwIjoiVlciLCJzIjoxMH0ACgAAAAAHoQoOwdVH26GeWUdKZOMhpsvnX2eu__Kxq1uS5yEBZBdwpdwQm9tYhsCh6h2qcefGLerHl2Q75zfXGAjUGii_N_T-3lnvm7wsNVpGJaRtACByp5OEkQ 
+View in Browser 
+
+https://canada.michaels.com/?cm_mmc=EMAIL-_-Other_Promo/Value-_-20261227_S5_PartyBalloon_OtherPromo_TARG_CAN-_-HEADER_LOGO&customerEmail=bmF0YWxpZXd1MTAwQGdtYWlsLmNvbQ==&emId=6f1605b8538a31c0d12bb6dccbf149601f2982644e4fad5bcc1644878f85501c&cm_mmca
+
+---
