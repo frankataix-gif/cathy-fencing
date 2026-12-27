@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-24T10:24:05Z",
+  "updated_at": "2026-12-27T13:02:30Z",
   "changes": {
     "miles-chamley-watson-cup-ryc-r-2027-02-05-rhode-island-convention-center-providence-ri": {
       "name": "Miles Chamley-Watson Cup RYC/RJCC/ROC",
@@ -57,6 +57,22 @@
           {
             "c": "B2",
             "at": "2026-12-24T10:23:26Z"
+          }
+        ]
+      }
+    },
+    "queen-city-cup-y8-ryc-rjcc-ope-2027-02-05-liberty-center-liberty-township-oh": {
+      "name": "Queen City Cup Y8/RYC/RJCC",
+      "url": "https://member.usfencing.org/details/tournaments/12380",
+      "JNRWF": {
+        "cur": "E1",
+        "prev": "Not Rated",
+        "at": "2026-12-27T13:01:06Z",
+        "up": true,
+        "hist": [
+          {
+            "c": "E1",
+            "at": "2026-12-27T13:01:06Z"
           }
         ]
       }

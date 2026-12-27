@@ -4,8 +4,8 @@
       "name": "Team.K",
       "was_waitlist": true,
       "last_pos": 1,
-      "last_at": "2026-12-27T05:29:56Z",
-      "last_seen": "2026-12-26",
+      "last_at": "2026-12-27T13:03:37Z",
+      "last_seen": "2026-12-27",
       "history": [
         {
           "d": "2026-12-19",
@@ -37,6 +37,10 @@
         },
         {
           "d": "2026-12-26",
+          "p": 1
+        },
+        {
+          "d": "2026-12-27",
           "p": 1
         }
       ]
@@ -45,8 +49,8 @@
       "name": "Team.K",
       "was_waitlist": true,
       "last_pos": 4,
-      "last_at": "2026-12-27T05:29:56Z",
-      "last_seen": "2026-12-26",
+      "last_at": "2026-12-27T13:03:37Z",
+      "last_seen": "2026-12-27",
       "history": [
         {
           "d": "2026-12-19",
@@ -78,6 +82,10 @@
         },
         {
           "d": "2026-12-26",
+          "p": 4
+        },
+        {
+          "d": "2026-12-27",
           "p": 4
         }
       ]
@@ -213,12 +221,12 @@
     "CDTWF": {
       "name": "8th Annual Precision Invitational RYC and RJCC",
       "was_waitlist": true,
-      "last_seen": "2026-12-26"
+      "last_seen": "2026-12-27"
     },
     "JNRWF": {
       "name": "8th Annual Precision Invitational RYC and RJCC",
       "was_waitlist": true,
-      "last_seen": "2026-12-26"
+      "last_seen": "2026-12-27"
     }
   }
 }
