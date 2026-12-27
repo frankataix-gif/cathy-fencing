@@ -22758,3 +22758,25 @@ View in Browser
 https://canada.michaels.com/?cm_mmc=EMAIL-_-Brand_Story-_-20261227_S4_BoxingWeek26_TopOffers_Story_FF_CAN-_-HEADER_LOGO&customerEmail=bmF0YWxpZXd1MTAwQGdtYWlsLmNvbQ==&emId=6f1605b8538a31c0d12bb6dccbf149601f2982644e4fad5bcc1644878f85501c&cm_mmca2=953
 
 ---
+
+## [其他] Fisheries and Oceans Canada: Activate Account
+
+**发件人:** <dfo.donotreply-nepasrepondre.mpo@dfo-mpo.gc.ca>
+**日期:** 2026-12-27T09:19:08.000Z
+**摘要:** 
+**待办:** 无
+**GmailID:** 1a2b6cc2ed38359b
+
+
+27 December 2026
+Dear yunxi he
+
+Welcome to the National Recreational Licensing System (NRLS) - we're pleased you have signed up to obtain your fishing licenses and report your catch electronically!
+
+
+Please activate your NRLS account by clicking on the Activate Account link below. This will transfer you back to NRLS: 
+https://recfish-pechesportive.dfo-mpo.gc.ca/nrls-sndpp/ev-ve-eng.cfm?atoken=wG1_MdGMFPkZd0KpJINCBQ.yhQVzMORCF6CK6RmCO67JWiyQEKnh02akXZtlECH23Vzemjx7ig68VdF9hFFrCnu
+
+Plea
+
+---
