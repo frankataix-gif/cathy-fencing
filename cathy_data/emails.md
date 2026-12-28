@@ -23063,3 +23063,23 @@ These beauty picks are only at Sephora.
 <https://app.sephora.com/T/v61000001a2bcf9ec308ea77e369fb45280/761b8fa2561c4d660000021ef3a0bcc2/761b8fa2-5
 
 ---
+
+## [其他] Celebrate New Year’s Eve with a 3-Course Dinner for £50!
+
+**发件人:** London Dock Estate Team <noreplies@1783507.brevosend.com>
+**日期:** 2026-12-28T14:45:29.000Z
+**摘要:** 
+**待办:** 无
+**GmailID:** 1a2bd1d1616daa45
+
+ 
+<https://bhidfah.r.af.d.sendibt2.com/tr/cl/RFqJqETfoQzmBH2CovG1B56z75StP6bPyRwjb30Aa0ZfJZoDYnoQBV8Nee2qKqSC7ZAjiOtnE2viDyep9JMmaW4AS5jA0f_C83gfaQ2Re_S-CjMNrm11yOBCpOzGFMt-JhihifTPfLuN_CVkDLK2j-UtoImuDY0nuZdGpWFvGb2wbq3GRNjPJhyDWSqxNFHR1CmT8TQddgWOlenplZa2zC-qiEH_zObMwM1-fZ2uRCNZ--D0qGO1ZwaCgBvHeQ966euhSReQAJce-ojAKExU> 
+
+Dear Ms Jingqi Wu,
+
+Celebrate New Year's Eve at Champagne Route Restaurant with a *three-course 
+dinner for just £50 per person*, on 31st December from 7:00 pm.
+
+Kind Regards,
+
+---
