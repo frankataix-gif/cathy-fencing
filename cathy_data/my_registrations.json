@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-28T05:59:18Z",
+  "updated_at": "2026-12-28T16:19:21Z",
   "source": "member.usfencing.org",
   "tournaments": {
     "12218": {
@@ -50,6 +50,10 @@
             {
               "d": "2026-12-27",
               "p": 1
+            },
+            {
+              "d": "2026-12-28",
+              "p": 1
             }
           ]
         },
@@ -95,11 +99,15 @@
             {
               "d": "2026-12-27",
               "p": 4
+            },
+            {
+              "d": "2026-12-28",
+              "p": 4
             }
           ]
         }
       ],
-      "fetched_at": "2026-12-28T05:58:37Z"
+      "fetched_at": "2026-12-28T16:18:33Z"
     },
     "12238": {
       "name": "Wildcat SYC/RCC",
@@ -126,7 +134,7 @@
           "promoted_from_pos": 5
         }
       ],
-      "fetched_at": "2026-12-28T05:59:04Z"
+      "fetched_at": "2026-12-28T16:19:04Z"
     },
     "12273": {
       "name": "8th Annual Precision Invitational RYC and RJCC",
@@ -151,7 +159,7 @@
           "position_history": []
         }
       ],
-      "fetched_at": "2026-12-28T05:59:09Z"
+      "fetched_at": "2026-12-28T16:19:10Z"
     },
     "12303": {
       "name": "Mary Rafanelli RYC/RJCC",
@@ -181,7 +189,7 @@
           "label": "Approved"
         }
       ],
-      "fetched_at": "2026-12-28T05:59:16Z"
+      "fetched_at": "2026-12-28T16:19:19Z"
     }
   },
   "tracking": [
