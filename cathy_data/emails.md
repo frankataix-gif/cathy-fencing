@@ -23003,3 +23003,26 @@ https://canada.michaels.com/?cm_mmc=EMAIL-_-Other_Promo/Value-_-20261228_S3_Boxi
 &#847; &zwnj;   &#8199; &#65279; &#847; &zwnj;   &#8199; &#65279; &#847; &zwnj;   &#8199; &#65279; &#847; &zwnj;   &#8199; &#65279; &#847; &zwnj;   &#8199; &#65279; &#847; &zwnj;   &#8199; &#65279; &#847; &zwnj;   &#8199; &#65279; &#847; &zwnj;   &#8199; &#65279; &#847; &zwnj;   &#8199; &#65279;&#847; &zwnj;   &#8199; &#65279;&#847; &zwnj;   &#8199; &#65279;&#847; &zwnj;   &#8199; &#65279;&#847; &zwnj;   &#8199; &#65279;&#847; &zwnj;   &#8199; &#65279;&#847; &zwnj;   
 
 ---
+
+## [其他] Ring in the reps with Apple Watch Series 12.
+
+**发件人:** Apple <News@insideapple.apple.com>
+**日期:** 2026-12-28T12:30:22.000Z
+**摘要:** 
+**待办:** 无
+**GmailID:** 1a2bca163f928e61
+
+Apple Watch Series 12
+
+Watch your resolutions stick.
+
+A person lifting a barbell, wearing an Apple Watch with the Workout app open
+
+Apple Watch Series 12 helps you keep up with your goals long after January, with a smarter read on your day, a closer look at your heart and a better sense of when to push.
+
+From $549 or $46.99/mo. for 12 mos. at 4.99% APR*
+
+Learn more, Apple Watch Series 12 Learn more
+https://c.apple.com/r?v=2&a=1zIdgxRYc2DtYV9mVx1rKVlLY4S3XP4jfdSiAIA8JV%2BFDheFddOtnGSg4
+
+---
