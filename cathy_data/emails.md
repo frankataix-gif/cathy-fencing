@@ -23083,3 +23083,17 @@ dinner for just £50 per person*, on 31st December from 7:00 pm.
 Kind Regards,
 
 ---
+
+## [其他] 🚨UGG just got better: Extra 25% off
+
+**发件人:** Browns Shoes <browns@info.brownsshoes.com>
+**日期:** 2026-12-28T15:33:15.000Z
+**摘要:** 
+**待办:** 无
+**GmailID:** 1a2bd48d3687feef
+
+Plus, take an extra 40% off select styles while quantities last.
+FASTEST DELIVERY. GET IT IN 48 HOURS. 
+( http://clicks.brownsshoes.com/ls/click?upn=u001.Mhp6JEW2xr9ulz-2FutIaHMWWnaYqMjHl-2Fa6sTRPXlW8MGCDZA3wFRKpbBSTuHk-2FtrI-2Fou-2FDcVdwzS6F1jcrNNRPLc2CN6ckMUX3lNK9jZbQI-3DwYcd_-2F-2FN5zRB8Vr4d3tj4Ql0btEeFKc18gmZ-2F0QE8f5ip-2F3PIc1IEHpMt6oFga0R3oV60tWECT9nDmVT9RKERP09IAJrd0M81RhRisxz7UVnvCChBY2G5XGgysL7haslo4-2FelX32YH7gzxIi21y1rVGJd1Upv-2FVSShUnRNK2h9OyJnlztKvhGZsBu-2B2N3VlU9vc-2FV-2FSvgei8rv
+
+---
