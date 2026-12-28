@@ -23125,3 +23125,27 @@ More reasons to stay in.
 ͏‌  ͏‌  ͏‌  ͏‌  ͏‌  ͏‌  
 
 ---
+
+## [其他] The birthday party supplies you need at prices you’ll love!
+
+**发件人:** Michaels <michaels@emdeals.michaels.com>
+**日期:** 2026-12-28T16:28:12.000Z
+**摘要:** 
+**待办:** 无
+**GmailID:** 1a2bd7b3bbf93add
+
+
+
+
+
+
+
+
+
+
+https://view.emdeals.michaels.com/?qs=ACR7ImQiOjUxMDQsInQiOjE0OTU1LCJwIjoiVlciLCJzIjoxMH0ACgAAAAAHps3Fq-1OidqLsKJWcR5hIyXDi8gzYpGS038rRYIGzg6jK0X7mjVVzhlhEcJjafAK2RWTJ9mMPx3mqnKpBCZXLudLRINF277ZdH2WAIfjemsnCDSQmA 
+View in Browser 
+
+https://canada.michaels.com/?cm_mmc=EMAIL-_-Brand_Story-_-20261228_S4_VariableBirthdayParties_Story_FF_CAN-_-HEADER_LOGO&customerEmail=bmF0YWxpZXd1MTAwQGdtYWlsLmNvbQ==&emId=6f1605b8538a31c0d12bb6dccbf149601f2982644e4fad5bcc1644878f85501c&cm_mmca2=
+
+---
