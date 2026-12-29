@@ -23366,3 +23366,32 @@ https://canada.michaels.com/?cm_mmc=EMAIL-_-Brand_Story-_-20261229_S3_BoxingWeek
 &#847; &zwnj;   &#8199; &#65279; &#847; &zwnj;   &#8199; &#65279; &#847; &zwnj;   &#8199; &#65279; &#847; &zwnj;   &#8199; &#65279; &#847; &zwnj;   &#8199; &#65279; &#847; &zwnj;   &#8199; &#65279; &#847; &zwnj;   &#8199; &#65279; &#847; &zwnj;   &#8199; &#65279; &#847; &zwnj;   &#8199; &#65279;&#847; &zwnj;   &#8199; &#65279;&#847; &zwnj;   &#8199; &#65279;&#847; &zwnj;   &#8199; &#65279;&#847; &zwnj;   &#8199; &#65279;&#847; &zwnj;   &#8199; &#65279;&#847; &zwnj; 
 
 ---
+
+## [其他] Landlord Statement 租金对账单 (Flat 1, 2 Lancer Square) -  Dec 2026 to Jan 2027
+
+**发件人:** Glencoe Property <account@glencoe.london>
+**日期:** 2026-12-29T12:42:59.000Z
+**摘要:** 
+**待办:** 无
+**GmailID:** 1a2c1d35b319f054
+
+您好，何总
+
+关于：Flat 1, 2 Lancer Square, London, W8 4AX
+
+附件是上述房产 2026 年 12月 23 日至 2027 年 01月 22日 的租金账单（Landlord Statement），请您查收。
+
+如您对账单内容有任何疑问，欢迎随时与我们联系。 谢谢！
+
+Kind regards,
+
+Yifan Wang | Property Account Manager
+52 Grosvenor Gardens, London SW1W 0AU
+Tel: +44 203 576 0678
+
+ [Image]  [Image]
+
+Glencoe Property London Ltd, Registered in England and Wales No.16263112
+Registered office:  52 Grosvenor Gardens, London SW1W 0AU. Glencoe Property Ltd, Registered in England and Wales No.14483735
+
+---
