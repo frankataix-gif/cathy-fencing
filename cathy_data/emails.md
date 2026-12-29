@@ -23329,3 +23329,16 @@ View in Browser
 https://canada.michaels.com/?cm_mmc=EMAIL-_-Brand_Story-_-20261229_S3_BoxingWeek26_TopOffers_Story_FF_CAN-_-HEADER_LOGO&customerEmail=bmF0YWxpZXd1MTAwQGdtYWlsLmNvbQ==&emId=6f1605b8538a31c0d12bb6dccbf149601f2982644e4fad5bcc1644878f85501c&cm_mmca2=587
 
 ---
+
+## [其他] I offerte in outlet continuano
+
+**发件人:** Calvin Klein <news@mailing.calvinklein.com>
+**日期:** 2026-12-29T10:05:45.000Z
+**摘要:** 
+**待办:** 无
+**GmailID:** 1a2c143768826621
+
+
+
+
+---
