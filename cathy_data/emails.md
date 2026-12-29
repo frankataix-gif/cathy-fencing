@@ -23413,3 +23413,17 @@ Get FREE standard shipping on all eligible orders.
 <https://app.sephora.com/T/v61000001a2c221a705af3282f4bbc780a0/2cee526ec94249350000021ef3a0bcc2
 
 ---
+
+## [其他] Everything you want to wear right now ON SALE
+
+**发件人:** Browns Shoes <browns@info.brownsshoes.com>
+**日期:** 2026-12-29T14:04:45.000Z
+**摘要:** 
+**待办:** 无
+**GmailID:** 1a2c21e28e676f4c
+
+⚡️SALE IS ON SALE! EXTRA 25% OFF⚡️   FASTEST DELIVERY. GET IT IN
+48 HOURS. 
+( http://clicks.brownsshoes.com/ls/click?upn=u001.Mhp6JEW2xr9ulz-2FutIaHMWWnaYqMjHl-2Fa6sTRPXlW8MGCDZA3wFRKpbBSTuHk-2FtrI-2Fou-2FDcVdwzS6F1jcrNNRFfrT5Je4FWH1L9zVlI6YuY-3D9QBH_-2F-2FN5zRB8Vr4d3tj4Ql0btEeFKc18gmZ-2F0QE8f5ip-2F3PIc1IEHpMt6oFga0R3oV60tWECT9nDmVT9RKERP09IADzxVnddNkcdiTv04X32fY4rDVhQBRQ13qUizhltfMAi6kO-2BHbjCluf0hNNTvW8qTp31Iu-2BwdlsunOT1RWfSeKW-2FADA4YkB7GBhmMnS2YehjwkF3lMghVYhRw9ReiUEoUTgrRjDu8o77BFdOUaPGZ
+
+---
