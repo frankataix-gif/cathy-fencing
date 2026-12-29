@@ -23395,3 +23395,21 @@ Glencoe Property London Ltd, Registered in England and Wales No.16263112
 Registered office:  52 Grosvenor Gardens, London SW1W 0AU. Glencoe Property Ltd, Registered in England and Wales No.14483735
 
 ---
+
+## [其他] Sale time 💄 Take an EXTRA 20% off most sale items—ends 1/3.
+
+**发件人:** Sephora <shop@beauty.sephora.com>
+**日期:** 2026-12-29T14:08:35.000Z
+**摘要:** 
+**待办:** 无
+**GmailID:** 1a2c221bd4669e6e
+
+ Sephora 
+
+Get FREE standard shipping on all eligible orders. 
+‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌  ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌  ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌  ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌  ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌  ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌  ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌  ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌  ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌  ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌  
+
+[image: SEPHORA] 
+<https://app.sephora.com/T/v61000001a2c221a705af3282f4bbc780a0/2cee526ec94249350000021ef3a0bcc2
+
+---
