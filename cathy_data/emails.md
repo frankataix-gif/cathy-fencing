@@ -23305,3 +23305,27 @@ Monitor your monthly Interne
                                                                                                                                                                                                                                                                                                                                                                                                                                                                           
 
 ---
+
+## [其他] Boxing Week Sale: FINAL DAYS to save up to 50% off! 💨
+
+**发件人:** Michaels <michaels@emdeals.michaels.com>
+**日期:** 2026-12-29T08:21:26.000Z
+**摘要:** 
+**待办:** 无
+**GmailID:** 1a2c0e3efd99a9c7
+
+
+
+
+
+
+
+
+
+
+https://view.emdeals.michaels.com/?qs=ACR7ImQiOjUxMDUsInQiOjE0OTU1LCJwIjoiVlciLCJzIjoxMH0ACgAAAAAHqjPF2j8Hth1hJnj1i1uzW8mMe2E1UVlpw9cbtbO4AVGcI8usnaqBfn63D1MP38bVFFKX1BIFsS96z5kJCefnv1_g8SzlsnCKp3FjxAjbziAHw0cV 
+View in Browser 
+
+https://canada.michaels.com/?cm_mmc=EMAIL-_-Brand_Story-_-20261229_S3_BoxingWeek26_TopOffers_Story_FF_CAN-_-HEADER_LOGO&customerEmail=bmF0YWxpZXd1MTAwQGdtYWlsLmNvbQ==&emId=6f1605b8538a31c0d12bb6dccbf149601f2982644e4fad5bcc1644878f85501c&cm_mmca2=587
+
+---
