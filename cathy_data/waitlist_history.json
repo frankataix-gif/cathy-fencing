@@ -4,7 +4,7 @@
       "name": "Team.K",
       "was_waitlist": true,
       "last_pos": 1,
-      "last_at": "2026-12-29T17:56:19Z",
+      "last_at": "2026-12-29T23:26:03Z",
       "last_seen": "2026-12-29",
       "history": [
         {
@@ -56,8 +56,8 @@
     "Y14WF": {
       "name": "Team.K",
       "was_waitlist": true,
-      "last_pos": 4,
-      "last_at": "2026-12-29T17:56:19Z",
+      "last_pos": 3,
+      "last_at": "2026-12-29T23:26:03Z",
       "last_seen": "2026-12-29",
       "history": [
         {
@@ -102,9 +102,11 @@
         },
         {
           "d": "2026-12-29",
-          "p": 4
+          "p": 3
         }
-      ]
+      ],
+      "prev_pos": 4,
+      "prev_at": "2026-12-29T17:56:19Z"
     }
   },
   "12232": {

@@ -41392,7 +41392,7 @@
   },
   "designated-fie-cadet-world-cup-2027-01-21-plovdiv-": {
     "fetched_at": "2026-12-29T17:52:14.742774Z",
-    "url": "https://member.usfencing.org/details/tournaments/12665",
+    "url": "https://member.usfencing.org/details/tournaments/12668",
     "name": "Designated FIE Cadet World Cup - Indiv, Men’s Saber",
     "counts": {
       "JNRWF": 0,
@@ -129678,6 +129678,54 @@
         "open": null
       },
       "Y12WF": {
+        "cap": false,
+        "open": null
+      },
+      "Y14WF": {
+        "cap": false,
+        "open": null
+      }
+    },
+    "events": [],
+    "wf_events": [],
+    "total": 0,
+    "deadlines": {},
+    "refund": {
+      "found": false
+    }
+  },
+  "iup-foil-and-epee-pre-valentin-2027-02-13-indiana-pa": {
+    "fetched_at": "2026-12-29T23:24:53.089960Z",
+    "url": "https://member.usfencing.org/details/tournaments/14096",
+    "name": "IUP Foil and Epee Pre-Valentines Duel",
+    "counts": {
+      "Y12WF": 0,
+      "CDTWF": 0,
+      "JNRWF": 0,
+      "Y14WF": 0
+    },
+    "classes": {
+      "Y12WF": "",
+      "CDTWF": "",
+      "JNRWF": "",
+      "Y14WF": ""
+    },
+    "names": {
+      "Y12WF": [],
+      "CDTWF": [],
+      "JNRWF": [],
+      "Y14WF": []
+    },
+    "spots": {
+      "Y12WF": {
+        "cap": false,
+        "open": null
+      },
+      "CDTWF": {
+        "cap": false,
+        "open": null
+      },
+      "JNRWF": {
         "cap": false,
         "open": null
       },
