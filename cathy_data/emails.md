@@ -23463,3 +23463,24 @@ View in Browser
 https://canada.michaels.com/?cm_mmc=EMAIL-_-DCE-_-CAN_DCE_Template2-_-HEADER_LOGO&customerEmail=bmF0YWxpZXd1MTAwQGdtYWlsLmNvbQ==&emId=6f1605b8538a31c0d12bb6dccbf149601f2982644e4fad5bcc1644878f85501c&cm_mmca2=&mi_u=6d287df482534f5b467cd7b0820e8aecbc7
 
 ---
+
+## [其他] Here is your Jo Malone London Receipt
+
+**发件人:** <JMLReceipt@jomalone.com>
+**日期:** 2026-12-29T18:09:50.000Z
+**摘要:** 
+**待办:** 无
+**GmailID:** 1a2c2fe9840cf875
+
+Please find attached the receipts from your recent purchase 
+                                                  
+           JO MALONE LONDON-RCHMND CNTR           
+                  6551 NO.3 ROAD                  
+                RICHMOND, BC V6Y2B6               
+                      Canada                      
+                   604-279-3449                   
+                                                  
+Store: 17536          Register: 1                 
+Date: 12/29/26        Time: 11:
+
+---
