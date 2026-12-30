@@ -23653,3 +23653,29 @@ View in Browser
 https://canada.michaels.com/?cm_mmc=EMAIL-_-Brand_Story-_-20261230_S5_CrossCategory_NYEGames&FamilyActivities_Story_FF_CAN-_-HEADER_LOGO&customerEmail=bmF0YWxpZXd1MTAwQGdtYWlsLmNvbQ==&emId=6f1605b8538a31c0d12bb6dccbf149601f2982644e4fad5bcc1644878f85
 
 ---
+
+## [其他] Here’s to 2026
+
+**发件人:** Mejuri <contact@mejuri.com>
+**日期:** 2026-12-30T16:30:38.000Z
+**摘要:** 
+**待办:** 无
+**GmailID:** 1a2c7ca228e5ae3b
+
+[Shop Online.](https://mejuri.com/collections/shop-all)
+
+[Shop Online.](https://mejuri.com/collections/shop-all)
+
+[Shop In Store.](https://mejuri.com/stores/hub)
+
+[Shop In Store.](https://mejuri.com/stores/hub)
+
+[2026, By The Numbers. Shop Now.](https://mejuri.com/collections/best-sellers)
+
+[2026, By The Numbers. Shop Now.](https://mejuri.com/collections/best-sellers)
+
+2026 was a big one. New collections, big milestones, and countless pieces finding their person.
+
+We have you to th
+
+---
