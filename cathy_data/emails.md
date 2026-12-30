@@ -23570,3 +23570,21 @@ DELIVERY. GET IT IN 48 HOURS.
 ( http://clicks.brownsshoes.com/ls/click?upn=u001.Mhp6JEW2xr9ulz-2FutIaHMWWnaYqMjHl-2Fa6sTRPXlW8MGCDZA3wFRKpbBSTuHk-2FtrI-2Fou-2FDcVdwzS6F1jcrNNRJ-2FKnMfrDtjBymFF4zcf0d0-3D9WOI_-2F-2FN5zRB8Vr4d3tj4Ql0btEeFKc18gmZ-2F0QE8f5ip-2F3PIc1IEHpMt6oFga0R3oV60tWECT9nDmVT9RKERP09IANMCuYoT-2BzNgVX1yU03C-2BguhjK7hY8Pdc-2FAwlgVDx-2FltXvA1U8Qoa28Ag34-2Be9HwvTOH5BMQJBzeIhtK-2F-2Fs-2FZcyo5hi300G0saFYzVZ5Hi0U1-2FqUN0LLzL2l
 
 ---
+
+## [其他] Get an extra 20% off most sale items before it’s too late—ends 1/3 ⏰
+
+**发件人:** Sephora <shop@beauty.sephora.com>
+**日期:** 2026-12-30T14:24:04.000Z
+**摘要:** 
+**待办:** 无
+**GmailID:** 1a2c756546fbd090
+
+ Sephora 
+
+Plus get FREE standard shipping on all eligible orders—no minimum. 
+‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌  ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌  ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌  ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌  ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌  ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌  ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌  ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌  ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌  ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌  
+
+[image: SEPHORA] 
+<https://app.sephora.com/T/v61000001a2c7562f24a80dcef4bbcf6cc0/95074b8b0d244710
+
+---
