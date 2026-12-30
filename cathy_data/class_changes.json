@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-29T01:47:32Z",
+  "updated_at": "2026-12-30T22:00:57Z",
   "changes": {
     "miles-chamley-watson-cup-ryc-r-2027-02-05-rhode-island-convention-center-providence-ri": {
       "name": "Miles Chamley-Watson Cup RYC/RJCC/ROC",
@@ -101,6 +101,62 @@
           {
             "c": "B2",
             "at": "2026-12-28T16:17:18Z"
+          }
+        ]
+      },
+      "JNRWF": {
+        "cur": "B1",
+        "prev": "E1",
+        "at": "2026-12-30T21:59:20Z",
+        "up": true,
+        "hist": [
+          {
+            "c": "B1",
+            "at": "2026-12-30T21:59:20Z"
+          }
+        ]
+      },
+      "Y14WF": {
+        "cur": "B2",
+        "prev": "B1",
+        "at": "2026-12-30T21:59:20Z",
+        "up": true,
+        "hist": [
+          {
+            "c": "B2",
+            "at": "2026-12-30T21:59:20Z"
+          }
+        ]
+      }
+    },
+    "motor-city-rjcc-ryc-open-regis-2027-02-20-elite-sportsplex-waterford-mi": {
+      "name": "Motor City RJCC/RYC",
+      "url": "https://member.usfencing.org/details/tournaments/12257",
+      "Y14WF": {
+        "cur": "C1",
+        "prev": "Not Rated",
+        "at": "2026-12-30T21:59:07Z",
+        "up": true,
+        "hist": [
+          {
+            "c": "C1",
+            "at": "2026-12-30T21:59:07Z"
+          }
+        ]
+      }
+    },
+    "west-texas-duel-ryc--rjcc-open-2027-02-27-rev.-robert-t.-gibson-gymnasium-el-paso-tx": {
+      "name": "West Texas Duel RYC/ RJCC",
+      "url": "https://member.usfencing.org/details/tournaments/12263",
+      "JNRWF": {
+        "cur": "E1",
+        "prev": "Not Rated",
+        "at": "2026-12-30T21:59:17Z",
+        "up": true,
+        "hist": [
+          {
+            "c": "E1",
+            "at": "2026-12-30T21:59:17Z"
           }
         ]
       }
