@@ -23781,3 +23781,16 @@ An item in your bag is about to sell out
 <https://trk.bc.aloyoga.com/uni/ss/c/u001.difxxnH3rjFaRLm-GsiSetThqzvLTLT2hrS7gqwzH2Ye2Nuv2tVuD_aifQ-6ACrl4AHEJWS85Ws0ad625RO9wa2YmHP1HKbwzLi5tPd8QYt0nubcMvyBgSlQEB3gdLttHoFoKgu8ystw_9ylH1ld0
 
 ---
+
+## [其他] Premium Connectivity Ending January 14, 2027
+
+**发件人:** Tesla <noreply@tesla.com>
+**日期:** 2026-12-30T23:30:09.000Z
+**摘要:** 
+**待办:** 无
+**GmailID:** 1a2c94a280e4a511
+
+Tesla
+[https://link.tesla.com/ls/click?upn=u001.pWUC6dM8Msun3LxPCegEXK2iwXgo4rPue6ahHxGd5kTRoFJ8uyMa7dLLIbbIdaZYXTk-2F3ghHvcmuAwlUqPpZ3bFlPOAvVQUsEmAY-2FL-2BjlgEgem-2FVGR52cNg4XwZlpYWAU2qX3j9k2fsvdXXCIQ8rPg-3D-3DQbn9_-2F-2FN5zRB8Vr4d3tj4Ql0btEeFKc18gmZ-2F0QE8f5ip-2F3PGUXohnShT9P63QE7M-2F8CvJLJ4hiB79msDl6owk2Y1yjkxNj-2Fzc4IsU8tRZeuFgRwwp6CdcqjL-2BGitAgRkfMvszrmASfljbvd-2FhMfKKIkssJXj0yjSGjjfQex8RzYE6Wr3x-2BXDfEHMpFFtrTj0cJuemvYiuIMKwckTGYnzs5gPW6ve3Ydfd2tieOR5h4U-2F00P6Opdam6gSl6R8bW9C8oJP2ovXqC
+
+---
