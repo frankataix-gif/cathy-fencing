@@ -23679,3 +23679,19 @@ https://canada.michaels.com/?cm_mmc=EMAIL-_-Brand_Story-_-20261230_S5_CrossCateg
 We have you to th
 
 ---
+
+## [其他] The most-viewed homes of the year
+
+**发件人:** Laura at Rightmove <rightmovenews@mail.rightmove.co.uk>
+**日期:** 2026-12-30T17:08:49.000Z
+**摘要:** 
+**待办:** 无
+**GmailID:** 1a2c7ed075d1189d
+
+Plus, take another look at the nation's happiest places to live
+in 2026              Rightmove Logo 
+( https://clicks.rightmove.co.uk/f/a/RKwh-bYRcU6BHacpB-gqRA~~/AAAHahA~/qUtjjKFMYOxtrpht1zgMt1cV4L3ghHPvF9HBJ_CqBxgHOaeGZYYqR2j_QTpcLu0OQj-pltpNtqVopFI4AT0BhcFBCzdAJfgb5PXhag42q940pMi8XmiuqFWalY0Awa8i6yLu89mlhV3P5v-DQ8PdhJhgTJtrRe28x0nyCFsIL9c~ )
+My Rightmove 
+( https://clicks.rightmove.co.uk/f/a/KN8S2q8yExpCVWsgjdrIFg~~/AAAHahA~/Z-yB6ObkEJbMUCJhMVuB2Eg21oEXhD-UP8r9YuDoLrnZVQaPcaGgaMzfhs_Bo0NlG4NY
+
+---
