@@ -23964,3 +23964,26 @@ lululemon
  &#847; &#847;&#847; &#847;&#847; &#847; &#847; &#847;&#847; &#847;&#847; &#847; &#847; &#847;&#847; &#847;&#847; &#847; &#847; &#847;&#847; &#847;&#847; &#847; &#847; &#847;&#847; &#847;&#847; &#847; &#847; &#847;&#847; &#847;&#847; &#847; &#847; &#847;&#847; &#847;&#847; &#847; &#847; &#847;&#847; &#847;&#847; &#847; &#847; &#847;&#847; &#847;&#847; &#847; &#847; &#847;&#847; &#847;&#847; &#847; &#847; &#847;&#847; &#847;&#847; &#847; &#847; &#847;&#847; &#847;&#847; &#847; &#847; &
 
 ---
+
+## [其他] THIS IS IT: Our Boxing Week Sale ENDS TODAY!
+
+**发件人:** Michaels <michaels@emdeals.michaels.com>
+**日期:** 2026-12-31T16:28:33.000Z
+**摘要:** 
+**待办:** 无
+**GmailID:** 1a2ccee99cdef6f7
+
+
+
+
+
+
+
+
+
+https://view.emdeals.michaels.com/?qs=ACR7ImQiOjUxMDcsInQiOjE0OTU1LCJwIjoiVlciLCJzIjoxMH0ACgAAAAAHuslm0ngazuCj3pbOTNYnl_YH0mpzsvFe1XIhSdILXeZGd6fzWhGfOFEWuW1Qss1OPNjRwXULaE1w1bDLsmG_Y5_4-KRqHvkotVzX9R7AUbvQcIOicg 
+View in Browser 
+
+https://canada.michaels.com/?cm_mmc=EMAIL-_-DCE-_-CAN_DCE_Template3-_-HEADER_LOGO&customerEmail=bmF0YWxpZXd1MTAwQGdtYWlsLmNvbQ==&emId=6f1605b8538a31c0d12bb6dccbf149601f2982644e4fad5bcc1644878f85501c&cm_mmca2=&mi_u=6d287df482534f5b467cd7b0820e8aecbc7
+
+---
