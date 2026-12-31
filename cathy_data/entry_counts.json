@@ -130295,5 +130295,153 @@
     "refund": {
       "found": false
     }
+  },
+  "aser-february-events-registrat-2027-02-27-sterling-va": {
+    "fetched_at": "2026-12-31T02:28:27.536923Z",
+    "url": "https://member.usfencing.org/details/tournaments/14165",
+    "name": "ASER February Events",
+    "counts": {
+      "Y12WF": 0,
+      "Y14WF": 0,
+      "CDTWF": 0,
+      "JNRWF": 0
+    },
+    "classes": {
+      "Y12WF": "",
+      "Y14WF": "",
+      "CDTWF": "",
+      "JNRWF": ""
+    },
+    "names": {
+      "Y12WF": [],
+      "Y14WF": [],
+      "CDTWF": [],
+      "JNRWF": []
+    },
+    "spots": {
+      "Y12WF": {
+        "cap": false,
+        "open": null
+      },
+      "Y14WF": {
+        "cap": false,
+        "open": null
+      },
+      "CDTWF": {
+        "cap": false,
+        "open": null
+      },
+      "JNRWF": {
+        "cap": false,
+        "open": null
+      }
+    },
+    "events": [],
+    "wf_events": [],
+    "total": 0,
+    "deadlines": {},
+    "refund": {
+      "found": false
+    }
+  },
+  "aser-january-events-registrati-2027-01-29-sterling-va": {
+    "fetched_at": "2026-12-31T02:28:27.506787Z",
+    "url": "https://member.usfencing.org/details/tournaments/14166",
+    "name": "ASER January Events",
+    "counts": {
+      "Y12WF": 0,
+      "Y14WF": 0,
+      "CDTWF": 0,
+      "JNRWF": 0
+    },
+    "classes": {
+      "Y12WF": "",
+      "Y14WF": "",
+      "CDTWF": "",
+      "JNRWF": ""
+    },
+    "names": {
+      "Y12WF": [],
+      "Y14WF": [],
+      "CDTWF": [],
+      "JNRWF": []
+    },
+    "spots": {
+      "Y12WF": {
+        "cap": false,
+        "open": null
+      },
+      "Y14WF": {
+        "cap": false,
+        "open": null
+      },
+      "CDTWF": {
+        "cap": false,
+        "open": null
+      },
+      "JNRWF": {
+        "cap": false,
+        "open": null
+      }
+    },
+    "events": [],
+    "wf_events": [],
+    "total": 0,
+    "deadlines": {},
+    "refund": {
+      "found": false
+    }
+  },
+  "rocky-river-high-school-invita-2027-02-28-rocky-river-oh": {
+    "fetched_at": "2026-12-31T02:28:28.129730Z",
+    "url": "https://member.usfencing.org/details/tournaments/14164",
+    "name": "Rocky River High School Invitational",
+    "counts": {
+      "Y12WF": 0,
+      "Y14WF": 0,
+      "CDTWF": 0,
+      "JNRWF": 0
+    },
+    "classes": {
+      "Y12WF": "",
+      "Y14WF": "",
+      "CDTWF": "",
+      "JNRWF": ""
+    },
+    "names": {
+      "Y12WF": [],
+      "Y14WF": [],
+      "CDTWF": [],
+      "JNRWF": []
+    },
+    "spots": {
+      "Y12WF": {
+        "cap": false,
+        "open": null
+      },
+      "Y14WF": {
+        "cap": false,
+        "open": null
+      },
+      "CDTWF": {
+        "cap": false,
+        "open": null
+      },
+      "JNRWF": {
+        "cap": false,
+        "open": null
+      }
+    },
+    "events": [
+      "JNRWF"
+    ],
+    "wf_events": [
+      "JNRWF"
+    ],
+    "total": 0,
+    "deadlines": {},
+    "refund": {
+      "found": false
+    }
   }
 }
