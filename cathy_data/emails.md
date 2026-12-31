@@ -23909,3 +23909,17 @@ View in Browser
 <https://click.em.michaelscustomframing.com/?qs=ABt7ImQiOjUxMDcsInQiOjE0OTU1LCJzIjoxMH0ACgAAAAAHubdI20BEDhlnsANGFv3o808XkNl_m6tza8d1zV8eQqTfEg2MVYuCFUAR5YF5-9la1Uqk6nIoKAHCnYGMTVYmafN2
 
 ---
+
+## [其他] 🤎 The UGG Lineup: Up to 40% off favourites, plus new arrivals
+
+**发件人:** Browns Shoes <browns@info.brownsshoes.com>
+**日期:** 2026-12-31T14:05:48.000Z
+**摘要:** 
+**待办:** 无
+**GmailID:** 1a2cc6bd8423a40e
+
+Sale’s almost over! Shop while you can!   FASTEST DELIVERY. GET
+IT IN 48 HOURS. 
+( http://clicks.brownsshoes.com/ls/click?upn=u001.Mhp6JEW2xr9ulz-2FutIaHMWWnaYqMjHl-2Fa6sTRPXlW8MGCDZA3wFRKpbBSTuHk-2FtrI-2Fou-2FDcVdwzS6F1jcrNNRAh5LjILXykvNxFEU6zicyE-3D3NAx_-2F-2FN5zRB8Vr4d3tj4Ql0btEeFKc18gmZ-2F0QE8f5ip-2F3PIc1IEHpMt6oFga0R3oV60tWECT9nDmVT9RKERP09IAPaJjThAJMRzp1Des-2Fo6OopuVIqJ40ZtA-2FyenEP2s0-2F-2BHxv3Z3ftYr6puL9j6VFuGBAvPwxFJVdOsgToYQs94E8lwepDeFc3vLuw5bcAz5ZsWf-2FCnkwMPpTemZNQdKmfirs5Zr1Ktk4U
+
+---
