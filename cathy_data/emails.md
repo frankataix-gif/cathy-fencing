@@ -23818,3 +23818,16 @@ View in Browser
 https://canada.michaels.com/?cm_mmc=EMAIL-_-Brand_Story-_-20261231_S3_BoxingWeek26_AllStatements_Story_FF_CAN-_-HEADER_LOGO&customerEmail=bmF0YWxpZXd1MTAwQGdtYWlsLmNvbQ==&emId=6f1605b8538a31c0d12bb6dccbf149601f2982644e4fad5bcc1644878f85501c&cm_mmc
 
 ---
+
+## [其他] FSD (Supervised) Trial Ending Soon
+
+**发件人:** Tesla <noreply@tesla.com>
+**日期:** 2026-12-31T10:00:39.000Z
+**摘要:** 
+**待办:** 无
+**GmailID:** 1a2cb8b6245adbcb
+
+Tesla
+[https://link.tesla.com/ls/click?upn=u001.pWUC6dM8Msun3LxPCegEXK2iwXgo4rPue6ahHxGd5kTRoFJ8uyMa7dLLIbbIdaZYXTk-2F3ghHvcmuAwlUqPpZ3bFlPOAvVQUsEmAY-2FL-2BjlgEgem-2FVGR52cNg4XwZlpYWAU2qX3j9k2fsvdXXCIQ8rPg-3D-3DCY6B_-2F-2FN5zRB8Vr4d3tj4Ql0btEeFKc18gmZ-2F0QE8f5ip-2F3PGUXohnShT9P63QE7M-2F8CvJLJ4hiB79msDl6owk2Y1yjkxNj-2Fzc4IsU8tRZeuFgRw1Wc6-2FKLDsTWysddUiODlxmbv00-2BgfcrtwKcDkPqBYF4R8csVveDkyXfahunlzEEso3nSDK4dCX0qICDnzkee8bN-2Fh5l2DYpuoYB2VC4QMV6Ct80sTchP7Hyr2DBfnR46oLdbfNr5MRNqayIbuhAOHOWdzsYTm
+
+---
