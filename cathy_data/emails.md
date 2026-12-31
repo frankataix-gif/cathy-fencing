@@ -23854,3 +23854,23 @@ Tesla
 &#847; &zwnj;   &#8199; &#65279; &#847; &zwnj;   &#8199; &#65279; &#847; &zwnj;   &#8199; &#65279; &#847; &zwnj;   &#8199; &#65279; &#847; &zwnj;   &#8199; &#65279; &#847; &zwnj;   &#8199; &#65279; &#847; &zwnj;   &#8199; &#65279; &#847; &zwnj;   &#8199; &#65279; &#847; &zwnj;   &#8199; &#65279;&#847; &zwnj;   &#8199; &#65279;&#847; &zwnj;   &#8199; &#65279;&#847; &zwnj;   &#8199; &#65279;&#847; &zwnj;   &#8199; &#65279;&#847; &zwnj;   &#8199; &#65279;&#847; &zwnj;   
 
 ---
+
+## [其他] Important Safety Reminder: Window Restrictors and Strong Winds
+
+**发件人:** London Dock Estate Team <noreplies@1783507.brevosend.com>
+**日期:** 2026-12-31T12:25:24.000Z
+**摘要:** 
+**待办:** 无
+**GmailID:** 1a2cc0fed46cec94
+
+ 
+<https://bhidfah.r.af.d.sendibt2.com/tr/cl/Jg1bjpDwgplhYbFi_P98tALEvY4RKnnCdqW8oYwEVaa9kFWpeq92inHDbM0AOnOwBu0plryZnCGsO8fKXiSCeEbdEjW6pYeGMfWeQmmXL0zw-_Swtp0p7ySHN2xaH_tTkp3rkpwNpsbSKHM_yCB4U0A2bnszHRshnh1irM51KeEN3Y0Xdj7jwY0izCfCS6-WY796MRwui3V7d-xyeH8Ztb7WveXwnb6q3WedqOylefBAkgkdJIV3pmkPxEcfw_5BxDkOoz-Av1sIMmWXogzp> 
+
+Dear Ms Jingqi Wu,
+
+Especially during times of gusty winds, we kindly remind all residents to 
+keep their windows closed to prevent damage and ensure everyone's safety.
+
+Pleas
+
+---
