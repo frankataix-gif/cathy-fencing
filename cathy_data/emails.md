@@ -24012,3 +24012,25 @@ ERPNext (https://frappe.io/erpnext?source=via_email_footer)
 
 
 ---
+
+## [其他] 最後倒數… 優惠即將截止
+
+**发件人:** Spotify <no-reply@spotify.com>
+**日期:** 2026-12-31T22:46:44.000Z
+**摘要:** 
+**待办:** 无
+**GmailID:** 1a2ce48c3e84008b
+
+升級 Spotify Premium。 https://www.spotify.com/purchase/offer/id/?id=411fae73-a00f-4e09-a420-8cd83601b439
+既然你會不斷播放那首歌曲……
+
+
+不如直接享受最完整的體驗，享受無廣告暢聽音樂與離線下載功能。入手 3 個月 Premium 只要 CA$0，之後每月 CA$13.99。可隨時取消。須遵守相關條款。優惠將於 24 小時後截止。
+
+
+入手 Premium ( https://www.spotify.com/purchase/offer/id/?id=411fae73-a00f-4e09-a420-8cd83601b439 )
+
+
+僅適用 Individual 方案，限定 Premium 新使用者。優惠截止時間為 2026年12月31日。之後每月 CA$13.99。可隨時取消。<a href="https://www.spotify.com/ca-en/legal/paid-subscription-terms/">須遵守相關《條款及細則》。</a>按一下按鈕，即可登
+
+---
