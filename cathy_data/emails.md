@@ -23987,3 +23987,28 @@ View in Browser
 https://canada.michaels.com/?cm_mmc=EMAIL-_-DCE-_-CAN_DCE_Template3-_-HEADER_LOGO&customerEmail=bmF0YWxpZXd1MTAwQGdtYWlsLmNvbQ==&emId=6f1605b8538a31c0d12bb6dccbf149601f2982644e4fad5bcc1644878f85501c&cm_mmca2=&mi_u=6d287df482534f5b467cd7b0820e8aecbc7
 
 ---
+
+## [其他] Work Anniversary Reminder
+
+**发件人:** Frappe <notifications@ecobox.z.frappe.cloud>
+**日期:** 2026-12-31T22:04:16.000Z
+**摘要:** 
+**待办:** 无
+**GmailID:** 1a2ce21f43b40614
+
+Frappe (https://ecobox.z.frappe.cloud)
+
+Work Anniversary Reminder
+
+TS
+
+Today Theness Sakala completed 1 year at our Company! 🎉
+A friendly reminder of an important date for our team.
+Everyone, let’s congratulate them on their work anniversary!
+
+Sent via
+ERPNext (https://frappe.io/erpnext?source=via_email_footer)
+
+
+
+---
