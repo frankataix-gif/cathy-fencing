@@ -24064,3 +24064,27 @@ Check out before it's too late
 <https://trk.bc.aloyoga.com/uni/ss/c/u001.difxxnH3rjFaRLm-GsiSetThqzvLTLT2hrS7gqwzH2Ye2Nuv2tVuD_aifQ-6ACrl4AHEJWS85Ws0ad625RO9wa2YmHP1HKbwzLi5tPd8QYt0nubcMvyBgSlQEB3gdLttuHAUoA1Oe0CubrxyKROOZlzSTAQhXzl
 
 ---
+
+## [其他] Our Yarnormous Sale is ON ‼️ Don’t miss out on FREE yarn.
+
+**发件人:** Michaels <michaels@emdeals.michaels.com>
+**日期:** 2027-01-01T08:24:06.000Z
+**摘要:** 
+**待办:** 无
+**GmailID:** 1a2d0599e6bfd992
+
+
+
+
+
+
+
+
+
+
+https://view.emdeals.michaels.com/?qs=ACR7ImQiOjUxMDgsInQiOjE0OTU1LCJwIjoiVlciLCJzIjoxMH0ACgAAAAAHvcirh0NUgts72a8F2o4fJMCezbUAki4OaElY79Kw2q5NX2gUb55ftenQAAbTRaVeTKe4Cc_izNlc4rKFk3eTX2jCbklcGRKMSLiRpverL6s10HkFhw 
+View in Browser 
+
+https://canada.michaels.com/?cm_mmc=EMAIL-_-Circular/EOW/Promo-_-20270101_S4_Circular_YarnormousOnline_WKND_FF_CAN-_-HEADER_LOGO&customerEmail=bmF0YWxpZXd1MTAwQGdtYWlsLmNvbQ==&emId=6f1605b8538a31c0d12bb6dccbf149601f2982644e4fad5bcc1644878f85501c&c
+
+---
