@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-30T22:00:57Z",
+  "updated_at": "2027-01-01T21:17:21Z",
   "changes": {
     "miles-chamley-watson-cup-ryc-r-2027-02-05-rhode-island-convention-center-providence-ri": {
       "name": "Miles Chamley-Watson Cup RYC/RJCC/ROC",
@@ -105,14 +105,18 @@
         ]
       },
       "JNRWF": {
-        "cur": "B1",
-        "prev": "E1",
-        "at": "2026-12-30T21:59:20Z",
+        "cur": "A1",
+        "prev": "B1",
+        "at": "2027-01-01T21:16:14Z",
         "up": true,
         "hist": [
           {
             "c": "B1",
             "at": "2026-12-30T21:59:20Z"
+          },
+          {
+            "c": "A1",
+            "at": "2027-01-01T21:16:14Z"
           }
         ]
       },
