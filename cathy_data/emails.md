@@ -24034,3 +24034,16 @@ ERPNext (https://frappe.io/erpnext?source=via_email_footer)
 僅適用 Individual 方案，限定 Premium 新使用者。優惠截止時間為 2026年12月31日。之後每月 CA$13.99。可隨時取消。<a href="https://www.spotify.com/ca-en/legal/paid-subscription-terms/">須遵守相關《條款及細則》。</a>按一下按鈕，即可登
 
 ---
+
+## [生活旅行] 2027新年第一賞🎉訂機票慳HK$432！
+
+**发件人:** "Trip.com" <Trip.com@newsletter.trip.com>
+**日期:** 2027-01-01T01:18:06.000Z
+**摘要:** 
+**待办:** 无
+**GmailID:** 1a2ced358dd17f33
+
+再減燃油附加費，日韓台+內地機票低至HK$1,272！送自己一份新年禮物🎁
+<https://deeplink.trip.com/forward/middlepages/?targetUrl=https%3A%2F%2Fhk.trip.com%2Findex%3Flocale%3Dzh_hk%26allianceid%3D324048%26edm_id%3DSGP-NOR-33981-101567149-1798766056228.354%26ouid%3D590564.HK-20270101-edm-flightradar.2027-01-01_8_0.20270101.zh_HK.%26sid%3D1520828%26trip_in_aid%3D1023%26trip_in_ouid%3D590564.HK-20270101-edm-flightradar.2027-01-01_8_0.20270101.zh_HK.%26trip_in_sid%3D1121&bizData=eyJldmVudCI6ImNsaWNrIiwia2V5IjoiU0dQLU5PUi0zMzk4MS0xM
+
+---
