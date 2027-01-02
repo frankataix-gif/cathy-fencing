@@ -24345,3 +24345,17 @@ Shop new deals every day through 1/17.
 <https://app.sephora.com/T/v61000001a2d6b6f84f9bd1466e965fd798/d480c6196fa54e8a0000021ef3a0bcc2/d480c619-6f
 
 ---
+
+## [其他] New year. Next pair.
+
+**发件人:** Browns Shoes <browns@info.brownsshoes.com>
+**日期:** 2027-01-02T14:06:05.000Z
+**摘要:** 
+**待办:** 无
+**GmailID:** 1a2d6b8cc3b04cf1
+
+HURRY! Ends Tomorrow: UGG Up to 40% off   FASTEST DELIVERY. GET
+IT IN 48 HOURS. 
+( http://clicks.brownsshoes.com/ls/click?upn=u001.Mhp6JEW2xr9ulz-2FutIaHMWWnaYqMjHl-2Fa6sTRPXlW8MGCDZA3wFRKpbBSTuHk-2FtrI-2Fou-2FDcVdwzS6F1jcrNNRATq-2Fk8gLqh97c9IdzVj3YE-3DmVGs_-2F-2FN5zRB8Vr4d3tj4Ql0btEeFKc18gmZ-2F0QE8f5ip-2F3PIc1IEHpMt6oFga0R3oV60tWECT9nDmVT9RKERP09IAAQ1c-2F5uYTVTRtDTrkWHaNeWQPhB-2FxH1HEYy06p2PBH6IcQCrQ3cbwnwGeWzLjYd69WoGc8gvdnqtt-2B3IwJES8MzOD4zLbkEOVarklYH7r3g-2FO5fnKG-2Fey5golel3kKkabprzqQ5MO
+
+---
