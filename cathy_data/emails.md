@@ -24246,3 +24246,20 @@ JO MALONE LONDON
 ( https://clicks.em.jomalone.ca/f/a/AxqZZZqF58rpngFL9M61Jw~~/AAQRxRA~/0FhkjCYeAucrihNSmnhmF2bc_rul3_JoXS0ePLhoXMmMWn15uZSc1Bf
 
 ---
+
+## [其他] It's now or never
+
+**发件人:** ALO <notification@bc.aloyoga.com>
+**日期:** 2027-01-02T07:18:26.000Z
+**摘要:** 
+**待办:** 无
+**GmailID:** 1a2d543a1d97e781
+
+ ALO 
+These look way better on you than sitting in your cart 
+ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌  ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌  ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌  ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌  ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌  ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌  ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌  ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌  ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌   
+
+[image: ALO] 
+<https://trk.bc.aloyoga.com/uni/ss/c/u001.difxxnH3rjFaRLm-GsiSetThqzvLTLT2hrS7gqwzH2Ye2Nuv2tVuD_aifQ-6ACrl4AHEJWS85Ws0ad625RO9wa2YmHP1HKbwzLi5tPd8QYt0nubcMvyBgSlQEB3gdLttuHAUoA1
+
+---
