@@ -24311,3 +24311,19 @@ https://canada.michaels.com/?cm_mmc=EMAIL-_-Circular/EOW/Promo-_-20270102_S3_Pro
 &#847; &zwnj;   &#8199; &#65279; &#847; &zwnj;   &#8199; &#65279; &#847; &zwnj;   &#8199; &#65279; &#847; &zwnj;   &#8199; &#65279; &#847; &zwnj;   &#8199; &#65279; &#847; &zwnj;   &#8199; &#65279; &#847; &zwnj;   &#8199; &#65279; &#847; &zwnj;   &#8199; &#65279; &#847; &zwnj;   &#8199; &#65279;&#847; &zwnj;   &#8199; &#65279;&#847; &zwnj;   &#8199; &#65279;&#847; &zwnj;   &#8199; &#65279;&#847; &zwnj;   &#8199; &#65279;&#847; &zwnj;   &#8199; &#65279;&#847; &zwnj; 
 
 ---
+
+## [其他] The hydration cheat sheet
+
+**发件人:** Jo Malone London <jomalone@em.jomalone.ca>
+**日期:** 2027-01-02T13:02:42.000Z
+**摘要:** 
+**待办:** 无
+**GmailID:** 1a2d67ec6795257b
+
+Plus, choose a mini gift with your $125 order.       JO MALONE
+LONDON 
+( https://clicks.em.jomalone.ca/f/a/h3GV0gFHvBXurhKAkmIw-w~~/AAQRxRA~/yd33Uyxd6rKQYiJJDUpWFpwrFUKrbSXuZ3CCBD5l4DQzv6ApqGsm97ldJHXoQZuxY1wzimSnx4z-Q9kBFKYEqwC9O86wy6KrPsv0kIhmgVB9ciy7eyCN30nun0BmN3A_II5e20D0YllLQDfRHwP59OtqQ-R-4_0_9lEfBs2Oy60gm2d21Rzr-0V1sc83BCtCjkJNPFyfE0WE1Y-LKKh-440NUumd0gVKhrRUz3aBNaZzC463ckvm2aZxfyF1dmhLzLwKNlCeZhoVNxIPT8UreHyjLCYLy-o5iHVO9SZquxI~ )
+         Cologne 
+( https://clicks.em.jomalone.ca/f/a/Um
+
+---
