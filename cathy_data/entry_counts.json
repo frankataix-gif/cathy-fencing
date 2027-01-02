@@ -131136,5 +131136,53 @@
     "refund": {
       "found": false
     }
+  },
+  "valentin-nikolov-memorial-regi-2027-02-28-jacksonville-ca": {
+    "fetched_at": "2027-01-02T02:35:15.082408Z",
+    "url": "https://member.usfencing.org/details/tournaments/14174",
+    "name": "Valentin Nikolov Memorial",
+    "counts": {
+      "CDTWF": 0,
+      "Y14WF": 0,
+      "Y12WF": 0,
+      "JNRWF": 0
+    },
+    "classes": {
+      "CDTWF": "",
+      "Y14WF": "",
+      "Y12WF": "",
+      "JNRWF": ""
+    },
+    "names": {
+      "CDTWF": [],
+      "Y14WF": [],
+      "Y12WF": [],
+      "JNRWF": []
+    },
+    "spots": {
+      "CDTWF": {
+        "cap": false,
+        "open": null
+      },
+      "Y14WF": {
+        "cap": false,
+        "open": null
+      },
+      "Y12WF": {
+        "cap": false,
+        "open": null
+      },
+      "JNRWF": {
+        "cap": false,
+        "open": null
+      }
+    },
+    "events": [],
+    "wf_events": [],
+    "total": 0,
+    "deadlines": {},
+    "refund": {
+      "found": false
+    }
   }
 }
