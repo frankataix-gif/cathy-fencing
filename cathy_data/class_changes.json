@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-01T21:17:21Z",
+  "updated_at": "2027-01-02T11:18:56Z",
   "changes": {
     "miles-chamley-watson-cup-ryc-r-2027-02-05-rhode-island-convention-center-providence-ri": {
       "name": "Miles Chamley-Watson Cup RYC/RJCC/ROC",
@@ -161,6 +161,22 @@
           {
             "c": "E1",
             "at": "2026-12-30T21:59:17Z"
+          }
+        ]
+      }
+    },
+    "2nd-bbfc-roc-and-rjc-open-regi-2027-04-03-supreme-courts-basketball-academy-henderson-nv": {
+      "name": "2nd BBFC ROC and RJC",
+      "url": "https://member.usfencing.org/details/tournaments/12287",
+      "JNRWF": {
+        "cur": "A1",
+        "prev": "B1",
+        "at": "2027-01-02T11:18:28Z",
+        "up": true,
+        "hist": [
+          {
+            "c": "A1",
+            "at": "2027-01-02T11:18:28Z"
           }
         ]
       }
